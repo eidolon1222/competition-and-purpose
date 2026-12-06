@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP021
+# Competition and Purpose: CP009–CP022
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -21,11 +21,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP019: selective repair](#cp019-selective-repair) | [Exact archive](archives/competition-purpose-cp019-selective-repair.zip) | Can the same number of payment repairs deliver different service? |
 | [CP020: attempt lineage](#cp020-attempt-lineage) | [Exact archive](archives/competition-purpose-cp020-attempt-lineage.zip) | How much does an instrument count reveal about who was paid? |
 | [CP021: recipient audit](#cp021-recipient-audit) | [Exact archive](archives/competition-purpose-cp021-recipient-audit.zip) | When does sampling attempts instead of claims skew detection? |
+| [CP022: audit exploration](#cp022-audit-exploration) | [Exact archive](archives/competition-purpose-cp022-audit-exploration.zip) | Can a two-slot audit both find likely mistakes and estimate their frequency? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP021 are isolated, executable studies rather
+registration. CP010–CP022 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -124,3 +125,15 @@ replays the archived tests, literal checks and proofs in temporary directories.
 Axiom audits cover the formal statements, not numerical solver refinement.
 The model outcomes are synthetic; none of these studies is empirical evidence
 about observed adoption, welfare, survival, or the truth of Land's broader view.
+
+## CP022: audit exploration
+
+With six claims and two reviews per draw, deterministic targeting finds both
+mismatches if they lie in its two targeted cases but misses both outside them.
+A quarter of draws from uniform exploration restores positive coverage, yet
+the outside-target control yields zero discoveries 85% of the time and an
+unclipped variance of 31/45. On the declared grid only full exploration meets
+the joint weight and worst-variance ceilings. Eight focused Python tests and
+six Lean declarations separate computed finite patterns from proved
+properties; the model assumes conclusive review and uses no empirical rates.
+[Next: distinguish selection from evidence resolution](../prompts/022-next-research-step.md).

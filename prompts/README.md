@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 021 — design an audit that does not confuse discovery with prevalence](021-next-research-step.md).
+**Latest:** [Prompt 022 — separate audit selection from evidence resolution](022-next-research-step.md).
 
-**Completed addition:** [Research increment 021 — recipient audit](../studies/README.md#cp021-recipient-audit).
+**Completed addition:** [Research increment 022 — audit exploration](../studies/README.md#cp022-audit-exploration).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -30,6 +30,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 018: receipt identification | [Follow shared cohorts through dates and test selective repairs](018-next-research-step.md) | Completed by increment 019 |
 | 019: selective repair | [Track returns and reissues without double-counting claims](019-next-research-step.md) | Completed by increment 020 |
 | 020: attempt lineage | [Audit confirmed intended receipt at equal verification cost](020-next-research-step.md) | Completed by increment 021 |
-| 021: recipient audit | [Compare exploratory and targeted auditing at identical cost](021-next-research-step.md) | Recommended, not yet implemented |
+| 021: recipient audit | [Compare exploratory and targeted auditing at identical cost](021-next-research-step.md) | Completed by increment 022 |
+| 022: audit exploration | [Separate audit selection from evidence resolution](022-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

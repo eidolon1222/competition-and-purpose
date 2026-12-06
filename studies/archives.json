@@ -137,5 +137,16 @@
     "sha256": "5c59cebe66fcb45140e90a30fc52bff80562377a8668ea0c9812c3b9a862f5b0",
     "theorems": 6,
     "title": "recipient-audit"
+  },
+  {
+    "archive": "competition-purpose-cp022-audit-exploration.zip",
+    "bytes": 14865,
+    "lean_audit": "ExplorationAudit",
+    "lean_source": "ExplorationFormal",
+    "prompt_member": "prompts/022-next-research-step.md",
+    "run": "022",
+    "sha256": "5671137d0c59243aa011d06a797c798d590d8c570c912c04d68cb818f6c5ba0f",
+    "theorems": 6,
+    "title": "audit-exploration"
   }
 ]
