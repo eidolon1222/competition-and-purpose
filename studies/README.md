@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP026
+# Competition and Purpose: CP009–CP027
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -26,11 +26,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP024: selective resolution](#cp024-selective-resolution) | [Exact archive](archives/competition-purpose-cp024-selective-resolution.zip) | Can randomized reviews estimate a rate when mistakes are harder to verify? |
 | [CP025: evidence overlap](#cp025-evidence-overlap) | [Exact archive](archives/competition-purpose-cp025-evidence-overlap.zip) | Should a second paid attempt reach a new case or try a complementary source? |
 | [CP026: verified transfer](#cp026-verified-transfer) | [Exact archive](archives/competition-purpose-cp026-verified-transfer.zip) | Can an evidence-dependent transfer change the private winner without better service? |
+| [CP027: service or documentation](#cp027-service-or-documentation) | [Exact archive](archives/competition-purpose-cp027-service-documentation.zip) | Do matched verification bonuses reward service or only better proof? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP026 are isolated, executable studies rather
+registration. CP010–CP027 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -187,3 +188,15 @@ reserve and exact ties are preserved. No real payments, service improvement,
 or behavioral competition was observed. Eight focused Python tests and six
 audited Lean statements.
 [Next: separate investment in service from investment in proof](../prompts/026-next-research-step.md).
+
+
+## CP027: service or documentation
+
+Both paid offers can invest in service or documentation at the same price.
+With a funded bonus, matched investments tie at 3/8 verified service but
+deliver actual service at 1/2 and 2/5 respectively. Stronger documentation
+alone can become the sole private winner without increasing actual service.
+The decline, perfect-evidence, ineffective-documentation and insufficient
+escrow controls remain. Nine focused Python tests and seven audited Lean
+statements. No real behavior or welfare conclusion.
+[Next: test blind validation at fixed review budget](../prompts/027-next-research-step.md).

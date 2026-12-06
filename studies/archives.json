@@ -192,5 +192,16 @@
     "sha256": "2e44e117ee190951a6a304e3f37878dff8e2e8bd619dbe5d0622b1ddb8521267",
     "theorems": 6,
     "title": "verified-transfer"
+  },
+  {
+    "archive": "competition-purpose-cp027-service-documentation.zip",
+    "bytes": 75601,
+    "lean_audit": "InvestmentAudit",
+    "lean_source": "InvestmentFormal",
+    "prompt_member": "prompts/027-next-research-step.md",
+    "run": "027",
+    "sha256": "7ea1f0d1576019245ef663dc2a5829be75ca63a7a970e5c088f14f0fa8465ace",
+    "theorems": 7,
+    "title": "service-documentation"
   }
 ]
