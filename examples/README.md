@@ -9,6 +9,7 @@ The files in this directory are generated from the checked-in configurations usi
 - `purpose/`: cash-share, income-share, and matched fixed floors, with a round-by-round budget ledger.
 - `commitment/`: all case summaries, factorized pure project continuations and offer witnesses, outcomes, and the commitment figure.
 - `renewal/`: type-paired public supports, case witnesses, cash and utility outcomes, and the support figure.
+- `reputation/`: matched discretionary and binding response supports, posterior/deviation witnesses, and exact partner payoffs.
 
 To reproduce:
 
@@ -20,6 +21,7 @@ python -m competition_purpose storage --config configs/removable_storage.json --
 python -m competition_purpose purpose --config configs/proportional_purpose.json --output results/purpose
 python -m competition_purpose commitment --config configs/shared_commitment.json --output results/commitment
 python -m competition_purpose renewal --config configs/voluntary_renewal.json --output results/renewal
+python -m competition_purpose reputation --config configs/noisy_reputation.json --output results/reputation
 ```
 
-Compare numerical data, configuration hashes, and the model-source hashes. Environment or Git-revision fields in metadata may differ between runs. The baseline and sweep snapshots preserve the initial implementation's provenance; the investment snapshot identifies version 0.2. See [the verification record](../docs/validation.md) for completed checks and [the latest research update](../docs/updates/005-voluntary-renewal.md) for interpretation.
+Compare numerical data, configuration hashes, and the model-source hashes. Environment or Git-revision fields in metadata may differ between runs. The baseline and sweep snapshots preserve the initial implementation's provenance; the investment snapshot identifies version 0.2. See [the verification record](../docs/validation.md) for completed checks and [the latest research update](../docs/updates/006-noisy-reputation.md) for interpretation.

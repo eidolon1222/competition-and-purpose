@@ -37,6 +37,8 @@ jobs:
         run: python -m competition_purpose commitment --config configs/shared_commitment.json --output results/commitment
       - name: Enumerate voluntary partner renewal
         run: python -m competition_purpose renewal --config configs/voluntary_renewal.json --output results/renewal
+      - name: Enumerate noisy-evidence pure support
+        run: python -m competition_purpose reputation --config configs/noisy_reputation.json --output results/reputation
 
   lean:
     runs-on: ubuntu-latest

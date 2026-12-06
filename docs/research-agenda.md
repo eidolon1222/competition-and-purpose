@@ -78,7 +78,7 @@ Replace a known capacity-opening date with a specified stochastic event. Both pl
 
 ### F. Can commitment remain useful when competitors can copy it?
 
-**First interacting baseline completed.** See [shared commitment](updates/004-shared-commitment.md). The [voluntary renewal baseline](updates/005-voluntary-renewal.md) already gives the other player a concrete renewal decision. The [next executable prompt](../prompts/005-next-research-step.md) makes that decision depend on noisy evidence and consistent beliefs.
+**First interacting baseline completed.** See [shared commitment](updates/004-shared-commitment.md). The [voluntary renewal baseline](updates/005-voluntary-renewal.md) already gives the other player a concrete renewal decision. The [noisy-evidence model](updates/006-noisy-reputation.md) makes renewal depend on consistent report beliefs. The [next executable prompt](../prompts/006-next-research-step.md) checks partial pooling without rounding mixed equilibria onto a grid.
 
 This is the main transition to an interacting game.
 

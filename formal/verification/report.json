@@ -7,23 +7,24 @@
   "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
   "kernel_build_passed": true,
   "schema_version": 1,
-  "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors, plus local escrow and partner renewal incentives and funding guards; no real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
+  "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors, plus local escrow and partner renewal incentives, funding guards and noisy-signal pooling comparisons; no real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
   "source_sha256": {
-    "CompetitionPurpose.lean": "763ce54f930a047873aaf1b45350079172b78504edff610fff3ec134b6938920",
+    "CompetitionPurpose.lean": "34b7a5043dc435612eab054be5ec1924c328ecc494d3baedda5d89b0ea6d5862",
     "CompetitionPurpose/Behavior.lean": "557d11c685796e62410ca83957da191b8e2c9a5f1e0c708dea9171f6a5719ab6",
     "CompetitionPurpose/ContractCommitment.lean": "69ab0312109148e7a2582e9fb2b3144b40166dcba50cfe61873285527993b62b",
     "CompetitionPurpose/Investment.lean": "f492ec2c585031ae96263b020d23948a0757b846cb71e1d76f9a3698ab1abee5",
+    "CompetitionPurpose/NoisyRenewal.lean": "c55b835f88c56abac8e3d1fb1db03bc829fbddfad3336bb52f0dd02fcbece52a",
     "CompetitionPurpose/PartnerRenewal.lean": "819381f3a1c1ebda7454613343c31638a98bfe85b818cfd3d5ecd8b7a4eea7a3",
     "CompetitionPurpose/ProportionalGoal.lean": "9e15a8091f4818569eebffc2a6878c77aacadddbdf0a437aa0d65f6ce9d3cf6d",
     "CompetitionPurpose/RepeatedGame.lean": "2ad1def4e9835d377d71690a25058b986bb0e21b0e60cfca64334eecec2faf15",
     "CompetitionPurpose/Selection.lean": "1d8d037c8b80906b2c276b952b74f38df1630f2b87625a54337e7c6691bb5e97",
     "CompetitionPurpose/StorageUpgrade.lean": "3f2bbae1a8bc9529e6c69815bdf8961e90689d0eadc5697ded68f2c06bc5512f",
-    "ProofAudit.lean": "bd44ef71b81f27148a3feea39829398f3fee8212a779fbd746892afabed53bb5",
+    "ProofAudit.lean": "ab19593797ad0350bbad26683e23441be5aa19ada022280827acdbd0f9823050",
     "lakefile.toml": "4321c9dcf37f8ee0b1e0e73e52fe267c554d4bb803bc4e9b83f09ac9ea440cb4",
     "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
-    "verify.py": "95309d387974b271cadec79365db316405baf4efcccb9b9037bfdfd88c6c69e8"
+    "verify.py": "902c339fc3d5fff28dd803bfeb6c0136ea48c5910dd3d2b6cbfe3825351452bc"
   },
-  "theorem_count": 50,
+  "theorem_count": 58,
   "theorems": {
     "CompetitionPurpose.benefit_equals_cost_iff_equal_growth": [
       "Classical.choice",
@@ -103,6 +104,42 @@
       "propext"
     ],
     "CompetitionPurpose.mutual_coordination_is_better": [],
+    "CompetitionPurpose.noisy_actor_cleared_delivery_gap": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.noisy_actor_strict_and_tied_delivery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.noisy_delivery_pool_deviation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.noisy_interior_both_signal_masses_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.noisy_nondelivery_pool_no_deviation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.noisy_policy_switch_gap": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.noisy_receiver_bayes_sign": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.noisy_reverse_separation_impossible": [
+      "Quot.sound",
+      "propext"
+    ],
     "CompetitionPurpose.population_closed_form": [
       "propext"
     ],
@@ -211,5 +248,5 @@
       "propext"
     ]
   },
-  "verified_at_utc": "2026-12-06T11:59:11.679203+00:00"
+  "verified_at_utc": "2026-12-06T12:08:07.495326+00:00"
 }

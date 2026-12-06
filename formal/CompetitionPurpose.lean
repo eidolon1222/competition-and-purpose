@@ -6,3 +6,4 @@ import CompetitionPurpose.StorageUpgrade
 import CompetitionPurpose.ProportionalGoal
 import CompetitionPurpose.ContractCommitment
 import CompetitionPurpose.PartnerRenewal
+import CompetitionPurpose.NoisyRenewal

@@ -1,0 +1,311 @@
+{
+  "artifacts": {
+    "beliefs-01.csv": {
+      "bytes": 31019,
+      "sha256": "62a6ae127a791089396b0c23ec7d8727b59599f55e910a77e1d90306a945f52a"
+    },
+    "candidates-01.csv": {
+      "bytes": 87346,
+      "sha256": "b4c179c8ef54bd85d1e46363a1f0ca859b85f9e9f3b61e21e8a4143093d62ce4"
+    },
+    "cases-01.csv": {
+      "bytes": 14222,
+      "sha256": "a362c98c185d7249d52d66e25fa676a9d67e64ef9fdf0d45053b483600347568"
+    },
+    "support.svg": {
+      "bytes": 1618,
+      "sha256": "6d49d2f977546f99a97173994a9684dd8773e44961131f6b633133a904b4f615"
+    }
+  },
+  "belief_signal_rows": 1080,
+  "benchmark_prior_half_hit_three_quarters_false_alarm_one_quarter": [
+    {
+      "binding_positive": [
+        {
+          "receiver": "RX",
+          "receiver_cash": "-1/4",
+          "type_map": "NN"
+        }
+      ],
+      "discretion": [
+        {
+          "receiver": "XX",
+          "receiver_cash": "0",
+          "type_map": "NN"
+        }
+      ],
+      "renewal_return": "0"
+    },
+    {
+      "binding_positive": [
+        {
+          "receiver": "RX",
+          "receiver_cash": "-1/4",
+          "type_map": "NN"
+        }
+      ],
+      "discretion": [
+        {
+          "receiver": "XX",
+          "receiver_cash": "0",
+          "type_map": "NN"
+        }
+      ],
+      "renewal_return": "1/4"
+    },
+    {
+      "binding_positive": [
+        {
+          "receiver": "RX",
+          "receiver_cash": "-1/4",
+          "type_map": "NN"
+        },
+        {
+          "receiver": "RX",
+          "receiver_cash": "1/4",
+          "type_map": "ND"
+        }
+      ],
+      "discretion": [
+        {
+          "receiver": "XX",
+          "receiver_cash": "0",
+          "type_map": "NN"
+        },
+        {
+          "receiver": "RX",
+          "receiver_cash": "1/4",
+          "type_map": "ND"
+        }
+      ],
+      "renewal_return": "1/2"
+    },
+    {
+      "binding_positive": [
+        {
+          "receiver": "RX",
+          "receiver_cash": "1/4",
+          "type_map": "ND"
+        }
+      ],
+      "discretion": [
+        {
+          "receiver": "XX",
+          "receiver_cash": "0",
+          "type_map": "NN"
+        },
+        {
+          "receiver": "RX",
+          "receiver_cash": "1/4",
+          "type_map": "ND"
+        }
+      ],
+      "renewal_return": "1"
+    },
+    {
+      "binding_positive": [
+        {
+          "receiver": "RX",
+          "receiver_cash": "1/4",
+          "type_map": "ND"
+        }
+      ],
+      "discretion": [
+        {
+          "receiver": "XX",
+          "receiver_cash": "0",
+          "type_map": "NN"
+        },
+        {
+          "receiver": "RX",
+          "receiver_cash": "1/4",
+          "type_map": "ND"
+        }
+      ],
+      "renewal_return": "3/2"
+    },
+    {
+      "binding_positive": [
+        {
+          "receiver": "RX",
+          "receiver_cash": "1/4",
+          "type_map": "ND"
+        },
+        {
+          "receiver": "RX",
+          "receiver_cash": "3/4",
+          "type_map": "DD"
+        }
+      ],
+      "discretion": [
+        {
+          "receiver": "XX",
+          "receiver_cash": "0",
+          "type_map": "NN"
+        },
+        {
+          "receiver": "RX",
+          "receiver_cash": "1/4",
+          "type_map": "ND"
+        }
+      ],
+      "renewal_return": "2"
+    },
+    {
+      "binding_positive": [
+        {
+          "receiver": "RX",
+          "receiver_cash": "3/4",
+          "type_map": "DD"
+        }
+      ],
+      "discretion": [
+        {
+          "receiver": "XX",
+          "receiver_cash": "0",
+          "type_map": "NN"
+        }
+      ],
+      "renewal_return": "3"
+    },
+    {
+      "binding_positive": [
+        {
+          "receiver": "RX",
+          "receiver_cash": "3/4",
+          "type_map": "DD"
+        }
+      ],
+      "discretion": [
+        {
+          "receiver": "XX",
+          "receiver_cash": "0",
+          "type_map": "NN"
+        }
+      ],
+      "renewal_return": "4"
+    },
+    {
+      "binding_positive": [
+        {
+          "receiver": "RX",
+          "receiver_cash": "3/4",
+          "type_map": "DD"
+        }
+      ],
+      "discretion": [
+        {
+          "receiver": "XX",
+          "receiver_cash": "0",
+          "type_map": "NN"
+        }
+      ],
+      "renewal_return": "5"
+    }
+  ],
+  "candidate_policy_rows": 1206,
+  "institution_cells": 270,
+  "institutions": {
+    "binding_positive": {
+      "all_receiver_loss": 78,
+      "any_receiver_gain": 54,
+      "any_receiver_loss": 82,
+      "cells_with_support_by_type_map": {
+        "DD": 36,
+        "DN": 0,
+        "ND": 30,
+        "NN": 78
+      },
+      "supported_witnesses": 144
+    },
+    "discretion": {
+      "all_receiver_loss": 0,
+      "any_receiver_gain": 26,
+      "any_receiver_loss": 0,
+      "cells_with_support_by_type_map": {
+        "DD": 0,
+        "DN": 0,
+        "ND": 34,
+        "NN": 135
+      },
+      "supported_witnesses": 169
+    }
+  },
+  "model": "noisy_reputation_v1",
+  "paired_delivery_comparisons": {
+    "all": {
+      "binding_all_strictly_higher": 38,
+      "binding_all_strictly_lower": 0,
+      "binding_max_higher": 42,
+      "binding_min_higher": 57,
+      "binding_some_higher": 60,
+      "binding_some_lower": 15,
+      "delivery_support_equal": 66,
+      "physical_cells": 135
+    },
+    "equal": {
+      "binding_all_strictly_higher": 0,
+      "binding_all_strictly_lower": 0,
+      "binding_max_higher": 0,
+      "binding_min_higher": 0,
+      "binding_some_higher": 0,
+      "binding_some_lower": 0,
+      "delivery_support_equal": 27,
+      "physical_cells": 27
+    },
+    "positive": {
+      "binding_all_strictly_higher": 38,
+      "binding_all_strictly_lower": 0,
+      "binding_max_higher": 42,
+      "binding_min_higher": 57,
+      "binding_some_higher": 60,
+      "binding_some_lower": 3,
+      "delivery_support_equal": 24,
+      "physical_cells": 81
+    },
+    "reverse": {
+      "binding_all_strictly_higher": 0,
+      "binding_all_strictly_lower": 0,
+      "binding_max_higher": 0,
+      "binding_min_higher": 0,
+      "binding_some_higher": 0,
+      "binding_some_lower": 12,
+      "delivery_support_equal": 15,
+      "physical_cells": 27
+    }
+  },
+  "physical_cells": 135,
+  "primitive_payoffs": {
+    "delivery_cost": "1",
+    "delivery_values_m_p": [
+      "0",
+      "3/4"
+    ],
+    "liquid_budget_both_types": "1",
+    "receiver_if_decline": "0",
+    "receiver_if_renew_given_d_n": [
+      "1",
+      "-1"
+    ]
+  },
+  "provenance": {
+    "config_sha256": "723c6aee2e15f346b7026a2517b079446ceb4e4d6103d4f8d5c5a1b38fb99274",
+    "git_revision": "e22655342f675c7f8b494a979b69ecf5e3bceb43",
+    "git_worktree_dirty": true,
+    "model_source_sha256": "95a86e7e2c3e6c2a98bd379cb39c88a49ba39a9c0c3b066b267b91e71e088e94",
+    "model_version": "constant_fitness_selection_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "timestamp": "omitted for reproducibility"
+  },
+  "scope": [
+    "Type maps are ordered material,purpose. Receiver policies are ordered +,\u2212; R renews and X declines.",
+    "Both signals have positive probability on every pure map; public history is signal followed by its policy response, not the latent actor action or objective. Belief rows give their underlying joint masses.",
+    "Only credible discretionary rules are listed; the separately imposed RX rule is listed even if its positive-signal renewal is unprofitable. Candidate rows include unsupported actor deviations.",
+    "Actor cash and utility are expected per type under the map; utility adds private delivery value, not cash. Receiver cash is unconditional under the candidate rule; if-renew values are conditional on signal.",
+    "All pure witnesses and exact ties are retained, no equilibrium weights, mixed-strategy analysis, or assumption that the receiver voluntarily commits.",
+    "Delivery comparisons concern ranges and support under assumed primitives, not causal estimates, adoption, welfare or empirical/evolutionary findings."
+  ],
+  "status": "ok"
+}

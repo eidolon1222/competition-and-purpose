@@ -1,9 +1,32 @@
 # Verification record
 
-**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.6.0.
+**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.7.0.
 
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
+
+## Noisy reputation fixture (version 0.7)
+
+- **Python (local):** 83 tests, eight new. A literal payoff and
+  signal-mass oracle independent of production code checks all 135
+  matched primitives, 270 institution-specific support calculations,
+  and their actor deviations and receiver choices.
+- **Independent comparison:** 1,080 belief rows, 1,206 checked
+  candidate-policy rows, 169 supported discretionary witnesses and 144
+  binding witnesses. The tables retain unsupported maps and exact ties.
+  Neither counting these rows nor taking their range assigns a
+  likelihood to an equilibrium. The indexed artifacts replay under the
+  same provenance.
+- **Lean 4.19.0 (local):** 58 declarations compile and pass the axiom
+  audit, including eight new conditional arithmetic and pure-pooling
+  statements. No optimizer refinement, mixed-equilibrium completeness,
+  empirical fit, or commitment adoption is proved.
+- **Hosted checks:** inspect [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml)
+  for this exact revision, rather than assuming hosted success.
+
+Reproduce:
+`python -m competition_purpose reputation --config configs/noisy_reputation.json --output results/reputation`.
+See [design](noisy-reputation-model.md) and [results](updates/006-noisy-reputation.md).
 
 ## Voluntary renewal fixture (version 0.6)
 

@@ -54,3 +54,11 @@
 'CompetitionPurpose.renewal_equal_receipts_delivery_cash_cost' depends on axioms: [propext, Quot.sound]
 'CompetitionPurpose.renewal_insufficient_liquidity_blocks_delivery' depends on axioms: [propext, Quot.sound]
 'CompetitionPurpose.renewal_quarter_and_one_ties' does not depend on any axioms
+'CompetitionPurpose.noisy_interior_both_signal_masses_positive' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.noisy_receiver_bayes_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.noisy_policy_switch_gap' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.noisy_actor_cleared_delivery_gap' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.noisy_actor_strict_and_tied_delivery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.noisy_reverse_separation_impossible' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.noisy_delivery_pool_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.noisy_nondelivery_pool_no_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]

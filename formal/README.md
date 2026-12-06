@@ -2,11 +2,12 @@
 
 **Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
 
-This directory contains 50 theorem declarations: 16 for the initial
+This directory contains 58 theorem declarations: 16 for the initial
 baseline, seven conditional investment-accounting results, eight for
 the optional storage upgrade, five for proportional goal spending, seven
-for the escrow commitment project, and seven for partner renewal.
-All eight source modules compiled successfully. The recorded
+for the escrow commitment project, seven for observable partner renewal,
+and eight for noisy renewal. All nine source modules compiled
+successfully. The recorded
 evidence is in [`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
 [`verification/axioms.txt`](verification/axioms.txt).
@@ -67,6 +68,8 @@ python formal/verify.py --record
 | `ContractCommitment.lean` | Cleared project incentives, strict and tied contribution thresholds, both-party funding guards, specified entry and lone-offer cash comparisons, financially separate delivery. | Fixed stipulated payoffs and expected losses; no computation or proof of the full game’s equilibria. |
 
 | `PartnerRenewal.lean` | Type-blind partner sign/tie tests, focal delivery thresholds, identical public histories under both objectives, equal-receipt and liquidity controls. | Supplied return schedules and common menus; no proof of solver equivalence, estimation, or inference about latent motives. |
+
+| `NoisyRenewal.lean` | Positive signal masses, receiver posterior threshold, fixed-rule actor thresholds, directional separation and pooling comparisons. | Interior noise, type-blind rules, common material reward, supplied mass and utility assumptions. No proof of the complete Bayesian game or Python enumeration. |
 
 The handwritten proofs, the bridge to rational growth factors, and the precise
 interpretation of these statements are in
@@ -220,3 +223,31 @@ These are local arithmetic and observation statements conditional on the
 given model. They do not prove that the Python enumeration represents
 all credible continuation policies or identify real preferences from
 outputs. No empirical, population, or welfare conclusion follows.
+
+
+## Noisy renewal: exact theorem boundary
+
+Each signal's delivered/nondelivered masses share a denominator.
+Signal-rate numerators `h,f` share positive scale `s`; the two signal
+rates are interior when `0 < h,f < s`. Cash, cost and intrinsic value may
+be separately cleared to a common utility scale; the expected-utility
+comparison additionally multiplies by `s`. The receiver is evaluated
+using the candidate policy's masses. The actor compares its actions
+holding the receiver's response fixed.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `noisy_interior_both_signal_masses_positive` | Nonnegative delivered and nondelivered masses with positive sum and interior rates yield positive total mass after both signals, including under either pure pool. |
+| `noisy_receiver_bayes_sign` | A discretionary receiver can renew iff delivered mass is at least nondelivered mass, decline iff it is at most that mass, and both iff they are equal. Given positive signal mass these are the denominator-cleared posterior-half conditions. |
+| `noisy_policy_switch_gap` | The cleared renewal-probability gap is `h-f` for + only, `f-h` for − only, and zero when both responses agree. |
+| `noisy_actor_cleared_delivery_gap` | Multiply that renewal-probability gap by the common actor reward, subtract the cleared delivery price, and add the cleared intrinsic value. |
+| `noisy_actor_strict_and_tied_delivery` | Delivery, tie, or no delivery follow from whether reward gain plus intrinsic value exceeds, equals, or falls below the cleared price. |
+| `noisy_reverse_separation_impossible` | At positive scale, if a lower-value type can best-respond by delivery, a higher-value type strictly prefers delivery under the same fixed policy. |
+| `noisy_delivery_pool_deviation` | Positive delivery-only mass at each signal gives posterior one; credibility forces renewal after both signals, and a type valuing delivery below cost strictly gains from choosing N against that fixed response. |
+| `noisy_nondelivery_pool_no_deviation` | Positive nondelivery-only mass at each signal gives posterior zero; credibility forces declining after both, and a type valuing delivery below cost cannot gain from choosing D against that fixed response. |
+
+Pooling implications assume the supplied masses are those of the
+candidate pure action profile and both focal actions are feasible.
+No posterior changes for a unilateral deviation. These results do
+not establish full equilibrium completeness, availability or adoption
+of commitment, solver correctness, or an empirical reputation effect.

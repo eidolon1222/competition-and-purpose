@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: version 0.6 — voluntary renewal after observable delivery tested.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: version 0.7 — noisy evidence and discretionary renewal tested.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [latest research update](docs/updates/005-voluntary-renewal.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/005-next-research-step.md).
+5. Read the [latest research update](docs/updates/006-noisy-reputation.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/006-next-research-step.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -67,6 +67,8 @@ In the [shared commitment game](docs/shared-commitment-model.md), all actors can
 
 In the [voluntary renewal model](docs/voluntary-renewal-model.md), delivery can be copied if renewal makes it materially worth doing. Both objectives can deliver in 48 of the 225 affordable matched settings, but both must in only nine. Identical receipts need not reveal motive.
 
+The [noisy-evidence model](docs/noisy-reputation-model.md) calculates what a partner should infer from reports when each type takes a stipulated equilibrium action. Pure discretionary support includes no delivery in every case. A binding rule can induce both types to deliver but can also make the partner renew at a loss.
+
 ## Run it
 
 Requirements: **Python 3.11 or newer**. The simulation and tests use the Python standard library; no API key, GPU, paid service, or Python package installation is required.
@@ -83,6 +85,7 @@ python -m competition_purpose storage --config configs/removable_storage.json --
 python -m competition_purpose purpose --config configs/proportional_purpose.json --output results/purpose
 python -m competition_purpose commitment --config configs/shared_commitment.json --output results/commitment
 python -m competition_purpose renewal --config configs/voluntary_renewal.json --output results/renewal
+python -m competition_purpose reputation --config configs/noisy_reputation.json --output results/reputation
 ```
 
 The experiments produce tabular results, metadata, and SVG figures. Open an SVG in a browser to inspect it. Generated files under `results/` are excluded from Git by default; the checked baseline results are kept under [`examples/`](examples/README.md).
@@ -127,6 +130,6 @@ This foundation was developed with AI assistance. The owner should understand an
 
 The primary reading is Land's *Against Orthogonality* (2013), considered alongside the orthogonality and instrumental-convergence literature. See the [annotated bibliography](bibliography/README.md) for source links and limitations.
 
-The immediate next contribution tests whether a partner seeing noisy evidence would still renew if its beliefs reflect what both objective types actually do. Follow the [latest continuation prompt](prompts/README.md) for the next executable task.
+The next contribution tests exact partial pooling when a partner or actor can randomize, preserving the pure baseline and all tie boundaries. Follow the [latest continuation prompt](prompts/README.md) for the next executable task.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. No publication license has been selected for this initial research draft.
