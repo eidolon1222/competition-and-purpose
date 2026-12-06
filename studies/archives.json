@@ -148,5 +148,16 @@
     "sha256": "5671137d0c59243aa011d06a797c798d590d8c570c912c04d68cb818f6c5ba0f",
     "theorems": 6,
     "title": "audit-exploration"
+  },
+  {
+    "archive": "competition-purpose-cp023-audit-resolution.zip",
+    "bytes": 15314,
+    "lean_audit": "ResolutionAudit",
+    "lean_source": "ResolutionFormal",
+    "prompt_member": "prompts/023-next-research-step.md",
+    "run": "023",
+    "sha256": "d66c1be6dfa77be0b4c6a43907b1160354f5dc8b0d6fede438c70863fa4fffd0",
+    "theorems": 6,
+    "title": "audit-resolution"
   }
 ]

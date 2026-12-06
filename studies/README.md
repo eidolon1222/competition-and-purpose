@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP022
+# Competition and Purpose: CP009–CP023
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -22,11 +22,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP020: attempt lineage](#cp020-attempt-lineage) | [Exact archive](archives/competition-purpose-cp020-attempt-lineage.zip) | How much does an instrument count reveal about who was paid? |
 | [CP021: recipient audit](#cp021-recipient-audit) | [Exact archive](archives/competition-purpose-cp021-recipient-audit.zip) | When does sampling attempts instead of claims skew detection? |
 | [CP022: audit exploration](#cp022-audit-exploration) | [Exact archive](archives/competition-purpose-cp022-audit-exploration.zip) | Can a two-slot audit both find likely mistakes and estimate their frequency? |
+| [CP023: audit resolution](#cp023-audit-resolution) | [Exact archive](archives/competition-purpose-cp023-audit-resolution.zip) | Can a complete census distinguish payment errors from incomplete proof? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP022 are isolated, executable studies rather
+registration. CP010–CP023 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -137,3 +138,14 @@ the joint weight and worst-variance ceilings. Eight focused Python tests and
 six Lean declarations separate computed finite patterns from proved
 properties; the model assumes conclusive review and uses no empirical rates.
 [Next: distinguish selection from evidence resolution](../prompts/022-next-research-step.md).
+
+## CP023: audit resolution
+
+A synthetic census finds eight administrative flags, but conclusive evidence
+only bounds the true wrong-payment count between two and six. Matched
+follow-up reviews narrow the range only when independent evidence arrives.
+A dated appeal first reopens a finding, then closes it without changing
+the later headline flag count. Nine focused Python tests and six Lean
+statements distinguish finite completion counts, formal bounds, and
+procedural field motivation from empirical rates.
+[Next: separate selection and evidence-resolution weights](../prompts/023-next-research-step.md).
