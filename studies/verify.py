@@ -30,6 +30,8 @@ PYTHON_CHECKS = {
             ["review_json.py", "settlement.json"]],
     "017": [["collection.py", "--output", "replayed-collection.json"],
             ["review_json.py", "collection.json"]],
+    "018": [["remedy.py", "--output", "replayed-remedy.json"],
+            ["review_json.py", "remedy.json"]],
 }
 
 
@@ -102,7 +104,7 @@ def python_checks(n, dst):
         stdout = run([PY, *check], dst, env)
         if i == 0 and n in {"010", "011", "013", "014"}:
             require(stdout == (dst / "summary.json").read_bytes(), f"Summary replay differs: CP{n}")
-        if i == 1 and n in {"014", "016", "017"}:
+        if i == 1 and n in {"014", "016", "017", "018"}:
             require(stdout == (dst / "INDEPENDENT.txt").read_bytes(), f"CP{n} oracle receipt differs")
     if n in {"013", "014"}:
         require((dst/"replayed-grid.csv").read_bytes() == (dst/"grid.csv").read_bytes(),
@@ -116,6 +118,9 @@ def python_checks(n, dst):
     if n == "017":
         require((dst/"replayed-collection.json").read_bytes() == (dst/"collection.json").read_bytes(),
                 "CP017 collection replay differs")
+    if n == "018":
+        require((dst/"replayed-remedy.json").read_bytes() == (dst/"remedy.json").read_bytes(),
+                "CP018 receipt replay differs")
     print(f"CP{n}: {re.search(rb'Ran [0-9]+ tests?', test_run)[0].decode()}, independent replay passed",
           flush=True)
 
@@ -149,8 +154,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 18)],
-            "Expected CP009 through CP017 exactly once")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 19)],
+            "Expected CP009 through CP018 exactly once")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its
@@ -172,7 +177,7 @@ def main():
                 python_checks(n, dst)
             elif mode == "lean":
                 lean_checks(item, dst, lean_env)
-    print(f"All nine exact archive pins and registered {mode} checks passed.")
+    print(f"All ten exact archive pins and registered {mode} checks passed.")
 
 
 if __name__ == "__main__":

@@ -93,5 +93,16 @@
     "sha256": "8abcae57803e7a433f1c95b65671471e36442477986a7ea70ac9684284353d76",
     "theorems": 6,
     "title": "dated-collection"
+  },
+  {
+    "archive": "competition-purpose-cp018-receipt-identification.zip",
+    "bytes": 51993,
+    "lean_audit": "ReceiptAudit",
+    "lean_source": "ReceiptBounds",
+    "prompt_member": "prompts/018-next-research-step.md",
+    "run": "018",
+    "sha256": "4fd42763212d2a3242d3113e403a9221f00afbb329d725f71350d8a15aa7191b",
+    "theorems": 6,
+    "title": "receipt-identification"
   }
 ]

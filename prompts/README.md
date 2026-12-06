@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 017 — identify where a payment failed](017-next-research-step.md).
+**Latest:** [Prompt 018 — follow claims through time, not just totals](018-next-research-step.md).
 
-**Completed addition:** [Research increment 017 — dated collection](../studies/README.md#cp017-dated-collection).
+**Completed addition:** [Research increment 018 — receipt identification](../studies/README.md#cp018-receipt-identification).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -26,6 +26,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 014: matched joint bonus | [Find adoption frontiers with both outside options](014-next-research-step.md) | Completed by increment 015 |
 | 015: exact fee frontiers | [Separate beneficiary value and collectible payment](015-next-research-step.md) | Completed by increment 016 |
 | 016: funded joint service | [Stress-test delayed settlement and actual collection](016-next-research-step.md) | Completed by increment 017 |
-| 017: dated collection | [Bound failure stages under missing receipts](017-next-research-step.md) | Recommended, not yet implemented |
+| 017: dated collection | [Bound failure stages under missing receipts](017-next-research-step.md) | Completed by increment 018 |
+| 018: receipt identification | [Follow shared cohorts through dates and test selective repairs](018-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

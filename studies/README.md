@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP017
+# Competition and Purpose: CP009–CP018
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -17,11 +17,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP015: exact fee frontiers](#cp015-exact-fee-frontiers) | [Exact archive](archives/competition-purpose-cp015-fee-frontier.zip) | Does the better report beat both the paid proxy and making no offer? |
 | [CP016: funded joint service](#cp016-funded-joint-service) | [Exact archive](archives/competition-purpose-cp016-funded-service.zip) | Can a funded sponsor close the receiver's cash gap with equal eligibility? |
 | [CP017: dated collection](#cp017-dated-collection) | [Exact archive](archives/competition-purpose-cp017-dated-collection.zip) | Can the same funded payment still pay after later or imperfect settlement? |
+| [CP018: receipt identification](#cp018-receipt-identification) | [Exact archive](archives/competition-purpose-cp018-receipt-identification.zip) | Can identical collected totals call for opposite remedies? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP017 are isolated, executable studies rather
+registration. CP010–CP018 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -54,6 +55,18 @@ cash effect is only 18/25. Release loss and collection loss can produce
 identical private cash with different receipt stages. These are synthetic
 claims, not evidence about real failures or value. [Next: sharp bounds
 when release is unobserved](../prompts/017-next-research-step.md).
+
+## CP018: receipt identification
+
+With 80 eligible and 60 collected in a synthetic cohort, 60–80 releases
+are possible. An earlier same-cohort report of 75 releases narrows that
+set to 75–80 without fixing a final total. In a delayed-payment model,
+full release repair makes the target privately competitive for at most 67
+baseline releases, while full collection repair succeeds from 71 up.
+That first ranking can fail if newly released cases don't collect at
+the old rate. Six Lean checks cover exact count constraints and conditional
+cutoff arithmetic, not empirical effects. [Next: track strata across
+cutoffs](../prompts/018-next-research-step.md).
 
 ## Reproduce
 
