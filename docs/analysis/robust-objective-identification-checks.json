@@ -1,4 +1,25 @@
 {
+  "artifact_validation": {
+    "all_artifacts_below_90000_bytes": true,
+    "artifact_and_manifest_hashes_valid": true,
+    "clean_provenance": true,
+    "copied_files_byte_identical": true,
+    "figure_rendered_and_visually_inspected": true,
+    "file_count": 11,
+    "independent_counts_match": true,
+    "manifest": "examples/robust-identification/artifact-manifest.json",
+    "manifest_sha256": "40962c46d0536de0a694cad28d589a86182fb0617c2ff9be82a8cae95eea3ab0",
+    "maximum_artifact_bytes": 89999,
+    "no_extra_files": true,
+    "path": "examples/robust-identification",
+    "replay_byte_identical": true,
+    "reproduction": "python -m competition_purpose.robust_identification_runner --config configs/robust_objective_identification.json --output results/robust-identification-release-a",
+    "root_integrity_rerun_passed": true,
+    "source_config_and_model_hashes_valid": true,
+    "support_rows": 128,
+    "total_artifact_bytes": 596508,
+    "window_rows": 18
+  },
   "classifications": {
     "different_nonempty_value_projection": 0,
     "same_value_projection": 2340,
@@ -52,7 +73,7 @@
     "published_protocol_commit": "6bff9bf649bdfa4fc58f4d7193df1ef474b015dd",
     "timing": "Initial protocol and observation clarification preceded the first production sweep. Independent oracle enumeration had begun by the clarification. No category count was a target or selected the grid."
   },
-  "publication_note": "Local checks identify source hashes. Hosted status must be inspected for the exact published commit. Checked examples will identify their clean published source anchor and a separate artifact manifest.",
+  "publication_note": "The 11 checked examples were generated twice from the clean published source anchor, compared byte for byte, and copied without alteration. The later artifact/documentation commit changes no model or test source. The listed hosted pass concerns the source anchor; inspect hosted results for the actual published final revision separately.",
   "python": {
     "command": "python -m unittest discover -s tests -v",
     "elapsed_seconds": 59.971,
@@ -71,6 +92,14 @@
     "unresolved_mathematical_or_implementation_blocker": false
   },
   "scope": "Exact partial identification of a stable nonnegative delivery value and an unknown shared cost, conditional on known pure delivery-only renewal, noiseless weak optimality, and a common fully funded action menu. Announced returns and D/N actions are observed; actual expenditure and net cash are not. No empirical motivation or survival claim.",
+  "source_anchor": "79a9660068e734c3b9c4681b3b7087c29725f5d1",
+  "source_anchor_hosted_checks": {
+    "commit": "79a9660068e734c3b9c4681b3b7087c29725f5d1",
+    "conclusion": "success",
+    "event": "push",
+    "run_id": 47655654944,
+    "url": "https://github.com/eidolon1222/competition-and-purpose/actions/runs/47655654944"
+  },
   "source_sha256": {
     "competition_purpose/__init__.py": "4e0d88bf8c4ec72a92765768029ed82bd31dd01f99f3ce98209ff135933a6a24",
     "competition_purpose/identification.py": "dd144d10393b5a5537f9d16ad4f2d7449a126999754c42a329f19ea3a2adc14e",

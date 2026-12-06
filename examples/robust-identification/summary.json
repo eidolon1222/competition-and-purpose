@@ -1,0 +1,1682 @@
+{
+  "artifact_manifest": "artifact-manifest.json",
+  "artifacts": {
+    "joint-cost-value.svg": {
+      "bytes": 7461,
+      "sha256": "e336713859a182efe8dac0f1ede07366147b2981e31f4e3b3a2cf1fce862ede8"
+    },
+    "records-01.csv": {
+      "bytes": 89915,
+      "sha256": "80ac13fc3d37eb2423b76fc8e30319a6cdababe4443ffc3d3078d2ce026cfbb7"
+    },
+    "records-02.csv": {
+      "bytes": 89830,
+      "sha256": "c4ae4c0fcc7799998332e530df170ab81f853343b21b93ba1dc340ae2eccd774"
+    },
+    "records-03.csv": {
+      "bytes": 89970,
+      "sha256": "c242f10b592e93cdfe5b4b412d8570b3e247415eeda09b6cbdb45df97ae475c3"
+    },
+    "records-04.csv": {
+      "bytes": 89859,
+      "sha256": "b357dea09ad96e7fa703455bc4c99e62a6495216465480ff2f17060f4102f6d8"
+    },
+    "records-05.csv": {
+      "bytes": 89999,
+      "sha256": "d5ad6947fd90679d0a0bea630ec7f0f29c0058a6a4a6df78e66de1e7ebbf2707"
+    },
+    "records-06.csv": {
+      "bytes": 86024,
+      "sha256": "7d49d3bb78c237388e35a6b017e3897db0c078afa4290c48dd88e5e89256e024"
+    },
+    "separation-windows-01.csv": {
+      "bytes": 1214,
+      "sha256": "4ea20c658f280f70e7fa085d4a14dba00ac1244b1e27c5b1fa6d512a96c6b6fa"
+    },
+    "supports-01.csv": {
+      "bytes": 5686,
+      "sha256": "d903c1144eb2d37b24392eba9685c5e7466b4e6ca9285d6241efe519435fa422"
+    }
+  },
+  "assumptions": [
+    "The known pure deterministic partner strictly renews after D and strictly declines after N.",
+    "The analyst observes announced nonnegative renewal return r and action D/N only; realized actor net cash and actual delivery expenditure are not observed.",
+    "Delivery has utility r-c+v relative to N=0, with stable v>=0 and one actor-known cost c in an independently justified closed interval.",
+    "Cost c is upfront delivery cost in a fixed material-utility normalization; additional subjective effort, risk and omitted utility terms are not modeled or automatically measured.",
+    "The common budget is at least the largest candidate cost, so both types have the same affordable actions in each candidate world.",
+    "Both actions are permitted at equality, without assuming a persistent actor tie-breaking rule.",
+    "An independent cost measurement is a stipulated additional information source with an explicit bounded error; its availability and economic price are not established.",
+    "Alternative cost explanations are candidate worlds, not different technologies assigned to competing preference types within one world.",
+    "The grid contains synthetic design cells with no probability or population-frequency interpretation.",
+    "No noisy observation, context-specific cost perturbation, randomized continuation, or population-selection model is introduced."
+  ],
+  "by_cost_band": [
+    {
+      "band_id": 1,
+      "budget": "2",
+      "cost_lower": "1/4",
+      "cost_upper": "1/4",
+      "counts": {
+        "contradiction_categories": {
+          "nonnegative_value_impossible": 80,
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 89,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 0,
+        "records": 211,
+        "same_value_projection": 211,
+        "shared_cost_classes": {
+          "empty": 122,
+          "singleton": 89
+        },
+        "shared_empty": 122,
+        "shared_empty_varying_nonempty": 0,
+        "shared_nonempty": 89,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 14,
+          "empty": 122,
+          "singleton": 18,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 14,
+          "empty": 122,
+          "singleton": 18,
+          "unbounded": 57
+        },
+        "threshold_singleton": 18,
+        "value_bounded": 32,
+        "value_singleton": 18,
+        "value_unbounded": 57,
+        "varying_empty": 122,
+        "varying_nonempty": 89,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 14,
+          "empty": 122,
+          "singleton": 18,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 2,
+      "budget": "2",
+      "cost_lower": "1/4",
+      "cost_upper": "1/2",
+      "counts": {
+        "contradiction_categories": {
+          "nonnegative_value_impossible": 64,
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 16,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 4,
+        "records": 211,
+        "same_value_projection": 207,
+        "shared_cost_classes": {
+          "bounded_nonsingleton": 89,
+          "empty": 106,
+          "singleton": 16
+        },
+        "shared_empty": 106,
+        "shared_empty_varying_nonempty": 4,
+        "shared_nonempty": 105,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 28,
+          "empty": 106,
+          "singleton": 20,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 32,
+          "empty": 106,
+          "singleton": 16,
+          "unbounded": 57
+        },
+        "threshold_singleton": 20,
+        "value_bounded": 48,
+        "value_singleton": 16,
+        "value_unbounded": 57,
+        "varying_empty": 102,
+        "varying_nonempty": 109,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 32,
+          "empty": 102,
+          "singleton": 20,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 3,
+      "budget": "2",
+      "cost_lower": "1/4",
+      "cost_upper": "1",
+      "counts": {
+        "contradiction_categories": {
+          "nonnegative_value_impossible": 32,
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 16,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 18,
+        "records": 211,
+        "same_value_projection": 193,
+        "shared_cost_classes": {
+          "bounded_nonsingleton": 121,
+          "empty": 74,
+          "singleton": 16
+        },
+        "shared_empty": 74,
+        "shared_empty_varying_nonempty": 18,
+        "shared_nonempty": 137,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 56,
+          "empty": 74,
+          "singleton": 24,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 64,
+          "empty": 74,
+          "singleton": 16,
+          "unbounded": 57
+        },
+        "threshold_singleton": 24,
+        "value_bounded": 80,
+        "value_singleton": 16,
+        "value_unbounded": 57,
+        "varying_empty": 56,
+        "varying_nonempty": 155,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 74,
+          "empty": 56,
+          "singleton": 24,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 4,
+      "budget": "2",
+      "cost_lower": "1/4",
+      "cost_upper": "5/4",
+      "counts": {
+        "contradiction_categories": {
+          "nonnegative_value_impossible": 16,
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 16,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 28,
+        "records": 211,
+        "same_value_projection": 183,
+        "shared_cost_classes": {
+          "bounded_nonsingleton": 137,
+          "empty": 58,
+          "singleton": 16
+        },
+        "shared_empty": 58,
+        "shared_empty_varying_nonempty": 28,
+        "shared_nonempty": 153,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 70,
+          "empty": 58,
+          "singleton": 26,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 80,
+          "empty": 58,
+          "singleton": 16,
+          "unbounded": 57
+        },
+        "threshold_singleton": 26,
+        "value_bounded": 96,
+        "value_singleton": 16,
+        "value_unbounded": 57,
+        "varying_empty": 30,
+        "varying_nonempty": 181,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 98,
+          "empty": 30,
+          "singleton": 26,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 5,
+      "budget": "2",
+      "cost_lower": "1/2",
+      "cost_upper": "1/2",
+      "counts": {
+        "contradiction_categories": {
+          "nonnegative_value_impossible": 64,
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 105,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 0,
+        "records": 211,
+        "same_value_projection": 211,
+        "shared_cost_classes": {
+          "empty": 106,
+          "singleton": 105
+        },
+        "shared_empty": 106,
+        "shared_empty_varying_nonempty": 0,
+        "shared_nonempty": 105,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 28,
+          "empty": 106,
+          "singleton": 20,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 28,
+          "empty": 106,
+          "singleton": 20,
+          "unbounded": 57
+        },
+        "threshold_singleton": 20,
+        "value_bounded": 48,
+        "value_singleton": 20,
+        "value_unbounded": 57,
+        "varying_empty": 106,
+        "varying_nonempty": 105,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 28,
+          "empty": 106,
+          "singleton": 20,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 6,
+      "budget": "2",
+      "cost_lower": "1/2",
+      "cost_upper": "3/4",
+      "counts": {
+        "contradiction_categories": {
+          "nonnegative_value_impossible": 48,
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 16,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 6,
+        "records": 211,
+        "same_value_projection": 205,
+        "shared_cost_classes": {
+          "bounded_nonsingleton": 105,
+          "empty": 90,
+          "singleton": 16
+        },
+        "shared_empty": 90,
+        "shared_empty_varying_nonempty": 6,
+        "shared_nonempty": 121,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 42,
+          "empty": 90,
+          "singleton": 22,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 48,
+          "empty": 90,
+          "singleton": 16,
+          "unbounded": 57
+        },
+        "threshold_singleton": 22,
+        "value_bounded": 64,
+        "value_singleton": 16,
+        "value_unbounded": 57,
+        "varying_empty": 84,
+        "varying_nonempty": 127,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 48,
+          "empty": 84,
+          "singleton": 22,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 7,
+      "budget": "2",
+      "cost_lower": "1/2",
+      "cost_upper": "5/4",
+      "counts": {
+        "contradiction_categories": {
+          "nonnegative_value_impossible": 16,
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 16,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 24,
+        "records": 211,
+        "same_value_projection": 187,
+        "shared_cost_classes": {
+          "bounded_nonsingleton": 137,
+          "empty": 58,
+          "singleton": 16
+        },
+        "shared_empty": 58,
+        "shared_empty_varying_nonempty": 24,
+        "shared_nonempty": 153,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 70,
+          "empty": 58,
+          "singleton": 26,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 80,
+          "empty": 58,
+          "singleton": 16,
+          "unbounded": 57
+        },
+        "threshold_singleton": 26,
+        "value_bounded": 96,
+        "value_singleton": 16,
+        "value_unbounded": 57,
+        "varying_empty": 34,
+        "varying_nonempty": 177,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 94,
+          "empty": 34,
+          "singleton": 26,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 8,
+      "budget": "2",
+      "cost_lower": "1/2",
+      "cost_upper": "3/2",
+      "counts": {
+        "contradiction_categories": {
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 16,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 36,
+        "records": 211,
+        "same_value_projection": 175,
+        "shared_cost_classes": {
+          "bounded_nonsingleton": 153,
+          "empty": 42,
+          "singleton": 16
+        },
+        "shared_empty": 42,
+        "shared_empty_varying_nonempty": 36,
+        "shared_nonempty": 169,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 84,
+          "empty": 42,
+          "singleton": 28,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 96,
+          "empty": 42,
+          "singleton": 16,
+          "unbounded": 57
+        },
+        "threshold_singleton": 28,
+        "value_bounded": 112,
+        "value_singleton": 16,
+        "value_unbounded": 57,
+        "varying_empty": 6,
+        "varying_nonempty": 205,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 120,
+          "empty": 6,
+          "singleton": 28,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 9,
+      "budget": "2",
+      "cost_lower": "1",
+      "cost_upper": "1",
+      "counts": {
+        "contradiction_categories": {
+          "nonnegative_value_impossible": 32,
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 137,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 0,
+        "records": 211,
+        "same_value_projection": 211,
+        "shared_cost_classes": {
+          "empty": 74,
+          "singleton": 137
+        },
+        "shared_empty": 74,
+        "shared_empty_varying_nonempty": 0,
+        "shared_nonempty": 137,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 56,
+          "empty": 74,
+          "singleton": 24,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 56,
+          "empty": 74,
+          "singleton": 24,
+          "unbounded": 57
+        },
+        "threshold_singleton": 24,
+        "value_bounded": 80,
+        "value_singleton": 24,
+        "value_unbounded": 57,
+        "varying_empty": 74,
+        "varying_nonempty": 137,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 56,
+          "empty": 74,
+          "singleton": 24,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 10,
+      "budget": "2",
+      "cost_lower": "1",
+      "cost_upper": "5/4",
+      "counts": {
+        "contradiction_categories": {
+          "nonnegative_value_impossible": 16,
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 16,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 10,
+        "records": 211,
+        "same_value_projection": 201,
+        "shared_cost_classes": {
+          "bounded_nonsingleton": 137,
+          "empty": 58,
+          "singleton": 16
+        },
+        "shared_empty": 58,
+        "shared_empty_varying_nonempty": 10,
+        "shared_nonempty": 153,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 70,
+          "empty": 58,
+          "singleton": 26,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 80,
+          "empty": 58,
+          "singleton": 16,
+          "unbounded": 57
+        },
+        "threshold_singleton": 26,
+        "value_bounded": 96,
+        "value_singleton": 16,
+        "value_unbounded": 57,
+        "varying_empty": 48,
+        "varying_nonempty": 163,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 80,
+          "empty": 48,
+          "singleton": 26,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 11,
+      "budget": "2",
+      "cost_lower": "1",
+      "cost_upper": "7/4",
+      "counts": {
+        "contradiction_categories": {
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 0,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 30,
+        "records": 211,
+        "same_value_projection": 181,
+        "shared_cost_classes": {
+          "bounded_nonsingleton": 169,
+          "empty": 42
+        },
+        "shared_empty": 42,
+        "shared_empty_varying_nonempty": 30,
+        "shared_nonempty": 169,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 98,
+          "empty": 42,
+          "singleton": 14,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 112,
+          "empty": 42,
+          "unbounded": 57
+        },
+        "threshold_singleton": 14,
+        "value_bounded": 112,
+        "value_singleton": 0,
+        "value_unbounded": 57,
+        "varying_empty": 12,
+        "varying_nonempty": 199,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 134,
+          "empty": 12,
+          "singleton": 8,
+          "unbounded": 57
+        }
+      }
+    },
+    {
+      "band_id": 12,
+      "budget": "2",
+      "cost_lower": "1",
+      "cost_upper": "2",
+      "counts": {
+        "contradiction_categories": {
+          "return_order_reversal": 42
+        },
+        "cost_singleton": 0,
+        "different_nonempty_value_projection": 0,
+        "different_value_projection": 36,
+        "records": 211,
+        "same_value_projection": 175,
+        "shared_cost_classes": {
+          "bounded_nonsingleton": 169,
+          "empty": 42
+        },
+        "shared_empty": 42,
+        "shared_empty_varying_nonempty": 36,
+        "shared_nonempty": 169,
+        "shared_threshold_classes": {
+          "bounded_nonsingleton": 98,
+          "empty": 42,
+          "singleton": 14,
+          "unbounded": 57
+        },
+        "shared_value_classes": {
+          "bounded_nonsingleton": 112,
+          "empty": 42,
+          "unbounded": 57
+        },
+        "threshold_singleton": 14,
+        "value_bounded": 112,
+        "value_singleton": 0,
+        "value_unbounded": 57,
+        "varying_empty": 6,
+        "varying_nonempty": 205,
+        "varying_value_classes": {
+          "bounded_nonsingleton": 142,
+          "empty": 6,
+          "singleton": 6,
+          "unbounded": 57
+        }
+      }
+    }
+  ],
+  "consistency_checks": {
+    "declared_work_count_matches": true,
+    "nonempty_shared_and_varying_projections_coincide": true,
+    "separation_supports_match_exact_window": true,
+    "window_exists_iff_width_less_than_p": true
+  },
+  "cost_band_count": 12,
+  "counts": {
+    "contradiction_categories": {
+      "nonnegative_value_impossible": 368,
+      "return_order_reversal": 504
+    },
+    "cost_singleton": 443,
+    "different_nonempty_value_projection": 0,
+    "different_value_projection": 192,
+    "records": 2532,
+    "same_value_projection": 2340,
+    "shared_cost_classes": {
+      "bounded_nonsingleton": 1217,
+      "empty": 872,
+      "singleton": 443
+    },
+    "shared_empty": 872,
+    "shared_empty_varying_nonempty": 192,
+    "shared_nonempty": 1660,
+    "shared_threshold_classes": {
+      "bounded_nonsingleton": 714,
+      "empty": 872,
+      "singleton": 262,
+      "unbounded": 684
+    },
+    "shared_value_classes": {
+      "bounded_nonsingleton": 802,
+      "empty": 872,
+      "singleton": 174,
+      "unbounded": 684
+    },
+    "threshold_singleton": 262,
+    "value_bounded": 976,
+    "value_singleton": 174,
+    "value_unbounded": 684,
+    "varying_empty": 680,
+    "varying_nonempty": 1852,
+    "varying_value_classes": {
+      "bounded_nonsingleton": 920,
+      "empty": 680,
+      "singleton": 248,
+      "unbounded": 684
+    }
+  },
+  "description": "CP-ID02: exact joint identification of stable delivery value and an unknown shared cost.",
+  "examples": {
+    "empty_record": {
+      "contradiction": null,
+      "cost_measurements": [],
+      "cost_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": null,
+        "upper": null
+      },
+      "threshold_projection": {
+        "lower": null,
+        "lower_closed": false,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": null,
+        "upper_closed": false
+      },
+      "varying_cost_value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": null,
+        "upper_closed": false
+      },
+      "witness": {
+        "cost": "1/4",
+        "value": "0"
+      }
+    },
+    "equivalent_worlds": {
+      "admissible_in_main_band": true,
+      "compatible_with_main_record": [
+        true,
+        true
+      ],
+      "equal_thresholds": true,
+      "new_probe_return": "1/4",
+      "new_probe_supports": [
+        "D|N",
+        "D|N"
+      ],
+      "scope": "Equal thresholds imply equal utility differences for every real return; these are alternative admissible worlds.",
+      "survive_each_possible_probe_action": {
+        "D": true,
+        "N": true
+      },
+      "worlds": [
+        {
+          "cost": "1/4",
+          "threshold": "1/4",
+          "value": "0"
+        },
+        {
+          "cost": "1",
+          "threshold": "1/4",
+          "value": "3/4"
+        }
+      ]
+    },
+    "exact_threshold": {
+      "contradiction": null,
+      "cost_measurements": [],
+      "cost_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "D",
+          "return": "1/4"
+        },
+        {
+          "action": "N",
+          "return": "1/4"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1/4",
+        "upper": "1/4"
+      },
+      "threshold_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "1/4",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "3/4",
+        "upper_closed": true
+      },
+      "varying_cost_value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "3/4",
+        "upper_closed": true
+      },
+      "witness": {
+        "cost": "1/4",
+        "value": "0"
+      }
+    },
+    "exact_threshold_measured": {
+      "contradiction": null,
+      "cost_measurements": [
+        {
+          "absolute_error": "1/20",
+          "reading": "1"
+        }
+      ],
+      "cost_projection": {
+        "lower": "19/20",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "19/20",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "D",
+          "return": "1/4"
+        },
+        {
+          "action": "N",
+          "return": "1/4"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1/4",
+        "upper": "1/4"
+      },
+      "threshold_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "1/4",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "7/10",
+        "lower_closed": true,
+        "upper": "3/4",
+        "upper_closed": true
+      },
+      "varying_cost_value_projection": {
+        "lower": "7/10",
+        "lower_closed": true,
+        "upper": "3/4",
+        "upper_closed": true
+      },
+      "witness": {
+        "cost": "19/20",
+        "value": "7/10"
+      }
+    },
+    "impossible_n": {
+      "contradiction": "nonnegative_value_impossible",
+      "cost_measurements": [],
+      "cost_projection": null,
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": true,
+      "observations": [
+        {
+          "action": "N",
+          "return": "5/4"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "5/4",
+        "upper": null
+      },
+      "threshold_projection": null,
+      "value_projection": null,
+      "varying_cost_value_projection": null,
+      "witness": null
+    },
+    "known_cost": {
+      "contradiction": null,
+      "cost_measurements": [],
+      "cost_projection": {
+        "lower": "1",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "D",
+          "return": "3/10"
+        },
+        {
+          "action": "N",
+          "return": "1/5"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1/5",
+        "upper": "3/10"
+      },
+      "threshold_projection": {
+        "lower": "1/5",
+        "lower_closed": true,
+        "upper": "3/10",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "7/10",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "varying_cost_value_projection": {
+        "lower": "7/10",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "witness": {
+        "cost": "1",
+        "value": "7/10"
+      }
+    },
+    "main": {
+      "contradiction": null,
+      "cost_measurements": [],
+      "cost_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "D",
+          "return": "3/10"
+        },
+        {
+          "action": "N",
+          "return": "1/5"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1/5",
+        "upper": "3/10"
+      },
+      "threshold_projection": {
+        "lower": "1/5",
+        "lower_closed": true,
+        "upper": "3/10",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "varying_cost_value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "witness": {
+        "cost": "1/4",
+        "value": "0"
+      }
+    },
+    "measurement": {
+      "contradiction": null,
+      "cost_measurements": [
+        {
+          "absolute_error": "1/20",
+          "reading": "1"
+        }
+      ],
+      "cost_projection": {
+        "lower": "19/20",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "19/20",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "D",
+          "return": "3/10"
+        },
+        {
+          "action": "N",
+          "return": "1/5"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1/5",
+        "upper": "3/10"
+      },
+      "threshold_projection": {
+        "lower": "1/5",
+        "lower_closed": true,
+        "upper": "3/10",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "13/20",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "varying_cost_value_projection": {
+        "lower": "13/20",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "witness": {
+        "cost": "19/20",
+        "value": "13/20"
+      }
+    },
+    "measurement_contradiction": {
+      "contradiction": "inconsistent_cost_measurement",
+      "cost_measurements": [
+        {
+          "absolute_error": "1/20",
+          "reading": "2"
+        }
+      ],
+      "cost_projection": null,
+      "effective_cost_band": null,
+      "empty": true,
+      "observations": [
+        {
+          "action": "D",
+          "return": "3/10"
+        },
+        {
+          "action": "N",
+          "return": "1/5"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1/5",
+        "upper": "3/10"
+      },
+      "threshold_projection": null,
+      "value_projection": null,
+      "varying_cost_value_projection": null,
+      "witness": null
+    },
+    "new_probe_D": {
+      "contradiction": null,
+      "cost_measurements": [],
+      "cost_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "D",
+          "return": "3/10"
+        },
+        {
+          "action": "N",
+          "return": "1/5"
+        },
+        {
+          "action": "D",
+          "return": "1/4"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1/5",
+        "upper": "1/4"
+      },
+      "threshold_projection": {
+        "lower": "1/5",
+        "lower_closed": true,
+        "upper": "1/4",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "varying_cost_value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "witness": {
+        "cost": "1/4",
+        "value": "0"
+      }
+    },
+    "new_probe_N": {
+      "contradiction": null,
+      "cost_measurements": [],
+      "cost_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "D",
+          "return": "3/10"
+        },
+        {
+          "action": "N",
+          "return": "1/5"
+        },
+        {
+          "action": "N",
+          "return": "1/4"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1/4",
+        "upper": "3/10"
+      },
+      "threshold_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "3/10",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "3/4",
+        "upper_closed": true
+      },
+      "varying_cost_value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "3/4",
+        "upper_closed": true
+      },
+      "witness": {
+        "cost": "1/4",
+        "value": "0"
+      }
+    },
+    "only_d": {
+      "contradiction": null,
+      "cost_measurements": [],
+      "cost_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "D",
+          "return": "3/10"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": null,
+        "upper": "3/10"
+      },
+      "threshold_projection": {
+        "lower": null,
+        "lower_closed": false,
+        "upper": "3/10",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": null,
+        "upper_closed": false
+      },
+      "varying_cost_value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": null,
+        "upper_closed": false
+      },
+      "witness": {
+        "cost": "1/4",
+        "value": "0"
+      }
+    },
+    "only_n": {
+      "contradiction": null,
+      "cost_measurements": [],
+      "cost_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "N",
+          "return": "1/5"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1/5",
+        "upper": null
+      },
+      "threshold_projection": {
+        "lower": "1/5",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "varying_cost_value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "witness": {
+        "cost": "1/4",
+        "value": "0"
+      }
+    },
+    "redundant": {
+      "contradiction": null,
+      "cost_measurements": [],
+      "cost_projection": {
+        "lower": "1/4",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "D",
+          "return": "3/10"
+        },
+        {
+          "action": "N",
+          "return": "1/5"
+        },
+        {
+          "action": "D",
+          "return": "3/10"
+        },
+        {
+          "action": "N",
+          "return": "1/5"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1/5",
+        "upper": "3/10"
+      },
+      "threshold_projection": {
+        "lower": "1/5",
+        "lower_closed": true,
+        "upper": "3/10",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "varying_cost_value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "4/5",
+        "upper_closed": true
+      },
+      "witness": {
+        "cost": "1/4",
+        "value": "0"
+      }
+    },
+    "reversal": {
+      "contradiction": "return_order_reversal",
+      "cost_measurements": [],
+      "cost_projection": null,
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": true,
+      "observations": [
+        {
+          "action": "D",
+          "return": "1/5"
+        },
+        {
+          "action": "N",
+          "return": "3/10"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "3/10",
+        "upper": "1/5"
+      },
+      "threshold_projection": null,
+      "value_projection": null,
+      "varying_cost_value_projection": {
+        "lower": "1/20",
+        "lower_closed": true,
+        "upper": "7/10",
+        "upper_closed": true
+      },
+      "witness": null
+    },
+    "separation_controls": [
+      {
+        "band_id": "width_below_p",
+        "budget": "2",
+        "cost_lower": "1/4",
+        "cost_upper": "3/4",
+        "cost_width": "1/2",
+        "equivalent_material_cost": "",
+        "equivalent_purpose_cost": "",
+        "equivalent_threshold": "",
+        "lower": "0",
+        "lower_closed": 0,
+        "purpose_value": "3/4",
+        "source": "control",
+        "upper": "1/4",
+        "upper_closed": 0,
+        "window": "(0,1/4)",
+        "window_exists": 1,
+        "zero_in_window": 0,
+        "zero_material_support": "N",
+        "zero_purpose_support": "D|N"
+      },
+      {
+        "band_id": "width_equal_p",
+        "budget": "2",
+        "cost_lower": "1/4",
+        "cost_upper": "1",
+        "cost_width": "3/4",
+        "equivalent_material_cost": "1/4",
+        "equivalent_purpose_cost": "1",
+        "equivalent_threshold": "1/4",
+        "lower": "",
+        "lower_closed": "",
+        "purpose_value": "3/4",
+        "source": "control",
+        "upper": "",
+        "upper_closed": "",
+        "window": "empty",
+        "window_exists": 0,
+        "zero_in_window": 0,
+        "zero_material_support": "N",
+        "zero_purpose_support": "D|N"
+      },
+      {
+        "band_id": "width_above_p",
+        "budget": "2",
+        "cost_lower": "1/4",
+        "cost_upper": "5/4",
+        "cost_width": "1",
+        "equivalent_material_cost": "1/2",
+        "equivalent_purpose_cost": "5/4",
+        "equivalent_threshold": "1/2",
+        "lower": "",
+        "lower_closed": "",
+        "purpose_value": "3/4",
+        "source": "control",
+        "upper": "",
+        "upper_closed": "",
+        "window": "empty",
+        "window_exists": 0,
+        "zero_in_window": 0,
+        "zero_material_support": "N",
+        "zero_purpose_support": "D|N"
+      },
+      {
+        "band_id": "zero_return_below_p",
+        "budget": "2",
+        "cost_lower": "1/4",
+        "cost_upper": "1/2",
+        "cost_width": "1/4",
+        "equivalent_material_cost": "",
+        "equivalent_purpose_cost": "",
+        "equivalent_threshold": "",
+        "lower": "0",
+        "lower_closed": 1,
+        "purpose_value": "3/4",
+        "source": "control",
+        "upper": "1/4",
+        "upper_closed": 0,
+        "window": "[0,1/4)",
+        "window_exists": 1,
+        "zero_in_window": 1,
+        "zero_material_support": "N",
+        "zero_purpose_support": "D"
+      },
+      {
+        "band_id": "zero_return_equal_p",
+        "budget": "2",
+        "cost_lower": "1/4",
+        "cost_upper": "3/4",
+        "cost_width": "1/2",
+        "equivalent_material_cost": "",
+        "equivalent_purpose_cost": "",
+        "equivalent_threshold": "",
+        "lower": "0",
+        "lower_closed": 0,
+        "purpose_value": "3/4",
+        "source": "control",
+        "upper": "1/4",
+        "upper_closed": 0,
+        "window": "(0,1/4)",
+        "window_exists": 1,
+        "zero_in_window": 0,
+        "zero_material_support": "N",
+        "zero_purpose_support": "D|N"
+      },
+      {
+        "band_id": "zero_return_above_p",
+        "budget": "2",
+        "cost_lower": "1/2",
+        "cost_upper": "1",
+        "cost_width": "1/2",
+        "equivalent_material_cost": "",
+        "equivalent_purpose_cost": "",
+        "equivalent_threshold": "",
+        "lower": "1/4",
+        "lower_closed": 0,
+        "purpose_value": "3/4",
+        "source": "control",
+        "upper": "1/2",
+        "upper_closed": 0,
+        "window": "(1/4,1/2)",
+        "window_exists": 1,
+        "zero_in_window": 0,
+        "zero_material_support": "N",
+        "zero_purpose_support": "D|N"
+      }
+    ],
+    "singleton": {
+      "contradiction": null,
+      "cost_measurements": [],
+      "cost_projection": {
+        "lower": "1",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "effective_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "empty": false,
+      "observations": [
+        {
+          "action": "N",
+          "return": "1"
+        }
+      ],
+      "prior_cost_band": {
+        "budget": "2",
+        "lower": "1/4",
+        "upper": "1"
+      },
+      "threshold_constraints": {
+        "lower": "1",
+        "upper": null
+      },
+      "threshold_projection": {
+        "lower": "1",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "0",
+        "upper_closed": true
+      },
+      "varying_cost_value_projection": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "0",
+        "upper_closed": true
+      },
+      "witness": {
+        "cost": "1",
+        "value": "0"
+      }
+    }
+  },
+  "model": "robust_identification_v1",
+  "observation_choices": 14,
+  "observation_model": "Announced nonnegative return and actor D/N action only; actual delivery expenditure and realized net cash are unobserved.",
+  "provenance": {
+    "config_sha256": "b2b47e0545f3b252441ac9975e40311b315e709ecd4ba0e286c8ced623761eda",
+    "git_revision": "79a9660068e734c3b9c4681b3b7087c29725f5d1",
+    "git_worktree_dirty": false,
+    "model_source_sha256": "8359c95417c737c4e39ca834ad5a27b2b35e31d722b253df32fbe23f4c9cbb57",
+    "model_version": "robust_identification_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "source_files_sha256": {
+      "competition_purpose/__init__.py": "4e0d88bf8c4ec72a92765768029ed82bd31dd01f99f3ce98209ff135933a6a24",
+      "competition_purpose/identification.py": "dd144d10393b5a5537f9d16ad4f2d7449a126999754c42a329f19ea3a2adc14e",
+      "competition_purpose/robust_identification.py": "796058c9b8e1a471ef745173ff2e45bc9ee15c0b2813b94a21466f94dda0aca5",
+      "competition_purpose/robust_identification_runner.py": "ae95ba522ea8af4cbc48cd2b629ecffdb7bda57eb26737f1131c35d12c543801",
+      "competition_purpose/runner.py": "e2eefbd9be8960b7384cc25e2f7657f5341416cdb41222ba905033639944dac2",
+      "docs/analysis/robust-objective-identification-protocol.md": "02acc16ae2c22be723b6b87517a439ab10e5bf644fbf4e4e061108cdc80b8d2b",
+      "tests/robust_identification_oracle.py": "a47d1f95d0661b72e19353b82ef0bf0cbe79e0fd0a26d4ab38fa4f29b2d96766",
+      "tests/test_robust_identification.py": "e32985701d3443258dd61834c07549d4c885d022e9aa15babfdd2d6732326971"
+    },
+    "timestamp": "omitted for reproducibility",
+    "unavailable_source_files": []
+  },
+  "purpose_value": "3/4",
+  "record_lengths": [
+    0,
+    1,
+    2
+  ],
+  "scope": [
+    "A single c and a single v explain all observations in a shared joint set; marginal intervals must not be multiplied into a rectangular identified set.",
+    "Context-specific costs are a separately labeled alternative assumption; they can fit some return-order reversals rejected by shared costs.",
+    "Empty intervals are JSON null. Infinite endpoints inside a nonempty interval are null with an open endpoint flag; these have different meanings.",
+    "Finite-grid category counts are synthetic design counts, not empirical frequencies, probabilities, or proofs over all returns.",
+    "Exact algebra determines the continuous joint set and intervention windows. The independent literal-utility oracle checks the declared input cases using finite breakpoint partitions.",
+    "The equal-threshold invariance and universal impossibility claim are analytical statements, not extrapolations from configured return probes.",
+    "No learned motivation, noisy empirical inference, competitive survival, or population dynamics is claimed."
+  ],
+  "separation_grid_bands_with_window": 6,
+  "status": "ok",
+  "support_rows": 128,
+  "total_records": 2532,
+  "window_rows": 18
+}
