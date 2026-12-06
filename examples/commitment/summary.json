@@ -1,0 +1,255 @@
+{
+  "by_budget": {
+    "2": {
+      "credible_active_cc": 4,
+      "credible_active_cc_without_active_cc_spe": 1,
+      "fundable_contract": 96,
+      "has_pure_spe": 388,
+      "supports_active": 19,
+      "supports_active_cc": 3,
+      "supports_both_offers_unfunded": 128,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 388,
+      "supports_strict_offer_and_project_cc": 0
+    },
+    "8": {
+      "credible_active_cc": 72,
+      "credible_active_cc_without_active_cc_spe": 45,
+      "fundable_contract": 384,
+      "has_pure_spe": 388,
+      "supports_active": 43,
+      "supports_active_cc": 27,
+      "supports_both_offers_unfunded": 0,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 388,
+      "supports_strict_offer_and_project_cc": 6
+    }
+  },
+  "by_profile": {
+    "M/B": {
+      "credible_active_cc": 19,
+      "credible_active_cc_without_active_cc_spe": 19,
+      "fundable_contract": 120,
+      "has_pure_spe": 194,
+      "supports_active": 8,
+      "supports_active_cc": 0,
+      "supports_both_offers_unfunded": 32,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 194,
+      "supports_strict_offer_and_project_cc": 0
+    },
+    "M/M": {
+      "credible_active_cc": 19,
+      "credible_active_cc_without_active_cc_spe": 9,
+      "fundable_contract": 120,
+      "has_pure_spe": 194,
+      "supports_active": 18,
+      "supports_active_cc": 10,
+      "supports_both_offers_unfunded": 32,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 194,
+      "supports_strict_offer_and_project_cc": 2
+    },
+    "M/P": {
+      "credible_active_cc": 19,
+      "credible_active_cc_without_active_cc_spe": 9,
+      "fundable_contract": 120,
+      "has_pure_spe": 194,
+      "supports_active": 18,
+      "supports_active_cc": 10,
+      "supports_both_offers_unfunded": 32,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 194,
+      "supports_strict_offer_and_project_cc": 2
+    },
+    "P/P": {
+      "credible_active_cc": 19,
+      "credible_active_cc_without_active_cc_spe": 9,
+      "fundable_contract": 120,
+      "has_pure_spe": 194,
+      "supports_active": 18,
+      "supports_active_cc": 10,
+      "supports_both_offers_unfunded": 32,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 194,
+      "supports_strict_offer_and_project_cc": 2
+    }
+  },
+  "by_signal": {
+    "no_contract": {
+      "credible_active_cc": 0,
+      "credible_active_cc_without_active_cc_spe": 0,
+      "fundable_contract": 0,
+      "has_pure_spe": 8,
+      "supports_active": 0,
+      "supports_active_cc": 0,
+      "supports_both_offers_unfunded": 0,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 8,
+      "supports_strict_offer_and_project_cc": 0
+    },
+    "p=1/2;f=1/2": {
+      "credible_active_cc": 0,
+      "credible_active_cc_without_active_cc_spe": 0,
+      "fundable_contract": 120,
+      "has_pure_spe": 192,
+      "supports_active": 8,
+      "supports_active_cc": 0,
+      "supports_both_offers_unfunded": 32,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 192,
+      "supports_strict_offer_and_project_cc": 0
+    },
+    "p=1;f=0": {
+      "credible_active_cc": 52,
+      "credible_active_cc_without_active_cc_spe": 31,
+      "fundable_contract": 120,
+      "has_pure_spe": 192,
+      "supports_active": 29,
+      "supports_active_cc": 21,
+      "supports_both_offers_unfunded": 32,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 192,
+      "supports_strict_offer_and_project_cc": 6
+    },
+    "p=2/3;f=0": {
+      "credible_active_cc": 24,
+      "credible_active_cc_without_active_cc_spe": 15,
+      "fundable_contract": 120,
+      "has_pure_spe": 192,
+      "supports_active": 17,
+      "supports_active_cc": 9,
+      "supports_both_offers_unfunded": 32,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 192,
+      "supports_strict_offer_and_project_cc": 0
+    },
+    "p=3/4;f=1/4": {
+      "credible_active_cc": 0,
+      "credible_active_cc_without_active_cc_spe": 0,
+      "fundable_contract": 120,
+      "has_pure_spe": 192,
+      "supports_active": 8,
+      "supports_active_cc": 0,
+      "supports_both_offers_unfunded": 32,
+      "supports_inactive_cc": 0,
+      "supports_nonactivation": 192,
+      "supports_strict_offer_and_project_cc": 0
+    }
+  },
+  "case_count": 776,
+  "case_flags": {
+    "credible_active_cc": 76,
+    "credible_active_cc_without_active_cc_spe": 46,
+    "fundable_contract": 480,
+    "has_pure_spe": 776,
+    "supports_active": 62,
+    "supports_active_cc": 30,
+    "supports_both_offers_unfunded": 128,
+    "supports_inactive_cc": 0,
+    "supports_nonactivation": 776,
+    "supports_strict_offer_and_project_cc": 6
+  },
+  "credible_project_continuation_selections": 996,
+  "credible_project_records": 3300,
+  "encoding": "Offer and delivery bits are ordered player 1 then 2, using 1 for yes. Pair fields use |. Null unilateral offer gap means a player cannot take the alternative, not a payoff tie.",
+  "feasible_offer_histories": 3080,
+  "file_index": {
+    "continuations": {
+      "files": [
+        "continuations-01.csv",
+        "continuations-02.csv"
+      ],
+      "rows": 3300
+    },
+    "histories": {
+      "files": [
+        "histories-01.csv"
+      ],
+      "rows": 3080
+    },
+    "outcomes": {
+      "files": [
+        "outcomes-01.csv",
+        "outcomes-02.csv"
+      ],
+      "rows": 2150
+    },
+    "scenarios": {
+      "files": [
+        "scenarios-01.csv",
+        "scenarios-02.csv"
+      ],
+      "rows": 776
+    },
+    "witnesses": {
+      "files": [
+        "witnesses-01.csv",
+        "witnesses-02.csv"
+      ],
+      "rows": 2081
+    }
+  },
+  "material_imitation_crosscheck": {
+    "comparable_cases": 194,
+    "exact_project_and_offer_support_matches": 194,
+    "same_project_paths_delivery_reduces_second_material_by_one": 194
+  },
+  "model_version": "shared_commitment_v1",
+  "no_contract_cases": 8,
+  "objective_profiles": {
+    "B": {
+      "cooperation_value": "3/2",
+      "delivery_value": "1"
+    },
+    "M": {
+      "cooperation_value": "0",
+      "delivery_value": "0"
+    },
+    "P": {
+      "cooperation_value": "0",
+      "delivery_value": "5/4"
+    }
+  },
+  "offerable_but_not_fundable_contract_cases": 288,
+  "project_payoff_table": {
+    "CC": [
+      3,
+      3
+    ],
+    "CD": [
+      0,
+      5
+    ],
+    "DC": [
+      5,
+      0
+    ],
+    "DD": [
+      1,
+      1
+    ]
+  },
+  "project_witnesses": 2081,
+  "provenance": {
+    "config_sha256": "c4a639e6547f846c51d48af8a040941b9123dd0ff5061d49d97f575a5f1168f3",
+    "git_revision": "00873a226ece9500a9e49d597f34d40173c03141",
+    "git_worktree_dirty": true,
+    "model_source_sha256": "6eeda536d96f236327e0ac2f4f52a7fffc3667fecc101dfe9260e2ffe065dede",
+    "model_version": "shared_commitment_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "timestamp": "omitted for reproducibility"
+  },
+  "scope": [
+    "All offers and project actions are common, subject to declared pre-project funding; utility may differ.",
+    "Expected material is change in wealth, not level of endowment. Forfeit, activation and reservation charges exit the system rather than paying a rival. Delivery uses a separate common unit reserve.",
+    "Each witness selects one credible pure project Nash at each feasible offer history. Chosen offer deviations use that same contingency map. Delivery's best-response sets do not depend on history.",
+    "The supported outcome counts distinguish reachable offer actions, project, and delivery only; witness counts do not multiply all off-path delivery choices, and are not probabilities.",
+    "A strict offer/project CC flag does not assert strict delivery if either delivery actor is tied, or unique equilibrium. No alternative offer is uncontested, not a strict inequality.",
+    "Complete-information, risk-neutral, stipulated, finite game; no mixed-equilibrium, welfare, empirical, or population-selection inference."
+  ],
+  "status": "exact pure subgame-perfect support; no equilibrium-selection or empirical claim",
+  "unique_realized_outcomes_across_cases": 2150
+}

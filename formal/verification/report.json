@@ -7,21 +7,22 @@
   "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
   "kernel_build_passed": true,
   "schema_version": 1,
-  "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors; no real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
+  "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors, plus local escrow project incentives and guards; no real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
   "source_sha256": {
-    "CompetitionPurpose.lean": "26a6f4162143052fac4a00cf1fd3509d4dc9bb90daab545d8639552016295305",
+    "CompetitionPurpose.lean": "6e163cc060febb6587374698a865381113b5994612132afdac0daaad45ee5895",
     "CompetitionPurpose/Behavior.lean": "557d11c685796e62410ca83957da191b8e2c9a5f1e0c708dea9171f6a5719ab6",
+    "CompetitionPurpose/ContractCommitment.lean": "69ab0312109148e7a2582e9fb2b3144b40166dcba50cfe61873285527993b62b",
     "CompetitionPurpose/Investment.lean": "f492ec2c585031ae96263b020d23948a0757b846cb71e1d76f9a3698ab1abee5",
     "CompetitionPurpose/ProportionalGoal.lean": "9e15a8091f4818569eebffc2a6878c77aacadddbdf0a437aa0d65f6ce9d3cf6d",
     "CompetitionPurpose/RepeatedGame.lean": "2ad1def4e9835d377d71690a25058b986bb0e21b0e60cfca64334eecec2faf15",
     "CompetitionPurpose/Selection.lean": "1d8d037c8b80906b2c276b952b74f38df1630f2b87625a54337e7c6691bb5e97",
     "CompetitionPurpose/StorageUpgrade.lean": "3f2bbae1a8bc9529e6c69815bdf8961e90689d0eadc5697ded68f2c06bc5512f",
-    "ProofAudit.lean": "c98d8f9d653f14dc2d005639664048b4e4fe5d9f43a9a4519309ec38f4fae494",
+    "ProofAudit.lean": "36226627058ea0e50e6f7bc8646bbe3ad91e0d684aaeb980b7d70178793d2d3e",
     "lakefile.toml": "4321c9dcf37f8ee0b1e0e73e52fe267c554d4bb803bc4e9b83f09ac9ea440cb4",
     "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
-    "verify.py": "84b633e424f7d2392755eda5450329cf179a2eaeae4120e7d1d7b2ad40b094d1"
+    "verify.py": "258407334c40c3c38e0268d10ce75b6dbe479b15068d918508d6b05bcc6105ef"
   },
-  "theorem_count": 36,
+  "theorem_count": 43,
   "theorems": {
     "CompetitionPurpose.benefit_equals_cost_iff_equal_growth": [
       "Classical.choice",
@@ -29,6 +30,37 @@
       "propext"
     ],
     "CompetitionPurpose.benefit_exceeds_cost_iff_growth_advantage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.contract_activation_covers_both_escrows": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.contract_contribution_gap": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.contract_decline_blocks_activation": [
+      "propext"
+    ],
+    "CompetitionPurpose.contract_delivery_cash_and_utility": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.contract_lone_offer_no_cash_gain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.contract_mutual_project_cash_gain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.contract_strict_and_tied_contribution": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -150,5 +182,5 @@
       "propext"
     ]
   },
-  "verified_at_utc": "2026-12-06T10:34:23.237805+00:00"
+  "verified_at_utc": "2026-12-06T11:33:15.749294+00:00"
 }

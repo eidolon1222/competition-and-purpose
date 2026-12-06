@@ -4,3 +4,4 @@ import CompetitionPurpose.RepeatedGame
 import CompetitionPurpose.Investment
 import CompetitionPurpose.StorageUpgrade
 import CompetitionPurpose.ProportionalGoal
+import CompetitionPurpose.ContractCommitment

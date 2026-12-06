@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "description": "Complete declared symmetric project/escrow sensitivity grid, with costly optional delivery.",
+  "deposits": [0, 1, 2, 3],
+  "activation_fees": [0, 2, 3],
+  "signals": [
+    {"detection": "1", "false_positive": "0"},
+    {"detection": "2/3", "false_positive": "0"},
+    {"detection": "3/4", "false_positive": "1/4"},
+    {"detection": "1/2", "false_positive": "1/2"}
+  ],
+  "reservation_fees": [0, 1],
+  "equal_budgets": [2, 8],
+  "objectives": {
+    "M": {"cooperation_value": "0", "delivery_value": "0"},
+    "P": {"cooperation_value": "0", "delivery_value": "5/4"},
+    "B": {"cooperation_value": "3/2", "delivery_value": "1"}
+  },
+  "profiles": [["M", "M"], ["M", "P"], ["P", "P"], ["M", "B"]]
+}

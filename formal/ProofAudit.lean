@@ -36,3 +36,10 @@ import CompetitionPurpose
 #print axioms CompetitionPurpose.proportional_retained_monotone
 #print axioms CompetitionPurpose.proportional_floor_round_dominates
 #print axioms CompetitionPurpose.proportional_exact_floor_schedule
+#print axioms CompetitionPurpose.contract_contribution_gap
+#print axioms CompetitionPurpose.contract_strict_and_tied_contribution
+#print axioms CompetitionPurpose.contract_activation_covers_both_escrows
+#print axioms CompetitionPurpose.contract_decline_blocks_activation
+#print axioms CompetitionPurpose.contract_mutual_project_cash_gain
+#print axioms CompetitionPurpose.contract_lone_offer_no_cash_gain
+#print axioms CompetitionPurpose.contract_delivery_cash_and_utility

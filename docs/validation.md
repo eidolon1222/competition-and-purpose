@@ -1,9 +1,33 @@
 # Verification record
 
-**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.4.0.
+**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.5.0.
 
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
+
+## Shared commitment game (version 0.5)
+
+- **Python (local):** 67 tests, eight new. A literal payoff and deviation
+  oracle tests the full 776-cell grid without using the production
+  transition or payoff helpers. Tests retain funded, unfunded, inactive,
+  tied, off-path, and separate delivery cases.
+- **Independent comparison:** matched 776 scenarios, 3,080 feasible
+  public offer histories, 3,300 credible project continuations, 2,081
+  selected offer-plus-continuation witnesses, and 2,150 unique on-path
+  records. Reproduced all 194 paired M/M versus M/P project supports.
+  Numbers count records across the design, not all complete delivery
+  strategies, all mixed equilibria, or empirical event frequencies.
+- **Lean 4.19.0 (local):** 43 declarations compiled and passed the axiom
+  audit, including seven new local incentive and funding statements.
+  The pure equilibrium enumeration was tested independently but is
+  not verified by Lean, and no refinement proof is claimed.
+- **Hosted checks:** inspect [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml)
+  for the exact revision. Local gates do not establish hosted status.
+
+Reproduce with
+`python -m competition_purpose commitment --config configs/shared_commitment.json --output results/commitment`.
+See [design](shared-commitment-model.md) and [results](updates/004-shared-commitment.md).
+No empirical observations or evolutionary predictions follow.
 
 ## Proportional purpose extension (version 0.4)
 

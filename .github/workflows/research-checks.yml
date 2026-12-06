@@ -33,6 +33,8 @@ jobs:
         run: python -m competition_purpose storage --config configs/removable_storage.json --output results/storage
       - name: Compare exact proportional purpose floors
         run: python -m competition_purpose purpose --config configs/proportional_purpose.json --output results/purpose
+      - name: Enumerate the shared-commitment game
+        run: python -m competition_purpose commitment --config configs/shared_commitment.json --output results/commitment
 
   lean:
     runs-on: ubuntu-latest

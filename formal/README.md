@@ -2,10 +2,11 @@
 
 **Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
 
-This directory contains 36 theorem declarations: 16 for the initial
+This directory contains 43 theorem declarations: 16 for the initial
 baseline, seven conditional investment-accounting results, eight for
-the optional storage upgrade, and five for proportional goal spending.
-All six source modules compiled successfully. The recorded
+the optional storage upgrade, five for proportional goal spending, and
+seven for the escrow commitment project. All seven source modules
+compiled successfully. The recorded
 evidence is in [`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
 [`verification/axioms.txt`](verification/axioms.txt).
@@ -62,6 +63,8 @@ python formal/verify.py --record
 | `StorageUpgrade.lean` | Delayed activation, purchase-round accounting at the old cap, fixed-schedule affordability and resource monotonicity, constant-surplus accumulation, and isolated break-even and tie conditions. | No verification of the Python transition, dynamic program, choice of purchase date, strategic response, or competitive survival. |
 
 | `ProportionalGoal.lean` | Exact natural-number ceiling/complementary-floor budget accounting; one-step dominance and finite exact-floor replay for available-budget and net-flow denominators. | Supplied common capability-dependent income, maintenance, research and purchase schedules; no refinement to Python, optimization certificate, or strategic outcome. |
+
+| `ContractCommitment.lean` | Cleared project incentives, strict and tied contribution thresholds, both-party funding guards, specified entry and lone-offer cash comparisons, financially separate delivery. | Fixed stipulated payoffs and expected losses; no computation or proof of the full game’s equilibria. |
 
 The handwritten proofs, the bridge to rational growth factors, and the precise
 interpretation of these statements are in
@@ -163,3 +166,30 @@ schedule, capability and its income path are held fixed as a modeling
 assumption, not computed or proved here. The theorem does not verify the
 Python implementation, dominance pruning, a choice of purchase date,
 real-world spending obligations, or competitive survival.
+
+
+## Escrow commitment project: exact theorem boundary
+
+With a common positive scale `s`, the hit and false-positive probabilities
+are represented by numerators `pNum` and `fNum` over `s`; the intrinsic
+contribution and delivery values are also scaled. The algebra lets
+these inputs be arbitrary integers. Its interpretation as expected cash
+requires probabilities between zero and one and the risk-neutral model.
+All entry budgets and fees are nonnegative naturals in the funding gate.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `contract_contribution_gap` | The cleared focal gain from C rather than D is intrinsic contribution value plus `(pNum−fNum)*L` if escrow is active, minus `2*s` against C or `s` against D. No forfeiture differential when inactive; common sunk fees cancel. |
+| `contract_strict_and_tied_contribution` | For either partner action, moving above the cleared threshold gives strict C, and equality makes C and D tie. |
+| `contract_activation_covers_both_escrows` | Activation requires a menu and both offers with enough endowment for reservation, activation fee, and the full deposit. Therefore both offers are legal and fee plus deposit fits the cash remaining after reservation, before project income. |
+| `contract_decline_blocks_activation` | A decline by either side blocks activation, regardless of funding. |
+| `contract_mutual_project_cash_gain` | Specified active CC strictly beats inactive no-fee DD in cash exactly if scaled entry fees plus expected false-positive loss are below `2*s`. |
+| `contract_lone_offer_no_cash_gain` | With the same inactive continuation and a nonnegative scaled reservation fee, a legal lone offer cannot increase cash. It loses cash strictly iff that fee is positive. |
+| `contract_delivery_cash_and_utility` | Delivery reduces material cash by one; it raises objective utility iff intrinsic value exceeds one, and ties at one. This presumes separate affordable delivery with no financial or strategic feedback. |
+
+The contribution comparisons concern deviations **after** offers and
+activation have been determined. The cash comparisons of specified
+continuations do not select a continuation or prove participation or
+subgame perfection. Neither this model nor the transfer to Python is
+verified by these statements. There is no mixed-strategy, welfare,
+evolutionary or empirical claim.

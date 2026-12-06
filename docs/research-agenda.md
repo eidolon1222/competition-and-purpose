@@ -78,7 +78,7 @@ Replace a known capacity-opening date with a specified stochastic event. Both pl
 
 ### F. Can commitment remain useful when competitors can copy it?
 
-**Recommended next increment.** See the [executable shared-commitment prompt](../prompts/003-next-research-step.md).
+**First interacting baseline completed.** See [shared commitment](updates/004-shared-commitment.md). The [next executable prompt](../prompts/004-next-research-step.md) gives the other player a concrete renewal decision, holding actions equal across objective types.
 
 This is the main transition to an interacting game.
 

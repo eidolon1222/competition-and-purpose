@@ -7,6 +7,7 @@ The files in this directory are generated from the checked-in configurations usi
 - `investment/`: the recurring-spending frontier, Pareto witnesses, and infeasibility results from version 0.2.
 - `storage/`: complete shared capacity-upgrade grid, endpoints, and accounting witnesses.
 - `purpose/`: cash-share, income-share, and matched fixed floors, with a round-by-round budget ledger.
+- `commitment/`: all case summaries, factorized pure project continuations and offer witnesses, outcomes, and the commitment figure.
 
 To reproduce:
 
@@ -16,6 +17,7 @@ python -m competition_purpose sweep --config configs/selection_sweep.json --outp
 python -m competition_purpose invest --config configs/investment_frontier.json --output results/investment
 python -m competition_purpose storage --config configs/removable_storage.json --output results/storage
 python -m competition_purpose purpose --config configs/proportional_purpose.json --output results/purpose
+python -m competition_purpose commitment --config configs/shared_commitment.json --output results/commitment
 ```
 
-Compare numerical data, configuration hashes, and the model-source hashes. Environment or Git-revision fields in metadata may differ between runs. The baseline and sweep snapshots preserve the initial implementation's provenance; the investment snapshot identifies version 0.2. See [the verification record](../docs/validation.md) for completed checks and [the latest research update](../docs/updates/003-proportional-purpose.md) for interpretation.
+Compare numerical data, configuration hashes, and the model-source hashes. Environment or Git-revision fields in metadata may differ between runs. The baseline and sweep snapshots preserve the initial implementation's provenance; the investment snapshot identifies version 0.2. See [the verification record](../docs/validation.md) for completed checks and [the latest research update](../docs/updates/004-shared-commitment.md) for interpretation.
