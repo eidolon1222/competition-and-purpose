@@ -1,4 +1,24 @@
 {
+  "checked_artifacts": {
+    "all_analytical_targets_matched": true,
+    "all_artifact_and_explicit_source_hashes_verified": true,
+    "analytical_target_checks": 28,
+    "config_sha256": "8373e0ef757054c7ec82a43414a247a494e24531a4396f7ec097979d9dc7f0ec",
+    "figure_rendered_and_visually_inspected": true,
+    "model_source_sha256": "9d7cdfec14de4ad264818b6ebd8c2b987ca69d4f8c16377a625fcb96ef6089ec",
+    "replay_csv_and_svg_byte_identical": true,
+    "sha256": {
+      "examples/identification/compatible-values.svg": "7be9a07e72a1b3ecf1c940ea4c69e75194e43668f9a5047575d02017f3e1e472",
+      "examples/identification/examples-01.csv": "d1946dfe62942ed582793f666bf50b57e28e5243dcb4f4f78da70372aa9e5d77",
+      "examples/identification/pairs-01.csv": "fb944900f81ac89366cc1d933c540e615fe580bf4a2efc391c0aac88d48167ce",
+      "examples/identification/queries-01.csv": "13bfcbd14b17f878cbcd30302ada1c9338a570b76c370167f2f4e8c737cfe499",
+      "examples/identification/summary.json": "237e89eba557a29cdaa487876ce5cdbdfadca4b5d7000ea3566f8bbb0df443d0",
+      "examples/identification/witnesses-01.csv": "f99a4909565154208baaec00f6638a7e9d457b4f150e828125e6a3fecf991859"
+    },
+    "source_revision": "176ea708894560c790c8a8097c695b82c2a7ec7d",
+    "source_worktree_clean": true,
+    "summary_replay_difference_only": "git_worktree_dirty, because checked examples existed on replay"
+  },
   "date": "2026-12-06",
   "formal": {
     "audited_declarations": 74,
@@ -9,6 +29,13 @@
     "python_refinement_formalized": false,
     "real_interval_bridge_formalized": false,
     "record": "formal/verification/report.json"
+  },
+  "hosted_source_check": {
+    "conclusion": "success",
+    "revision": "176ea708894560c790c8a8097c695b82c2a7ec7d",
+    "scope": "Published source before artifact commit; final artifact revision must have its own check status inspected.",
+    "url": "https://github.com/eidolon1222/competition-and-purpose/actions/runs/47651202321",
+    "workflow_run_id": 47651202321
   },
   "independent_oracle": {
     "affordable_disjoint": 10,

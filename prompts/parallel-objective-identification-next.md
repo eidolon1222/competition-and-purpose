@@ -35,11 +35,11 @@ CP-ID01 studies a binary feasible choice D or N with U_v(a)=m(a)+v times the ind
 
 Unknown credible deterministic partner continuations require a union of compatible sets. Several contexts require a stable common value. A persistent unknown institutional hypothesis requires one hypothesis to explain all contexts; it must not be changed silently between observations. Restricted A/B conventions can yield [1/4,1/2] union [1,5/4], while allowing all four conventions fills that gap. Sharedness alone does not force informative identification.
 
-Known cost one, renewal only after D, D observed at return3/10, and N observed at return1/5 yield [7/10,4/5]. The same conclusion may fail when costs are unknown. An empty set can signal misspecified cost rather than changing goals.
+Known cost one, renewal only after D, D observed at return 3/10, and N observed at return 1/5 yield [7/10,4/5]. The same conclusion may fail when costs are unknown. An empty set can signal misspecified cost rather than changing goals.
 
 CP-ID01 uses pure partner policies. A randomized indifferent partner can make a realized D/X receipt compatible with values excluded by the pure-policy calculation. Keep this boundary explicit. Do not silently use the primary mixed-equilibrium model as though its observation and identification assumptions were already reconciled.
 
-The prior benchmark has450 paired schedules/900 typed games:225 affordable pairs split159 identical,56 overlapping but nonidentical,10 disjoint;225 unaffordable pairs have equal support. Check the current evidence rather than treating those numbers as targets for a new model. The nine identification Lean results use integer-scaled arithmetic; an unrestricted rational/real bridge and Python refinement were not formalized. Read current validation for complete test and declaration totals.
+The prior benchmark has 450 paired schedules/900 typed games: 225 affordable pairs split 159 identical, 56 overlapping but nonidentical, 10 disjoint; 225 unaffordable pairs have equal support. Check the current evidence rather than treating those numbers as targets for a new model. The nine identification Lean results use integer-scaled arithmetic; an unrestricted rational/real bridge and Python refinement were not formalized. Read current validation for complete test and declaration totals.
 
 ## Central question for CP-ID02
 
