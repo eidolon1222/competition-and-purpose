@@ -43,3 +43,10 @@ import CompetitionPurpose
 #print axioms CompetitionPurpose.contract_mutual_project_cash_gain
 #print axioms CompetitionPurpose.contract_lone_offer_no_cash_gain
 #print axioms CompetitionPurpose.contract_delivery_cash_and_utility
+#print axioms CompetitionPurpose.renewal_partner_response_sign
+#print axioms CompetitionPurpose.renewal_delivery_gap
+#print axioms CompetitionPurpose.renewal_delivery_strict_and_tie
+#print axioms CompetitionPurpose.renewal_profitable_delivery_shared_history
+#print axioms CompetitionPurpose.renewal_equal_receipts_delivery_cash_cost
+#print axioms CompetitionPurpose.renewal_insufficient_liquidity_blocks_delivery
+#print axioms CompetitionPurpose.renewal_quarter_and_one_ties

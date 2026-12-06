@@ -1,9 +1,29 @@
 # Verification record
 
-**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.5.0.
+**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.6.0.
 
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
+
+## Voluntary renewal fixture (version 0.6)
+
+- **Python (local):** 75 tests, eight new. A literal terminal-payoff
+  oracle checks all 900 games, including partner indifference, actor
+  ties, infeasible delivery, both financial controls and reverse renewal.
+- **Independent comparison:** 450 objective pairs, 1,456 credible pure
+  witnesses and 1,288 distinct typed public outcomes across the grid.
+  Distinct public signatures are not all complete strategies, causal
+  findings, or evidence that a specific objective generated a real
+  receipt. Indexed artifact bytes replay under the same provenance.
+- **Lean 4.19.0 (local):** 50 declarations compile and pass the axiom
+  audit, including seven new local sign, budget and threshold
+  statements. No Python refinement or actual motive inference is proved.
+- **Hosted checks:** inspect [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml)
+  for this exact revision. Local verification does not imply hosted status.
+
+Reproduce with
+`python -m competition_purpose renewal --config configs/voluntary_renewal.json --output results/renewal`.
+See [design](voluntary-renewal-model.md) and [results](updates/005-voluntary-renewal.md).
 
 ## Shared commitment game (version 0.5)
 

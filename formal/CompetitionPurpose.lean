@@ -5,3 +5,4 @@ import CompetitionPurpose.Investment
 import CompetitionPurpose.StorageUpgrade
 import CompetitionPurpose.ProportionalGoal
 import CompetitionPurpose.ContractCommitment
+import CompetitionPurpose.PartnerRenewal

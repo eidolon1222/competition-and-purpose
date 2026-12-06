@@ -2,11 +2,11 @@
 
 **Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
 
-This directory contains 43 theorem declarations: 16 for the initial
+This directory contains 50 theorem declarations: 16 for the initial
 baseline, seven conditional investment-accounting results, eight for
-the optional storage upgrade, five for proportional goal spending, and
-seven for the escrow commitment project. All seven source modules
-compiled successfully. The recorded
+the optional storage upgrade, five for proportional goal spending, seven
+for the escrow commitment project, and seven for partner renewal.
+All eight source modules compiled successfully. The recorded
 evidence is in [`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
 [`verification/axioms.txt`](verification/axioms.txt).
@@ -65,6 +65,8 @@ python formal/verify.py --record
 | `ProportionalGoal.lean` | Exact natural-number ceiling/complementary-floor budget accounting; one-step dominance and finite exact-floor replay for available-budget and net-flow denominators. | Supplied common capability-dependent income, maintenance, research and purchase schedules; no refinement to Python, optimization certificate, or strategic outcome. |
 
 | `ContractCommitment.lean` | Cleared project incentives, strict and tied contribution thresholds, both-party funding guards, specified entry and lone-offer cash comparisons, financially separate delivery. | Fixed stipulated payoffs and expected losses; no computation or proof of the full game’s equilibria. |
+
+| `PartnerRenewal.lean` | Type-blind partner sign/tie tests, focal delivery thresholds, identical public histories under both objectives, equal-receipt and liquidity controls. | Supplied return schedules and common menus; no proof of solver equivalence, estimation, or inference about latent motives. |
 
 The handwritten proofs, the bridge to rational growth factors, and the precise
 interpretation of these statements are in
@@ -193,3 +195,28 @@ continuations do not select a continuation or prove participation or
 subgame perfection. Neither this model nor the transfer to Python is
 verified by these statements. There is no mixed-strategy, welfare,
 evolutionary or empirical claim.
+
+
+## Partner renewal: exact theorem boundary
+
+Compare additive cash and utility amounts expressed at a common positive
+scale (for the experiment, four units suffice to clear the fractions).
+The partner's decline payoff is zero. The focal delivery price is paid
+even if renewal is declined, and liquid budget and price are compared
+in the same units before renewal. The partner's continuation is not
+allowed to depend on the objective label.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `renewal_partner_response_sign` | Renewal is a best response for nonnegative partner surplus; decline is one for nonpositive surplus; both exactly at zero. |
+| `renewal_delivery_gap` | Conditional on fixed responses after no delivery and delivery, the utility gap equals the difference between realized renewal receipts minus the price plus intrinsic delivery value. |
+| `renewal_delivery_strict_and_tie` | Compare cost with the realized receipt gap plus intrinsic value: strict D below, tied at equality, strict N above, when both actions are feasible. |
+| `renewal_profitable_delivery_shared_history` | With affordable delivery, strictly credible renewal only after D, and a realized D return above cost, both a material-only type and a type with nonnegative intrinsic value strictly deliver. Both public histories are D/R conditional on these assumptions. |
+| `renewal_equal_receipts_delivery_cash_cost` | Equal realized renewal receipts leave delivery strictly worse in cash when its price is positive. This covers both unconditional-decline and equal-return unconditional-renewal controls. |
+| `renewal_insufficient_liquidity_blocks_delivery` | A liquid budget short of the delivery price cannot cover it. The possible later return is outside this guard. |
+| `renewal_quarter_and_one_ties` | In the conditional-renewal case at scale four and unit delivery price, a quarter-unit return ties the purpose type only (material strictly declines), and a one-unit return ties material only (purpose strictly delivers). |
+
+These are local arithmetic and observation statements conditional on the
+given model. They do not prove that the Python enumeration represents
+all credible continuation policies or identify real preferences from
+outputs. No empirical, population, or welfare conclusion follows.

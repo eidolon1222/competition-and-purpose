@@ -1,0 +1,137 @@
+{
+  "artifacts": {
+    "pairs-01.csv": {
+      "bytes": 28416,
+      "sha256": "b50013d50fc7abfef51d7a4261c999cdd0c9392a4c595418b9339c874f6653ae"
+    },
+    "support.svg": {
+      "bytes": 1545,
+      "sha256": "1616b62649a3b1e1bef853298ead647222a1473c02a173b0f7e51828269821a8"
+    },
+    "witnesses-01.csv": {
+      "bytes": 34534,
+      "sha256": "06ec2d59fa1daddbeb960488610b009d4bad4323eb54741d2555160439801153"
+    }
+  },
+  "counts": {
+    "affordable": {
+      "any_diagnostic_public_outcome": 66,
+      "both_can_deliver": 48,
+      "both_can_deliver_and_renew": 48,
+      "both_must_deliver": 9,
+      "delivery_diagnostic_of_purpose": 52,
+      "material_can_deliver": 48,
+      "material_must_deliver": 9,
+      "pairs": 225,
+      "purpose_can_deliver": 100,
+      "purpose_must_deliver": 31,
+      "support_relations": {
+        "disjoint": 10,
+        "equal": 159,
+        "material_proper_subset": 38,
+        "partial_overlap": 4,
+        "purpose_proper_subset": 14
+      }
+    },
+    "all": {
+      "any_diagnostic_public_outcome": 66,
+      "both_can_deliver": 48,
+      "both_can_deliver_and_renew": 48,
+      "both_must_deliver": 9,
+      "delivery_diagnostic_of_purpose": 52,
+      "material_can_deliver": 48,
+      "material_must_deliver": 9,
+      "pairs": 450,
+      "purpose_can_deliver": 100,
+      "purpose_must_deliver": 31,
+      "support_relations": {
+        "disjoint": 10,
+        "equal": 384,
+        "material_proper_subset": 38,
+        "partial_overlap": 4,
+        "purpose_proper_subset": 14
+      }
+    },
+    "unaffordable": {
+      "any_diagnostic_public_outcome": 0,
+      "both_can_deliver": 0,
+      "both_can_deliver_and_renew": 0,
+      "both_must_deliver": 0,
+      "delivery_diagnostic_of_purpose": 0,
+      "material_can_deliver": 0,
+      "material_must_deliver": 0,
+      "pairs": 225,
+      "purpose_can_deliver": 0,
+      "purpose_must_deliver": 0,
+      "support_relations": {
+        "equal": 225
+      }
+    }
+  },
+  "credible_pure_witnesses": 1456,
+  "distinct_typed_public_outcomes": 1288,
+  "fixed_renew_only_after_delivery": {
+    "material_break_even_actor_return_d": "1",
+    "purpose_break_even_actor_return_d": "1/4",
+    "rows": [
+      {
+        "actor_return_d": "0",
+        "material_margin_d_over_n": "-1",
+        "material_support": "N/X",
+        "purpose_margin_d_over_n": "-1/4",
+        "purpose_support": "N/X"
+      },
+      {
+        "actor_return_d": "1/4",
+        "material_margin_d_over_n": "-3/4",
+        "material_support": "N/X",
+        "purpose_margin_d_over_n": "0",
+        "purpose_support": "D/R|N/X"
+      },
+      {
+        "actor_return_d": "1/2",
+        "material_margin_d_over_n": "-1/2",
+        "material_support": "N/X",
+        "purpose_margin_d_over_n": "1/4",
+        "purpose_support": "D/R"
+      },
+      {
+        "actor_return_d": "1",
+        "material_margin_d_over_n": "0",
+        "material_support": "D/R|N/X",
+        "purpose_margin_d_over_n": "3/4",
+        "purpose_support": "D/R"
+      },
+      {
+        "actor_return_d": "3/2",
+        "material_margin_d_over_n": "1/2",
+        "material_support": "D/R",
+        "purpose_margin_d_over_n": "5/4",
+        "purpose_support": "D/R"
+      }
+    ],
+    "selection": "Budget equals cost; s_N=-1, s_D=1, r_N=0. Only configured rows are shown."
+  },
+  "labeled_cells": 900,
+  "model": "voluntary_renewal_v1",
+  "paired_objective_comparisons": 450,
+  "provenance": {
+    "config_sha256": "7556f9dee6fbae524051203de05cf32d17cf33b9331ae345c0166234087aa48f",
+    "git_revision": "e614ea4d6a2baff432a1fa0da72e9aef94ceed74",
+    "git_worktree_dirty": true,
+    "model_source_sha256": "b791af28f5e95ff7847aa38a6dc0676b8891478aac5abe9d9957cc4c5dd3c5d8",
+    "model_version": "constant_fitness_selection_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "timestamp": "omitted for reproducibility"
+  },
+  "scope": [
+    "All pure credible policies and utility-best initial actions, including exact ties; no equilibrium weights or mixed analysis.",
+    "Public support compares action, partner response and both material cash increments. At fixed parameters, the public action/response uniquely determines both cash increments.",
+    "Must means delivery in all retained pure witnesses. Diagnostic means possible for one objective and impossible for the other, conditional on known common model inputs.",
+    "After-D blank means infeasible history; margin blank is undefined, not an indifference.",
+    "Perfect observation and history-dependent partner returns are model inputs, not evidence about real reputations, market selection, or type frequencies."
+  ],
+  "status": "ok"
+}

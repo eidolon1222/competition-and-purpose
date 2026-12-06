@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "description": "Typed pure support under voluntary partner renewal after actual observable delivery",
+  "delivery_cost": 1,
+  "material_delivery_value": 0,
+  "purpose_delivery_value": "3/4",
+  "budgets": [0, 1],
+  "renewal_returns": [0, "1/4", "1/2", 1, "3/2"],
+  "partner_surpluses": [-1, 0, 1]
+}
