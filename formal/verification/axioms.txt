@@ -75,3 +75,7 @@
 'CompetitionPurpose.verification_insufficient_budget_blocks_buy' depends on axioms: [propext, Quot.sound]
 'CompetitionPurpose.verification_reference_selection_sensitive' depends on axioms: [propext, Quot.sound]
 'CompetitionPurpose.verification_tie_support' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.matched_ordered_sender_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.matched_prevalence_identifies_sender' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.matched_receiver_positive_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.matched_receiver_cash_independent' depends on axioms: [propext, Classical.choice, Quot.sound]

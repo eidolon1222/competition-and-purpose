@@ -1,0 +1,164 @@
+"""Verify and replay the exact Competition and Purpose study archives."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path, PurePosixPath
+import re
+import stat
+import subprocess
+import sys
+import tempfile
+from zipfile import ZipFile
+
+ROOT = Path(__file__).resolve().parents[1]
+HERE = ROOT / "studies"
+ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
+PY = sys.executable
+PYTHON_CHECKS = {
+    "010": [["funded_bonus.py"], ["independent_review.py", "."]],
+    "011": [["bonus_bands.py"], ["independent_review.py"]],
+    "012": [["independent_review.py"]],
+    "013": [["effort_substitution.py", "--grid", "replayed-grid.csv"],
+            ["independent_review.py", "--check-grid", "grid.csv"]],
+    "014": [["matched_joint.py", "--grid", "replayed-grid.csv"],
+            ["independent_review.py", "--check-grid", "grid.csv"]],
+    "015": [["frontier.py", "--output", "replayed-frontier.json"],
+            ["review_json.py", "frontier.json"]],
+}
+
+
+def require(passed, message):
+    if not passed:
+        raise ValueError(message)
+
+
+def sha(body):
+    return hashlib.sha256(body).hexdigest()
+
+
+def run(args, cwd, env=None):
+    p = subprocess.run(args, cwd=cwd, env=env, check=False,
+                       stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    if p.returncode:
+        raise RuntimeError(f"{' '.join(map(str, args))} failed:\n{p.stdout.decode(errors='replace')}")
+    return p.stdout
+
+
+def unpack(item, dst):
+    name = item["archive"]
+    require(name == Path(name).name and name.endswith(".zip"), f"Invalid archive name: {name}")
+    path = HERE / "archives" / name
+    body = path.read_bytes()
+    require(len(body) == item["bytes"] and sha(body) == item["sha256"], f"Archive mismatch: {name}")
+    with ZipFile(path) as z:
+        infos = z.infolist()
+        require(len(infos) <= 40 and sum(i.file_size for i in infos) <= 4_000_000,
+                f"Archive budget exceeded: {name}")
+        seen = set()
+        for i in infos:
+            p = PurePosixPath(i.filename)
+            kind = stat.S_IFMT(i.external_attr >> 16)
+            require(p.parts and not p.is_absolute() and ".." not in p.parts
+                    and "\\" not in i.filename and kind in (0, stat.S_IFREG, stat.S_IFDIR)
+                    and p not in seen, f"Unsafe or repeated archive entry: {i.filename}")
+            seen.add(p)
+        z.extractall(dst)
+    if item["run"] == "009":
+        require({p.as_posix() for p in seen} == {"README.txt", "CP009-matched-verification.patch"},
+                "Unexpected CP009 archive contents")
+        return
+    pinned = {}
+    manifest = dst / "SHA256SUMS"
+    for line in manifest.read_text().splitlines():
+        m = re.fullmatch(r"([0-9a-f]{64})  ([A-Za-z0-9_./-]+)", line)
+        require(m is not None, f"Bad manifest line in {name}")
+        checksum, relative = m.groups()
+        p = PurePosixPath(relative)
+        require(p in seen and not p.is_absolute() and ".." not in p.parts and relative not in pinned,
+                f"Unsafe or repeated manifest path: {relative}")
+        pinned[relative] = checksum
+    actual = {p.relative_to(dst).as_posix() for p in dst.rglob("*")
+              if p.is_file() and p != manifest}
+    require(set(pinned) == actual, f"Incomplete payload manifest: {name}")
+    for relative, expected in pinned.items():
+        require(sha((dst / relative).read_bytes()) == expected, f"Payload mismatch: {name}/{relative}")
+    prompt = dst / item["prompt_member"]
+    require(prompt.read_bytes() == (ROOT / "prompts" / prompt.name).read_bytes(), f"Prompt drift: {name}")
+
+
+
+def python_checks(n, dst):
+    env = os.environ | {"PYTHONPATH": str(ROOT)}
+    test_run = run([PY, "-m", "unittest", "-v"], dst, env)
+    require(b"Ran 0 tests" not in test_run and re.search(rb"Ran [1-9][0-9]* tests?", test_run),
+            f"No tests discovered for CP{n}")
+    for i, check in enumerate(PYTHON_CHECKS[n]):
+        stdout = run([PY, *check], dst, env)
+        if i == 0 and n in {"010", "011", "013", "014"}:
+            require(stdout == (dst / "summary.json").read_bytes(), f"Summary replay differs: CP{n}")
+        if i == 1 and n == "014":
+            require(stdout == (dst / "INDEPENDENT.txt").read_bytes(), "CP014 oracle receipt differs")
+    if n in {"013", "014"}:
+        require((dst/"replayed-grid.csv").read_bytes() == (dst/"grid.csv").read_bytes(),
+                f"Grid replay differs: CP{n}")
+    if n == "015":
+        require((dst/"replayed-frontier.json").read_bytes() == (dst/"frontier.json").read_bytes(),
+                "CP015 frontier replay differs")
+    print(f"CP{n}: {re.search(rb'Ran [0-9]+ tests?', test_run)[0].decode()}, independent replay passed",
+          flush=True)
+
+
+def lean_checks(item, dst):
+    source, audit = item["lean_source"], item["lean_audit"]
+    source_text = (dst / f"{source}.lean").read_text()
+    expected = re.findall(r"^theorem\s+(\w+)", source_text, flags=re.MULTILINE)
+    require(len(expected) == len(set(expected)) == item["theorems"], f"Theorem coverage: {source}")
+    require(not re.search(r"^\s*(?:axiom|unsafe)\b|\b(?:sorry|admit|native_decide)\b", source_text),
+            f"Unpermitted declaration or proof shortcut: {source}")
+    with tempfile.TemporaryDirectory() as output:
+        run(["lean", "-DwarningAsError=true", "-o", str(Path(output) / f"{source}.olean"),
+             f"{source}.lean"], dst)
+        text = run(["lean", "-DwarningAsError=true", f"{audit}.lean"], dst,
+                   os.environ | {"LEAN_PATH": output})
+    if (dst / "LEAN-AUDIT.txt").exists():
+        require(text == (dst / "LEAN-AUDIT.txt").read_bytes(), f"Lean replay drift: {source}")
+    theorem_names = []
+    for line in text.decode().splitlines():
+        m = re.fullmatch(r"'([\w.]+)' (?:does not depend on any axioms|depends on axioms: \[(.*)\])", line)
+        require(m is not None, f"Unrecognized axiom audit: {line}")
+        theorem_names.append(m[1].split(".")[-1])
+        require(not m[2] or set(m[2].split(", ")) <= ALLOWED, f"Unexpected axioms: {line}")
+    require(sorted(theorem_names) == sorted(expected), f"Lean audit coverage mismatch: {source}")
+    print(f"CP{item['run']}: {len(expected)} standalone Lean declarations audited", flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("mode", choices=("manifest", "python", "lean"))
+    mode = parser.parse_args().mode
+    registry = json.loads((HERE / "archives.json").read_bytes())
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 16)],
+            "Expected CP009 through CP015 exactly once")
+    require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
+            "Archive registry differs from tracked ZIPs")
+    if mode == "lean":
+        require(b"version 4.19.0," in run(["lean", "--version"], ROOT), "Lean 4.19.0 required")
+    with tempfile.TemporaryDirectory() as work:
+        for item in registry:
+            n = item["run"]
+            dst = Path(work) / n
+            dst.mkdir()
+            unpack(item, dst)
+            if n == "009":
+                run(["git", "apply", "--reverse", "--check",
+                     str(dst / "CP009-matched-verification.patch")], ROOT)
+            elif mode == "python":
+                python_checks(n, dst)
+            elif mode == "lean":
+                lean_checks(item, dst)
+    print(f"All seven exact archive pins and registered {mode} checks passed.")
+
+
+if __name__ == "__main__":
+    main()

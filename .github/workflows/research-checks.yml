@@ -45,6 +45,11 @@ jobs:
       - name: Evaluate the exact costly verification choice
         run: python -m competition_purpose verification --config configs/costly_verification.json --output results/verification
 
+      - name: Replay matched verification
+        run: python -m competition_purpose.matched_verification --config configs/costly_verification.json --output results/matched-verification
+      - name: Check published study archive integrity and reproduce exact Python results
+        run: python studies/verify.py python
+
   lean:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -64,3 +69,6 @@ jobs:
       - name: Audit every theorem and its axiom dependencies
         run: python formal/verify.py
 
+
+      - name: Compile and audit all standalone archived study theorems
+        run: python studies/verify.py lean

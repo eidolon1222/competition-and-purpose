@@ -2,12 +2,10 @@
 
 **Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
 
-This directory contains 58 theorem declarations: 16 for the initial
-baseline, seven conditional investment-accounting results, eight for
-the optional storage upgrade, five for proportional goal spending, seven
-for the escrow commitment project, seven for observable partner renewal,
-and eight for noisy renewal. All nine source modules compiled
-successfully. The recorded
+The core Lean package contains 75 theorem declarations, including four
+matched-verification statements. A further 31 declarations are compiled and
+axiom-audited separately in the [exact archived studies](../studies/README.md),
+so their historical proof sources remain byte-identical. The recorded core
 evidence is in [`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
 [`verification/axioms.txt`](verification/axioms.txt).

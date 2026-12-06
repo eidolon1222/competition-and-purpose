@@ -1,0 +1,81 @@
+{
+  "artifacts": {
+    "cells-01.csv": {
+      "bytes": 70805,
+      "sha256": "a7ff60133cebb0b0dcede4adff09e0751a352982128ce15db70091c802f72b5c"
+    },
+    "physical-01.csv": {
+      "bytes": 5505,
+      "sha256": "b7c9847f64254bfda94c6c3bea0ea9ea8da87c6d38adb2c3f2700d0008198905"
+    },
+    "witnesses-01.csv": {
+      "bytes": 35500,
+      "sha256": "df7bc9e8d6d592209ac292c5517cf306f2295d4e4adb65ef7f6f7eec26677fa5"
+    }
+  },
+  "benchmark": {
+    "identical_placebo": {
+      "independent": "[-3/4,-3/4]|[-1/4,-1/4]|[1/4,1/4]",
+      "same_behavior": "[-1/4,-1/4]",
+      "within_quarter": "[-1/4,-1/4]"
+    },
+    "reverse_confirmation": {
+      "independent": "[-1/4,-1/4]|[1/4,1/4]",
+      "same_behavior": "[-1/4,-1/4]",
+      "within_quarter": "[-1/4,-1/4]"
+    },
+    "upgrade_from_informative": {
+      "independent": "[-7/12,-7/12]|[-1/4,-1/4]|[13/60,13/60]|[11/20,11/20]",
+      "same_behavior": "[-1/4,-1/4]",
+      "within_quarter": "[-1/4,-1/4]|[13/60,13/60]"
+    },
+    "upgrade_from_uninformative": {
+      "independent": "[-1/4,-1/4]|[1/4,1/4]",
+      "same_behavior": "[-1/4,-1/4]",
+      "within_quarter": "[-1/4,-1/4]"
+    }
+  },
+  "cells": 720,
+  "counts": {
+    "affordable": 420,
+    "independent_opposite_strict": 158,
+    "independent_positive_fee_strict_buy": 92,
+    "independent_strict_buy": 227,
+    "independent_strict_robust_buy": 0,
+    "independent_tie": 218,
+    "same_behavior_opposite_strict": 0,
+    "same_behavior_positive_fee_strict_buy": 0,
+    "same_behavior_strict_buy": 3,
+    "same_behavior_strict_robust_buy": 0,
+    "same_behavior_tie": 180,
+    "within_quarter_opposite_strict": 28,
+    "within_quarter_positive_fee_strict_buy": 22,
+    "within_quarter_strict_buy": 61,
+    "within_quarter_strict_robust_buy": 0,
+    "within_quarter_tie": 182
+  },
+  "endpoint_witness_rows": 544,
+  "label_reversal_physical_pairs": 15,
+  "model": "matched_verification_v1",
+  "physical_pairs": 60,
+  "prevalence_slack": "1/4",
+  "provenance": {
+    "config_sha256": "01ba13449e951003416eb9fa2a639a0e6f0d09b7eab1b77b8f039206896fc1a5",
+    "git_revision": "b83447ba007d94e6e3aaf129c17ebe61d222c54b",
+    "git_worktree_dirty": true,
+    "model_source_sha256": "0d10e1b244a66b5e40534748eea93f21b3a23f0703d634bd3d14138f336dc150",
+    "model_version": "constant_fitness_selection_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "timestamp": "omitted for reproducibility"
+  },
+  "scope": [
+    "Same prevalence is identical type-conditional delivery here only: positive purpose increment and shared prior force the unique ordered sender path.",
+    "Other comparisons allow independent or within-quarter prevalence differences; none assigns probability weights or actual equilibrium selection.",
+    "Every endpoint is an attainable gross continuation contrast; subtract the fee if funded. Block IDs are one-based in the pinned CP007 solver's deterministic discretionary block order.",
+    "Intervals are exact unions, not envelopes; a missing interior value is not a tie. Unfunded purchase has no payoff contrast.",
+    "A positive support result is conditional within this game, not a causal effect, observed adoption, welfare or survival."
+  ],
+  "status": "ok"
+}

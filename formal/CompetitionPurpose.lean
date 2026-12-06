@@ -9,3 +9,5 @@ import CompetitionPurpose.PartnerRenewal
 import CompetitionPurpose.NoisyRenewal
 import CompetitionPurpose.MixedRenewal
 import CompetitionPurpose.VerificationChoice
+
+import CompetitionPurpose.MatchedVerification

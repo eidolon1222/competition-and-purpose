@@ -71,3 +71,7 @@ import CompetitionPurpose
 #print axioms CompetitionPurpose.verification_insufficient_budget_blocks_buy
 #print axioms CompetitionPurpose.verification_reference_selection_sensitive
 #print axioms CompetitionPurpose.verification_tie_support
+#print axioms CompetitionPurpose.matched_ordered_sender_path
+#print axioms CompetitionPurpose.matched_prevalence_identifies_sender
+#print axioms CompetitionPurpose.matched_receiver_positive_part
+#print axioms CompetitionPurpose.matched_receiver_cash_independent

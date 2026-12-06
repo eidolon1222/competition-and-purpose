@@ -1,0 +1,75 @@
+[
+  {
+    "archive": "competition-purpose-cp009-candidate.zip",
+    "bytes": 25740,
+    "run": "009",
+    "sha256": "8d364b2a898f1af80f38612afbb640a494fd12cbf6ee2e753ec505530f772923",
+    "title": "matched-verification"
+  },
+  {
+    "archive": "competition-purpose-cp010-funded-bonus.zip",
+    "bytes": 16980,
+    "lean_audit": "ProofAudit",
+    "lean_source": "Formal",
+    "prompt_member": "010-next-research-step.md",
+    "run": "010",
+    "sha256": "489e1ba56a9a0ca9cfaec2e0ef79578c980834cc375320a055fb82b8eec8d3c4",
+    "theorems": 5,
+    "title": "funded-bonus"
+  },
+  {
+    "archive": "competition-purpose-cp011-exact-bonus-bands.zip",
+    "bytes": 17839,
+    "lean_audit": "BandsAudit",
+    "lean_source": "BandsFormal",
+    "prompt_member": "prompts/011-next-research-step.md",
+    "run": "011",
+    "sha256": "fe30cdb40579cff154aacc812379b7fae73e3a6861c00034eefa46f72ca771f1",
+    "theorems": 5,
+    "title": "exact-bonus-bands"
+  },
+  {
+    "archive": "competition-purpose-cp012-joint-quality.zip",
+    "bytes": 15991,
+    "lean_audit": "JointAudit",
+    "lean_source": "JointFormal",
+    "prompt_member": "prompts/012-next-research-step.md",
+    "run": "012",
+    "sha256": "6af9c1ce0eda4b6fb873caf0edca19f548f027dce504f82d37e25ef705b0ce2f",
+    "theorems": 5,
+    "title": "joint-quality"
+  },
+  {
+    "archive": "competition-purpose-cp013-effort-substitution.zip",
+    "bytes": 35886,
+    "lean_audit": "EffortAudit",
+    "lean_source": "EffortFormal",
+    "prompt_member": "prompts/013-next-research-step.md",
+    "run": "013",
+    "sha256": "a9823d760471291831ae5c4e89ac4679505c447c68e529dff73157ed7da76df9",
+    "theorems": 5,
+    "title": "effort-substitution"
+  },
+  {
+    "archive": "competition-purpose-cp014-matched-joint-bonus.zip",
+    "bytes": 97220,
+    "lean_audit": "JointTargetAudit",
+    "lean_source": "JointTargetFormal",
+    "prompt_member": "prompts/014-next-research-step.md",
+    "run": "014",
+    "sha256": "0ceaf3d8c0482d88397036a2fb7863df37aa2bf885949353385fc95b4df024a6",
+    "theorems": 5,
+    "title": "matched-joint-bonus"
+  },
+  {
+    "archive": "competition-purpose-cp015-fee-frontier.zip",
+    "bytes": 30326,
+    "lean_audit": "FeeFrontierAudit",
+    "lean_source": "FeeFrontierFormal",
+    "prompt_member": "prompts/015-next-research-step.md",
+    "run": "015",
+    "sha256": "dcfcbe46307adeba5710230780da87e2f9d834b53449205710f606c4c892c746",
+    "theorems": 6,
+    "title": "fee-frontier"
+  }
+]

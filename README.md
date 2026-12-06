@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: version 0.9 — costly verification choice.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: costly verification choice with the CP009–CP015 research backlog.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [latest research update](docs/updates/008-costly-verification.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/008-next-research-step.md).
+5. Read the [archived research studies through CP015](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/015-next-research-step.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -72,6 +72,12 @@ The [noisy-evidence model](docs/noisy-reputation-model.md) calculates what a par
 The [mixed reputation extension](docs/mixed-reputation-model.md) computes probability support without a rounded grid. Positive delivery is attainable in 78 of 135 discretionary settings rather than 34 under pure policies. The attainable values can be disconnected; neither probability ranges nor equilibria supply observed frequencies.
 
 The [costly verification extension](docs/costly-verification-model.md) lets a partner pay for better evidence before delivery. A better report can make renewal more valuable without making the upgrade worthwhile under every supported behavior.
+
+The [matched-verification extension](docs/updates/009-matched-verification.md)
+compares upgrades at matched behavior, including the identical-report control.
+The [six reproducible companion archives](studies/README.md) extend the study
+to funded verification, exact fee bands, joint outcomes, effort substitution,
+matched payouts and explicit outside options.
 
 ## Run it
 

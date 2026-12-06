@@ -1,0 +1,6 @@
+import CompetitionPurpose.MatchedVerification
+
+#print axioms CompetitionPurpose.matched_ordered_sender_path
+#print axioms CompetitionPurpose.matched_prevalence_identifies_sender
+#print axioms CompetitionPurpose.matched_receiver_positive_part
+#print axioms CompetitionPurpose.matched_receiver_cash_independent

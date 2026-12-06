@@ -1,0 +1,55 @@
+# Competition and Purpose: CP009–CP015
+
+The complete previously delivered studies are in this repository. The archive
+downloads contain the original source, exact outputs, tests, Lean statements,
+audit receipts, design notes, and detailed continuation. The original archive
+bytes are unchanged. Some files describe their status at the time of the
+private experiment; statements about GitHub there are **historical**.
+
+| Study | Original complete archive | Research question |
+| --- | --- | --- |
+| [CP009: matched verification](../docs/updates/009-matched-verification.md) | [Exact archive](archives/competition-purpose-cp009-candidate.zip) | Can a paid report help at the same underlying behavior? |
+| CP010: funded bonus | [Exact archive](archives/competition-purpose-cp010-funded-bonus.zip) | Do affordable delivery bonuses sustain an alternative purpose? |
+| CP011: exact bonus bands | [Exact archive](archives/competition-purpose-cp011-exact-bonus-bands.zip) | Where do strict cash gains survive all modeled continuations? |
+| CP012: joint quality and timeliness | [Exact archive](archives/competition-purpose-cp012-joint-quality.zip) | Do observed margins identify joint delivery or its cash value? |
+| CP013: effort substitution | [Exact archive](archives/competition-purpose-cp013-effort-substitution.zip) | Can a quality-only reward lower on-time, high-quality service? |
+| CP014: matched joint bonus | [Exact archive](archives/competition-purpose-cp014-matched-joint-bonus.zip) | What changes when a report targets the joint outcome at matched payment chances? |
+| [CP015: exact fee frontiers](#cp015-exact-fee-frontiers) | [Exact archive](archives/competition-purpose-cp015-fee-frontier.zip) | Does the better report beat both the paid proxy and making no offer? |
+
+CP009 is also integrated directly in the repository modules, tests, examples
+and core Lean registry. Its tracked model, update, and prompt preserve the
+historical patch bytes: any standalone-status wording there predates this
+registration. CP010–CP015 are isolated, executable studies rather
+than additions to the shared simulation API. Keeping the original archives
+preserves the checked byte sequence and lets each study use its frozen
+dependencies. [The continuation index](../prompts/README.md) links to the
+next task after every increment.
+
+## CP015: exact fee frontiers
+
+At the high-service point of a locked low-menu setting, targeting improved
+joint service from 40% to 60% compared with no offer, but reduced receiver
+cash from 0.30 to 0.13 even before any surcharge. No funded setting broke
+even against the better of the two alternatives at a feasible surcharge.
+The no-offer arm retained the baseline report at zero incremental cost.
+This boundary motivates [the next funded-beneficiary experiment](../prompts/015-next-research-step.md).
+
+## Reproduce
+
+From the repository root with Python 3.11+ and the pinned Lean 4.19.0:
+
+```bash
+python studies/verify.py manifest
+python -m unittest discover -s tests -v
+python -m competition_purpose.matched_verification --config configs/costly_verification.json --output results/matched-verification
+python formal/verify.py
+python studies/verify.py python
+python studies/verify.py lean
+```
+
+[Archive pins](archives.json) cover every download. The verifier checks each
+study's manifest, matches the browsable prompts to their archived bytes, and
+replays the archived tests, literal checks and proofs in temporary directories.
+Axiom audits cover the formal statements, not numerical solver refinement.
+The model outcomes are synthetic; none of these studies is empirical evidence
+about observed adoption, welfare, survival, or the truth of Land's broader view.

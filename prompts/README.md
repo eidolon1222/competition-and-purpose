@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 008 — compare verification at matched behavior](008-next-research-step.md).
+**Latest:** [Prompt 015 — who can pay for verified joint service?](015-next-research-step.md).
 
-**Completed addition:** [Research increment 008 — costly verification](../docs/updates/008-costly-verification.md).
+**Completed addition:** [Research increment 015 — exact fee frontiers](../studies/README.md#cp015-exact-fee-frontiers).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -17,6 +17,13 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 005: voluntary renewal | [Test noisy evidence and consistent renewal beliefs](005-next-research-step.md) | Completed by increment 006 |
 | 006: noisy reputation | [Test exact partial pooling](006-next-research-step.md) | Completed by increment 007 |
 | 007: exact mixed reputation | [Test a partner’s costly evidence choice](007-next-research-step.md) | Completed by increment 008 |
-| 008: costly verification | [Compare verification at matched behavior](008-next-research-step.md) | Recommended, not yet implemented |
+| 008: costly verification | [Compare verification at matched behavior](008-next-research-step.md) | Completed by increment 009 |
+| 009: matched verification | [Test a funded delivery bonus](009-next-research-step.md) | Completed by increment 010 |
+| 010: funded bonus | [Find the exact bonus bands](010-next-research-step.md) | Completed by increment 011 |
+| 011: exact bonus bands | [Separate joint quality and timing](011-next-research-step.md) | Completed by increment 012 |
+| 012: joint quality and timing | [Model endogenous effort substitution](012-next-research-step.md) | Completed by increment 013 |
+| 013: effort substitution | [Compare a joint-targeted and matched-payout signal](013-next-research-step.md) | Completed by increment 014 |
+| 014: matched joint bonus | [Find adoption frontiers with both outside options](014-next-research-step.md) | Completed by increment 015 |
+| 015: exact fee frontiers | [Separate beneficiary value and collectible payment](015-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
