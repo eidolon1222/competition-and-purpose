@@ -8,3 +8,4 @@ import CompetitionPurpose.ContractCommitment
 import CompetitionPurpose.PartnerRenewal
 import CompetitionPurpose.NoisyRenewal
 import CompetitionPurpose.MixedRenewal
+import CompetitionPurpose.VerificationChoice

@@ -12,6 +12,8 @@ The files in this directory are generated from the checked-in configurations usi
 - `reputation/`: matched discretionary and binding response supports, posterior/deviation witnesses, and exact partner payoffs.
 - `mixing/`: exact mixed support regions, projections, and reference witnesses.
 
+- `verification/`: exact partner payoff and purchase-difference sets, budget flags, and placebo controls.
+
 To reproduce:
 
 ```bash
@@ -24,6 +26,7 @@ python -m competition_purpose commitment --config configs/shared_commitment.json
 python -m competition_purpose renewal --config configs/voluntary_renewal.json --output results/renewal
 python -m competition_purpose reputation --config configs/noisy_reputation.json --output results/reputation
 python -m competition_purpose mixing --config configs/noisy_reputation.json --output results/mixing
+python -m competition_purpose verification --config configs/costly_verification.json --output results/verification
 ```
 
-Compare numerical data, configuration hashes, and the model-source hashes. Environment or Git-revision fields in metadata may differ between runs. The baseline and sweep snapshots preserve the initial implementation's provenance; the investment snapshot identifies version 0.2. See [the verification record](../docs/validation.md) for completed checks and [the latest research update](../docs/updates/007-mixed-reputation.md) for interpretation.
+Compare numerical data, configuration hashes, and the model-source hashes. Environment or Git-revision fields in metadata may differ between runs. The baseline and sweep snapshots preserve the initial implementation's provenance; the investment snapshot identifies version 0.2. See [the verification record](../docs/validation.md) for completed checks and [the latest research update](../docs/updates/008-costly-verification.md) for interpretation.

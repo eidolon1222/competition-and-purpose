@@ -274,3 +274,23 @@ Only the local algebra and the two witnesses are kernel checked. This does
 not verify the Python solver or its coverage of full support blocks, and does
 not prove equilibrium selection, stability under evolution, or observed
 frequencies.
+
+## Costly verification choice: exact theorem boundary
+
+Prices, liquid budget and continuation cash are cleared to common units.
+The input supports are assumed to describe independently combinable basic
+and confirming continuation cash. Bounds below require attained endpoints;
+the underlying supports may be disconnected.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `verification_positive_fee_pool_obstruction` | If both supports contain zero, comparing that pair gives a strictly negative purchase gap at positive fee, excluding strict all-pair purchase. |
+| `verification_gap_attained_bounds` | Attained extrema of the independent gap are confirming low minus fee minus basic high, and confirming high minus fee minus basic low. The result does not fill any interior holes. |
+| `verification_endpoint_choice_tests` | With attained gap bounds, strict robust buying/refusal and possible strict or weak buying/refusal follow from the corresponding strict or weak endpoint sign tests. |
+| `verification_tie_support` | A tie exists exactly when some basic cash plus fee belongs to the confirming support; opposite endpoint signs alone do not establish this membership. |
+| `verification_insufficient_budget_blocks_buy` | The fee must fit the upfront budget regardless of later payoff. Infeasibility is not a continuation payoff. |
+| `verification_reference_selection_sensitive` | With basic cash zero and confirming cash witnesses zero and one half, the quarter-unit fee yields both signed gaps, −1/4 and +1/4. The favorable comparison can support purchase at budget 1/4 but cannot at budget zero. |
+
+These statements take the support or specific witnesses as inputs. They
+do not establish the topology of the payoff image, verify the Python solver,
+select a continuation, or provide empirical evidence.

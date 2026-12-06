@@ -7,9 +7,9 @@
   "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
   "kernel_build_passed": true,
   "schema_version": 1,
-  "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors, plus local escrow and partner renewal incentives, funding guards, noisy-signal pooling comparisons, and local mixed-response modes, cutoff comparisons, and two explicit witnesses; no real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
+  "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors, plus local escrow and partner renewal incentives, funding guards, noisy-signal pooling comparisons, and local mixed-response modes, cutoff comparisons, and two explicit witnesses, plus conditional verification-choice payoff bounds and budget feasibility; no real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
   "source_sha256": {
-    "CompetitionPurpose.lean": "3f8e61536675af64daba7955798d61ca4372380b9a6c518c886a9e9ecef232dd",
+    "CompetitionPurpose.lean": "8b974c6c0309c96d72912f1ec9bd1fdd7999f0c7e8d9859485c7b1342f8380b2",
     "CompetitionPurpose/Behavior.lean": "557d11c685796e62410ca83957da191b8e2c9a5f1e0c708dea9171f6a5719ab6",
     "CompetitionPurpose/ContractCommitment.lean": "69ab0312109148e7a2582e9fb2b3144b40166dcba50cfe61873285527993b62b",
     "CompetitionPurpose/Investment.lean": "f492ec2c585031ae96263b020d23948a0757b846cb71e1d76f9a3698ab1abee5",
@@ -20,12 +20,13 @@
     "CompetitionPurpose/RepeatedGame.lean": "2ad1def4e9835d377d71690a25058b986bb0e21b0e60cfca64334eecec2faf15",
     "CompetitionPurpose/Selection.lean": "1d8d037c8b80906b2c276b952b74f38df1630f2b87625a54337e7c6691bb5e97",
     "CompetitionPurpose/StorageUpgrade.lean": "3f2bbae1a8bc9529e6c69815bdf8961e90689d0eadc5697ded68f2c06bc5512f",
-    "ProofAudit.lean": "2f8a3350808af36d8f3dd313333d446533f6d6b735e7b704863f6818908d13b4",
+    "CompetitionPurpose/VerificationChoice.lean": "effa85f53d8beca641143c0ae835ae5b657125a23c2e457f4703019c2ca4dbe8",
+    "ProofAudit.lean": "77f94634d37876e588229bcf8e58e673b5e784165ffdd590f0afc6d1bd4686de",
     "lakefile.toml": "4321c9dcf37f8ee0b1e0e73e52fe267c554d4bb803bc4e9b83f09ac9ea440cb4",
     "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
-    "verify.py": "50d618fa1378f32ca23f7c405347632445f9114cd68f6f32d041ef61d5dbf1f7"
+    "verify.py": "999188ae7f093fcdb4de15639c0feb573225b4dcb988bb441f6c687accf2986c"
   },
-  "theorem_count": 65,
+  "theorem_count": 71,
   "theorems": {
     "CompetitionPurpose.benefit_equals_cost_iff_equal_growth": [
       "Classical.choice",
@@ -281,7 +282,32 @@
     "CompetitionPurpose.uncapped_zero_goal_schedule_feasible": [
       "Quot.sound",
       "propext"
+    ],
+    "CompetitionPurpose.verification_endpoint_choice_tests": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.verification_gap_attained_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.verification_insufficient_budget_blocks_buy": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.verification_positive_fee_pool_obstruction": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.verification_reference_selection_sensitive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.verification_tie_support": [
+      "Quot.sound",
+      "propext"
     ]
   },
-  "verified_at_utc": "2026-12-06T12:15:58.908088+00:00"
+  "verified_at_utc": "2026-12-06T12:46:58.457350+00:00"
 }

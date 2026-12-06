@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: version 0.8 — exact mixed reputation support computed.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: version 0.9 — costly verification choice.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [latest research update](docs/updates/007-mixed-reputation.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/007-next-research-step.md).
+5. Read the [latest research update](docs/updates/008-costly-verification.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/008-next-research-step.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -71,6 +71,8 @@ The [noisy-evidence model](docs/noisy-reputation-model.md) calculates what a par
 
 The [mixed reputation extension](docs/mixed-reputation-model.md) computes probability support without a rounded grid. Positive delivery is attainable in 78 of 135 discretionary settings rather than 34 under pure policies. The attainable values can be disconnected; neither probability ranges nor equilibria supply observed frequencies.
 
+The [costly verification extension](docs/costly-verification-model.md) lets a partner pay for better evidence before delivery. A better report can make renewal more valuable without making the upgrade worthwhile under every supported behavior.
+
 ## Run it
 
 Requirements: **Python 3.11 or newer**. The simulation and tests use the Python standard library; no API key, GPU, paid service, or Python package installation is required.
@@ -89,6 +91,7 @@ python -m competition_purpose commitment --config configs/shared_commitment.json
 python -m competition_purpose renewal --config configs/voluntary_renewal.json --output results/renewal
 python -m competition_purpose reputation --config configs/noisy_reputation.json --output results/reputation
 python -m competition_purpose mixing --config configs/noisy_reputation.json --output results/mixing
+python -m competition_purpose verification --config configs/costly_verification.json --output results/verification
 ```
 
 The experiments produce tabular results, metadata, and SVG figures. Open an SVG in a browser to inspect it. Generated files under `results/` are excluded from Git by default; the checked baseline results are kept under [`examples/`](examples/README.md).
@@ -133,6 +136,6 @@ This foundation was developed with AI assistance. The owner should understand an
 
 The primary reading is Land's *Against Orthogonality* (2013), considered alongside the orthogonality and instrumental-convergence literature. See the [annotated bibliography](bibliography/README.md) for source links and limitations.
 
-The next contribution tests whether a partner would pay for more informative evidence when continuation behavior is not uniquely selected. Follow the [latest continuation prompt](prompts/README.md) for the next executable task.
+The next contribution tests how much the value of verification depends on comparing different underlying delivery behavior. Follow the [latest continuation prompt](prompts/README.md) for the next executable task.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. No publication license has been selected for this initial research draft.
