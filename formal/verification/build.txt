@@ -1,8 +1,9 @@
 Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
-✔ [2/8] Built CompetitionPurpose.Behavior
-✔ [3/8] Built CompetitionPurpose.Selection
-✔ [4/8] Built CompetitionPurpose.RepeatedGame
-✔ [5/8] Built CompetitionPurpose.Investment
-✔ [6/8] Built CompetitionPurpose.StorageUpgrade
-✔ [7/8] Built CompetitionPurpose
+✔ [2/9] Built CompetitionPurpose.Behavior
+✔ [3/9] Built CompetitionPurpose.RepeatedGame
+✔ [4/9] Built CompetitionPurpose.Selection
+✔ [5/9] Built CompetitionPurpose.Investment
+✔ [6/9] Built CompetitionPurpose.StorageUpgrade
+✔ [7/9] Built CompetitionPurpose.ProportionalGoal
+✔ [8/9] Built CompetitionPurpose
 Build completed successfully.

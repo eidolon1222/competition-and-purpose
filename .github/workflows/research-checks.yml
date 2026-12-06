@@ -31,6 +31,8 @@ jobs:
         run: python -m competition_purpose invest --config configs/investment_frontier.json --output results/investment
       - name: Solve the exact shared-storage grid
         run: python -m competition_purpose storage --config configs/removable_storage.json --output results/storage
+      - name: Compare exact proportional purpose floors
+        run: python -m competition_purpose purpose --config configs/proportional_purpose.json --output results/purpose
 
   lean:
     runs-on: ubuntu-latest

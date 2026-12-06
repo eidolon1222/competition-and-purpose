@@ -46,7 +46,7 @@ Add a common option to buy storage capacity at an explicit upfront cost, with a 
 
 ### C. Does a purpose remain substantial as the agent grows?
 
-**Recommended next increment.** See the [executable prompt](../prompts/002-next-research-step.md).
+**Completed increment 003.** See the [proportional-goal comparison](updates/003-proportional-purpose.md).
 
 Compare a fixed per-round goal floor with a proportional requirement, for example a specified fraction of resources available after maintenance and before optional allocation. Specify the denominator and integer rounding rule before running the experiment.
 
@@ -77,6 +77,8 @@ Replace a known capacity-opening date with a specified stochastic event. Both pl
 **Acceptance criterion:** a genuinely shared information model. An omniscient reference against an uninformed goal policy is not the intended comparison.
 
 ### F. Can commitment remain useful when competitors can copy it?
+
+**Recommended next increment.** See the [executable shared-commitment prompt](../prompts/003-next-research-step.md).
 
 This is the main transition to an interacting game.
 

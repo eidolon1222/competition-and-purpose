@@ -31,3 +31,8 @@ import CompetitionPurpose
 #print axioms CompetitionPurpose.storage_constant_surplus_closed
 #print axioms CompetitionPurpose.storage_fixed_purchase_strict_break_even
 #print axioms CompetitionPurpose.storage_fixed_purchase_tie
+#print axioms CompetitionPurpose.proportional_floor_partition
+#print axioms CompetitionPurpose.proportional_retained_exact
+#print axioms CompetitionPurpose.proportional_retained_monotone
+#print axioms CompetitionPurpose.proportional_floor_round_dominates
+#print axioms CompetitionPurpose.proportional_exact_floor_schedule

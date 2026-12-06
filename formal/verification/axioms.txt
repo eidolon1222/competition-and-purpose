@@ -33,3 +33,8 @@
 'CompetitionPurpose.storage_constant_surplus_closed' depends on axioms: [propext, Quot.sound]
 'CompetitionPurpose.storage_fixed_purchase_strict_break_even' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CompetitionPurpose.storage_fixed_purchase_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.proportional_floor_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.proportional_retained_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.proportional_retained_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.proportional_floor_round_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.proportional_exact_floor_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]

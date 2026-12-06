@@ -122,6 +122,23 @@ A large simulation can contain many assumptions that are difficult to notice. A 
 
 If the small model cannot reproduce a known calculation, a complicated version will not be trustworthy. The investment extension now chooses research actions exactly. Cooperation between optimizing agents remains a later stage.
 
+## What “exact” means here
+
+It means we evaluate the arithmetic without rounding approximations
+(except when the model explicitly requires rounding a budget share up),
+and the solver finds the best feasible allocation in its stated finite
+search space. It does **not** mean our assumptions are exactly how
+competition works in the world. “We checked every allowed choice in
+this small model” is the right level of confidence.
+
+For example, suppose you have four units saved and earn one more after
+maintenance. “Spend 25% of what you can use” asks for two units today,
+because a quarter of five rounds up. “Spend 25% of what you just earned”
+asks for one. Neither instruction is wrong. They describe different
+commitments and can lead to different conclusions about the cost of
+having a goal. Run the same case for eight rounds in the
+[worked comparison](updates/003-proportional-purpose.md).
+
 ## How to investigate a result
 
 For each interesting output, write five short sentences:

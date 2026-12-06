@@ -2,9 +2,10 @@
 
 **Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
 
-This directory contains 31 theorem declarations: 16 for the initial
-baseline, seven conditional investment-accounting results, and eight for
-the optional storage upgrade. All five source modules compiled successfully. The recorded
+This directory contains 36 theorem declarations: 16 for the initial
+baseline, seven conditional investment-accounting results, eight for
+the optional storage upgrade, and five for proportional goal spending.
+All six source modules compiled successfully. The recorded
 evidence is in [`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
 [`verification/axioms.txt`](verification/axioms.txt).
@@ -59,6 +60,8 @@ python formal/verify.py --record
 | `Investment.lean` | Resource conservation; one-step feasibility/resource dominance; exact uncapped pathwise goal cost; the recurrent-floor lower bound; a storage-surplus identity. | Income and maintenance/research schedules are supplied. Does not verify the Python optimizer, Pareto-frontier computation, full capability model, or a strategic interaction. |
 
 | `StorageUpgrade.lean` | Delayed activation, purchase-round accounting at the old cap, fixed-schedule affordability and resource monotonicity, constant-surplus accumulation, and isolated break-even and tie conditions. | No verification of the Python transition, dynamic program, choice of purchase date, strategic response, or competitive survival. |
+
+| `ProportionalGoal.lean` | Exact natural-number ceiling/complementary-floor budget accounting; one-step dominance and finite exact-floor replay for available-budget and net-flow denominators. | Supplied common capability-dependent income, maintenance, research and purchase schedules; no refinement to Python, optimization certificate, or strategic outcome. |
 
 The handwritten proofs, the bridge to rational growth factors, and the precise
 interpretation of these statements are in
@@ -136,3 +139,27 @@ timing. No-purchase storage is then the old cap throughout. They do not
 apply to a goal greater than operating surplus, nor do they choose an
 optimal purchase date, prove the optimizer, or connect resource/capability
 outcomes to fitness or survival.
+
+
+## Proportional goal: exact theorem boundary
+
+Write `0 ≤ a ≤ b` and `0 < b`. Natural subtraction saturates at zero;
+feasibility explicitly guarantees that maintenance and the optional
+payments are covered before treating the leftover as available cash.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `proportional_floor_partition` | For pre-action budget `A`, `ceil(a*A/b) + floor((b-a)*A/b) = A`, with the ceiling implemented by integer division of `a*A + (b-1)`. |
+| `proportional_retained_exact` | The retained budget after paying exactly the goal floor is the complementary floor, not a second rounding approximation. |
+| `proportional_retained_monotone` | Increasing `A` cannot reduce the retained budget after the minimum goal, even though its dollar floor may rise. |
+| `proportional_floor_round_dominates` | With a common cap, paid maintenance and fixed optional costs, copying a feasible action from a smaller cash stock while paying the exact floor on a larger stock is affordable and cannot reduce next retained cash. Holds for available-budget and net-flow denominators and capped or uncapped storage. |
+| `proportional_exact_floor_schedule` | A feasible above-floor goal trajectory can be replaced by exact floors at the new evolving states, with the same research and one-time purchase decisions and their activation dates. Affordability is preserved in each round and terminal retained cash cannot fall. |
+
+The schedule comparison tracks fixed purchase status and clipping through
+`storageUpgradeActive` and `storageUpgradeCap`. For uncapped storage the
+comparison uses the uncapped rule; the no-upgrade scenario chooses an
+empty purchase schedule. For a common physical case and fixed research
+schedule, capability and its income path are held fixed as a modeling
+assumption, not computed or proved here. The theorem does not verify the
+Python implementation, dominance pruning, a choice of purchase date,
+real-world spending obligations, or competitive survival.

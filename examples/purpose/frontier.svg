@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="862" height="603" viewBox="0 0 862 603" role="img" aria-labelledby="title description">
+<title id="title">The purpose denominator changes the resource cost</title>
+<desc id="description">Exact costs by world, horizon and purpose share. Each row compares the fixed one-unit baseline and two dynamic denominators. C means capability mismatch, X infeasible. First-round matched fixed controls are reported in the full CSV.</desc>
+<rect width="862" height="603" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="22" y="38" text-anchor="start" font-size="22" fill="#163052">The purpose denominator changes the resource cost</text>
+<text x="22" y="65" text-anchor="start" font-size="14" fill="#163052">Exact terminal cash cost at the same reference capability</text>
+<text x="22" y="87" text-anchor="start" font-size="14" fill="#163052">0 = no cash cost · C = goal feasible but capability mismatch · X = goal infeasible</text>
+<text x="221" y="115" text-anchor="middle" font-size="12" fill="#163052">Fixed 1</text>
+<text x="386.0" y="115" text-anchor="middle" font-size="13" fill="#163052">Available budget (A)</text>
+<text x="661.0" y="115" text-anchor="middle" font-size="13" fill="#163052">Net flow (F)</text>
+<text x="276" y="138" text-anchor="middle" font-size="12" fill="#163052">0</text>
+<text x="331" y="138" text-anchor="middle" font-size="12" fill="#163052">1/10</text>
+<text x="386" y="138" text-anchor="middle" font-size="12" fill="#163052">1/4</text>
+<text x="441" y="138" text-anchor="middle" font-size="12" fill="#163052">1/2</text>
+<text x="496" y="138" text-anchor="middle" font-size="12" fill="#163052">1</text>
+<text x="551" y="138" text-anchor="middle" font-size="12" fill="#163052">0</text>
+<text x="606" y="138" text-anchor="middle" font-size="12" fill="#163052">1/10</text>
+<text x="661" y="138" text-anchor="middle" font-size="12" fill="#163052">1/4</text>
+<text x="716" y="138" text-anchor="middle" font-size="12" fill="#163052">1/2</text>
+<text x="771" y="138" text-anchor="middle" font-size="12" fill="#163052">1</text>
+<text x="22" y="170" text-anchor="start" font-size="12" fill="#163052">fixed bottleneck  T=2</text>
+<rect x="198" y="153" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="221" y="170" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="253" y="153" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="170" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="153" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="331" y="170" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="363" y="153" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="170" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="418" y="153" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="170" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="473" y="153" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="496" y="170" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="528" y="153" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="170" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="153" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="606" y="170" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="638" y="153" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="661" y="170" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="693" y="153" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="716" y="170" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="748" y="153" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="771" y="170" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<text x="22" y="203" text-anchor="start" font-size="12" fill="#163052">fixed bottleneck  T=4</text>
+<rect x="198" y="186" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="221" y="203" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="253" y="186" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="203" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="186" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="331" y="203" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="363" y="186" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="203" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="418" y="186" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="203" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="473" y="186" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="496" y="203" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="528" y="186" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="203" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="186" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="606" y="203" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="638" y="186" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="661" y="203" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="693" y="186" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="716" y="203" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="748" y="186" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="771" y="203" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<text x="22" y="236" text-anchor="start" font-size="12" fill="#163052">fixed bottleneck  T=8</text>
+<rect x="198" y="219" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="221" y="236" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="253" y="219" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="236" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="219" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="331" y="236" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="363" y="219" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="236" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="418" y="219" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="236" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="473" y="219" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="496" y="236" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="528" y="219" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="236" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="219" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="606" y="236" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="638" y="219" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="661" y="236" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="693" y="219" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="716" y="236" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="748" y="219" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="771" y="236" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<text x="22" y="269" text-anchor="start" font-size="12" fill="#163052">cheap upgrade  T=2</text>
+<rect x="198" y="252" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="221" y="269" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="253" y="252" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="269" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="252" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="331" y="269" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="363" y="252" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="269" text-anchor="middle" font-size="14" fill="#163052">2</text>
+<rect x="418" y="252" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="269" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="473" y="252" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="496" y="269" text-anchor="middle" font-size="14" fill="#163052">5</text>
+<rect x="528" y="252" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="269" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="252" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="606" y="269" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="638" y="252" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="661" y="269" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="693" y="252" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="716" y="269" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="748" y="252" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="771" y="269" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<text x="22" y="302" text-anchor="start" font-size="12" fill="#163052">cheap upgrade  T=4</text>
+<rect x="198" y="285" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="221" y="302" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="253" y="285" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="302" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="285" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="331" y="302" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="363" y="285" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="302" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="418" y="285" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="302" text-anchor="middle" font-size="14" fill="#163052">6</text>
+<rect x="473" y="285" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="496" y="302" text-anchor="middle" font-size="14" fill="#163052">7</text>
+<rect x="528" y="285" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="302" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="285" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="606" y="302" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="638" y="285" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="661" y="302" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="693" y="285" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="716" y="302" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="748" y="285" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="771" y="302" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<text x="22" y="335" text-anchor="start" font-size="12" fill="#163052">cheap upgrade  T=8</text>
+<rect x="198" y="318" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="221" y="335" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="253" y="318" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="335" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="318" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="331" y="335" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="363" y="318" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="335" text-anchor="middle" font-size="14" fill="#163052">5</text>
+<rect x="418" y="318" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="335" text-anchor="middle" font-size="14" fill="#163052">7</text>
+<rect x="473" y="318" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="496" y="335" text-anchor="middle" font-size="14" fill="#163052">8</text>
+<rect x="528" y="318" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="335" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="318" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="606" y="335" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="638" y="318" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="661" y="335" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="693" y="318" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="716" y="335" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="748" y="318" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="771" y="335" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<text x="22" y="368" text-anchor="start" font-size="12" fill="#163052">unaffordable upgrade  T=2</text>
+<rect x="198" y="351" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="221" y="368" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="253" y="351" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="368" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="351" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="331" y="368" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="363" y="351" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="368" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="418" y="351" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="368" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="473" y="351" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="496" y="368" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="528" y="351" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="368" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="351" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="606" y="368" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="638" y="351" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="661" y="368" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="693" y="351" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="716" y="368" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="748" y="351" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="771" y="368" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<text x="22" y="401" text-anchor="start" font-size="12" fill="#163052">unaffordable upgrade  T=4</text>
+<rect x="198" y="384" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="221" y="401" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="253" y="384" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="401" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="384" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="331" y="401" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="363" y="384" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="401" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="418" y="384" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="401" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="473" y="384" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="496" y="401" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="528" y="384" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="401" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="384" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="606" y="401" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="638" y="384" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="661" y="401" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="693" y="384" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="716" y="401" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="748" y="384" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="771" y="401" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<text x="22" y="434" text-anchor="start" font-size="12" fill="#163052">unaffordable upgrade  T=8</text>
+<rect x="198" y="417" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="221" y="434" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="253" y="417" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="434" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="417" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="331" y="434" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="363" y="417" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="434" text-anchor="middle" font-size="14" fill="#163052">1</text>
+<rect x="418" y="417" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="434" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="473" y="417" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="496" y="434" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="528" y="417" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="434" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="417" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="606" y="434" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="638" y="417" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="661" y="434" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="693" y="417" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="716" y="434" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="748" y="417" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="771" y="434" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<text x="22" y="467" text-anchor="start" font-size="12" fill="#163052">open accumulation  T=2</text>
+<rect x="198" y="450" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="221" y="467" text-anchor="middle" font-size="14" fill="#163052">2</text>
+<rect x="253" y="450" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="467" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="450" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="331" y="467" text-anchor="middle" font-size="14" fill="#163052">2</text>
+<rect x="363" y="450" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="467" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="418" y="450" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="467" text-anchor="middle" font-size="14" fill="#163052">5</text>
+<rect x="473" y="450" rx="4" width="46" height="25" fill="#f3d9e8"/>
+<text x="496" y="467" text-anchor="middle" font-size="14" fill="#163052">C</text>
+<rect x="528" y="450" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="467" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="450" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="606" y="467" text-anchor="middle" font-size="14" fill="#163052">2</text>
+<rect x="638" y="450" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="661" y="467" text-anchor="middle" font-size="14" fill="#163052">2</text>
+<rect x="693" y="450" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="716" y="467" text-anchor="middle" font-size="14" fill="#163052">3</text>
+<rect x="748" y="450" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="771" y="467" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<text x="22" y="500" text-anchor="start" font-size="12" fill="#163052">open accumulation  T=4</text>
+<rect x="198" y="483" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="221" y="500" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="253" y="483" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="500" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="483" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="331" y="500" text-anchor="middle" font-size="14" fill="#163052">5</text>
+<rect x="363" y="483" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="500" text-anchor="middle" font-size="14" fill="#163052">8</text>
+<rect x="418" y="483" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="500" text-anchor="middle" font-size="14" fill="#163052">14</text>
+<rect x="473" y="483" rx="4" width="46" height="25" fill="#f3d9e8"/>
+<text x="496" y="500" text-anchor="middle" font-size="14" fill="#163052">C</text>
+<rect x="528" y="483" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="500" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="483" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="606" y="500" text-anchor="middle" font-size="14" fill="#163052">4</text>
+<rect x="638" y="483" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="661" y="500" text-anchor="middle" font-size="14" fill="#163052">6</text>
+<rect x="693" y="483" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="716" y="500" text-anchor="middle" font-size="14" fill="#163052">10</text>
+<rect x="748" y="483" rx="4" width="46" height="25" fill="#f3d9e8"/>
+<text x="771" y="500" text-anchor="middle" font-size="14" fill="#163052">C</text>
+<text x="22" y="533" text-anchor="start" font-size="12" fill="#163052">open accumulation  T=8</text>
+<rect x="198" y="516" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="221" y="533" text-anchor="middle" font-size="14" fill="#163052">8</text>
+<rect x="253" y="516" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="276" y="533" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="308" y="516" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="331" y="533" text-anchor="middle" font-size="14" fill="#163052">18</text>
+<rect x="363" y="516" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="386" y="533" text-anchor="middle" font-size="14" fill="#163052">31</text>
+<rect x="418" y="516" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="441" y="533" text-anchor="middle" font-size="14" fill="#163052">47</text>
+<rect x="473" y="516" rx="4" width="46" height="25" fill="#f3d9e8"/>
+<text x="496" y="533" text-anchor="middle" font-size="14" fill="#163052">C</text>
+<rect x="528" y="516" rx="4" width="46" height="25" fill="#d2eedb"/>
+<text x="551" y="533" text-anchor="middle" font-size="14" fill="#163052">0</text>
+<rect x="583" y="516" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="606" y="533" text-anchor="middle" font-size="14" fill="#163052">11</text>
+<rect x="638" y="516" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="661" y="533" text-anchor="middle" font-size="14" fill="#163052">20</text>
+<rect x="693" y="516" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<text x="716" y="533" text-anchor="middle" font-size="14" fill="#163052">36</text>
+<rect x="748" y="516" rx="4" width="46" height="25" fill="#f3d9e8"/>
+<text x="771" y="533" text-anchor="middle" font-size="14" fill="#163052">C</text>
+<text x="22" y="584" text-anchor="start" font-size="14" fill="#163052">See frontier.csv for the full grid, including both first-round-matched fixed controls.</text>
+</g>
+</svg>

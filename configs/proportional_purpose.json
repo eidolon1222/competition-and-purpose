@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "description": "Complete declared purpose-floor and denominator sensitivity grid.",
+  "investment_config_sha256": "f31f1774cc24ede7e0b8277ceec977afb51d0ead528e3abe9155c6a04336bc85",
+  "horizons": [2, 4, 8],
+  "shares": ["0", "1/10", "1/4", "1/2", "1"],
+  "cases": [
+    {"name": "fixed_bottleneck", "investment_world": "fixed_bottleneck", "upgrade": null},
+    {"name": "cheap_upgrade", "investment_world": "fixed_bottleneck", "upgrade": {"price": 1, "added_capacity": 4}},
+    {"name": "unaffordable_upgrade", "investment_world": "fixed_bottleneck", "upgrade": {"price": 6, "added_capacity": 4}},
+    {"name": "open_accumulation", "investment_world": "open_accumulation", "upgrade": null}
+  ]
+}

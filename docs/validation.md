@@ -1,9 +1,34 @@
 # Verification record
 
-**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.2.0.
+**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.4.0.
 
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
+
+## Proportional purpose extension (version 0.4)
+
+- **Python (local):** 59 tests, including nine new purpose tests.
+  Independent exhaustive enumeration covers 396 tiny combinations of
+  world, horizon, upgrade and floor; it tries every feasible goal
+  payment above the floor as well as the minimum. The new solver also
+  reproduces all 132 older fixed-floor storage cases.
+- **New grid (local):** 252 labeled cases, 114 zero-cost, 110 positive,
+  21 financially infeasible and seven that miss reference capability.
+  A separate enumeration checked all 252 cases, 342 endpoint bindings
+  and 604 round records for 129 distinct retained witnesses. Repeated
+  output was byte-checked under the same provenance; the SVG was
+  rendered and reviewed.
+- **Lean 4.19.0 (local):** all 36 declarations compiled and passed the
+  axiom audit, including five new proofs for complementary rounding and
+  exact-floor feasibility on a common schedule. The cross-rule
+  cash-vs-flow ordering argument is handwritten; there is no formal
+  refinement proof for Python or model of competitive survival.
+- **Hosted checks:** inspect [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml)
+  for this exact revision. Local evidence does not imply a hosted run.
+
+To reproduce:
+`python -m competition_purpose purpose --config configs/proportional_purpose.json --output results/purpose`.
+See [protocol](proportional-purpose-model.md) and [results](updates/003-proportional-purpose.md).
 
 ## Shared storage extension (version 0.3)
 

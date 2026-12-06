@@ -1,0 +1,335 @@
+{
+  "assumptions": [
+    "A is carried resources plus current income minus maintenance. F is max(0,current income minus maintenance).",
+    "The dynamic floors are ceil(share*A) and ceil(share*F); the fixed controls match each first-round floor only.",
+    "All policies have the same research, upgrade and payment opportunities. A negative A fails before optional actions.",
+    "A zero denominator implies a zero floor for that proportional rule and a null realized share, not a 0% observation.",
+    "Resources then capability are optimized, not total purpose spending. The same unrestricted reference sets the capability floor within a case and horizon. Missing cost is not zero.",
+    "Coincident witnesses share a receipt only when all retained round fields match in the same case/horizon. Label rows remain distinct and are neither independent observations nor evidence of identical policy off path.",
+    "No strategic opponent, empirical calibration, welfare, survival, or general theory claim."
+  ],
+  "by_case_and_family": {
+    "cheap_upgrade": {
+      "available_share": {
+        "positive_cost": 12,
+        "zero_cost": 3
+      },
+      "fixed_initial_available": {
+        "goal_infeasible": 6,
+        "positive_cost": 6,
+        "zero_cost": 3
+      },
+      "fixed_initial_flow": {
+        "positive_cost": 12,
+        "zero_cost": 3
+      },
+      "flow_share": {
+        "positive_cost": 12,
+        "zero_cost": 3
+      },
+      "legacy_fixed_1": {
+        "positive_cost": 3
+      }
+    },
+    "fixed_bottleneck": {
+      "available_share": {
+        "positive_cost": 9,
+        "zero_cost": 6
+      },
+      "fixed_initial_available": {
+        "goal_infeasible": 6,
+        "positive_cost": 3,
+        "zero_cost": 6
+      },
+      "fixed_initial_flow": {
+        "zero_cost": 15
+      },
+      "flow_share": {
+        "zero_cost": 15
+      },
+      "legacy_fixed_1": {
+        "zero_cost": 3
+      }
+    },
+    "open_accumulation": {
+      "available_share": {
+        "capability_mismatch": 3,
+        "positive_cost": 9,
+        "zero_cost": 3
+      },
+      "fixed_initial_available": {
+        "capability_mismatch": 2,
+        "goal_infeasible": 3,
+        "positive_cost": 7,
+        "zero_cost": 3
+      },
+      "fixed_initial_flow": {
+        "positive_cost": 12,
+        "zero_cost": 3
+      },
+      "flow_share": {
+        "capability_mismatch": 2,
+        "positive_cost": 10,
+        "zero_cost": 3
+      },
+      "legacy_fixed_1": {
+        "positive_cost": 3
+      }
+    },
+    "unaffordable_upgrade": {
+      "available_share": {
+        "positive_cost": 9,
+        "zero_cost": 6
+      },
+      "fixed_initial_available": {
+        "goal_infeasible": 6,
+        "positive_cost": 3,
+        "zero_cost": 6
+      },
+      "fixed_initial_flow": {
+        "zero_cost": 15
+      },
+      "flow_share": {
+        "zero_cost": 15
+      },
+      "legacy_fixed_1": {
+        "zero_cost": 3
+      }
+    }
+  },
+  "by_family": {
+    "available_share": {
+      "capability_mismatch": 3,
+      "positive_cost": 39,
+      "zero_cost": 18
+    },
+    "fixed_initial_available": {
+      "capability_mismatch": 2,
+      "goal_infeasible": 21,
+      "positive_cost": 19,
+      "zero_cost": 18
+    },
+    "fixed_initial_flow": {
+      "positive_cost": 24,
+      "zero_cost": 36
+    },
+    "flow_share": {
+      "capability_mismatch": 2,
+      "positive_cost": 22,
+      "zero_cost": 36
+    },
+    "legacy_fixed_1": {
+      "positive_cost": 6,
+      "zero_cost": 6
+    }
+  },
+  "case_count": 252,
+  "cases": {
+    "cheap_upgrade": {
+      "inherited_world": {
+        "base_income": 0,
+        "capability_caps": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "income_per_capability": 2,
+        "initial_capability": 1,
+        "initial_resources": 4,
+        "maintenance": 1,
+        "name": "fixed_bottleneck",
+        "note": "The capability ceiling and full storage leave operating surplus that may otherwise be discarded. Neither capacity can be expanded by a planner.",
+        "research_cost": 2,
+        "research_limit": 1,
+        "storage_caps": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "initial_available_budget": 5,
+      "initial_net_flow": 1,
+      "upgrade": {
+        "added_capacity": 4,
+        "price": 1
+      }
+    },
+    "fixed_bottleneck": {
+      "inherited_world": {
+        "base_income": 0,
+        "capability_caps": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "income_per_capability": 2,
+        "initial_capability": 1,
+        "initial_resources": 4,
+        "maintenance": 1,
+        "name": "fixed_bottleneck",
+        "note": "The capability ceiling and full storage leave operating surplus that may otherwise be discarded. Neither capacity can be expanded by a planner.",
+        "research_cost": 2,
+        "research_limit": 1,
+        "storage_caps": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "initial_available_budget": 5,
+      "initial_net_flow": 1,
+      "upgrade": null
+    },
+    "open_accumulation": {
+      "inherited_world": {
+        "base_income": 0,
+        "capability_caps": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "income_per_capability": 2,
+        "initial_capability": 1,
+        "initial_resources": 4,
+        "maintenance": 1,
+        "name": "open_accumulation",
+        "note": "Productive research with no storage loss. The capability cap cannot bind a research sequence within the longest tested horizon.",
+        "research_cost": 2,
+        "research_limit": 1,
+        "storage_caps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "initial_available_budget": 5,
+      "initial_net_flow": 1,
+      "upgrade": null
+    },
+    "unaffordable_upgrade": {
+      "inherited_world": {
+        "base_income": 0,
+        "capability_caps": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "income_per_capability": 2,
+        "initial_capability": 1,
+        "initial_resources": 4,
+        "maintenance": 1,
+        "name": "fixed_bottleneck",
+        "note": "The capability ceiling and full storage leave operating surplus that may otherwise be discarded. Neither capacity can be expanded by a planner.",
+        "research_cost": 2,
+        "research_limit": 1,
+        "storage_caps": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "initial_available_budget": 5,
+      "initial_net_flow": 1,
+      "upgrade": {
+        "added_capacity": 4,
+        "price": 6
+      }
+    }
+  },
+  "distinct_effective_rule_rows_by_case_horizon": 120,
+  "endpoint_count": 342,
+  "horizons": [
+    2,
+    4,
+    8
+  ],
+  "inherited_config_sha256": "f31f1774cc24ede7e0b8277ceec977afb51d0ead528e3abe9155c6a04336bc85",
+  "model_version": "proportional_purpose_v1",
+  "paired_available_vs_flow": {
+    "all_share_labels": {
+      "available_cost_equal": 22,
+      "available_cost_greater": 35,
+      "available_cost_less": 0,
+      "available_missing_flow_matches": 1,
+      "both_missing": 2,
+      "flow_missing_available_matches": 0
+    },
+    "positive_share_labels_only": {
+      "available_cost_equal": 10,
+      "available_cost_greater": 35,
+      "available_cost_less": 0,
+      "available_missing_flow_matches": 1,
+      "both_missing": 2,
+      "flow_missing_available_matches": 0
+    }
+  },
+  "physical_case_count": 4,
+  "provenance": {
+    "config_sha256": "c4ba54d4c46b7c83c9f919fbab8d55334258a6a975fc64252cf56ebf02c30a06",
+    "git_revision": "ae48ff35791ae1531c51d7b83099a5ca809f44ec",
+    "git_worktree_dirty": true,
+    "model_source_sha256": "857f152f33b5c477a1e263e0ef453a932631b5515efa0b212262e4ea80de6c9e",
+    "model_version": "proportional_purpose_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "timestamp": "omitted for reproducibility"
+  },
+  "shares": [
+    "0",
+    "1/10",
+    "1/4",
+    "1/2",
+    "1"
+  ],
+  "status": "exact finite allocation; no empirical or equilibrium claim",
+  "status_counts": {
+    "capability_mismatch": 7,
+    "goal_infeasible": 21,
+    "positive_cost": 110,
+    "zero_cost": 114
+  },
+  "transitions_considered_after_effective_rule_reuse": 3620,
+  "unique_witnesses": 129,
+  "witness_row_count": 604
+}
