@@ -2,9 +2,20 @@
 
 **Date:** 6 December 2026. **Project version:** 0.1.0.
 
-This record describes checks actually completed on the initial project. It does not report a GitHub Actions run or an empirical validation of the research hypothesis.
+This record describes checks completed locally and on GitHub Actions for the initial project. These checks verify the implementation and stated model results; they do not empirically validate the research hypothesis.
 
-## Completed checks
+## First GitHub Actions verification
+
+[Research checks, run 1](https://github.com/eidolon1222/competition-and-purpose/actions/runs/47628544789) completed successfully for [commit cefd24f](https://github.com/eidolon1222/competition-and-purpose/commit/cefd24f850e8a93a561e3693db9c5e7e3f5aa9df). Both jobs checked out that exact source revision.
+
+| Job | Observed result | Evidence |
+| --- | --- | --- |
+| Python | All 22 tests passed; the three baselines, parameter sweep, and repeated-game calculation completed successfully. | [Python job and logs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/47628544789/job/146015495809) |
+| Lean | Lean 4.19.0 compiled all 16 audited theorem declarations; the compiled axiom audit passed. | [Lean job and logs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/47628544789/job/146015495641) |
+
+The committed files under `formal/verification/` preserve the original local build record. The hosted run's evidence is in the linked GitHub logs. This section records that specific run; see [Actions](https://github.com/eidolon1222/competition-and-purpose/actions) for later revisions.
+
+## Completed local checks
 
 | Check | Observed result | Evidence or reproduction command |
 | --- | --- | --- |
@@ -40,7 +51,6 @@ The natural-number representation bridge to rational normalized shares, real-val
 
 ## What remains unverified or unimplemented
 
-- GitHub Actions is configured but has not yet run on a remote repository.
 - No real-world dataset has been collected or analyzed.
 - The baseline does not implement cognitive tasks or strategically optimizing agents.
 - Compensating benefits are assigned, not derived from cooperation or institutions.
