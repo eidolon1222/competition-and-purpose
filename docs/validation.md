@@ -4,6 +4,32 @@
 
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
+
+## Shared storage extension (version 0.3)
+
+- **Python (local):** 50 tests, including 11 new storage tests. The tiny
+  oracle exhaustively enumerates goal spending at or above its floor,
+  research and purchase actions in 216 cases. No-offer parity covers
+  all 100 legacy allocation points; 4,000 fixed-income cases check the
+  isolated scalar formula against independent stepping.
+- **Grid (local):** 132 points, 110 goal-feasible and 22 infeasible.
+  Of the 110 feasible points, 62 tie and 48 have positive resource
+  cost. Independently enumerated purchase dates and checked the
+  entire grid, all endpoint roles and all 846 witness ledger rows.
+  Repeated CLI outputs are byte-reproducible under the same provenance.
+- **Lean 4.19.0 (local):** all 31 theorem declarations compile and
+  pass the compiled axiom audit, including eight new storage lemmas.
+  The formal results relate to timing, affordability, accounting, and
+  an isolated constant-surplus comparison, not the Python optimizer.
+- **Hosted checks:** consult [GitHub Actions](https://github.com/eidolon1222/competition-and-purpose/actions)
+  for the exact revision being used. A hosted run is not implied by
+  these local results.
+
+Reproduce the grid with
+`python -m competition_purpose storage --config configs/removable_storage.json --output results/storage`.
+See the [protocol](removable-storage-model.md) and [result](updates/002-removable-storage.md).
+There is no empirical, equilibrium, or selection result in this extension.
+
 ## Investment extension: completed local checks
 
 | Check | Observed result | Evidence or reproduction command |

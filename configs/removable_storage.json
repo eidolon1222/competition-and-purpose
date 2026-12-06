@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "description": "Complete declared removable fixed-storage bottleneck grid with shared upgrade actions.",
+  "horizons": [2, 4, 6, 8],
+  "goal_floors": [0, 1, 2],
+  "upgrade_prices": [0, 1, 2, 4, 6],
+  "added_capacities": [4, 8],
+  "world": {
+    "name": "fixed_bottleneck",
+    "initial_resources": 4,
+    "initial_capability": 1,
+    "base_income": 1,
+    "income_per_capability": 1,
+    "maintenance": 1,
+    "research_cost": 1,
+    "research_limit": 1,
+    "capability_caps": [1, 1, 1, 1, 1, 1, 1, 1],
+    "storage_caps": [4, 4, 4, 4, 4, 4, 4, 4],
+    "note": "The fixed capability cap forbids further research in this grid, not in the general solver."
+  }
+}

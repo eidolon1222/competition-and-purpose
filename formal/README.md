@@ -2,9 +2,9 @@
 
 **Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
 
-This directory contains 23 elementary theorem declarations: 16 for the initial
-baseline and seven conditional investment-accounting results. All four source
-modules compiled successfully. The recorded
+This directory contains 31 theorem declarations: 16 for the initial
+baseline, seven conditional investment-accounting results, and eight for
+the optional storage upgrade. All five source modules compiled successfully. The recorded
 evidence is in [`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
 [`verification/axioms.txt`](verification/axioms.txt).
@@ -58,6 +58,8 @@ python formal/verify.py --record
 | `RepeatedGame.lean` | Strict one-shot dominance for the selected payoff table; superiority of mutual coordination; the exact cleared-denominator discount threshold. | Does not formalize an infinite extensive-form game or subgame perfection. |
 | `Investment.lean` | Resource conservation; one-step feasibility/resource dominance; exact uncapped pathwise goal cost; the recurrent-floor lower bound; a storage-surplus identity. | Income and maintenance/research schedules are supplied. Does not verify the Python optimizer, Pareto-frontier computation, full capability model, or a strategic interaction. |
 
+| `StorageUpgrade.lean` | Delayed activation, purchase-round accounting at the old cap, fixed-schedule affordability and resource monotonicity, constant-surplus accumulation, and isolated break-even and tie conditions. | No verification of the Python transition, dynamic program, choice of purchase date, strategic response, or competitive survival. |
+
 The handwritten proofs, the bridge to rational growth factors, and the precise
 interpretation of these statements are in
 [`docs/mathematical-results.md`](../docs/mathematical-results.md).
@@ -109,3 +111,28 @@ production function or its time-varying limits.
 F4 identifies a zero-opportunity-cost use of otherwise discarded resources.
 It does not establish survival despite a net competitive sacrifice or show
 that the imposed storage bottleneck remains binding when expansion is allowed.
+
+
+## Optional storage upgrade: exact theorem boundary
+
+Let `expense` be common maintenance and research, `price` the optional
+purchase payment, and `buy` the same Boolean schedule in both paths.
+A feasible schedule pays before subtraction and buys only when inactive.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `storage_purchase_activates_next_round` | A purchase while inactive leaves the current cap at `M` and makes the next cap `M + Δ`. |
+| `storage_purchase_round_accounting` | A feasible purchase-round budget equals retained plus discarded resources plus expense, purchase price, and goal spending. The purchase-round discard uses the old cap. |
+| `storage_lower_goal_weakly_increases_resources` | On a feasible fixed income/expense/purchase schedule, a lower goal path has weakly more retained resources at the given horizon. The two paths have the same purchase schedule and therefore the same clipping sequence. |
+| `storage_goal_floor_mimic_feasible` | Any feasible fixed schedule meeting the goal floor can instead pay exactly the floor and remain affordable and one-time throughout. |
+| `storage_purchase_round_price_gap` | For full store `M`, nonnegative surplus `d` after maintenance and the goal, and affordable price `P`, the purchase-round remainder is `min(M, M + d − P) = M − max(0, P − d)`. |
+| `storage_constant_surplus_closed` | An initial store at most the cap, followed by `L` rounds of nonnegative constant surplus `d`, ends at `min(cap, initial + L*d)`. |
+| `storage_fixed_purchase_strict_break_even` | With positive extra capacity and an affordable fixed purchase from a full store, final storage exceeds the old cap exactly when `L*d > max(0, P − d)`. |
+| `storage_fixed_purchase_tie` | In the same comparison, final storage equals the old cap exactly when `L*d = max(0, P − d)`. |
+
+The break-even theorems use an already-netted `d ≥ 0`, supplied extra
+capacity, no further payments beyond those netted, and fixed purchase
+timing. No-purchase storage is then the old cap throughout. They do not
+apply to a goal greater than operating surplus, nor do they choose an
+optimal purchase date, prove the optimizer, or connect resource/capability
+outcomes to fitness or survival.

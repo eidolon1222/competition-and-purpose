@@ -32,7 +32,7 @@ Compute the highest terminal resources compatible with recurrent goal expenditur
 
 ### B. Can a competent optimizer remove the condition that made purpose affordable?
 
-**Recommended next increment.**
+**Completed increment 002.** See the [removable-storage result](updates/002-removable-storage.md).
 
 Add a common option to buy storage capacity at an explicit upfront cost, with a stated delivery delay and maintenance cost where relevant. Both constrained and unconstrained policies can buy it. Initially leave research-capacity expansion for a separate experiment, so the cause of any change remains identifiable.
 
@@ -45,6 +45,8 @@ Add a common option to buy storage capacity at an explicit upfront cost, with a 
 **Failure criterion for our interpretation:** if the zero-cost region disappears whenever affordable expansion is allowed, describe it as dependence on a protected bottleneck. Retain the unfavorable result.
 
 ### C. Does a purpose remain substantial as the agent grows?
+
+**Recommended next increment.** See the [executable prompt](../prompts/002-next-research-step.md).
 
 Compare a fixed per-round goal floor with a proportional requirement, for example a specified fraction of resources available after maintenance and before optional allocation. Specify the denominator and integer rounding rule before running the experiment.
 

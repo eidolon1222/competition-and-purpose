@@ -29,6 +29,8 @@ jobs:
         run: python -m competition_purpose game --discount 1/2 --output results/game.json
       - name: Solve the exact investment frontier
         run: python -m competition_purpose invest --config configs/investment_frontier.json --output results/investment
+      - name: Solve the exact shared-storage grid
+        run: python -m competition_purpose storage --config configs/removable_storage.json --output results/storage
 
   lean:
     runs-on: ubuntu-latest

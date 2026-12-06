@@ -1,0 +1,208 @@
+{
+  "added_capacities": [
+    4,
+    8
+  ],
+  "analytical_check_counts": {
+    "checked_no_offer": 8,
+    "checked_purchase_and_decline": 80,
+    "not_applicable": 44
+  },
+  "assumptions": [
+    "Both policies know and can choose the same once-only upgrade; no bonus, resale, or immediate extra store.",
+    "Maintenance, research, upgrade and recurrent goal floor must be funded before clipping each round.",
+    "Same q=0 capability floor at each horizon and offer. Ties follow research lexicographic order, then prefer no purchase; among purchases with otherwise identical objectives and witnesses, prefer the earliest.",
+    "Positive terminal-resource opportunity cost is relative to the optimal q=0 path with the same offer.",
+    "This finite allocation model has no strategic opponent, selection, survival, or empirical observations."
+  ],
+  "by_horizon_and_goal": [
+    {
+      "goal_floor": 0,
+      "horizon": 2,
+      "no_offer_cost": 0,
+      "offer_cost_classes": {
+        "zero": 10
+      }
+    },
+    {
+      "goal_floor": 1,
+      "horizon": 2,
+      "no_offer_cost": 0,
+      "offer_cost_classes": {
+        "positive": 4,
+        "zero": 6
+      }
+    },
+    {
+      "goal_floor": 2,
+      "horizon": 2,
+      "no_offer_cost": 2,
+      "offer_cost_classes": {
+        "positive": 10
+      }
+    },
+    {
+      "goal_floor": 0,
+      "horizon": 4,
+      "no_offer_cost": 0,
+      "offer_cost_classes": {
+        "zero": 10
+      }
+    },
+    {
+      "goal_floor": 1,
+      "horizon": 4,
+      "no_offer_cost": 0,
+      "offer_cost_classes": {
+        "positive": 6,
+        "zero": 4
+      }
+    },
+    {
+      "goal_floor": 2,
+      "horizon": 4,
+      "no_offer_cost": 4,
+      "offer_cost_classes": {
+        "positive": 10
+      }
+    },
+    {
+      "goal_floor": 0,
+      "horizon": 6,
+      "no_offer_cost": 0,
+      "offer_cost_classes": {
+        "zero": 10
+      }
+    },
+    {
+      "goal_floor": 1,
+      "horizon": 6,
+      "no_offer_cost": 0,
+      "offer_cost_classes": {
+        "positive": 8,
+        "zero": 2
+      }
+    },
+    {
+      "goal_floor": 2,
+      "horizon": 6,
+      "no_offer_cost": null,
+      "offer_cost_classes": {
+        "undefined_infeasible": 10
+      }
+    },
+    {
+      "goal_floor": 0,
+      "horizon": 8,
+      "no_offer_cost": 0,
+      "offer_cost_classes": {
+        "zero": 10
+      }
+    },
+    {
+      "goal_floor": 1,
+      "horizon": 8,
+      "no_offer_cost": 0,
+      "offer_cost_classes": {
+        "positive": 8,
+        "zero": 2
+      }
+    },
+    {
+      "goal_floor": 2,
+      "horizon": 8,
+      "no_offer_cost": null,
+      "offer_cost_classes": {
+        "undefined_infeasible": 10
+      }
+    }
+  ],
+  "capability_match_status_counts": {
+    "feasible": 110,
+    "infeasible": 22
+  },
+  "case_count": 132,
+  "endpoint_count": 182,
+  "goal_floors": [
+    0,
+    1,
+    2
+  ],
+  "goal_status_counts": {
+    "feasible": 110,
+    "infeasible": 22
+  },
+  "horizons": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "model_version": "removable_storage_v1",
+  "no_offer_controls": 12,
+  "opportunity_cost_class_counts": {
+    "positive": 48,
+    "undefined_infeasible": 22,
+    "zero": 62
+  },
+  "provenance": {
+    "config_sha256": "30a9460d4ccacc387b76435f1b4d4362d96187d4c3ac156eba2758f013c34e9c",
+    "git_revision": "72f207e6ebd9c488c1039bc4bad9cbb300444e25",
+    "git_worktree_dirty": true,
+    "model_source_sha256": "ed62f76efb67a78605fd1e51c511031ba2dbc5d0494168d6105cab1d5cbdbd21",
+    "model_version": "removable_storage_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "timestamp": "omitted for reproducibility"
+  },
+  "status": "exact finite allocation; no empirical or equilibrium claim",
+  "transitions_considered": 1543,
+  "upgrade_decision_counts": {
+    "affordable_prefix_without_complete_purchased_path": 16,
+    "decline_strictly_preferred": 30,
+    "no_offer": 12,
+    "purchase_decline_tie": 16,
+    "purchase_strictly_preferred": 26,
+    "unaffordable_on_every_reachable_prefix": 32
+  },
+  "upgrade_prices": [
+    0,
+    1,
+    2,
+    4,
+    6
+  ],
+  "witness_row_count": 846,
+  "world": {
+    "base_income": 1,
+    "capability_caps": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "income_per_capability": 1,
+    "initial_capability": 1,
+    "initial_resources": 4,
+    "maintenance": 1,
+    "name": "fixed_bottleneck",
+    "note": "The fixed capability cap forbids further research in this grid, not in the general solver.",
+    "research_cost": 1,
+    "research_limit": 1,
+    "storage_caps": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  }
+}

@@ -2,11 +2,11 @@
 
 This roadmap uses completion criteria rather than promised dates. The project begins as a reproducible research foundation. Developing a justified model and obtaining relevant evidence remain research tasks.
 
-## Current position: version 0.2
+## Current position: version 0.3
 
 The initial question and selection baseline are established. Milestone 2 is partly implemented: the new [exact allocation model](investment-model.md) chooses research actions, reports resource/capability frontiers, and checks recurring-spending constraints against an independent exhaustive oracle. It remains a deterministic planning problem with an abstract task score, rather than competing agents with fully specified terminal objectives.
 
-The immediate next task is to let both constrained and unconstrained policies buy additional storage. This tests the strongest objection to the fixed-bottleneck result before moving to cooperation. See the [research agenda](research-agenda.md), [increment 001](updates/001-investment-frontier.md), and [latest continuation prompt](../prompts/README.md).
+Both planners can now [buy storage under common rules](updates/002-removable-storage.md). This removes part, but not all, of the fixed-bottleneck zero-cost region. The next test asks whether a goal still matters as a share of a growing budget. See the [research agenda](research-agenda.md) and [latest continuation prompt](../prompts/README.md).
 
 ## Milestone 0 — Establish the question and audit trail
 

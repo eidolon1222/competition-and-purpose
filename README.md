@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: version 0.2 — exact investment choices added.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: version 0.3 — shared storage expansion tested.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [latest research update](docs/updates/001-investment-frontier.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/001-removable-storage.md).
+5. Read the [latest research update](docs/updates/002-removable-storage.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/002-next-research-step.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -59,7 +59,7 @@ For each recurring goal floor, it asks: **how many terminal resources can be ret
 
 The supplied grid contains 100 world/horizon/goal-floor combinations, including infeasible cases. In the eight-round case with one unit of goal spending per round, productive research gives a resource cost of 8. A fixed storage bottleneck permits a zero-cost tie by replacing discarded resources. Removing that storage limit restores the cost. These are finite allocation results, not competitive-survival claims.
 
-See the [model specification](docs/investment-model.md), [results and interpretation](docs/updates/001-investment-frontier.md), and [example artifacts](examples/investment/). The next challenge lets the planner buy additional storage instead of treating the favorable bottleneck as permanent.
+See the [model specification](docs/investment-model.md), [results and interpretation](docs/updates/001-investment-frontier.md), and [example artifacts](examples/investment/). The [removable storage extension](docs/removable-storage-model.md) lets both policies buy more capacity. At a one-unit recurring floor, the tie disappears in 26 of 40 upgrade-offer cells and remains in 14. These are equal-opportunity finite comparisons, not fitness estimates.
 
 ## Run it
 
@@ -73,6 +73,7 @@ python -m competition_purpose run --config configs/selection_baselines.json --ou
 python -m competition_purpose sweep --config configs/selection_sweep.json --output results/sweep
 python -m competition_purpose game --discount 1/2
 python -m competition_purpose invest --config configs/investment_frontier.json --output results/investment
+python -m competition_purpose storage --config configs/removable_storage.json --output results/storage
 ```
 
 The experiments produce tabular results, metadata, and SVG figures. Open an SVG in a browser to inspect it. Generated files under `results/` are excluded from Git by default; the checked baseline results are kept under [`examples/`](examples/README.md).
@@ -117,6 +118,6 @@ This foundation was developed with AI assistance. The owner should understand an
 
 The primary reading is Land's *Against Orthogonality* (2013), considered alongside the orthogonality and instrumental-convergence literature. See the [annotated bibliography](bibliography/README.md) for source links and limitations.
 
-The immediate next contribution makes a storage bottleneck removable at an explicit cost, available equally to every policy. A later interacting game asks whether a commitment remains useful when every competing type can adopt it and best-respond. Follow the [latest continuation prompt](prompts/README.md) for the next executable task.
+The immediate next contribution tests whether the result survives when purpose must remain a non-negligible budget share. A later interacting game asks whether a commitment remains useful when every competing type can adopt it and best-respond. Follow the [latest continuation prompt](prompts/README.md) for the next executable task.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. No publication license has been selected for this initial research draft.

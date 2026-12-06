@@ -2,3 +2,4 @@ import CompetitionPurpose.Selection
 import CompetitionPurpose.Behavior
 import CompetitionPurpose.RepeatedGame
 import CompetitionPurpose.Investment
+import CompetitionPurpose.StorageUpgrade

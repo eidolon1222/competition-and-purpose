@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="754" height="591" viewBox="0 0 754 591" role="img" aria-labelledby="title description">
+<title id="title">When shared storage expansion changes recurring goal cost</title>
+<desc id="description">Rows show horizon T and required per-round goal spending q. Columns show price and added storage. Each cell gives exact terminal-resource cost; X indicates infeasibility.</desc>
+<rect width="754" height="591" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="93" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="147" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="201" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="255" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="309" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="363" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="417" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="471" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="525" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="579" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="633" y="145" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="93" y="177" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="147" y="177" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="201" y="177" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="255" y="177" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="309" y="177" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="363" y="177" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="417" y="177" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="471" y="177" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="525" y="177" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="579" y="177" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="633" y="177" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="93" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="147" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="201" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="255" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="309" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="363" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="417" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="471" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="525" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="579" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="633" y="209" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="93" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="147" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="201" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="255" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="309" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="363" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="417" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="471" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="525" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="579" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="633" y="241" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="93" y="273" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="147" y="273" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="201" y="273" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="255" y="273" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="309" y="273" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="363" y="273" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="417" y="273" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="471" y="273" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="525" y="273" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="579" y="273" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="633" y="273" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="93" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="147" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="201" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="255" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="309" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="363" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="417" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="471" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="525" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="579" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="633" y="305" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="93" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="147" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="201" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="255" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="309" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="363" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="417" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="471" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="525" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="579" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="633" y="337" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="93" y="369" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="147" y="369" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="201" y="369" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="255" y="369" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="309" y="369" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="363" y="369" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="417" y="369" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="471" y="369" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="525" y="369" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="579" y="369" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="633" y="369" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="93" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="147" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="201" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="255" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="309" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="363" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="417" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="471" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="525" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="579" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="633" y="401" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="93" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="147" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="201" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="255" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="309" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="363" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="417" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="471" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="525" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="579" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="633" y="433" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="93" y="465" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="147" y="465" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="201" y="465" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="255" y="465" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="309" y="465" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="363" y="465" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="417" y="465" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="471" y="465" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="525" y="465" rx="4" width="46" height="25" fill="#ffe1a7"/>
+<rect x="579" y="465" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="633" y="465" rx="4" width="46" height="25" fill="#d2eedb"/>
+<rect x="93" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="147" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="201" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="255" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="309" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="363" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="417" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="471" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="525" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="579" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<rect x="633" y="497" rx="4" width="46" height="25" fill="#e3e7ed"/>
+<text x="22" y="38" text-anchor="start" font-size="22" fill="#163052">When shared storage expansion changes goal cost</text>
+<text x="22" y="62" text-anchor="start" font-size="13" fill="#163052">Exact terminal resource cost at the reference capability · X = infeasible</text>
+<text x="22" y="82" text-anchor="start" font-size="13" fill="#163052">Green: zero cost  |  Amber: positive cost  |  Grey: infeasible</text>
+<text x="22" y="111" text-anchor="start" font-size="13" fill="#163052">T / q</text>
+<text x="116" y="113" text-anchor="middle" font-size="12" fill="#163052">None</text>
+<text x="170" y="111" text-anchor="middle" font-size="11" fill="#163052">P=0</text>
+<text x="170" y="127" text-anchor="middle" font-size="11" fill="#163052">Δ=4</text>
+<text x="224" y="111" text-anchor="middle" font-size="11" fill="#163052">P=0</text>
+<text x="224" y="127" text-anchor="middle" font-size="11" fill="#163052">Δ=8</text>
+<text x="278" y="111" text-anchor="middle" font-size="11" fill="#163052">P=1</text>
+<text x="278" y="127" text-anchor="middle" font-size="11" fill="#163052">Δ=4</text>
+<text x="332" y="111" text-anchor="middle" font-size="11" fill="#163052">P=1</text>
+<text x="332" y="127" text-anchor="middle" font-size="11" fill="#163052">Δ=8</text>
+<text x="386" y="111" text-anchor="middle" font-size="11" fill="#163052">P=2</text>
+<text x="386" y="127" text-anchor="middle" font-size="11" fill="#163052">Δ=4</text>
+<text x="440" y="111" text-anchor="middle" font-size="11" fill="#163052">P=2</text>
+<text x="440" y="127" text-anchor="middle" font-size="11" fill="#163052">Δ=8</text>
+<text x="494" y="111" text-anchor="middle" font-size="11" fill="#163052">P=4</text>
+<text x="494" y="127" text-anchor="middle" font-size="11" fill="#163052">Δ=4</text>
+<text x="548" y="111" text-anchor="middle" font-size="11" fill="#163052">P=4</text>
+<text x="548" y="127" text-anchor="middle" font-size="11" fill="#163052">Δ=8</text>
+<text x="602" y="111" text-anchor="middle" font-size="11" fill="#163052">P=6</text>
+<text x="602" y="127" text-anchor="middle" font-size="11" fill="#163052">Δ=4</text>
+<text x="656" y="111" text-anchor="middle" font-size="11" fill="#163052">P=6</text>
+<text x="656" y="127" text-anchor="middle" font-size="11" fill="#163052">Δ=8</text>
+<text x="22" y="161" text-anchor="start" font-size="13" fill="#163052">2 / 0</text>
+<text x="116" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="170" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="224" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="278" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="332" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="386" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="440" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="494" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="548" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="602" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="656" y="162" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="22" y="193" text-anchor="start" font-size="13" fill="#163052">2 / 1</text>
+<text x="116" y="194" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="170" y="194" text-anchor="middle" font-size="13" fill="#163052">1</text>
+<text x="224" y="194" text-anchor="middle" font-size="13" fill="#163052">1</text>
+<text x="278" y="194" text-anchor="middle" font-size="13" fill="#163052">1</text>
+<text x="332" y="194" text-anchor="middle" font-size="13" fill="#163052">1</text>
+<text x="386" y="194" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="440" y="194" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="494" y="194" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="548" y="194" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="602" y="194" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="656" y="194" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="22" y="225" text-anchor="start" font-size="13" fill="#163052">2 / 2</text>
+<text x="116" y="226" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="170" y="226" text-anchor="middle" font-size="13" fill="#163052">3</text>
+<text x="224" y="226" text-anchor="middle" font-size="13" fill="#163052">3</text>
+<text x="278" y="226" text-anchor="middle" font-size="13" fill="#163052">3</text>
+<text x="332" y="226" text-anchor="middle" font-size="13" fill="#163052">3</text>
+<text x="386" y="226" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="440" y="226" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="494" y="226" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="548" y="226" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="602" y="226" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="656" y="226" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="22" y="257" text-anchor="start" font-size="13" fill="#163052">4 / 0</text>
+<text x="116" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="170" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="224" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="278" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="332" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="386" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="440" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="494" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="548" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="602" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="656" y="258" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="22" y="289" text-anchor="start" font-size="13" fill="#163052">4 / 1</text>
+<text x="116" y="290" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="170" y="290" text-anchor="middle" font-size="13" fill="#163052">3</text>
+<text x="224" y="290" text-anchor="middle" font-size="13" fill="#163052">3</text>
+<text x="278" y="290" text-anchor="middle" font-size="13" fill="#163052">3</text>
+<text x="332" y="290" text-anchor="middle" font-size="13" fill="#163052">3</text>
+<text x="386" y="290" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="440" y="290" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="494" y="290" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="548" y="290" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="602" y="290" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="656" y="290" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="22" y="321" text-anchor="start" font-size="13" fill="#163052">4 / 2</text>
+<text x="116" y="322" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="170" y="322" text-anchor="middle" font-size="13" fill="#163052">7</text>
+<text x="224" y="322" text-anchor="middle" font-size="13" fill="#163052">7</text>
+<text x="278" y="322" text-anchor="middle" font-size="13" fill="#163052">7</text>
+<text x="332" y="322" text-anchor="middle" font-size="13" fill="#163052">7</text>
+<text x="386" y="322" text-anchor="middle" font-size="13" fill="#163052">6</text>
+<text x="440" y="322" text-anchor="middle" font-size="13" fill="#163052">6</text>
+<text x="494" y="322" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="548" y="322" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="602" y="322" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="656" y="322" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="22" y="353" text-anchor="start" font-size="13" fill="#163052">6 / 0</text>
+<text x="116" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="170" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="224" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="278" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="332" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="386" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="440" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="494" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="548" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="602" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="656" y="354" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="22" y="385" text-anchor="start" font-size="13" fill="#163052">6 / 1</text>
+<text x="116" y="386" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="170" y="386" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="224" y="386" text-anchor="middle" font-size="13" fill="#163052">5</text>
+<text x="278" y="386" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="332" y="386" text-anchor="middle" font-size="13" fill="#163052">5</text>
+<text x="386" y="386" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="440" y="386" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="494" y="386" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="548" y="386" text-anchor="middle" font-size="13" fill="#163052">2</text>
+<text x="602" y="386" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="656" y="386" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="22" y="417" text-anchor="start" font-size="13" fill="#163052">6 / 2</text>
+<text x="116" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="170" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="224" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="278" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="332" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="386" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="440" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="494" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="548" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="602" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="656" y="418" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="22" y="449" text-anchor="start" font-size="13" fill="#163052">8 / 0</text>
+<text x="116" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="170" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="224" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="278" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="332" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="386" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="440" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="494" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="548" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="602" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="656" y="450" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="22" y="481" text-anchor="start" font-size="13" fill="#163052">8 / 1</text>
+<text x="116" y="482" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="170" y="482" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="224" y="482" text-anchor="middle" font-size="13" fill="#163052">7</text>
+<text x="278" y="482" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="332" y="482" text-anchor="middle" font-size="13" fill="#163052">7</text>
+<text x="386" y="482" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="440" y="482" text-anchor="middle" font-size="13" fill="#163052">6</text>
+<text x="494" y="482" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="548" y="482" text-anchor="middle" font-size="13" fill="#163052">4</text>
+<text x="602" y="482" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="656" y="482" text-anchor="middle" font-size="13" fill="#163052">0</text>
+<text x="22" y="513" text-anchor="start" font-size="13" fill="#163052">8 / 2</text>
+<text x="116" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="170" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="224" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="278" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="332" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="386" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="440" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="494" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="548" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="602" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="656" y="514" text-anchor="middle" font-size="13" fill="#163052">X</text>
+<text x="22" y="572" text-anchor="start" font-size="13" fill="#163052">Constructed allocation grid only; not a test of survival or selection.</text>
+</g>
+</svg>
