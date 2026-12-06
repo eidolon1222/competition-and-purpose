@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP018
+# Competition and Purpose: CP009–CP019
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -18,11 +18,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP016: funded joint service](#cp016-funded-joint-service) | [Exact archive](archives/competition-purpose-cp016-funded-service.zip) | Can a funded sponsor close the receiver's cash gap with equal eligibility? |
 | [CP017: dated collection](#cp017-dated-collection) | [Exact archive](archives/competition-purpose-cp017-dated-collection.zip) | Can the same funded payment still pay after later or imperfect settlement? |
 | [CP018: receipt identification](#cp018-receipt-identification) | [Exact archive](archives/competition-purpose-cp018-receipt-identification.zip) | Can identical collected totals call for opposite remedies? |
+| [CP019: selective repair](#cp019-selective-repair) | [Exact archive](archives/competition-purpose-cp019-selective-repair.zip) | Can the same number of payment repairs deliver different service? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP018 are isolated, executable studies rather
+registration. CP010–CP019 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -67,6 +68,18 @@ That first ranking can fail if newly released cases don't collect at
 the old rate. Six Lean checks cover exact count constraints and conditional
 cutoff arithmetic, not empirical effects. [Next: track strata across
 cutoffs](../prompts/018-next-research-step.md).
+
+## CP019: selective repair
+
+Two dated snapshots allow five splits of eight releases across two strata.
+At the same three-action budget, stipulated perfect collection repair
+adds three paid claims, while first-release repair may add zero to three.
+The matched score difference is nevertheless −9 to +6 under declared
+synthetic service weights. At the same identified split, prioritizing
+higher-scored cases raises score from five to seven without changing the
+payment count. The choice bridge needs uniform rate transport, not just
+a known count; Lean proves discrete feasibility but no empirical effects.
+[Next: distinguish a claim from its payment attempts](../prompts/019-next-research-step.md).
 
 ## Reproduce
 

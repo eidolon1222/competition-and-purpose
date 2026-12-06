@@ -104,5 +104,16 @@
     "sha256": "4fd42763212d2a3242d3113e403a9221f00afbb329d725f71350d8a15aa7191b",
     "theorems": 6,
     "title": "receipt-identification"
+  },
+  {
+    "archive": "competition-purpose-cp019-selective-repair.zip",
+    "bytes": 35573,
+    "lean_audit": "SelectiveAudit",
+    "lean_source": "SelectiveFormal",
+    "prompt_member": "prompts/019-next-research-step.md",
+    "run": "019",
+    "sha256": "7a9b3de16437e32f8926e3a68f1462a5bd49e3b1fe4b44f6d39f3985328545bb",
+    "theorems": 6,
+    "title": "selective-repair"
   }
 ]
