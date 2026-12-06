@@ -170,5 +170,16 @@
     "sha256": "938cc7bef406208a037f8b4bf807b80fab3438d95a90fbfcffbfaead30a6f27a",
     "theorems": 6,
     "title": "selective-resolution"
+  },
+  {
+    "archive": "competition-purpose-cp025-evidence-overlap.zip",
+    "bytes": 19342,
+    "lean_audit": "OverlapAudit",
+    "lean_source": "OverlapFormal",
+    "prompt_member": "prompts/025-next-research-step.md",
+    "run": "025",
+    "sha256": "b204fee2fbbbd71085498fece83dc9fc1a477ca16870de0228bf41f01a822ccd",
+    "theorems": 6,
+    "title": "evidence-overlap"
   }
 ]

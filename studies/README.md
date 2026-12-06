@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP024
+# Competition and Purpose: CP009–CP025
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -24,11 +24,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP022: audit exploration](#cp022-audit-exploration) | [Exact archive](archives/competition-purpose-cp022-audit-exploration.zip) | Can a two-slot audit both find likely mistakes and estimate their frequency? |
 | [CP023: audit resolution](#cp023-audit-resolution) | [Exact archive](archives/competition-purpose-cp023-audit-resolution.zip) | Can a complete census distinguish payment errors from incomplete proof? |
 | [CP024: selective resolution](#cp024-selective-resolution) | [Exact archive](archives/competition-purpose-cp024-selective-resolution.zip) | Can randomized reviews estimate a rate when mistakes are harder to verify? |
+| [CP025: evidence overlap](#cp025-evidence-overlap) | [Exact archive](archives/competition-purpose-cp025-evidence-overlap.zip) | Should a second paid attempt reach a new case or try a complementary source? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP024 are isolated, executable studies rather
+registration. CP010–CP025 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -162,3 +163,15 @@ the same entire labeled observation law. Eight focused Python tests and
 six Lean statements preserve these distinctions; no real response rates
 or payment outcomes are inferred.
 [Next: compare evidence channels at the same cost](../prompts/024-next-research-step.md).
+
+## CP025: evidence overlap
+
+At the same cost and identical source-specific resolution rates, using a
+second source on an unresolved case can find more or fewer wrong payments
+than opening a new case, depending on how much the sources overlap.
+Even its most complementary case resolves fewer total claims than going
+wide. The exact study separates case finding, reach and prevalence; the
+full-cohort estimate remains unsupported when both sources are blind to
+the same stratum. Eight focused Python tests and six Lean statements; no
+observed overlap or policy-payoff result.
+[Next: test a matched evidence-dependent payment bridge](../prompts/025-next-research-step.md).
