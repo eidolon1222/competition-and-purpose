@@ -1,0 +1,81 @@
+{
+  "assumptions": [
+    "Two stipulated types with constant positive growth factors.",
+    "No mutation, new entry, endogenous goal change, or strategic best-response solver.",
+    "The compensating benefit b is exogenous; it is not evidence that cooperation produces that benefit.",
+    "A positive c assumes recurrent expenditure for another goal; actual intelligent agents are not implemented.",
+    "The experiment measures shares, not intelligence, welfare, or empirical validity.",
+    "Floating-point shares at 0 or 1 may reflect numerical saturation, not finite-time extinction."
+  ],
+  "experiment": "constant-fitness selection baselines",
+  "initial_land_share_exact": "1/2",
+  "provenance": {
+    "config_sha256": "bfd8dc9df9c3111e426ce352d66971031897c32db4d889240cd757718c66c874",
+    "git_revision": null,
+    "git_worktree_dirty": null,
+    "model_source_sha256": "62323bede3f17378e741d83032eb41ea6c2455fad92aaaba6ab51ec547314d2e",
+    "model_version": "constant_fitness_selection_v1",
+    "package_version": "0.1.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "timestamp": "omitted for reproducibility"
+  },
+  "scenarios": [
+    {
+      "baseline_growth_exact": "1/10",
+      "both_types_initially_present": true,
+      "compensating_benefit_status": "exogenous assumption, not derived or estimated",
+      "final_land_log_odds": 4.652001563489285,
+      "final_land_share": 0.9905477153472683,
+      "final_purpose_share": 0.009452284652731766,
+      "finite_round_extinction_from_interior": false,
+      "floating_share_saturation": false,
+      "goal_benefit_exact": "0",
+      "goal_cost_exact": "1/20",
+      "growth_factor_comparison": "land_type_gains_share",
+      "land_fitness_exact": "11/10",
+      "name": "reinvestment_advantage",
+      "positive_recurrent_goal_expenditure_assumed": true,
+      "purpose_fitness_exact": "21/20",
+      "purpose_minus_land_fitness_exact": "-1/20"
+    },
+    {
+      "baseline_growth_exact": "1/10",
+      "both_types_initially_present": true,
+      "compensating_benefit_status": "exogenous assumption, not derived or estimated",
+      "final_land_log_odds": 0.0,
+      "final_land_share": 0.5,
+      "final_purpose_share": 0.5,
+      "finite_round_extinction_from_interior": false,
+      "floating_share_saturation": false,
+      "goal_benefit_exact": "1/20",
+      "goal_cost_exact": "1/20",
+      "growth_factor_comparison": "neutral",
+      "land_fitness_exact": "11/10",
+      "name": "neutral_comparison",
+      "positive_recurrent_goal_expenditure_assumed": true,
+      "purpose_fitness_exact": "11/10",
+      "purpose_minus_land_fitness_exact": "0"
+    },
+    {
+      "baseline_growth_exact": "1/10",
+      "both_types_initially_present": true,
+      "compensating_benefit_status": "exogenous assumption, not derived or estimated",
+      "final_land_log_odds": -4.445176257083384,
+      "final_land_share": 0.011598923661448367,
+      "final_purpose_share": 0.9884010763385518,
+      "finite_round_extinction_from_interior": false,
+      "floating_share_saturation": false,
+      "goal_benefit_exact": "1/10",
+      "goal_cost_exact": "1/20",
+      "growth_factor_comparison": "purpose_type_gains_share",
+      "land_fitness_exact": "11/10",
+      "name": "compensating_benefit_advantage",
+      "positive_recurrent_goal_expenditure_assumed": true,
+      "purpose_fitness_exact": "23/20",
+      "purpose_minus_land_fitness_exact": "1/20"
+    }
+  ],
+  "status": "illustrative model outputs; no empirical conclusion",
+  "steps": 100
+}

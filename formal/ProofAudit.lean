@@ -1,0 +1,18 @@
+import CompetitionPurpose
+
+#print axioms CompetitionPurpose.population_closed_form
+#print axioms CompetitionPurpose.population_positive
+#print axioms CompetitionPurpose.population_monotone_growth
+#print axioms CompetitionPurpose.population_strict_growth
+#print axioms CompetitionPurpose.equal_growth_preserves_ratio
+#print axioms CompetitionPurpose.faster_growth_improves_relative_weight
+#print axioms CompetitionPurpose.higher_growth_increases_share
+#print axioms CompetitionPurpose.benefit_exceeds_cost_iff_growth_advantage
+#print axioms CompetitionPurpose.benefit_equals_cost_iff_equal_growth
+#print axioms CompetitionPurpose.same_policy_same_trajectory
+#print axioms CompetitionPurpose.same_policy_same_fitness
+#print axioms CompetitionPurpose.distinct_goal_labels_can_tie
+#print axioms CompetitionPurpose.racing_strictly_dominates
+#print axioms CompetitionPurpose.mutual_coordination_is_better
+#print axioms CompetitionPurpose.grim_trigger_boundary
+#print axioms CompetitionPurpose.half_discount_satisfies_condition

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "description": "A 7 by 7 sensitivity grid of assumed rates, not a calibrated model.",
+  "steps": 100,
+  "initial_land_share": "1/2",
+  "baseline_growth": "1/10",
+  "goal_costs": ["0", "1/50", "1/25", "3/50", "2/25", "1/10", "3/25"],
+  "goal_benefits": ["0", "1/50", "1/25", "3/50", "2/25", "1/10", "3/25"]
+}

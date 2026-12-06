@@ -1,0 +1,64 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "kernel_build_passed": true,
+  "schema_version": 1,
+  "scope": "Finite-time natural/integer arithmetic, deterministic behavior, and cleared payoff inequalities; no real-valued convergence or complete infinite-game formalization.",
+  "source_sha256": {
+    "CompetitionPurpose.lean": "c86be711e820b9befb65a0fc9a1b62da33f2aaa8c6e2ba8e9e294ee739bf7422",
+    "CompetitionPurpose/Behavior.lean": "557d11c685796e62410ca83957da191b8e2c9a5f1e0c708dea9171f6a5719ab6",
+    "CompetitionPurpose/RepeatedGame.lean": "2ad1def4e9835d377d71690a25058b986bb0e21b0e60cfca64334eecec2faf15",
+    "CompetitionPurpose/Selection.lean": "1d8d037c8b80906b2c276b952b74f38df1630f2b87625a54337e7c6691bb5e97",
+    "ProofAudit.lean": "a0faa5a108b5eb147e45fe6b2483388b25291ffca8e0d396d52648ea507fd2a7",
+    "lakefile.toml": "4321c9dcf37f8ee0b1e0e73e52fe267c554d4bb803bc4e9b83f09ac9ea440cb4",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "verify.py": "c330cdbdb5f77d829557d5c8e4278474a089fc50f3e993004f1b39a2dfc3fa8c"
+  },
+  "theorem_count": 16,
+  "theorems": {
+    "CompetitionPurpose.benefit_equals_cost_iff_equal_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.benefit_exceeds_cost_iff_growth_advantage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.distinct_goal_labels_can_tie": [],
+    "CompetitionPurpose.equal_growth_preserves_ratio": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.faster_growth_improves_relative_weight": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.grim_trigger_boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.half_discount_satisfies_condition": [],
+    "CompetitionPurpose.higher_growth_increases_share": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.mutual_coordination_is_better": [],
+    "CompetitionPurpose.population_closed_form": [
+      "propext"
+    ],
+    "CompetitionPurpose.population_monotone_growth": [],
+    "CompetitionPurpose.population_positive": [],
+    "CompetitionPurpose.population_strict_growth": [],
+    "CompetitionPurpose.racing_strictly_dominates": [],
+    "CompetitionPurpose.same_policy_same_fitness": [],
+    "CompetitionPurpose.same_policy_same_trajectory": []
+  },
+  "verified_at_utc": "2026-12-06T08:12:54.168272+00:00"
+}

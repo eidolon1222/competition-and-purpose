@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/6] Built CompetitionPurpose.Behavior
+✔ [3/6] Built CompetitionPurpose.Selection
+✔ [4/6] Built CompetitionPurpose.RepeatedGame
+✔ [5/6] Built CompetitionPurpose
+Build completed successfully.

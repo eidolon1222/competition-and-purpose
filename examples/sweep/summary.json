@@ -1,0 +1,31 @@
+{
+  "assumptions": [
+    "Two stipulated types with constant positive growth factors.",
+    "No mutation, new entry, endogenous goal change, or strategic best-response solver.",
+    "The compensating benefit b is exogenous; it is not evidence that cooperation produces that benefit.",
+    "A positive c assumes recurrent expenditure for another goal; actual intelligent agents are not implemented.",
+    "The experiment measures shares, not intelligence, welfare, or empirical validity.",
+    "Floating-point shares at 0 or 1 may reflect numerical saturation, not finite-time extinction."
+  ],
+  "case_count": 49,
+  "experiment": "constant-fitness assumption sweep",
+  "initial_land_share_exact": "1/2",
+  "provenance": {
+    "config_sha256": "2773a378cff412e95bd453fdb11391be0426e0fad08dca0e57b3602e54088d99",
+    "git_revision": null,
+    "git_worktree_dirty": null,
+    "model_source_sha256": "62323bede3f17378e741d83032eb41ea6c2455fad92aaaba6ab51ec547314d2e",
+    "model_version": "constant_fitness_selection_v1",
+    "package_version": "0.1.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "timestamp": "omitted for reproducibility"
+  },
+  "regime_counts": {
+    "land_type_gains_share": 21,
+    "neutral": 7,
+    "purpose_type_gains_share": 21
+  },
+  "status": "parameter sensitivity only; benefits remain exogenous",
+  "steps": 100
+}

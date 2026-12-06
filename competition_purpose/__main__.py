@@ -1,0 +1,59 @@
+"""Command-line entry point; all computations are local and deterministic."""
+
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+from .games import PrisonersDilemma
+from .runner import run_baselines, run_sweep, write_json
+from .selection import rational
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Conditional models of competition and purpose; no empirical claims.")
+    subcommands = parser.add_subparsers(dest="command", required=True)
+    for name in ("run", "sweep"):
+        command = subcommands.add_parser(name, help="Run selection baselines" if name == "run" else "Sweep assumed costs and benefits")
+        command.add_argument("--config", required=True, type=Path)
+        command.add_argument("--output", required=True, type=Path)
+    game = subcommands.add_parser("game", help="Check a repeated-game cooperation incentive exactly")
+    game.add_argument("--discount", default="1/2")
+    game.add_argument("--temptation", default="5")
+    game.add_argument("--reward", default="3")
+    game.add_argument("--punishment", default="1")
+    game.add_argument("--sucker", default="0")
+    game.add_argument("--output", type=Path, help="Optional JSON file")
+    args = parser.parse_args(argv)
+    try:
+        if args.command in {"run", "sweep"}:
+            summary = (run_baselines if args.command == "run" else run_sweep)(args.config, args.output)
+            print(json.dumps({"status": summary["status"], "output": str(args.output)}, sort_keys=True))
+        else:
+            pd = PrisonersDilemma(args.temptation, args.reward, args.punishment, args.sucker)
+            discount = rational(args.discount, "discount")
+            cooperative, deviating = pd.cooperation_and_deviation_values(discount)
+            result = {
+                "model": "infinite repeated prisoner's dilemma with perfect public monitoring and grim trigger",
+                "payoffs_exact": {k: str(getattr(pd, k)) for k in ("temptation", "reward", "punishment", "sucker")},
+                "discount_exact": str(discount),
+                "threshold_exact": str(pd.grim_trigger_threshold),
+                "cooperation_value_exact": str(cooperative),
+                "one_shot_deviation_value_exact": str(deviating),
+                "cooperation_incentive_satisfied": pd.grim_trigger_supported(discount),
+                "punishment_credible_in_stage_game": True,
+                "interpretation": "Checks incentives for a specified strategy; does not establish equilibrium selection, noisy robustness, or real-world coordination.",
+            }
+            if args.output:
+                args.output.parent.mkdir(parents=True, exist_ok=True)
+                write_json(args.output, result)
+            print(json.dumps(result, indent=2, sort_keys=True))
+    except (ValueError, OSError, OverflowError) as exc:
+        parser.error(str(exc))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
+

@@ -1,0 +1,6 @@
+name = "competitionPurpose"
+version = "0.1.0"
+defaultTargets = ["CompetitionPurpose"]
+
+[[lean_lib]]
+name = "CompetitionPurpose"

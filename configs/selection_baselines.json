@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "description": "Three conditional selection regimes. Compensating benefits are exogenous assumptions, not empirically estimated or derived from cooperation.",
+  "steps": 100,
+  "initial_land_share": "1/2",
+  "scenarios": [
+    {
+      "name": "reinvestment_advantage",
+      "baseline_growth": "1/10",
+      "goal_cost": "1/20",
+      "goal_benefit": "0",
+      "note": "An uncompensated recurrent expenditure gives G a lower growth factor."
+    },
+    {
+      "name": "neutral_comparison",
+      "baseline_growth": "1/10",
+      "goal_cost": "1/20",
+      "goal_benefit": "1/20",
+      "note": "The assumed benefit exactly offsets the assumed recurrent expenditure."
+    },
+    {
+      "name": "compensating_benefit_advantage",
+      "baseline_growth": "1/10",
+      "goal_cost": "1/20",
+      "goal_benefit": "1/10",
+      "note": "The stipulated benefit exceeds cost. This does not show that an actual purpose-oriented strategy earns this benefit against an optimized rival."
+    }
+  ]
+}

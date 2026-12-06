@@ -1,0 +1,49 @@
+name: Research checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
+      - name: Check independent arithmetic and model properties
+        run: python -m unittest discover -s tests -v
+      - name: Run the three conditional baselines
+        run: python -m competition_purpose run --config configs/selection_baselines.json --output results/baseline
+      - name: Run the cost-benefit sweep
+        run: python -m competition_purpose sweep --config configs/selection_sweep.json --output results/sweep
+      - name: Check the repeated-game boundary
+        run: python -m competition_purpose game --discount 1/2 --output results/game.json
+
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          lake-package-directory: formal
+          auto-config: 'false'
+          build: 'true'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Audit every theorem and its axiom dependencies
+        run: python formal/verify.py
+

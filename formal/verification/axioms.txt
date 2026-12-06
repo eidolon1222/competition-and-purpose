@@ -1,0 +1,18 @@
+'CompetitionPurpose.population_closed_form' depends on axioms: [propext]
+'CompetitionPurpose.population_positive' does not depend on any axioms
+'CompetitionPurpose.population_monotone_growth' does not depend on any axioms
+'CompetitionPurpose.population_strict_growth' does not depend on any axioms
+'CompetitionPurpose.equal_growth_preserves_ratio' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.faster_growth_improves_relative_weight' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.higher_growth_increases_share' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.benefit_exceeds_cost_iff_growth_advantage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CompetitionPurpose.benefit_equals_cost_iff_equal_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.same_policy_same_trajectory' does not depend on any axioms
+'CompetitionPurpose.same_policy_same_fitness' does not depend on any axioms
+'CompetitionPurpose.distinct_goal_labels_can_tie' does not depend on any axioms
+'CompetitionPurpose.racing_strictly_dominates' does not depend on any axioms
+'CompetitionPurpose.mutual_coordination_is_better' does not depend on any axioms
+'CompetitionPurpose.grim_trigger_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.half_discount_satisfies_condition' does not depend on any axioms

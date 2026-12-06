@@ -1,0 +1,16 @@
+{
+  "cooperation_incentive_satisfied": true,
+  "cooperation_value_exact": "6",
+  "discount_exact": "1/2",
+  "interpretation": "Checks incentives for a specified strategy; does not establish equilibrium selection, noisy robustness, or real-world coordination.",
+  "model": "infinite repeated prisoner's dilemma with perfect public monitoring and grim trigger",
+  "one_shot_deviation_value_exact": "6",
+  "payoffs_exact": {
+    "punishment": "1",
+    "reward": "3",
+    "sucker": "0",
+    "temptation": "5"
+  },
+  "punishment_credible_in_stage_game": true,
+  "threshold_exact": "1/2"
+}

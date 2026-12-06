@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, cite the source revision and the primary literature separately."
+title: "Competition and Purpose: Conditional Models of Competitive Selection"
+type: software
+version: 0.1.0
+repository-code: "https://github.com/eidolon1222/competition-and-purpose"
+authors:
+  - family-names: "eidolon1222"
+abstract: "A student research baseline separating competitive selection, instrumental self-improvement, and meaningful goal persistence. Includes conditional models, formal proof sources, and reproducible simulations; no empirical validation is claimed."
+keywords:
+  - evolutionary game theory
+  - philosophy of artificial intelligence
+  - instrumental convergence
+  - formal verification
+  - Nick Land
+
