@@ -82,5 +82,16 @@
     "sha256": "47c8c0b4af1f7ad28e78a2d5a297f177a8fa02d74e56b0d62d2f93c9e5755203",
     "theorems": 6,
     "title": "funded-service"
+  },
+  {
+    "archive": "competition-purpose-cp017-dated-collection.zip",
+    "bytes": 44709,
+    "lean_audit": "CollectionAudit",
+    "lean_source": "CollectionFormal",
+    "prompt_member": "prompts/017-next-research-step.md",
+    "run": "017",
+    "sha256": "8abcae57803e7a433f1c95b65671471e36442477986a7ea70ac9684284353d76",
+    "theorems": 6,
+    "title": "dated-collection"
   }
 ]
