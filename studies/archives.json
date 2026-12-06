@@ -126,5 +126,16 @@
     "sha256": "d50cc22aa6e365de1b62dcabfc8af8b193153438c6abd6e218824c603070e5e6",
     "theorems": 6,
     "title": "attempt-lineage"
+  },
+  {
+    "archive": "competition-purpose-cp021-recipient-audit.zip",
+    "bytes": 14894,
+    "lean_audit": "RecipientAudit",
+    "lean_source": "RecipientFormal",
+    "prompt_member": "prompts/021-next-research-step.md",
+    "run": "021",
+    "sha256": "5c59cebe66fcb45140e90a30fc52bff80562377a8668ea0c9812c3b9a862f5b0",
+    "theorems": 6,
+    "title": "recipient-audit"
   }
 ]

@@ -36,6 +36,8 @@ PYTHON_CHECKS = {
             ["review_json.py", "selective.json"]],
     "020": [["attempts.py", "--output", "replayed-attempts.json"],
             ["review_json.py", "attempts.json"]],
+    "021": [["receipt_audit.py", "--output", "replayed-receipt-audit.json"],
+            ["review_json.py", "receipt_audit.json"]],
 }
 
 
@@ -108,7 +110,7 @@ def python_checks(n, dst):
         stdout = run([PY, *check], dst, env)
         if i == 0 and n in {"010", "011", "013", "014"}:
             require(stdout == (dst / "summary.json").read_bytes(), f"Summary replay differs: CP{n}")
-        if i == 1 and n in {"014", "016", "017", "018", "019", "020"}:
+        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021"}:
             require(stdout == (dst / "INDEPENDENT.txt").read_bytes(), f"CP{n} oracle receipt differs")
     if n in {"013", "014"}:
         require((dst/"replayed-grid.csv").read_bytes() == (dst/"grid.csv").read_bytes(),
@@ -131,6 +133,9 @@ def python_checks(n, dst):
     if n == "020":
         require((dst/"replayed-attempts.json").read_bytes() == (dst/"attempts.json").read_bytes(),
                 "CP020 attempt lineage replay differs")
+    if n == "021":
+        require((dst/"replayed-receipt-audit.json").read_bytes() == (dst/"receipt_audit.json").read_bytes(),
+                "CP021 recipient audit replay differs")
     print(f"CP{n}: {re.search(rb'Ran [0-9]+ tests?', test_run)[0].decode()}, independent replay passed",
           flush=True)
 
@@ -164,8 +169,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 21)],
-            "Expected CP009 through CP020 exactly once")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 22)],
+            "Expected CP009 through CP021 exactly once")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its
@@ -187,7 +192,7 @@ def main():
                 python_checks(n, dst)
             elif mode == "lean":
                 lean_checks(item, dst, lean_env)
-    print(f"All twelve exact archive pins and registered {mode} checks passed.")
+    print(f"All thirteen exact archive pins and registered {mode} checks passed.")
 
 
 if __name__ == "__main__":

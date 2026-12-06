@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP020
+# Competition and Purpose: CP009–CP021
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -20,11 +20,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP018: receipt identification](#cp018-receipt-identification) | [Exact archive](archives/competition-purpose-cp018-receipt-identification.zip) | Can identical collected totals call for opposite remedies? |
 | [CP019: selective repair](#cp019-selective-repair) | [Exact archive](archives/competition-purpose-cp019-selective-repair.zip) | Can the same number of payment repairs deliver different service? |
 | [CP020: attempt lineage](#cp020-attempt-lineage) | [Exact archive](archives/competition-purpose-cp020-attempt-lineage.zip) | How much does an instrument count reveal about who was paid? |
+| [CP021: recipient audit](#cp021-recipient-audit) | [Exact archive](archives/competition-purpose-cp021-recipient-audit.zip) | When does sampling attempts instead of claims skew detection? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP020 are isolated, executable studies rather
+registration. CP010–CP021 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -92,6 +93,17 @@ net-settlement difference may favor either repair by up to three.
 Six Lean checks cover the conditional count and completion logic,
 not any bank ledger, institutional effect, or real recipient.
 [Next: audit recipient confirmation](../prompts/020-next-research-step.md).
+
+## CP021: recipient audit
+
+A linked two-cutoff recipient ledger permits a change of zero to three,
+not the decline allowed by ignoring links. Claim and instrument audits
+with the same budget can give different detection rates: a true mismatch
+share of one third gives naive row rates of one half or one quarter
+depending on where the repeated attempts are. Deduplicated inverse
+inclusion corrects the randomized benchmarks in expectation, not fixed
+priority with zero case coverage. Lean covers the stipulated integer
+bounds, not real recipient behavior. [Next: test exploratory audit slots](../prompts/021-next-research-step.md).
 
 ## Reproduce
 
