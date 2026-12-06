@@ -1,0 +1,88 @@
+{
+  "checked_artifacts": {
+    "all_analytical_targets_matched": true,
+    "all_artifact_and_explicit_source_hashes_verified": true,
+    "analytical_target_checks": 28,
+    "config_sha256": "8373e0ef757054c7ec82a43414a247a494e24531a4396f7ec097979d9dc7f0ec",
+    "figure_rendered_and_visually_inspected": true,
+    "model_source_sha256": "9d7cdfec14de4ad264818b6ebd8c2b987ca69d4f8c16377a625fcb96ef6089ec",
+    "replay_csv_and_svg_byte_identical": true,
+    "sha256": {
+      "examples/identification/compatible-values.svg": "7be9a07e72a1b3ecf1c940ea4c69e75194e43668f9a5047575d02017f3e1e472",
+      "examples/identification/examples-01.csv": "d1946dfe62942ed582793f666bf50b57e28e5243dcb4f4f78da70372aa9e5d77",
+      "examples/identification/pairs-01.csv": "fb944900f81ac89366cc1d933c540e615fe580bf4a2efc391c0aac88d48167ce",
+      "examples/identification/queries-01.csv": "13bfcbd14b17f878cbcd30302ada1c9338a570b76c370167f2f4e8c737cfe499",
+      "examples/identification/summary.json": "237e89eba557a29cdaa487876ce5cdbdfadca4b5d7000ea3566f8bbb0df443d0",
+      "examples/identification/witnesses-01.csv": "f99a4909565154208baaec00f6638a7e9d457b4f150e828125e6a3fecf991859"
+    },
+    "source_revision": "176ea708894560c790c8a8097c695b82c2a7ec7d",
+    "source_worktree_clean": true,
+    "summary_replay_difference_only": "git_worktree_dirty, because checked examples existed on replay"
+  },
+  "date": "2026-12-06",
+  "formal": {
+    "audited_declarations": 74,
+    "command": "python formal/verify.py --lake /workspace/scratch/c74690e04b9b/toolchains/lean-4.19.0-linux/bin/lake",
+    "compiler": "Lean 4.19.0, commit 6caaee842e94",
+    "new_declarations": 9,
+    "passed": true,
+    "python_refinement_formalized": false,
+    "real_interval_bridge_formalized": false,
+    "record": "formal/verification/report.json"
+  },
+  "hosted_source_check": {
+    "conclusion": "success",
+    "revision": "176ea708894560c790c8a8097c695b82c2a7ec7d",
+    "scope": "Published source before artifact commit; final artifact revision must have its own check status inspected.",
+    "url": "https://github.com/eidolon1222/competition-and-purpose/actions/runs/47651202321",
+    "workflow_run_id": 47651202321
+  },
+  "independent_oracle": {
+    "affordable_disjoint": 10,
+    "affordable_equal": 159,
+    "affordable_overlapping_nonidentical": 56,
+    "complete_observation_rows": 1800,
+    "imports_production_code": false,
+    "inverse_queries": 2700,
+    "matching_policy_rows": 1100,
+    "membership_comparisons": 12420,
+    "paired_primitives": 450,
+    "production_endpoint_subset_checked": true,
+    "typed_forward_witnesses": 1456,
+    "typed_games": 900,
+    "typed_public_outcomes": 1288,
+    "unaffordable_equal": 225
+  },
+  "legacy_benchmark": {
+    "reference": "e22655342f675c7f8b494a979b69ecf5e3bceb43",
+    "same_bytes_at_reference_start_and_check": true,
+    "sha256": {
+      "competition_purpose/renewal.py": "00022c43bd665918c1d9e0ae30339163f9b3ecd8e72e44b77956c18ebbbe447d",
+      "competition_purpose/renewal_runner.py": "1c83796057bb7823298d9eb2f7ae92dfa105a460129aa578be60b048b3b9e4a7",
+      "configs/voluntary_renewal.json": "7556f9dee6fbae524051203de05cf32d17cf33b9331ae345c0166234087aa48f",
+      "tests/test_renewal.py": "091dfd98d30da2d77c2edfe399667e65b654ab91241d1a63b429c3ac20ec22e4"
+    }
+  },
+  "protocol_initial_local_commit": "cdc07280347733c66422b09d6911bd9ced6158a5",
+  "publication_note": "Local checks refer to the recorded source hashes. Hosted results must be inspected for the actual published commit; publication does not retroactively date the local protocol as a hosted preregistration.",
+  "python": {
+    "baseline_tests": 89,
+    "command": "python -m unittest discover -s tests -v",
+    "elapsed_seconds": 41.125,
+    "new_tests": 23,
+    "passed": true,
+    "tests": 112
+  },
+  "review_correction": "After first enumeration, explicitly restricted continuation scope to pure policies and added a credible mixed-response counterexample. Recorded as retrospective protocol clarification.",
+  "scope": "Exact inverse sets conditional on pure deterministic partner continuations, known material inputs, feasible optimal choices, and stable normalized delivery value. Synthetic model queries; no empirical motive or survival inference.",
+  "source_sha256": {
+    "competition_purpose/identification.py": "dd144d10393b5a5537f9d16ad4f2d7449a126999754c42a329f19ea3a2adc14e",
+    "competition_purpose/identification_runner.py": "6fda1bd368642f36e5004f3393c625eef0c259ace658b6b18f8fd52bb276bc9a",
+    "configs/objective_identification.json": "8373e0ef757054c7ec82a43414a247a494e24531a4396f7ec097979d9dc7f0ec",
+    "docs/analysis/objective-identification-protocol.md": "4416225fe75084f87125905386f6d37e76dadd05bb34fc90738cd348b35b283b",
+    "tests/identification_oracle.py": "4c7aebe9975cb76483837c6f69c86ae809a3440807e8790779f49a0de69e35f2",
+    "tests/test_identification.py": "1a5f54020ccf9e70b91e77924edd28515619b493947024857a8439049827a16f"
+  },
+  "starting_revision": "0878e1b033857b5954b8f9b79e78c1e3b5ec3d1a",
+  "study": "CP-ID01"
+}

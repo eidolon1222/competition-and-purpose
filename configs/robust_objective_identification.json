@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "model": "robust_identification_v1",
+  "description": "CP-ID02: exact joint identification of stable delivery value and an unknown shared cost.",
+  "assumptions": [
+    "The known pure deterministic partner strictly renews after D and strictly declines after N.",
+    "The analyst observes announced nonnegative renewal return r and action D/N only; realized actor net cash and actual delivery expenditure are not observed.",
+    "Delivery has utility r-c+v relative to N=0, with stable v>=0 and one actor-known cost c in an independently justified closed interval.",
+    "Cost c is upfront delivery cost in a fixed material-utility normalization; additional subjective effort, risk and omitted utility terms are not modeled or automatically measured.",
+    "The common budget is at least the largest candidate cost, so both types have the same affordable actions in each candidate world.",
+    "Both actions are permitted at equality, without assuming a persistent actor tie-breaking rule.",
+    "An independent cost measurement is a stipulated additional information source with an explicit bounded error; its availability and economic price are not established.",
+    "Alternative cost explanations are candidate worlds, not different technologies assigned to competing preference types within one world.",
+    "The grid contains synthetic design cells with no probability or population-frequency interpretation.",
+    "No noisy observation, context-specific cost perturbation, randomized continuation, or population-selection model is introduced."
+  ],
+  "grid": {
+    "cost_lower_bounds": ["1/4", "1/2", "1"],
+    "cost_widths": ["0", "1/4", "3/4", "1"],
+    "budget": "2",
+    "returns": ["0", "1/4", "1/2", "3/4", "1", "5/4", "3/2"],
+    "record_lengths": [0, 1, 2],
+    "purpose_value": "3/4"
+  },
+  "fixtures": {
+    "cases": {
+      "main": {
+        "band": {"lower": "1/4", "upper": "1", "budget": "2"},
+        "observations": [{"return": "3/10", "action": "D"}, {"return": "1/5", "action": "N"}]
+      },
+      "known_cost": {
+        "band": {"lower": "1", "upper": "1", "budget": "2"},
+        "observations": [{"return": "3/10", "action": "D"}, {"return": "1/5", "action": "N"}]
+      },
+      "exact_threshold": {
+        "band": {"lower": "1/4", "upper": "1", "budget": "2"},
+        "observations": [{"return": "1/4", "action": "D"}, {"return": "1/4", "action": "N"}]
+      },
+      "reversal": {
+        "band": {"lower": "1/4", "upper": "1", "budget": "2"},
+        "observations": [{"return": "1/5", "action": "D"}, {"return": "3/10", "action": "N"}]
+      },
+      "singleton": {
+        "band": {"lower": "1/4", "upper": "1", "budget": "2"},
+        "observations": [{"return": "1", "action": "N"}]
+      },
+      "impossible_n": {
+        "band": {"lower": "1/4", "upper": "1", "budget": "2"},
+        "observations": [{"return": "5/4", "action": "N"}]
+      },
+      "empty_record": {
+        "band": {"lower": "1/4", "upper": "1", "budget": "2"},
+        "observations": []
+      },
+      "only_d": {
+        "band": {"lower": "1/4", "upper": "1", "budget": "2"},
+        "observations": [{"return": "3/10", "action": "D"}]
+      },
+      "only_n": {
+        "band": {"lower": "1/4", "upper": "1", "budget": "2"},
+        "observations": [{"return": "1/5", "action": "N"}]
+      },
+      "redundant": {
+        "band": {"lower": "1/4", "upper": "1", "budget": "2"},
+        "observations": [{"return": "3/10", "action": "D"}, {"return": "1/5", "action": "N"}, {"return": "3/10", "action": "D"}, {"return": "1/5", "action": "N"}]
+      }
+    },
+    "cost_measurement": {"reading": "1", "absolute_error": "1/20"},
+    "inconsistent_cost_measurement": {"reading": "2", "absolute_error": "1/20"},
+    "new_return_probe": "1/4",
+    "equivalent_worlds": [{"value": "0", "cost": "1/4"}, {"value": "3/4", "cost": "1"}],
+    "separation_bands": [
+      {"name": "width_below_p", "band": {"lower": "1/4", "upper": "3/4", "budget": "2"}},
+      {"name": "width_equal_p", "band": {"lower": "1/4", "upper": "1", "budget": "2"}},
+      {"name": "width_above_p", "band": {"lower": "1/4", "upper": "5/4", "budget": "2"}},
+      {"name": "zero_return_below_p", "band": {"lower": "1/4", "upper": "1/2", "budget": "2"}},
+      {"name": "zero_return_equal_p", "band": {"lower": "1/4", "upper": "3/4", "budget": "2"}},
+      {"name": "zero_return_above_p", "band": {"lower": "1/2", "upper": "1", "budget": "2"}}
+    ]
+  }
+}

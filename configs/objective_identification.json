@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "model": "identification_v1",
+  "description": "CP-ID01: exact inverse choice sets in the perfectly observed voluntary renewal fixture",
+  "assumptions": [
+    "The actor has U_v(a)=m(a)+v*1{a=D}, with one stable real value v>=0 in a fixed material utility normalization.",
+    "Budgets and upfront delivery costs determine feasibility before any renewal receipt.",
+    "Material returns, costs, feasible menus and the partner's material incentives are known model inputs.",
+    "Every pure feasible-history partner best response is retained, including all exact ties; observations filter only what is observed.",
+    "Partner policies are deterministic pure continuations; randomized responses and inverse expected utility under mixed policies are outside scope.",
+    "Unknown credible policies are existential witnesses, not probabilities or estimates of institutional frequencies.",
+    "Across contexts, independent nuisance choices and a named persistent institution have different quantifier orders.",
+    "The A-or-B example explicitly restricts the admissible persistent institutions; all four tie conventions are a separate sensitivity control.",
+    "Finite rational endpoints represent exact bounds on a real-valued preference; no preference grid establishes identification.",
+    "All queried signatures and intervention choices are designed synthetic cases, not observed empirical data."
+  ],
+  "grid": {
+    "delivery_cost": 1,
+    "material_delivery_value": 0,
+    "purpose_delivery_value": "3/4",
+    "budgets": [0, 1],
+    "renewal_returns": [0, "1/4", "1/2", 1, "3/2"],
+    "partner_surpluses": [-1, 0, 1]
+  },
+  "fixtures": {
+    "conditional_return_controls": [0, "1/4", "1/2", 1, "3/2"],
+    "repeat_count": 3,
+    "repeat_observation": {
+      "schedule": {"budget": 1, "cost": 1, "return_n": 0, "return_d": "3/2", "surplus_n": -1, "surplus_d": 1},
+      "action": "D", "response": "R"
+    },
+    "intervention": [
+      {"schedule": {"budget": 1, "cost": 1, "return_n": 0, "return_d": "3/10", "surplus_n": -1, "surplus_d": 1}, "action": "D", "response": "R"},
+      {"schedule": {"budget": 1, "cost": 1, "return_n": 0, "return_d": "1/5", "surplus_n": -1, "surplus_d": 1}, "action": "N", "response": "X"}
+    ],
+    "off_path": {
+      "observation": {"schedule": {"budget": 1, "cost": 1, "return_n": "3/4", "return_d": "3/4", "surplus_n": 0, "surplus_d": 1}, "action": "D", "response": "R"},
+      "complete_policy": ["R", "R"]
+    },
+    "public_information": {
+      "schedule": {"budget": 1, "cost": 1, "return_n": "3/4", "return_d": "3/4", "surplus_n": 0, "surplus_d": 0},
+      "action": "D", "response": "X"
+    },
+    "persistent_hypotheses": {
+      "A": {"after_n": "X", "after_d": "R"},
+      "B": {"after_n": "R", "after_d": "X"}
+    },
+    "all_tie_conventions": {
+      "XX": {"after_n": "X", "after_d": "X"},
+      "XR": {"after_n": "X", "after_d": "R"},
+      "RX": {"after_n": "R", "after_d": "X"},
+      "RR": {"after_n": "R", "after_d": "R"}
+    },
+    "contexts": [
+      {"schedule": {"budget": 1, "cost": 1, "return_n": "3/4", "return_d": "3/4", "surplus_n": 0, "surplus_d": 1}, "action": "D", "response": "R"},
+      {"schedule": {"budget": 1, "cost": 1, "return_n": "1/4", "return_d": "3/4", "surplus_n": 1, "surplus_d": 0}, "action": "N", "response": "R"}
+    ],
+    "inconsistent_contexts": [
+      {"schedule": {"budget": 1, "cost": 1, "return_n": "3/4", "return_d": "3/4", "surplus_n": 0, "surplus_d": 1}, "action": "D", "response": "R"},
+      {"schedule": {"budget": 1, "cost": "3/4", "return_n": 0, "return_d": "3/4", "surplus_n": 1, "surplus_d": 0}, "action": "N", "response": "R"}
+    ],
+    "assumed_cost_contexts": [
+      {"schedule": {"budget": 1, "cost": 1, "return_n": 0, "return_d": 0, "surplus_n": -1, "surplus_d": 1}, "action": "D", "response": "R"},
+      {"schedule": {"budget": 1, "cost": 1, "return_n": 0, "return_d": "1/2", "surplus_n": -1, "surplus_d": 1}, "action": "N", "response": "X"}
+    ],
+    "corrected_cost_contexts": [
+      {"schedule": {"budget": 1, "cost": "1/4", "return_n": 0, "return_d": 0, "surplus_n": -1, "surplus_d": 1}, "action": "D", "response": "R"},
+      {"schedule": {"budget": 1, "cost": 1, "return_n": 0, "return_d": "1/2", "surplus_n": -1, "surplus_d": 1}, "action": "N", "response": "X"}
+    ],
+    "corrected_value": "2/5"
+  }
+}

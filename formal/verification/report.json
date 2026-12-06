@@ -7,26 +7,28 @@
   "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
   "kernel_build_passed": true,
   "schema_version": 1,
-  "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors, plus local escrow and partner renewal incentives, funding guards, noisy-signal pooling comparisons, and local mixed-response modes, cutoff comparisons, and two explicit witnesses, plus conditional verification-choice payoff bounds and budget feasibility; no real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
+  "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors, plus local escrow and partner renewal incentives, funding guards, noisy-signal pooling comparisons, and local mixed-response modes, cutoff comparisons, and two explicit witnesses. Identification adds integer inverse-choice/menu/intersection statements and an explicitly restricted persistent-institution witness. Costly verification adds conditional continuation-payoff bounds, exact tie-support comparisons, and upfront budget feasibility. Robust identification adds funded integer common-cost inversion, finite-bound joint projections, universal integer shift equivalence, shared/varying cost comparisons, strict supplied-probe cutoffs, equivalent worlds, a singleton, and nonnegative-return censoring; no rational/real normalization or density bridge, real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
   "source_sha256": {
-    "CompetitionPurpose.lean": "8b974c6c0309c96d72912f1ec9bd1fdd7999f0c7e8d9859485c7b1342f8380b2",
+    "CompetitionPurpose.lean": "e5957776697d8bd449b0dd334ed67550224949b09d20615b0d5838eb3c429f80",
     "CompetitionPurpose/Behavior.lean": "557d11c685796e62410ca83957da191b8e2c9a5f1e0c708dea9171f6a5719ab6",
     "CompetitionPurpose/ContractCommitment.lean": "69ab0312109148e7a2582e9fb2b3144b40166dcba50cfe61873285527993b62b",
+    "CompetitionPurpose/Identification.lean": "316ae4247fe31910a8cafc57c12a348091a090aaee8e2b59849423be8a394083",
     "CompetitionPurpose/Investment.lean": "f492ec2c585031ae96263b020d23948a0757b846cb71e1d76f9a3698ab1abee5",
     "CompetitionPurpose/MixedRenewal.lean": "42f1201557e42b7e4edf997760eee6c3bb0a43c86511eca1651743dc1be5d48d",
     "CompetitionPurpose/NoisyRenewal.lean": "c55b835f88c56abac8e3d1fb1db03bc829fbddfad3336bb52f0dd02fcbece52a",
     "CompetitionPurpose/PartnerRenewal.lean": "819381f3a1c1ebda7454613343c31638a98bfe85b818cfd3d5ecd8b7a4eea7a3",
     "CompetitionPurpose/ProportionalGoal.lean": "9e15a8091f4818569eebffc2a6878c77aacadddbdf0a437aa0d65f6ce9d3cf6d",
     "CompetitionPurpose/RepeatedGame.lean": "2ad1def4e9835d377d71690a25058b986bb0e21b0e60cfca64334eecec2faf15",
+    "CompetitionPurpose/RobustIdentification.lean": "51432eced1cf28abef4e0fe001afcab19169853bec9ad571c3860c741f09a2b7",
     "CompetitionPurpose/Selection.lean": "1d8d037c8b80906b2c276b952b74f38df1630f2b87625a54337e7c6691bb5e97",
     "CompetitionPurpose/StorageUpgrade.lean": "3f2bbae1a8bc9529e6c69815bdf8961e90689d0eadc5697ded68f2c06bc5512f",
     "CompetitionPurpose/VerificationChoice.lean": "effa85f53d8beca641143c0ae835ae5b657125a23c2e457f4703019c2ca4dbe8",
-    "ProofAudit.lean": "77f94634d37876e588229bcf8e58e673b5e784165ffdd590f0afc6d1bd4686de",
+    "ProofAudit.lean": "884625d0428c612b684ddd186f4d3c80c387141141cbab94aea4df6945b40ea3",
     "lakefile.toml": "4321c9dcf37f8ee0b1e0e73e52fe267c554d4bb803bc4e9b83f09ac9ea440cb4",
     "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
-    "verify.py": "999188ae7f093fcdb4de15639c0feb573225b4dcb988bb441f6c687accf2986c"
+    "verify.py": "b5055fe020a5191a6ab1a6982a38ba1f66e4295861cbab4f26580012a382a914"
   },
-  "theorem_count": 71,
+  "theorem_count": 90,
   "theorems": {
     "CompetitionPurpose.benefit_equals_cost_iff_equal_growth": [
       "Classical.choice",
@@ -89,6 +91,44 @@
     ],
     "CompetitionPurpose.half_discount_satisfies_condition": [],
     "CompetitionPurpose.higher_growth_increases_share": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.identification_choice_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.identification_example_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.identification_example_hypotheses_credible": [
+      "propext"
+    ],
+    "CompetitionPurpose.identification_example_sets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.identification_known_constraints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.identification_known_intersection": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.identification_persistent_implies_independent": [],
+    "CompetitionPurpose.identification_strict_and_tied_boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.identification_unaffordable_menu": [
+      "Classical.choice",
       "Quot.sound",
       "propext"
     ],
@@ -236,6 +276,49 @@
       "propext"
     ],
     "CompetitionPurpose.renewal_quarter_and_one_ties": [],
+    "CompetitionPurpose.robust_equivalent_worlds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.robust_finite_projections": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.robust_joint_inversion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.robust_nonnegative_return_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.robust_reversed_record": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.robust_shared_implies_varying": [],
+    "CompetitionPurpose.robust_shift_invariance": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.robust_singleton_at_upper_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.robust_strict_separation_bounds": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.robust_two_observation_models": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "CompetitionPurpose.same_policy_same_fitness": [],
     "CompetitionPurpose.same_policy_same_trajectory": [],
     "CompetitionPurpose.storage_constant_surplus_closed": [
@@ -309,5 +392,5 @@
       "propext"
     ]
   },
-  "verified_at_utc": "2026-12-06T12:46:58.457350+00:00"
+  "verified_at_utc": "2026-12-06T13:20:55.686201+00:00"
 }

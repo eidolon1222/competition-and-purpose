@@ -1,0 +1,36 @@
+family,case,compatible_values,exact_intervals_json
+conditional_renewal,r=0; action=N,"[0,1]","[{""lower"":""0"",""upper"":""1""}]"
+conditional_renewal,r=0; action=D,"[1,inf)","[{""lower"":""1"",""upper"":null}]"
+conditional_renewal,r=1/4; action=N,"[0,3/4]","[{""lower"":""0"",""upper"":""3/4""}]"
+conditional_renewal,r=1/4; action=D,"[3/4,inf)","[{""lower"":""3/4"",""upper"":null}]"
+conditional_renewal,r=1/2; action=N,"[0,1/2]","[{""lower"":""0"",""upper"":""1/2""}]"
+conditional_renewal,r=1/2; action=D,"[1/2,inf)","[{""lower"":""1/2"",""upper"":null}]"
+conditional_renewal,r=1; action=N,"[0,0]","[{""lower"":""0"",""upper"":""0""}]"
+conditional_renewal,r=1; action=D,"[0,inf)","[{""lower"":""0"",""upper"":null}]"
+conditional_renewal,r=3/2; action=N,empty,[]
+conditional_renewal,r=3/2; action=D,"[0,inf)","[{""lower"":""0"",""upper"":null}]"
+repetition,after observation 1,"[0,inf)","[{""lower"":""0"",""upper"":null}]"
+repetition,after observation 2,"[0,inf)","[{""lower"":""0"",""upper"":null}]"
+repetition,after observation 3,"[0,inf)","[{""lower"":""0"",""upper"":null}]"
+intervention,after observation 1,"[7/10,inf)","[{""lower"":""7/10"",""upper"":null}]"
+intervention,after observation 2,"[7/10,4/5]","[{""lower"":""7/10"",""upper"":""4/5""}]"
+off_path,observed_response_only,"[1/4,inf)","[{""lower"":""1/4"",""upper"":null}]"
+off_path,conditioned_on_complete_policy,"[1,inf)","[{""lower"":""1"",""upper"":null}]"
+public_information,action_only,"[1/4,inf)","[{""lower"":""1/4"",""upper"":null}]"
+public_information,action_and_response,"[1,inf)","[{""lower"":""1"",""upper"":null}]"
+restricted_hypotheses,independent,"[1/4,5/4]","[{""lower"":""1/4"",""upper"":""5/4""}]"
+restricted_hypotheses,shared,"[1/4,1/2] U [1,5/4]","[{""lower"":""1/4"",""upper"":""1/2""},{""lower"":""1"",""upper"":""5/4""}]"
+restricted_hypotheses,persistent hypothesis A,"[1/4,1/2]","[{""lower"":""1/4"",""upper"":""1/2""}]"
+restricted_hypotheses,persistent hypothesis B,"[1,5/4]","[{""lower"":""1"",""upper"":""5/4""}]"
+all_four_conventions,independent,"[1/4,5/4]","[{""lower"":""1/4"",""upper"":""5/4""}]"
+all_four_conventions,shared,"[1/4,5/4]","[{""lower"":""1/4"",""upper"":""5/4""}]"
+all_four_conventions,persistent hypothesis RR,empty,[]
+all_four_conventions,persistent hypothesis RX,"[1,5/4]","[{""lower"":""1"",""upper"":""5/4""}]"
+all_four_conventions,persistent hypothesis XR,"[1/4,1/2]","[{""lower"":""1/4"",""upper"":""1/2""}]"
+all_four_conventions,persistent hypothesis XX,"[1/4,5/4]","[{""lower"":""1/4"",""upper"":""5/4""}]"
+joint_inconsistency,independent,"[1/4,3/4]","[{""lower"":""1/4"",""upper"":""3/4""}]"
+joint_inconsistency,shared,empty,[]
+joint_inconsistency,persistent hypothesis A,empty,[]
+joint_inconsistency,persistent hypothesis B,empty,[]
+misstated_cost,assumed_costs,empty,[]
+misstated_cost,corrected_costs,"[1/4,1/2]","[{""lower"":""1/4"",""upper"":""1/2""}]"
