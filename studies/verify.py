@@ -13,6 +13,7 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / "studies"
+LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
@@ -109,7 +110,7 @@ def python_checks(n, dst):
           flush=True)
 
 
-def lean_checks(item, dst):
+def lean_checks(item, dst, env):
     source, audit = item["lean_source"], item["lean_audit"]
     source_text = (dst / f"{source}.lean").read_text()
     expected = re.findall(r"^theorem\s+(\w+)", source_text, flags=re.MULTILINE)
@@ -118,9 +119,9 @@ def lean_checks(item, dst):
             f"Unpermitted declaration or proof shortcut: {source}")
     with tempfile.TemporaryDirectory() as output:
         run(["lean", "-DwarningAsError=true", "-o", str(Path(output) / f"{source}.olean"),
-             f"{source}.lean"], dst)
+             f"{source}.lean"], dst, env)
         text = run(["lean", "-DwarningAsError=true", f"{audit}.lean"], dst,
-                   os.environ | {"LEAN_PATH": output})
+                   env | {"LEAN_PATH": output})
     if (dst / "LEAN-AUDIT.txt").exists():
         require(text == (dst / "LEAN-AUDIT.txt").read_bytes(), f"Lean replay drift: {source}")
     theorem_names = []
@@ -142,8 +143,12 @@ def main():
             "Expected CP009 through CP015 exactly once")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
+    # Extracted studies run outside formal/, so Elan cannot discover its
+    # lean-toolchain by walking parent directories. Pin that same version
+    # explicitly for every subprocess without modifying any user default.
     if mode == "lean":
-        require(b"version 4.19.0," in run(["lean", "--version"], ROOT), "Lean 4.19.0 required")
+        lean_env = os.environ | {"ELAN_TOOLCHAIN": LEAN_TOOLCHAIN.read_text().strip()}
+        require(b"version 4.19.0," in run(["lean", "--version"], ROOT, lean_env), "Lean 4.19.0 required")
     with tempfile.TemporaryDirectory() as work:
         for item in registry:
             n = item["run"]
@@ -156,7 +161,7 @@ def main():
             elif mode == "python":
                 python_checks(n, dst)
             elif mode == "lean":
-                lean_checks(item, dst)
+                lean_checks(item, dst, lean_env)
     print(f"All seven exact archive pins and registered {mode} checks passed.")
 
 
