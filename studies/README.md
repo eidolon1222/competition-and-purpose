@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP023
+# Competition and Purpose: CP009–CP024
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -23,11 +23,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP021: recipient audit](#cp021-recipient-audit) | [Exact archive](archives/competition-purpose-cp021-recipient-audit.zip) | When does sampling attempts instead of claims skew detection? |
 | [CP022: audit exploration](#cp022-audit-exploration) | [Exact archive](archives/competition-purpose-cp022-audit-exploration.zip) | Can a two-slot audit both find likely mistakes and estimate their frequency? |
 | [CP023: audit resolution](#cp023-audit-resolution) | [Exact archive](archives/competition-purpose-cp023-audit-resolution.zip) | Can a complete census distinguish payment errors from incomplete proof? |
+| [CP024: selective resolution](#cp024-selective-resolution) | [Exact archive](archives/competition-purpose-cp024-selective-resolution.zip) | Can randomized reviews estimate a rate when mistakes are harder to verify? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP023 are isolated, executable studies rather
+registration. CP010–CP024 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -149,3 +150,15 @@ the later headline flag count. Nine focused Python tests and six Lean
 statements distinguish finite completion counts, formal bounds, and
 procedural field motivation from empirical rates.
 [Next: separate selection and evidence-resolution weights](../prompts/023-next-research-step.md).
+
+## CP024: selective resolution
+
+The same two audit slots reach every claim with positive probability, yet
+the selection-only weighted mean is 1/12 when mistakes resolve at 1/4
+and the actual synthetic rate is 1/3. Correct joint weighting recovers
+the mean under a known positive resolution law, but can yield a few
+extreme draws. In a blind control, two different underlying rates generate
+the same entire labeled observation law. Eight focused Python tests and
+six Lean statements preserve these distinctions; no real response rates
+or payment outcomes are inferred.
+[Next: compare evidence channels at the same cost](../prompts/024-next-research-step.md).

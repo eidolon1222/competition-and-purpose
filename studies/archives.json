@@ -159,5 +159,16 @@
     "sha256": "d66c1be6dfa77be0b4c6a43907b1160354f5dc8b0d6fede438c70863fa4fffd0",
     "theorems": 6,
     "title": "audit-resolution"
+  },
+  {
+    "archive": "competition-purpose-cp024-selective-resolution.zip",
+    "bytes": 18281,
+    "lean_audit": "TwoStageAudit",
+    "lean_source": "TwoStageFormal",
+    "prompt_member": "prompts/024-next-research-step.md",
+    "run": "024",
+    "sha256": "938cc7bef406208a037f8b4bf807b80fab3438d95a90fbfcffbfaead30a6f27a",
+    "theorems": 6,
+    "title": "selective-resolution"
   }
 ]
