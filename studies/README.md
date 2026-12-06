@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP019
+# Competition and Purpose: CP009–CP020
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -19,11 +19,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP017: dated collection](#cp017-dated-collection) | [Exact archive](archives/competition-purpose-cp017-dated-collection.zip) | Can the same funded payment still pay after later or imperfect settlement? |
 | [CP018: receipt identification](#cp018-receipt-identification) | [Exact archive](archives/competition-purpose-cp018-receipt-identification.zip) | Can identical collected totals call for opposite remedies? |
 | [CP019: selective repair](#cp019-selective-repair) | [Exact archive](archives/competition-purpose-cp019-selective-repair.zip) | Can the same number of payment repairs deliver different service? |
+| [CP020: attempt lineage](#cp020-attempt-lineage) | [Exact archive](archives/competition-purpose-cp020-attempt-lineage.zip) | How much does an instrument count reveal about who was paid? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP019 are isolated, executable studies rather
+registration. CP010–CP020 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -80,6 +81,17 @@ higher-scored cases raises score from five to seven without changing the
 payment count. The choice bridge needs uniform rate transport, not just
 a known count; Lean proves discrete feasibility but no empirical effects.
 [Next: distinguish a claim from its payment attempts](../prompts/019-next-research-step.md).
+
+## CP020: attempt lineage
+
+In a synthetic linked cohort, 100 gross instruments can represent 90–100
+unique issued claims. Exact linkage identifying six retries narrows this
+to 94, but does not identify additional net settlements. At equal capacity,
+first release reaches three more distinct claims while the realized
+net-settlement difference may favor either repair by up to three.
+Six Lean checks cover the conditional count and completion logic,
+not any bank ledger, institutional effect, or real recipient.
+[Next: audit recipient confirmation](../prompts/020-next-research-step.md).
 
 ## Reproduce
 

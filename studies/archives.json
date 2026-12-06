@@ -115,5 +115,16 @@
     "sha256": "7a9b3de16437e32f8926e3a68f1462a5bd49e3b1fe4b44f6d39f3985328545bb",
     "theorems": 6,
     "title": "selective-repair"
+  },
+  {
+    "archive": "competition-purpose-cp020-attempt-lineage.zip",
+    "bytes": 21648,
+    "lean_audit": "AttemptAudit",
+    "lean_source": "AttemptFormal",
+    "prompt_member": "prompts/020-next-research-step.md",
+    "run": "020",
+    "sha256": "d50cc22aa6e365de1b62dcabfc8af8b193153438c6abd6e218824c603070e5e6",
+    "theorems": 6,
+    "title": "attempt-lineage"
   }
 ]
