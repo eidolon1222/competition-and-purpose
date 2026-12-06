@@ -86,4 +86,36 @@ The project distinguishes **a source asserting a claim** from **evidence that th
 4. **S3–S5:** compare the project with existing arguments and formal models.
 5. **S6–S7:** consider extensions after the central model is clearly specified.
 
-Machine-readable citations are in [references.bib](../bibliography/references.bib). This is an initial primary-source bibliography, not a systematic literature review or a claim that all relevant publications have been collected.
+Machine-readable citations are in [references.bib](../bibliography/references.bib). This is a focused primary-source bibliography, not a systematic literature review or a claim that all relevant publications have been collected. For the investment extension, read S8–S9; S10–S11 guide later convergence and commitment questions.
+
+## S8. Roijers and colleagues, Multi-Objective Sequential Decision-Making (2013)
+
+**Diederik M. Roijers, Peter Vamplew, Shimon Whiteson, and Richard Dazeley.** "A Survey of Multi-Objective Sequential Decision-Making." *Journal of Artificial Intelligence Research* 48, 67–113, 2013.
+
+[Author-hosted paper](https://roijers.info/pub/roijers13a.pdf)
+
+**Use:** establishes prior work and terminology for multiobjective policies and solution sets. Our deterministic, every-round constraints should not be confused with expected outcomes from randomized mixtures. Frontier computation itself is not a novelty claim.
+
+## S9. Li, Ju, and Shroff, Exact Pareto Fronts (2025)
+
+**Yining Li, Peizhong Ju, and Ness Shroff.** "How to Find the Exact Pareto Front for Multi-Objective MDPs?" *ICLR*, 2025.
+
+[Official proceedings](https://proceedings.iclr.cc/paper_files/paper/2025/hash/f8290ccc2905538be1a7f7914ccef629-Abstract-Conference.html)
+
+**Use:** further evidence that exact-front computation is established research. Their geometric and almost-sure structural results must not be assumed for this project's deliberately tied, deterministic integer examples.
+
+## S10. Turner and Tadepalli, Retargetable Decision-Makers (2022)
+
+**Alexander Matt Turner and Prasad Tadepalli.** "Parametrically Retargetable Decision-Makers Tend To Seek Power." *NeurIPS*, 2022.
+
+[Official paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/cb3658b9983f677670a246c46ece553d-Paper-Conference.pdf)
+
+**Use:** extends the instrumental-convergence discussion beyond a narrow optimal-policy setting using a specified retargetability condition. Its scope motivates caution when moving from a conditional decision-model result to claims about actual learned systems.
+
+## S11. Tennenholtz, Program Equilibrium (2004)
+
+**Moshe Tennenholtz.** "Program equilibrium." *Games and Economic Behavior* 49(2), 363–373, 2004.
+
+[DOI](https://doi.org/10.1016/j.geb.2004.02.002) · [Author's university record](https://cris.technion.ac.il/en/publications/program-equilibrium/)
+
+**Use:** motivates a later question about inspectable programs and commitment. The relevant inspection/execution assumptions would have to be modeled; the result does not confer an unexplained cooperation bonus on a preferred goal type.

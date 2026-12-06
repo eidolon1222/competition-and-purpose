@@ -95,7 +95,7 @@ def main() -> int:
                 path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
                 for path in sorted(source_files)
             },
-            "scope": "Finite-time natural/integer arithmetic, deterministic behavior, and cleared payoff inequalities; no real-valued convergence or complete infinite-game formalization.",
+            "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs; no real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
         }
         if args.record:
             evidence = ROOT / "verification"

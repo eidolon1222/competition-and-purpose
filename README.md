@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: initial research baseline.** The current models show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: version 0.2 — exact investment choices added.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
 ## Start here
 
@@ -12,9 +12,9 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Follow the [roadmap](docs/roadmap.md) to move beyond the baseline.
+5. Read the [latest research update](docs/updates/001-investment-frontier.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/001-removable-storage.md).
 
-The [verification record](docs/validation.md) distinguishes checks actually completed from future work.
+The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
 ## What this project tests
 
@@ -47,9 +47,19 @@ w_G = 1 + r - c + b
 | Neutral | `c = b` | Relative shares remain constant. |
 | Purpose-favoring | `b > c` | The alternative-purpose type gains share. |
 
-**The benefit is an input, not a discovery.** These three cases check the model and identify its boundary. They do not show that a real institution can generate the benefit. The next research milestone is to derive benefits and costs from a strategic interaction in which both agent types can optimize, cooperate, and respond.
+**The benefit is an input, not a discovery.** These three cases check the model and identify its boundary. They do not show that a real institution can generate the benefit. The investment extension below derives a resource cost from actual choices; cooperation and strategic interaction remain later milestones.
 
 A separate repeated-game calculation illustrates when restraint can be sustained in an indefinitely repeated Prisoner's Dilemma. It does not establish that a real population will coordinate, that preferences change, or that all competitive pressures can be controlled.
+
+## The exact investment model
+
+The planner earns income, pays maintenance, and chooses research spending. A recurring goal requirement must be met in every round. All comparisons use the same physical rules and an exactly optimized resource reference. The model reports capability separately and retains executable witnesses for its Pareto endpoints.
+
+For each recurring goal floor, it asks: **how many terminal resources can be retained while matching the reference capability?** The difference from the unrestricted optimum is the goal's resource opportunity cost.
+
+The supplied grid contains 100 world/horizon/goal-floor combinations, including infeasible cases. In the eight-round case with one unit of goal spending per round, productive research gives a resource cost of 8. A fixed storage bottleneck permits a zero-cost tie by replacing discarded resources. Removing that storage limit restores the cost. These are finite allocation results, not competitive-survival claims.
+
+See the [model specification](docs/investment-model.md), [results and interpretation](docs/updates/001-investment-frontier.md), and [example artifacts](examples/investment/). The next challenge lets the planner buy additional storage instead of treating the favorable bottleneck as permanent.
 
 ## Run it
 
@@ -62,6 +72,7 @@ python -m unittest discover -s tests -v
 python -m competition_purpose run --config configs/selection_baselines.json --output results/baseline
 python -m competition_purpose sweep --config configs/selection_sweep.json --output results/sweep
 python -m competition_purpose game --discount 1/2
+python -m competition_purpose invest --config configs/investment_frontier.json --output results/investment
 ```
 
 The experiments produce tabular results, metadata, and SVG figures. Open an SVG in a browser to inspect it. Generated files under `results/` are excluded from Git by default; the checked baseline results are kept under [`examples/`](examples/README.md).
@@ -79,13 +90,14 @@ From the project root, `python formal/verify.py` also checks audit coverage and 
 
 | Path | Purpose |
 | --- | --- |
-| `competition_purpose/` | Selection model, game calculation, and command-line interface. |
+| `competition_purpose/` | Selection, repeated-game, exact investment models, and command-line interface. |
 | `configs/` | Explicit, reviewable experimental assumptions. |
 | `tests/` | Independent arithmetic and behavioral checks. |
 | `formal/` | Lean sources, pinned toolchain, and build instructions. |
-| `docs/` | Protocol, proofs, glossary, student guide, roadmap, and validation. |
+| `docs/` | Protocols, results, proofs, student guide, research agenda, advisory workflow, and validation. |
+| `prompts/` | A detailed continuation task after every substantial research addition. |
 | `bibliography/` | Primary sources and bibliographic metadata. |
-| `examples/` | A reproducible snapshot of the initial experiments. |
+| `examples/` | Reproducible snapshots of the selection and exact investment experiments. |
 | `.github/` | Automated checks and research issue templates. |
 
 ## Research standards
@@ -105,6 +117,6 @@ This foundation was developed with AI assistance. The owner should understand an
 
 The primary reading is Land's *Against Orthogonality* (2013), considered alongside the orthogonality and instrumental-convergence literature. See the [annotated bibliography](bibliography/README.md) for source links and limitations.
 
-The next substantive contribution is an endogenous cooperation model: can an alternative purpose create a credible commitment that remains useful after an intelligence optimizer is allowed to find its best response?
+The immediate next contribution makes a storage bottleneck removable at an explicit cost, available equally to every policy. A later interacting game asks whether a commitment remains useful when every competing type can adopt it and best-respond. Follow the [latest continuation prompt](prompts/README.md) for the next executable task.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. No publication license has been selected for this initial research draft.

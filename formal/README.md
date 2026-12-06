@@ -2,8 +2,9 @@
 
 **Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
 
-This directory contains 16 elementary theorem declarations for the project's
-baseline models. All three source modules compiled successfully. The recorded
+This directory contains 23 elementary theorem declarations: 16 for the initial
+baseline and seven conditional investment-accounting results. All four source
+modules compiled successfully. The recorded
 evidence is in [`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
 [`verification/axioms.txt`](verification/axioms.txt).
@@ -32,7 +33,7 @@ lake build --wfail
 lake env lean ProofAudit.lean
 ```
 
-`verify.py` checks that every theorem declared in the project's three modules
+`verify.py` checks that every theorem declared in the project's source modules
 appears in the compiled audit and that its axiom dependencies are restricted to
 `propext`, `Classical.choice`, and `Quot.sound`. These are standard Lean logical
 axioms. There are no project-specific axioms, unfinished proof placeholders, or
@@ -55,6 +56,7 @@ python formal/verify.py --record
 | `Selection.lean` | Closed-form population weights; positivity; weak and strict growth comparisons; neutral relative weights; one-step share comparison; cost-benefit boundary. | Natural-number weights and multipliers, plus integer cost-benefit algebra. No formal proof of a real-valued limit. |
 | `Behavior.lean` | Identical policies imply identical trajectories and common fitness scores; distinct goal labels can produce the same observations. | Deterministic environment. Goal labels do not establish consequential preferences. |
 | `RepeatedGame.lean` | Strict one-shot dominance for the selected payoff table; superiority of mutual coordination; the exact cleared-denominator discount threshold. | Does not formalize an infinite extensive-form game or subgame perfection. |
+| `Investment.lean` | Resource conservation; one-step feasibility/resource dominance; exact uncapped pathwise goal cost; the recurrent-floor lower bound; a storage-surplus identity. | Income and maintenance/research schedules are supplied. Does not verify the Python optimizer, Pareto-frontier computation, full capability model, or a strategic interaction. |
 
 The handwritten proofs, the bridge to rational growth factors, and the precise
 interpretation of these statements are in
@@ -75,3 +77,35 @@ avoids silently rounding fractions.
 The model starts with growth factors already supplied. No theorem establishes
 that intelligence as a terminal objective causes the larger growth factor.
 Establishing or challenging that relationship is a later research milestone.
+
+## Investment extension: exact theorem boundary
+
+The protocol is in [`docs/investment-model.md`](../docs/investment-model.md).
+The seven new theorem declarations implement four related propositions:
+
+| Proposition | Lean declaration | Exact statement and assumptions |
+|---|---|---|
+| F1: budget conservation | `investment_budget_conservation` | Given an affordable action, retained resources + discarded resources + expense + goal spending equals resources + income. `expense` is the combined maintenance and chosen research cost. Storage may be capped or uncapped. |
+| F2: monotonicity | `investment_lower_goal_preserves_feasibility_and_resources` | With common income, research/maintenance expense, and storage rule, increasing initial resources and reducing goal spending preserves affordability and cannot reduce next resources. |
+| F3a: exact pathwise cost | `uncapped_investment_exact_goal_cost` | For a feasible finite uncapped path, removing goal spending while keeping the income and expense schedules increases terminal resources by exactly cumulative goal spending. |
+| F3b: validity of the comparison | `uncapped_zero_goal_schedule_feasible` | The zero-goal path used in F3a is itself affordable at every round. |
+| F3c: cumulative minimum | `cumulative_goal_at_least_floor` | A floor `q` met each round implies at least `T*q` cumulative goal spending over `T` rounds. |
+| F3d: pathwise lower bound | `uncapped_investment_goal_floor_cost` | Under F3a and the recurring floor, the zero-goal mimic retains at least `T*q` additional terminal resources. |
+| F4: purpose from surplus | `investment_goal_from_surplus_changes_only_discarded` | If the budget pays the chosen expense and goal spending while still filling storage, both the goal and zero-goal paths retain the same full store; their discarded resources differ by exactly the goal spending. |
+
+The one-step theorem F2 supports a handwritten induction justifying the solver's
+use of `g=q` under the protocol's monotone dynamics. F3 formalizes a complete
+finite pathwise induction for the **uncapped** case. The optimized-value bound
+`V(0,kappa)-V(q,kappa) >= T*q` follows by applying that pathwise result to an
+optimizing constrained path, but the existence of the optimum, correctness of
+the dynamic program, and the general optimized-value theorem are not formalized
+here.
+
+The schedule abstraction is deliberate: shared research fixes the capability
+path and therefore its income sequence. The Lean file assumes those common
+sequences; it does not prove that the Python transition implements the capability
+production function or its time-varying limits.
+
+F4 identifies a zero-opportunity-cost use of otherwise discarded resources.
+It does not establish survival despite a net competitive sacrifice or show
+that the imposed storage bottleneck remains binding when expansion is allowed.

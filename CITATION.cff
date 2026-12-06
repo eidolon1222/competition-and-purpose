@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this project, cite the source revision and the primary literature separately."
 title: "Competition and Purpose: Conditional Models of Competitive Selection"
 type: software
-version: 0.1.0
+version: 0.2.0
 repository-code: "https://github.com/eidolon1222/competition-and-purpose"
 authors:
   - family-names: "eidolon1222"

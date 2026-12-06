@@ -90,4 +90,3 @@ Each prompt must be executable by a future assistant without relying on chat mem
 Use the current Git commit when available. If including the prompt itself would make the identifier circular, identify a completed implementation commit and direct the next assistant to resolve the actual remote head. Do not invent a commit or claim future checks have passed.
 
 See the [research agenda](research-agenda.md) for priorities and the [prompt index](../prompts/README.md) for the latest detailed task.
-

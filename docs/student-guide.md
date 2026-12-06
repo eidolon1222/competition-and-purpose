@@ -120,7 +120,7 @@ A test passing is useful evidence that a program meets the tested conditions. It
 
 A large simulation can contain many assumptions that are difficult to notice. A small model lets us ask which assumption caused the result.
 
-If the small model cannot reproduce a known calculation, a complicated version will not be trustworthy. Once the baseline is checked, the next task is to let agents choose investments and cooperation strategies. That is where the substantive argument becomes more demanding.
+If the small model cannot reproduce a known calculation, a complicated version will not be trustworthy. The investment extension now chooses research actions exactly. Cooperation between optimizing agents remains a later stage.
 
 ## How to investigate a result
 
@@ -148,3 +148,69 @@ That is already a useful research note because it separates an outcome from an i
 - Does the goal remain visible in actual decisions, or only in an objective label?
 
 The [glossary](glossary.md) explains technical terms. The [roadmap](roadmap.md) identifies the next concrete tasks and what would count as completing them.
+
+## The new experiment: calculate the actual tradeoff
+
+The initial model gives the types their growth rates. The investment model instead asks the computer to find the best sequence of research choices under a resource budget.
+
+There are three separate quantities:
+
+| Quantity | What it means in this model |
+| --- | --- |
+| Resources | Units available to store or spend. |
+| Capability | An abstract research level that affects income and a stipulated threshold-task score. |
+| Goal spending | Units actually spent on the additional purpose each round. |
+
+Capability is not inferred from wealth. Neither the abstract research level nor its toy task score is a measured human or AI intelligence score.
+
+Suppose we require one unit of goal spending **every round**. The computer finds the greatest final resource stock compatible with that requirement and a common capability target. It also solves the same problem with no required goal spending.
+
+The difference is the **opportunity cost**: what the purpose costs in the best achievable resource outcome. The comparison uses the best finite plan, so a badly chosen reference strategy cannot manufacture the result.
+
+Run:
+
+~~~bash
+python -m competition_purpose invest --config configs/investment_frontier.json --output results/investment
+~~~
+
+### A worked example you can explain
+
+Start a round with 4 stored units. Earn 2, pay 1 for maintenance, and suppose storage can hold only 4. In this example capability is already at its allowed ceiling.
+
+Without goal spending, 5 units remain: keep 4 and discard 1.
+
+With goal spending of 1, exactly 4 remain: keep 4 and discard nothing.
+
+Both paths reach the same next resource and capability state. The goal spending is real, but its opportunity cost is zero **under that fixed storage limit**. It uses something the model would otherwise force the planner to lose.
+
+Now remove the storage limit. The zero-goal path can keep 5, while the goal-spending path keeps 4. The one-unit difference becomes a genuine opportunity cost.
+
+That is why the next task asks whether a capable planner could buy more storage. A favorable example that disappears once this option is available has taught us which assumption was doing the work.
+
+### What the eight-round results say
+
+These rows require one unit of spending each round and preserve the same terminal capability as their resource reference.
+
+| Environment | Reference resources | Resources with the goal | Opportunity cost |
+| --- | ---: | ---: | ---: |
+| Productive research, unlimited storage | 54 | 46 | 8 |
+| Fixed capability and storage ceilings | 4 | 4 | 0 |
+| Same capability ceiling, unlimited storage | 12 | 4 | 8 |
+| Storage opens after the third round | 9 | 4 | 5 |
+| No operating surplus | 4 | Infeasible | Undefined |
+
+“Infeasible” is not the same as finishing with zero. It means no available plan can meet the requirement for the full horizon.
+
+The model also checks whether a plan retains resources only by giving up capability. For example, spending 3 per round in the productive-research world can remain feasible for eight rounds, but ends at capability 2; it cannot match the reference capability 8.
+
+### What a Pareto frontier means here
+
+A resource/capability endpoint is on the frontier when no feasible endpoint offers at least as much of both quantities and strictly more of one. Some plans retain more cash; others finish with more capability. Reporting both prevents us from choosing whichever definition of success makes an argument look strongest.
+
+Each exported frontier endpoint has a **witness**: the actual sequence of research decisions and the spending/accounting rows that reach it. You can inspect how a result happened.
+
+### What you can honestly say about this addition
+
+> We replaced assumed growth costs with an exact finite investment problem. Recurring purpose spending has a positive resource cost with unlimited storage, but it can use otherwise discarded surplus under fixed bottlenecks. We have not shown that those bottlenecks are permanent or that the resulting plans survive competition.
+
+The [detailed update](updates/001-investment-frontier.md) separates proof, computation, and limitations. The [research agenda](research-agenda.md) explains what would make the project more substantial, and the [prompt index](../prompts/README.md) contains the next executable research task.

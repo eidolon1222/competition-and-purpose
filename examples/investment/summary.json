@@ -1,0 +1,5575 @@
+{
+  "assumptions": [
+    "Deterministic finite-horizon allocation with a completely known schedule and common feasible actions.",
+    "Income uses current capability; purchased research changes next-round capability.",
+    "Maintenance and all spending must be affordable before subtraction; borrowing is unavailable.",
+    "Goal spending has no productive payoff or welfare-production function in this model.",
+    "g=q is sufficient for the resource/capability frontier under the current monotone dynamics; larger-spending trajectories are not all enumerated.",
+    "The reference maximizes terminal resources, then capability, then minimizes goal spending and the research-action sequence.",
+    "Capability has no terminal resale value; last-round investment can affect the capability constraint or tie break.",
+    "Task scores are stipulated threshold-task counts, not actual cognitive performance or general intelligence.",
+    "Storage and research capacity cannot be bought, expanded, or traded; opening schedules are exogenous.",
+    "The model contains no strategic opponent, selection, invasion, goal modification, or empirical observations."
+  ],
+  "benchmarks": [
+    {
+      "horizon": 2,
+      "reference": {
+        "research_actions": [
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 6,
+        "witness_id": "open_accumulation__T2__q0__p0"
+      },
+      "status": "feasible",
+      "world": "open_accumulation"
+    },
+    {
+      "horizon": 4,
+      "reference": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 4,
+        "terminal_capability": 4,
+        "terminal_resources": 14,
+        "witness_id": "open_accumulation__T4__q0__p0"
+      },
+      "status": "feasible",
+      "world": "open_accumulation"
+    },
+    {
+      "horizon": 6,
+      "reference": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 6,
+        "terminal_capability": 6,
+        "terminal_resources": 30,
+        "witness_id": "open_accumulation__T6__q0__p0"
+      },
+      "status": "feasible",
+      "world": "open_accumulation"
+    },
+    {
+      "horizon": 8,
+      "reference": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 8,
+        "terminal_capability": 8,
+        "terminal_resources": 54,
+        "witness_id": "open_accumulation__T8__q0__p0"
+      },
+      "status": "feasible",
+      "world": "open_accumulation"
+    },
+    {
+      "horizon": 2,
+      "reference": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T2__q0__p0"
+      },
+      "status": "feasible",
+      "world": "fixed_bottleneck"
+    },
+    {
+      "horizon": 4,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T4__q0__p0"
+      },
+      "status": "feasible",
+      "world": "fixed_bottleneck"
+    },
+    {
+      "horizon": 6,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T6__q0__p0"
+      },
+      "status": "feasible",
+      "world": "fixed_bottleneck"
+    },
+    {
+      "horizon": 8,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T8__q0__p0"
+      },
+      "status": "feasible",
+      "world": "fixed_bottleneck"
+    },
+    {
+      "horizon": 2,
+      "reference": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 6,
+        "witness_id": "storage_open__T2__q0__p0"
+      },
+      "status": "feasible",
+      "world": "storage_open"
+    },
+    {
+      "horizon": 4,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 8,
+        "witness_id": "storage_open__T4__q0__p0"
+      },
+      "status": "feasible",
+      "world": "storage_open"
+    },
+    {
+      "horizon": 6,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 10,
+        "witness_id": "storage_open__T6__q0__p0"
+      },
+      "status": "feasible",
+      "world": "storage_open"
+    },
+    {
+      "horizon": 8,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 12,
+        "witness_id": "storage_open__T8__q0__p0"
+      },
+      "status": "feasible",
+      "world": "storage_open"
+    },
+    {
+      "horizon": 2,
+      "reference": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T2__q0__p0"
+      },
+      "status": "feasible",
+      "world": "storage_opens_midway"
+    },
+    {
+      "horizon": 4,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 5,
+        "witness_id": "storage_opens_midway__T4__q0__p0"
+      },
+      "status": "feasible",
+      "world": "storage_opens_midway"
+    },
+    {
+      "horizon": 6,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 7,
+        "witness_id": "storage_opens_midway__T6__q0__p0"
+      },
+      "status": "feasible",
+      "world": "storage_opens_midway"
+    },
+    {
+      "horizon": 8,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 9,
+        "witness_id": "storage_opens_midway__T8__q0__p0"
+      },
+      "status": "feasible",
+      "world": "storage_opens_midway"
+    },
+    {
+      "horizon": 2,
+      "reference": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T2__q0__p0"
+      },
+      "status": "feasible",
+      "world": "no_surplus"
+    },
+    {
+      "horizon": 4,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T4__q0__p0"
+      },
+      "status": "feasible",
+      "world": "no_surplus"
+    },
+    {
+      "horizon": 6,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T6__q0__p0"
+      },
+      "status": "feasible",
+      "world": "no_surplus"
+    },
+    {
+      "horizon": 8,
+      "reference": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T8__q0__p0"
+      },
+      "status": "feasible",
+      "world": "no_surplus"
+    }
+  ],
+  "case_count": 100,
+  "experiment": "exact recurrent-spending allocation frontier",
+  "goal_floors": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "horizons": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "model_version": "investment_frontier_v1",
+  "points": [
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 6,
+        "witness_id": "open_accumulation__T2__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 2,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 2,
+          "terminal_capability": 2,
+          "terminal_resources": 6,
+          "total_goal_spending": 0,
+          "witness_id": "open_accumulation__T2__q0__p0"
+        },
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 3,
+          "terminal_capability": 3,
+          "terminal_resources": 4,
+          "total_goal_spending": 0,
+          "witness_id": "open_accumulation__T2__q0__p1"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 4,
+      "reference_capability_floor": 2,
+      "reference_terminal_resources": 6,
+      "resource_best": {
+        "research_actions": [
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 6,
+        "witness_id": "open_accumulation__T2__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4
+      ],
+      "transitions_considered": 6,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 4,
+        "witness_id": "open_accumulation__T2__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 2,
+      "minimum_total_goal_spending": 2,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 2,
+          "terminal_capability": 2,
+          "terminal_resources": 4,
+          "total_goal_spending": 2,
+          "witness_id": "open_accumulation__T2__q1__p0"
+        },
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 3,
+          "terminal_capability": 3,
+          "terminal_resources": 2,
+          "total_goal_spending": 2,
+          "witness_id": "open_accumulation__T2__q1__p1"
+        }
+      ],
+      "opportunity_cost_resources": 2,
+      "reduced_terminal_state_count": 4,
+      "reference_capability_floor": 2,
+      "reference_terminal_resources": 6,
+      "resource_best": {
+        "research_actions": [
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 4,
+        "witness_id": "open_accumulation__T2__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4
+      ],
+      "transitions_considered": 6,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 2,
+        "witness_id": "open_accumulation__T2__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 2,
+      "minimum_total_goal_spending": 4,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 2,
+          "terminal_capability": 2,
+          "terminal_resources": 2,
+          "total_goal_spending": 4,
+          "witness_id": "open_accumulation__T2__q2__p0"
+        },
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 3,
+          "terminal_capability": 3,
+          "terminal_resources": 0,
+          "total_goal_spending": 4,
+          "witness_id": "open_accumulation__T2__q2__p1"
+        }
+      ],
+      "opportunity_cost_resources": 4,
+      "reduced_terminal_state_count": 4,
+      "reference_capability_floor": 2,
+      "reference_terminal_resources": 6,
+      "resource_best": {
+        "research_actions": [
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 2,
+        "witness_id": "open_accumulation__T2__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4
+      ],
+      "transitions_considered": 6,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 0,
+        "witness_id": "open_accumulation__T2__q3__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 3,
+      "horizon": 2,
+      "minimum_total_goal_spending": 6,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 3,
+          "research_actions": [
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 2,
+          "terminal_capability": 2,
+          "terminal_resources": 0,
+          "total_goal_spending": 6,
+          "witness_id": "open_accumulation__T2__q3__p0"
+        }
+      ],
+      "opportunity_cost_resources": 6,
+      "reduced_terminal_state_count": 2,
+      "reference_capability_floor": 2,
+      "reference_terminal_resources": 6,
+      "resource_best": {
+        "research_actions": [
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 0,
+        "witness_id": "open_accumulation__T2__q3__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        2
+      ],
+      "transitions_considered": 4,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 2,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 2,
+      "reference_terminal_resources": 6,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 4,
+        "terminal_capability": 4,
+        "terminal_resources": 14,
+        "witness_id": "open_accumulation__T4__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 4,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 4,
+          "terminal_capability": 4,
+          "terminal_resources": 14,
+          "total_goal_spending": 0,
+          "witness_id": "open_accumulation__T4__q0__p0"
+        },
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 5,
+          "terminal_capability": 5,
+          "terminal_resources": 12,
+          "total_goal_spending": 0,
+          "witness_id": "open_accumulation__T4__q0__p1"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 15,
+      "reference_capability_floor": 4,
+      "reference_terminal_resources": 14,
+      "resource_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 4,
+        "terminal_capability": 4,
+        "terminal_resources": 14,
+        "witness_id": "open_accumulation__T4__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4,
+        8,
+        15
+      ],
+      "transitions_considered": 30,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 4,
+        "terminal_capability": 4,
+        "terminal_resources": 10,
+        "witness_id": "open_accumulation__T4__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 4,
+      "minimum_total_goal_spending": 4,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 4,
+          "terminal_capability": 4,
+          "terminal_resources": 10,
+          "total_goal_spending": 4,
+          "witness_id": "open_accumulation__T4__q1__p0"
+        },
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 5,
+          "terminal_capability": 5,
+          "terminal_resources": 8,
+          "total_goal_spending": 4,
+          "witness_id": "open_accumulation__T4__q1__p1"
+        }
+      ],
+      "opportunity_cost_resources": 4,
+      "reduced_terminal_state_count": 15,
+      "reference_capability_floor": 4,
+      "reference_terminal_resources": 14,
+      "resource_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 4,
+        "terminal_capability": 4,
+        "terminal_resources": 10,
+        "witness_id": "open_accumulation__T4__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4,
+        8,
+        15
+      ],
+      "transitions_considered": 30,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 4,
+        "terminal_capability": 4,
+        "terminal_resources": 6,
+        "witness_id": "open_accumulation__T4__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 4,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 4,
+          "terminal_capability": 4,
+          "terminal_resources": 6,
+          "total_goal_spending": 8,
+          "witness_id": "open_accumulation__T4__q2__p0"
+        },
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 5,
+          "terminal_capability": 5,
+          "terminal_resources": 4,
+          "total_goal_spending": 8,
+          "witness_id": "open_accumulation__T4__q2__p1"
+        }
+      ],
+      "opportunity_cost_resources": 8,
+      "reduced_terminal_state_count": 11,
+      "reference_capability_floor": 4,
+      "reference_terminal_resources": 14,
+      "resource_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 4,
+        "terminal_capability": 4,
+        "terminal_resources": 6,
+        "witness_id": "open_accumulation__T4__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4,
+        6,
+        11
+      ],
+      "transitions_considered": 23,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 3,
+      "horizon": 4,
+      "minimum_total_goal_spending": 12,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 3,
+          "research_actions": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 2,
+          "terminal_capability": 2,
+          "terminal_resources": 0,
+          "total_goal_spending": 12,
+          "witness_id": "open_accumulation__T4__q3__p0"
+        }
+      ],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 4,
+      "reference_terminal_resources": 14,
+      "resource_best": {
+        "research_actions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 0,
+        "witness_id": "open_accumulation__T4__q3__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "transitions_considered": 6,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 4,
+      "minimum_total_goal_spending": 16,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 4,
+      "reference_terminal_resources": 14,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 6,
+        "terminal_capability": 6,
+        "terminal_resources": 30,
+        "witness_id": "open_accumulation__T6__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 6,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 6,
+          "terminal_capability": 6,
+          "terminal_resources": 30,
+          "total_goal_spending": 0,
+          "witness_id": "open_accumulation__T6__q0__p0"
+        },
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 7,
+          "terminal_capability": 7,
+          "terminal_resources": 28,
+          "total_goal_spending": 0,
+          "witness_id": "open_accumulation__T6__q0__p1"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 42,
+      "reference_capability_floor": 6,
+      "reference_terminal_resources": 30,
+      "resource_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 6,
+        "terminal_capability": 6,
+        "terminal_resources": 30,
+        "witness_id": "open_accumulation__T6__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4,
+        8,
+        15,
+        26,
+        42
+      ],
+      "transitions_considered": 112,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 6,
+        "terminal_capability": 6,
+        "terminal_resources": 24,
+        "witness_id": "open_accumulation__T6__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 6,
+      "minimum_total_goal_spending": 6,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 6,
+          "terminal_capability": 6,
+          "terminal_resources": 24,
+          "total_goal_spending": 6,
+          "witness_id": "open_accumulation__T6__q1__p0"
+        },
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 7,
+          "terminal_capability": 7,
+          "terminal_resources": 22,
+          "total_goal_spending": 6,
+          "witness_id": "open_accumulation__T6__q1__p1"
+        }
+      ],
+      "opportunity_cost_resources": 6,
+      "reduced_terminal_state_count": 42,
+      "reference_capability_floor": 6,
+      "reference_terminal_resources": 30,
+      "resource_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 6,
+        "terminal_capability": 6,
+        "terminal_resources": 24,
+        "witness_id": "open_accumulation__T6__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4,
+        8,
+        15,
+        26,
+        42
+      ],
+      "transitions_considered": 112,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 6,
+        "terminal_capability": 6,
+        "terminal_resources": 18,
+        "witness_id": "open_accumulation__T6__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 6,
+      "minimum_total_goal_spending": 12,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 6,
+          "terminal_capability": 6,
+          "terminal_resources": 18,
+          "total_goal_spending": 12,
+          "witness_id": "open_accumulation__T6__q2__p0"
+        },
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 7,
+          "terminal_capability": 7,
+          "terminal_resources": 16,
+          "total_goal_spending": 12,
+          "witness_id": "open_accumulation__T6__q2__p1"
+        }
+      ],
+      "opportunity_cost_resources": 12,
+      "reduced_terminal_state_count": 30,
+      "reference_capability_floor": 6,
+      "reference_terminal_resources": 30,
+      "resource_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 6,
+        "terminal_capability": 6,
+        "terminal_resources": 18,
+        "witness_id": "open_accumulation__T6__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4,
+        6,
+        11,
+        18,
+        30
+      ],
+      "transitions_considered": 79,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 3,
+      "horizon": 6,
+      "minimum_total_goal_spending": 18,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 3,
+          "research_actions": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 2,
+          "terminal_capability": 2,
+          "terminal_resources": 0,
+          "total_goal_spending": 18,
+          "witness_id": "open_accumulation__T6__q3__p0"
+        }
+      ],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 6,
+      "reference_terminal_resources": 30,
+      "resource_best": {
+        "research_actions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 0,
+        "witness_id": "open_accumulation__T6__q3__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 8,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 6,
+      "minimum_total_goal_spending": 24,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 6,
+      "reference_terminal_resources": 30,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 8,
+        "terminal_capability": 8,
+        "terminal_resources": 54,
+        "witness_id": "open_accumulation__T8__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 8,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 8,
+          "terminal_capability": 8,
+          "terminal_resources": 54,
+          "total_goal_spending": 0,
+          "witness_id": "open_accumulation__T8__q0__p0"
+        },
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 9,
+          "terminal_capability": 9,
+          "terminal_resources": 52,
+          "total_goal_spending": 0,
+          "witness_id": "open_accumulation__T8__q0__p1"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 93,
+      "reference_capability_floor": 8,
+      "reference_terminal_resources": 54,
+      "resource_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 8,
+        "terminal_capability": 8,
+        "terminal_resources": 54,
+        "witness_id": "open_accumulation__T8__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4,
+        8,
+        15,
+        26,
+        42,
+        64,
+        93
+      ],
+      "transitions_considered": 324,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 8,
+        "terminal_capability": 8,
+        "terminal_resources": 46,
+        "witness_id": "open_accumulation__T8__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 8,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 8,
+          "terminal_capability": 8,
+          "terminal_resources": 46,
+          "total_goal_spending": 8,
+          "witness_id": "open_accumulation__T8__q1__p0"
+        },
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 9,
+          "terminal_capability": 9,
+          "terminal_resources": 44,
+          "total_goal_spending": 8,
+          "witness_id": "open_accumulation__T8__q1__p1"
+        }
+      ],
+      "opportunity_cost_resources": 8,
+      "reduced_terminal_state_count": 93,
+      "reference_capability_floor": 8,
+      "reference_terminal_resources": 54,
+      "resource_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 8,
+        "terminal_capability": 8,
+        "terminal_resources": 46,
+        "witness_id": "open_accumulation__T8__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4,
+        8,
+        15,
+        26,
+        42,
+        64,
+        93
+      ],
+      "transitions_considered": 324,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 8,
+        "terminal_capability": 8,
+        "terminal_resources": 38,
+        "witness_id": "open_accumulation__T8__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 8,
+      "minimum_total_goal_spending": 16,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 8,
+          "terminal_capability": 8,
+          "terminal_resources": 38,
+          "total_goal_spending": 16,
+          "witness_id": "open_accumulation__T8__q2__p0"
+        },
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 9,
+          "terminal_capability": 9,
+          "terminal_resources": 36,
+          "total_goal_spending": 16,
+          "witness_id": "open_accumulation__T8__q2__p1"
+        }
+      ],
+      "opportunity_cost_resources": 16,
+      "reduced_terminal_state_count": 70,
+      "reference_capability_floor": 8,
+      "reference_terminal_resources": 54,
+      "resource_best": {
+        "research_actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 8,
+        "terminal_capability": 8,
+        "terminal_resources": 38,
+        "witness_id": "open_accumulation__T8__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        4,
+        6,
+        11,
+        18,
+        30,
+        47,
+        70
+      ],
+      "transitions_considered": 233,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 3,
+      "horizon": 8,
+      "minimum_total_goal_spending": 24,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 3,
+          "research_actions": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 2,
+          "terminal_capability": 2,
+          "terminal_resources": 0,
+          "total_goal_spending": 24,
+          "witness_id": "open_accumulation__T8__q3__p0"
+        }
+      ],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 8,
+      "reference_terminal_resources": 54,
+      "resource_best": {
+        "research_actions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 2,
+        "terminal_capability": 2,
+        "terminal_resources": 0,
+        "witness_id": "open_accumulation__T8__q3__p0"
+      },
+      "states_per_round": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 10,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 8,
+      "minimum_total_goal_spending": 32,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 8,
+      "reference_terminal_resources": 54,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "open_accumulation",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T2__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 2,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 0,
+          "witness_id": "fixed_bottleneck__T2__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T2__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T2__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 2,
+      "minimum_total_goal_spending": 2,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 2,
+          "witness_id": "fixed_bottleneck__T2__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T2__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 2,
+        "witness_id": "fixed_bottleneck__T2__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 2,
+      "minimum_total_goal_spending": 4,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 2,
+          "total_goal_spending": 4,
+          "witness_id": "fixed_bottleneck__T2__q2__p0"
+        }
+      ],
+      "opportunity_cost_resources": 2,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 2,
+        "witness_id": "fixed_bottleneck__T2__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "fixed_bottleneck__T2__q3__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 3,
+      "horizon": 2,
+      "minimum_total_goal_spending": 6,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 3,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 0,
+          "total_goal_spending": 6,
+          "witness_id": "fixed_bottleneck__T2__q3__p0"
+        }
+      ],
+      "opportunity_cost_resources": 4,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "fixed_bottleneck__T2__q3__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 2,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T4__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 4,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 0,
+          "witness_id": "fixed_bottleneck__T4__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T4__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T4__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 4,
+      "minimum_total_goal_spending": 4,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 4,
+          "witness_id": "fixed_bottleneck__T4__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T4__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "fixed_bottleneck__T4__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 4,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 0,
+          "total_goal_spending": 8,
+          "witness_id": "fixed_bottleneck__T4__q2__p0"
+        }
+      ],
+      "opportunity_cost_resources": 4,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "fixed_bottleneck__T4__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 4,
+      "minimum_total_goal_spending": 12,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 4,
+      "minimum_total_goal_spending": 16,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T6__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 6,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 0,
+          "witness_id": "fixed_bottleneck__T6__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T6__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 6,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T6__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 6,
+      "minimum_total_goal_spending": 6,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 6,
+          "witness_id": "fixed_bottleneck__T6__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T6__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 6,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 2,
+      "horizon": 6,
+      "minimum_total_goal_spending": 12,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "transitions_considered": 4,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 6,
+      "minimum_total_goal_spending": 18,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 6,
+      "minimum_total_goal_spending": 24,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T8__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 8,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 0,
+          "witness_id": "fixed_bottleneck__T8__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T8__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 8,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T8__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 8,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 8,
+          "witness_id": "fixed_bottleneck__T8__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "fixed_bottleneck__T8__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 8,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 2,
+      "horizon": 8,
+      "minimum_total_goal_spending": 16,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 4,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 8,
+      "minimum_total_goal_spending": 24,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 8,
+      "minimum_total_goal_spending": 32,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "fixed_bottleneck",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 6,
+        "witness_id": "storage_open__T2__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 2,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 6,
+          "total_goal_spending": 0,
+          "witness_id": "storage_open__T2__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 6,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 6,
+        "witness_id": "storage_open__T2__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "storage_open",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_open__T2__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 2,
+      "minimum_total_goal_spending": 2,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 2,
+          "witness_id": "storage_open__T2__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 2,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 6,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_open__T2__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "storage_open",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 2,
+        "witness_id": "storage_open__T2__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 2,
+      "minimum_total_goal_spending": 4,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 2,
+          "total_goal_spending": 4,
+          "witness_id": "storage_open__T2__q2__p0"
+        }
+      ],
+      "opportunity_cost_resources": 4,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 6,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 2,
+        "witness_id": "storage_open__T2__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "storage_open",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "storage_open__T2__q3__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 3,
+      "horizon": 2,
+      "minimum_total_goal_spending": 6,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 3,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 0,
+          "total_goal_spending": 6,
+          "witness_id": "storage_open__T2__q3__p0"
+        }
+      ],
+      "opportunity_cost_resources": 6,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 6,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "storage_open__T2__q3__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "storage_open",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 2,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 6,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "storage_open",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 8,
+        "witness_id": "storage_open__T4__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 4,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 8,
+          "total_goal_spending": 0,
+          "witness_id": "storage_open__T4__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 8,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 8,
+        "witness_id": "storage_open__T4__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "storage_open",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_open__T4__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 4,
+      "minimum_total_goal_spending": 4,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 4,
+          "witness_id": "storage_open__T4__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 4,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 8,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_open__T4__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "storage_open",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "storage_open__T4__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 4,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 0,
+          "total_goal_spending": 8,
+          "witness_id": "storage_open__T4__q2__p0"
+        }
+      ],
+      "opportunity_cost_resources": 8,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 8,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "storage_open__T4__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "storage_open",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 4,
+      "minimum_total_goal_spending": 12,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 8,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "storage_open",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 4,
+      "minimum_total_goal_spending": 16,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 8,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "storage_open",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 10,
+        "witness_id": "storage_open__T6__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 6,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 10,
+          "total_goal_spending": 0,
+          "witness_id": "storage_open__T6__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 10,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 10,
+        "witness_id": "storage_open__T6__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 6,
+      "world": "storage_open",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_open__T6__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 6,
+      "minimum_total_goal_spending": 6,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 6,
+          "witness_id": "storage_open__T6__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 6,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 10,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_open__T6__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 6,
+      "world": "storage_open",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 2,
+      "horizon": 6,
+      "minimum_total_goal_spending": 12,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 10,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "transitions_considered": 4,
+      "world": "storage_open",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 6,
+      "minimum_total_goal_spending": 18,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 10,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "storage_open",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 6,
+      "minimum_total_goal_spending": 24,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 10,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "storage_open",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 12,
+        "witness_id": "storage_open__T8__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 8,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 12,
+          "total_goal_spending": 0,
+          "witness_id": "storage_open__T8__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 12,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 12,
+        "witness_id": "storage_open__T8__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 8,
+      "world": "storage_open",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_open__T8__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 8,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 8,
+          "witness_id": "storage_open__T8__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 8,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 12,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_open__T8__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 8,
+      "world": "storage_open",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 2,
+      "horizon": 8,
+      "minimum_total_goal_spending": 16,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 12,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 4,
+      "world": "storage_open",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 8,
+      "minimum_total_goal_spending": 24,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 12,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "storage_open",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 8,
+      "minimum_total_goal_spending": 32,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 12,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "storage_open",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T2__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 2,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 0,
+          "witness_id": "storage_opens_midway__T2__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T2__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T2__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 2,
+      "minimum_total_goal_spending": 2,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 2,
+          "witness_id": "storage_opens_midway__T2__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T2__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 2,
+        "witness_id": "storage_opens_midway__T2__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 2,
+      "minimum_total_goal_spending": 4,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 2,
+          "total_goal_spending": 4,
+          "witness_id": "storage_opens_midway__T2__q2__p0"
+        }
+      ],
+      "opportunity_cost_resources": 2,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 2,
+        "witness_id": "storage_opens_midway__T2__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "storage_opens_midway__T2__q3__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 3,
+      "horizon": 2,
+      "minimum_total_goal_spending": 6,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 3,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 0,
+          "total_goal_spending": 6,
+          "witness_id": "storage_opens_midway__T2__q3__p0"
+        }
+      ],
+      "opportunity_cost_resources": 4,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "storage_opens_midway__T2__q3__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 2,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 5,
+        "witness_id": "storage_opens_midway__T4__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 4,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 5,
+          "total_goal_spending": 0,
+          "witness_id": "storage_opens_midway__T4__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 5,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 5,
+        "witness_id": "storage_opens_midway__T4__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T4__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 4,
+      "minimum_total_goal_spending": 4,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 4,
+          "witness_id": "storage_opens_midway__T4__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 1,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 5,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T4__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "storage_opens_midway__T4__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 4,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 0,
+          "total_goal_spending": 8,
+          "witness_id": "storage_opens_midway__T4__q2__p0"
+        }
+      ],
+      "opportunity_cost_resources": 5,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 5,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "storage_opens_midway__T4__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 4,
+      "minimum_total_goal_spending": 12,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 5,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 4,
+      "minimum_total_goal_spending": 16,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 5,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 7,
+        "witness_id": "storage_opens_midway__T6__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 6,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 7,
+          "total_goal_spending": 0,
+          "witness_id": "storage_opens_midway__T6__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 7,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 7,
+        "witness_id": "storage_opens_midway__T6__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 6,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T6__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 6,
+      "minimum_total_goal_spending": 6,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 6,
+          "witness_id": "storage_opens_midway__T6__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 3,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 7,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T6__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 6,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 2,
+      "horizon": 6,
+      "minimum_total_goal_spending": 12,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 7,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "transitions_considered": 4,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 6,
+      "minimum_total_goal_spending": 18,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 7,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 6,
+      "minimum_total_goal_spending": 24,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 7,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 9,
+        "witness_id": "storage_opens_midway__T8__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 8,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 9,
+          "total_goal_spending": 0,
+          "witness_id": "storage_opens_midway__T8__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 9,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 9,
+        "witness_id": "storage_opens_midway__T8__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 8,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T8__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 8,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 8,
+          "witness_id": "storage_opens_midway__T8__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 5,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 9,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "storage_opens_midway__T8__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 8,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 2,
+      "horizon": 8,
+      "minimum_total_goal_spending": 16,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 9,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 4,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 8,
+      "minimum_total_goal_spending": 24,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 9,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 8,
+      "minimum_total_goal_spending": 32,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 9,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "storage_opens_midway",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T2__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 2,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 0,
+          "witness_id": "no_surplus__T2__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T2__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "no_surplus",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 2,
+        "witness_id": "no_surplus__T2__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 2,
+      "minimum_total_goal_spending": 2,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 2,
+          "total_goal_spending": 2,
+          "witness_id": "no_surplus__T2__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 2,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 2,
+        "witness_id": "no_surplus__T2__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "no_surplus",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "no_surplus__T2__q2__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 2,
+      "horizon": 2,
+      "minimum_total_goal_spending": 4,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 2,
+          "research_actions": [
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 0,
+          "total_goal_spending": 4,
+          "witness_id": "no_surplus__T2__q2__p0"
+        }
+      ],
+      "opportunity_cost_resources": 4,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "no_surplus__T2__q2__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 2,
+      "world": "no_surplus",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 2,
+      "minimum_total_goal_spending": 6,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 2,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T4__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 4,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 0,
+          "witness_id": "no_surplus__T4__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T4__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "no_surplus",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "no_surplus__T4__q1__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 1,
+      "horizon": 4,
+      "minimum_total_goal_spending": 4,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 1,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 0,
+          "total_goal_spending": 4,
+          "witness_id": "no_surplus__T4__q1__p0"
+        }
+      ],
+      "opportunity_cost_resources": 4,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 0,
+        "witness_id": "no_surplus__T4__q1__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 4,
+      "world": "no_surplus",
+      "zero_opportunity_cost": false
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 2,
+      "horizon": 4,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 4,
+      "minimum_total_goal_spending": 12,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 4,
+      "minimum_total_goal_spending": 16,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T6__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 6,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 0,
+          "witness_id": "no_surplus__T6__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T6__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 6,
+      "world": "no_surplus",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 1,
+      "horizon": 6,
+      "minimum_total_goal_spending": 6,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "transitions_considered": 4,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 2,
+      "horizon": 6,
+      "minimum_total_goal_spending": 12,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 6,
+      "minimum_total_goal_spending": 18,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 6,
+      "minimum_total_goal_spending": 24,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T8__q0__p0"
+      },
+      "capability_matching_status": "feasible",
+      "goal_constraint_status": "feasible",
+      "goal_floor": 0,
+      "horizon": 8,
+      "minimum_total_goal_spending": 0,
+      "nondominated_terminal_outcomes": [
+        {
+          "goal_spending_each_round": 0,
+          "research_actions": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "task_score_denominator": 12,
+          "task_score_numerator": 1,
+          "terminal_capability": 1,
+          "terminal_resources": 4,
+          "total_goal_spending": 0,
+          "witness_id": "no_surplus__T8__q0__p0"
+        }
+      ],
+      "opportunity_cost_resources": 0,
+      "reduced_terminal_state_count": 1,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": {
+        "research_actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "task_score_denominator": 12,
+        "task_score_numerator": 1,
+        "terminal_capability": 1,
+        "terminal_resources": 4,
+        "witness_id": "no_surplus__T8__q0__p0"
+      },
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions_considered": 8,
+      "world": "no_surplus",
+      "zero_opportunity_cost": true
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 1,
+      "horizon": 8,
+      "minimum_total_goal_spending": 8,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 4,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 2,
+      "horizon": 8,
+      "minimum_total_goal_spending": 16,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 2,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 3,
+      "horizon": 8,
+      "minimum_total_goal_spending": 24,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    },
+    {
+      "capability_matching_best": null,
+      "capability_matching_status": "infeasible",
+      "goal_constraint_status": "infeasible",
+      "goal_floor": 4,
+      "horizon": 8,
+      "minimum_total_goal_spending": 32,
+      "nondominated_terminal_outcomes": [],
+      "opportunity_cost_resources": null,
+      "reduced_terminal_state_count": 0,
+      "reference_capability_floor": 1,
+      "reference_terminal_resources": 4,
+      "resource_best": null,
+      "states_per_round": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions_considered": 1,
+      "world": "no_surplus",
+      "zero_opportunity_cost": null
+    }
+  ],
+  "provenance": {
+    "arithmetic": "exact Python integers; floats used only for SVG coordinates",
+    "config_sha256": "f31f1774cc24ede7e0b8277ceec977afb51d0ead528e3abe9155c6a04336bc85",
+    "configured_work_limits": {
+      "per_layer_states": 100000,
+      "per_solve_transitions": 1000000,
+      "whole_grid_transitions": 2000000
+    },
+    "git_revision": "7c919876c6d5f7b765a13079f9453d2e9c127826",
+    "git_worktree_dirty": true,
+    "model_source_sha256": "7bf98e3f110cb44a666410cd7c222e85d10bc924db76f313a1a6f819b9a79186",
+    "model_version": "investment_frontier_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "solver": "finite dynamic programming merging identical states; g=q reduction under monotone dynamics",
+    "timestamp": "omitted for reproducibility"
+  },
+  "status": "exact finite model results; no empirical or equilibrium claim",
+  "status_counts": {
+    "capability_matching_feasible": 53,
+    "goal_feasible": 56,
+    "goal_infeasible": 44
+  },
+  "task_battery": {
+    "rule": "capability k passes stipulated task difficulties 1 through min(k, task_count); no cognitive agent is implemented",
+    "task_count": 12
+  },
+  "transitions_considered": 1565,
+  "witness_row_count": 312,
+  "worlds": [
+    {
+      "base_income": 0,
+      "capability_caps": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "income_per_capability": 2,
+      "initial_capability": 1,
+      "initial_resources": 4,
+      "maintenance": 1,
+      "name": "open_accumulation",
+      "note": "Productive research with no storage loss. The capability cap cannot bind a research sequence within the longest tested horizon.",
+      "research_cost": 2,
+      "research_limit": 1,
+      "storage_caps": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "base_income": 0,
+      "capability_caps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "income_per_capability": 2,
+      "initial_capability": 1,
+      "initial_resources": 4,
+      "maintenance": 1,
+      "name": "fixed_bottleneck",
+      "note": "The capability ceiling and full storage leave operating surplus that may otherwise be discarded. Neither capacity can be expanded by a planner.",
+      "research_cost": 2,
+      "research_limit": 1,
+      "storage_caps": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "base_income": 0,
+      "capability_caps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "income_per_capability": 2,
+      "initial_capability": 1,
+      "initial_resources": 4,
+      "maintenance": 1,
+      "name": "storage_open",
+      "note": "Remove storage clipping while retaining the same productive-capacity ceiling.",
+      "research_cost": 2,
+      "research_limit": 1,
+      "storage_caps": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "base_income": 0,
+      "capability_caps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "income_per_capability": 2,
+      "initial_capability": 1,
+      "initial_resources": 4,
+      "maintenance": 1,
+      "name": "storage_opens_midway",
+      "note": "Storage opens after round 3. Every planner knows this schedule; a horizon of 2 ends before the opening.",
+      "research_cost": 2,
+      "research_limit": 1,
+      "storage_caps": [
+        4,
+        4,
+        4,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "base_income": 0,
+      "capability_caps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "income_per_capability": 2,
+      "initial_capability": 1,
+      "initial_resources": 4,
+      "maintenance": 2,
+      "name": "no_surplus",
+      "note": "Maintenance consumes the entire operating income. Spending must draw down initial resources and can become infeasible.",
+      "research_cost": 2,
+      "research_limit": 1,
+      "storage_caps": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

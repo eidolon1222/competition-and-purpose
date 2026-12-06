@@ -1,8 +1,25 @@
-# Initial verification record
+# Verification record
 
-**Date:** 6 December 2026. **Project version:** 0.1.0.
+**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.2.0.
 
-This record describes checks completed locally and on GitHub Actions for the initial project. These checks verify the implementation and stated model results; they do not empirically validate the research hypothesis.
+This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
+
+## Investment extension: completed local checks
+
+| Check | Observed result | Evidence or reproduction command |
+| --- | --- | --- |
+| Full Python suite | 39 tests passed: 22 existing and 17 investment tests. | `python -m unittest discover -s tests -v` |
+| Independent exhaustive comparison | 72 tiny world/horizon/floor cases; oracle independently enumerates research and goal spending at or above the floor, then compares Pareto endpoints and tested capability-floor optima. | `tests/test_investment.py` |
+| Complete configured grid | 100 points: 56 goal-feasible, 44 goal-infeasible, 53 feasible while matching reference capability; 1,565 transitions. | `python -m competition_purpose invest --config configs/investment_frontier.json --output results/investment` |
+| Executable witnesses | 312 per-round accounting rows for the exported Pareto endpoints. | [Investment examples](../examples/investment/) |
+| Formal extension | All 23 audited theorem declarations compiled: initial 16 plus 7 investment declarations. | `python formal/verify.py`; [current report](../formal/verification/report.json) |
+| Axiom audit | Only the permitted standard axioms; no proof holes or project-specific axioms. | [Current audit](../formal/verification/axioms.txt) |
+| Plot readability | Investment SVG rendered and visually inspected; infeasibility is shown separately from a zero cost. | [Investment figure](../examples/investment/frontier.svg) |
+| Independent adversarial review | No solver/Lean correctness blocker found; clarified that the uncapped lower bound requires unbounded storage, not merely zero observed discard on the goal-spending path. | [Protocol amendment](investment-model.md#10-amendment-log) |
+
+The current source/configuration hashes identify the checked implementation and inputs. Stored examples may record a dirty worktree because they were generated during the versioned addition; the source hash, rather than a bare preceding commit, identifies their model code. Re-running at a later Git revision can change provenance metadata while preserving model results.
+
+The new Lean results prove accounting, one-step monotonicity, an uncapped finite-path comparison, and the surplus identity. They do not prove Python optimizer correctness, Pareto completeness, equilibrium, or survival. See the [formal boundary](../formal/README.md#investment-extension-exact-theorem-boundary).
 
 ## First GitHub Actions verification
 
@@ -15,7 +32,7 @@ This record describes checks completed locally and on GitHub Actions for the ini
 
 The committed files under `formal/verification/` preserve the original local build record. The hosted run's evidence is in the linked GitHub logs. This section records that specific run; see [Actions](https://github.com/eidolon1222/competition-and-purpose/actions) for later revisions.
 
-## Completed local checks
+## Initial baseline local checks (version 0.1)
 
 | Check | Observed result | Evidence or reproduction command |
 | --- | --- | --- |
@@ -23,7 +40,7 @@ The committed files under `formal/verification/` preserve the original local bui
 | Baseline command | Completed all three configured 100-round cases. | `python -m competition_purpose run --config configs/selection_baselines.json --output results/baseline` |
 | Parameter sweep | Completed 49 cases: 21 L-favoring, 7 ties, 21 G-favoring. | `python -m competition_purpose sweep --config configs/selection_sweep.json --output results/sweep` |
 | Repeated-game calculation | Exact threshold 1/2; at 1/2 cooperation and one-shot deviation both have value 6. | `python -m competition_purpose game --discount 1/2` |
-| Lean compilation | All 16 named theorem declarations compiled with Lean 4.19.0. | [Formal verification report](../formal/verification/report.json) and [build output](../formal/verification/build.txt). |
+| Lean compilation | All 16 initial theorem declarations compiled with Lean 4.19.0. | The [first hosted Lean job](https://github.com/eidolon1222/competition-and-purpose/actions/runs/47628544789/job/146015495641) preserves this initial result; the current local report includes the larger 23-theorem package. |
 | Compiled axiom audit | No proof holes or dependencies outside the standard allowlist. | [Axiom output](../formal/verification/axioms.txt); `python formal/verify.py`. |
 | Reproducible outputs | Automated tests reproduced artifact bytes under the same environment and inputs. | `tests/test_runner.py`; configuration and implementation hashes in the example summaries. |
 | Plot readability | The selection SVG was rendered and visually inspected. | [Selection figure](../examples/baseline/selection.svg). |
@@ -52,9 +69,10 @@ The natural-number representation bridge to rational normalized shares, real-val
 ## What remains unverified or unimplemented
 
 - No real-world dataset has been collected or analyzed.
-- The baseline does not implement cognitive tasks or strategically optimizing agents.
+- The selection baseline does not optimize agents. The investment extension exactly optimizes an abstract allocation model; its threshold-task score is not a cognitive benchmark.
 - Compensating benefits are assigned, not derived from cooperation or institutions.
 - There is no model of endogenous goal modification, entry, or institutional survival yet.
+- The favorable investment bottleneck cannot yet be bought away or expanded, and there is no strategic opponent in that model.
 - The project has not established a novel theorem or a verdict on Land's philosophy.
 
 ## Reproduce the formal audit
@@ -62,4 +80,3 @@ The natural-number representation bridge to rational normalized shares, real-val
 Install the official Lean toolchain manager, then run `python formal/verify.py` from the project root. If Lake is installed in a nonstandard location, supply `--lake /absolute/path/to/lake`. The initial version used the official Lean 4.19.0 Linux release, compiler commit `6caaee842e94`.
 
 The verifier checks theorem audit coverage, builds the package, and examines compiled axiom dependencies. Add `--record` to refresh the evidence under `formal/verification/`; ordinary verification leaves the committed record unchanged. A successful run establishes the checked source revision's results under Lean's stated foundations. It does not establish that the chosen model faithfully represents a real competitive environment.
-

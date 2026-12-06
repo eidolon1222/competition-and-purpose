@@ -16,3 +16,12 @@
 'CompetitionPurpose.mutual_coordination_is_better' does not depend on any axioms
 'CompetitionPurpose.grim_trigger_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CompetitionPurpose.half_discount_satisfies_condition' does not depend on any axioms
+'CompetitionPurpose.investment_budget_conservation' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.investment_lower_goal_preserves_feasibility_and_resources' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.uncapped_investment_exact_goal_cost' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.uncapped_zero_goal_schedule_feasible' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.cumulative_goal_at_least_floor' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.uncapped_investment_goal_floor_cost' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.investment_goal_from_surplus_changes_only_discarded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

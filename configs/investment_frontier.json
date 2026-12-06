@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "description": "Protocol 001: five specified worlds, four horizons, and five recurrent goal-spending floors. This complete grid includes infeasible requirements and does not model selection or strategic interaction.",
+  "horizons": [2, 4, 6, 8],
+  "goal_floors": [0, 1, 2, 3, 4],
+  "task_count": 12,
+  "worlds": [
+    {
+      "name": "open_accumulation",
+      "initial_resources": 4,
+      "initial_capability": 1,
+      "base_income": 0,
+      "income_per_capability": 2,
+      "maintenance": 1,
+      "research_cost": 2,
+      "research_limit": 1,
+      "capability_caps": [9, 9, 9, 9, 9, 9, 9, 9],
+      "storage_caps": [null, null, null, null, null, null, null, null],
+      "note": "Productive research with no storage loss. The capability cap cannot bind a research sequence within the longest tested horizon."
+    },
+    {
+      "name": "fixed_bottleneck",
+      "initial_resources": 4,
+      "initial_capability": 1,
+      "base_income": 0,
+      "income_per_capability": 2,
+      "maintenance": 1,
+      "research_cost": 2,
+      "research_limit": 1,
+      "capability_caps": [1, 1, 1, 1, 1, 1, 1, 1],
+      "storage_caps": [4, 4, 4, 4, 4, 4, 4, 4],
+      "note": "The capability ceiling and full storage leave operating surplus that may otherwise be discarded. Neither capacity can be expanded by a planner."
+    },
+    {
+      "name": "storage_open",
+      "initial_resources": 4,
+      "initial_capability": 1,
+      "base_income": 0,
+      "income_per_capability": 2,
+      "maintenance": 1,
+      "research_cost": 2,
+      "research_limit": 1,
+      "capability_caps": [1, 1, 1, 1, 1, 1, 1, 1],
+      "storage_caps": [null, null, null, null, null, null, null, null],
+      "note": "Remove storage clipping while retaining the same productive-capacity ceiling."
+    },
+    {
+      "name": "storage_opens_midway",
+      "initial_resources": 4,
+      "initial_capability": 1,
+      "base_income": 0,
+      "income_per_capability": 2,
+      "maintenance": 1,
+      "research_cost": 2,
+      "research_limit": 1,
+      "capability_caps": [1, 1, 1, 1, 1, 1, 1, 1],
+      "storage_caps": [4, 4, 4, null, null, null, null, null],
+      "note": "Storage opens after round 3. Every planner knows this schedule; a horizon of 2 ends before the opening."
+    },
+    {
+      "name": "no_surplus",
+      "initial_resources": 4,
+      "initial_capability": 1,
+      "base_income": 0,
+      "income_per_capability": 2,
+      "maintenance": 2,
+      "research_cost": 2,
+      "research_limit": 1,
+      "capability_caps": [1, 1, 1, 1, 1, 1, 1, 1],
+      "storage_caps": [4, 4, 4, 4, 4, 4, 4, 4],
+      "note": "Maintenance consumes the entire operating income. Spending must draw down initial resources and can become infeasible."
+    }
+  ]
+}

@@ -8,6 +8,8 @@ This project studies a specific argument associated with Nick Land. It begins wi
 
 This is an initial research protocol, dated **6 December 2026**. It is not a claim that the project has disproved Land, established a new scientific discovery, or completed an empirical study. The baseline cases are deliberately constructed examples. Subsequent changes to hypotheses or experiments should be recorded in version control before reporting new results.
 
+**Extension 001:** [the investment protocol](investment-model.md) now implements a finite allocation subproblem with exact research choices and recurring goal expenditure. It leaves the claim ledger intact. Strategic interaction, selection among optimizing agents, and endogenous goal modification remain later tasks; [the update](updates/001-investment-frontier.md) records the current result and its limits.
+
 ## 1. Textual starting point
 
 In *Against Orthogonality* (25 October 2013), Land writes:

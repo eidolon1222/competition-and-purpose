@@ -109,7 +109,7 @@ Use the prefix of each schedule corresponding to T. Report the full grid; do not
 These are mathematical expectations for testing, not observations.
 
 - Feasible value functions cannot improve when a recurring goal requirement is tightened at a fixed capability floor.
-- With no storage loss, a zero-goal path can mimic a goal-spending research schedule and retain the cumulative goal spending. Hence C(q, kappa) >= T*q whenever the constrained problem is feasible.
+- With unbounded storage, a zero-goal path can mimic a goal-spending research schedule and retain the cumulative goal spending. Hence C(q, kappa) >= T*q whenever the constrained problem is feasible. Observing no discard on only the goal-spending path is insufficient: its zero-goal comparison could still hit a finite cap.
 - If the required spending in each round is covered by resources that would otherwise be discarded, it may leave the resource and capability path unchanged. Such a tie uses surplus that has zero opportunity cost in the model.
 - Removing storage clipping can restore a positive opportunity cost.
 - Positive recurring expenditure can become infeasible even when q = 0 remains feasible.
@@ -137,3 +137,6 @@ Multiobjective sequential decision problems and exact Pareto methods are establi
 
 The immediate contribution is a transparent operationalization, exact comparison, witness record, and adversarial interpretation of this philosophical question. No methods novelty or original theorem is claimed.
 
+## 10. Amendment log
+
+After the first main-grid calculation, independent review narrowed the phrase "no storage loss" in section 6 to "unbounded storage." This makes the condition cover both comparison paths rather than only an observed goal-spending path. The grid, implementation, and intended uncapped proposition were unchanged. This wording correction is recorded as a post-run clarification.

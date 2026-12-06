@@ -1,4 +1,4 @@
-# Reproducing the baseline experiments
+# Reproducing the experiments
 
 Run from the repository root with Python 3.11 or newer. The core uses only the
 Python standard library; no API keys, model downloads, GPU, or pip dependencies
@@ -9,6 +9,7 @@ python -m unittest discover -s tests -v
 python -m competition_purpose run --config configs/selection_baselines.json --output results/baseline
 python -m competition_purpose sweep --config configs/selection_sweep.json --output results/sweep
 python -m competition_purpose game --discount 1/2 --output results/game.json
+python -m competition_purpose invest --config configs/investment_frontier.json --output results/investment
 ```
 
 ## Outputs
@@ -18,6 +19,7 @@ python -m competition_purpose game --discount 1/2 --output results/game.json
 | `run` | `trajectories.csv`, `summary.json`, `selection.svg` |
 | `sweep` | `sweep.csv`, `summary.json`, `regimes.svg` |
 | `game` | JSON on stdout and optionally at `--output` |
+| `invest` | `frontier.csv`, `witnesses.csv`, `summary.json`, `frontier.svg` |
 
 The selection CSV reports both type shares and L's log odds, including round 0.
 JSON summaries contain exact rational parameter strings, explicit assumptions,
@@ -74,7 +76,15 @@ and invalid initial shares. Use rational strings (`"1/20"`) for exact rates. The
 CLI limits output to 200,000 data rows to catch accidental oversized runs. This
 is an operational guard, not a theoretical restriction.
 
-## Next experiment
+## Exact investment experiment
+
+The investment command solves 100 deterministic world/horizon/goal-floor points. It retains all Pareto resource/capability endpoints under the justified minimum-spending reduction, with executable research witnesses. The common capability target prevents a resource-only comparison from hiding a capability loss. Infeasible requirements are reported explicitly and are not plotted as zero cost.
+
+The implementation uses integer arithmetic; floating point is used only for figure coordinates. Its independent tiny-case oracle enumerates larger spending as well as research choices. See [the model protocol](../docs/investment-model.md) and [increment 001](../docs/updates/001-investment-frontier.md) for exact scope and results.
+
+The next experiment makes storage expansion available to every policy, as specified in [continuation prompt 001](../prompts/001-removable-storage.md).
+
+## Later interacting model
 
 An endogenous strategic model must let both types invest, produce, cooperate,
 defect, and preserve resources. Any claimed compensating benefit should survive

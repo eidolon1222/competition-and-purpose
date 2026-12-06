@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 
 from .games import PrisonersDilemma
+from .investment_runner import run_investment
 from .runner import run_baselines, run_sweep, write_json
 from .selection import rational
 
@@ -14,8 +15,9 @@ from .selection import rational
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Conditional models of competition and purpose; no empirical claims.")
     subcommands = parser.add_subparsers(dest="command", required=True)
-    for name in ("run", "sweep"):
-        command = subcommands.add_parser(name, help="Run selection baselines" if name == "run" else "Sweep assumed costs and benefits")
+    descriptions = {"run": "Run selection baselines", "sweep": "Sweep assumed costs and benefits", "invest": "Compute exact recurring-spending allocation frontiers"}
+    for name, description in descriptions.items():
+        command = subcommands.add_parser(name, help=description)
         command.add_argument("--config", required=True, type=Path)
         command.add_argument("--output", required=True, type=Path)
     game = subcommands.add_parser("game", help="Check a repeated-game cooperation incentive exactly")
@@ -27,8 +29,9 @@ def main(argv: list[str] | None = None) -> int:
     game.add_argument("--output", type=Path, help="Optional JSON file")
     args = parser.parse_args(argv)
     try:
-        if args.command in {"run", "sweep"}:
-            summary = (run_baselines if args.command == "run" else run_sweep)(args.config, args.output)
+        if args.command in descriptions:
+            runner = {"run": run_baselines, "sweep": run_sweep, "invest": run_investment}[args.command]
+            summary = runner(args.config, args.output)
             print(json.dumps({"status": summary["status"], "output": str(args.output)}, sort_keys=True))
         else:
             pd = PrisonersDilemma(args.temptation, args.reward, args.punishment, args.sucker)

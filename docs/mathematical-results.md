@@ -1,4 +1,4 @@
-# Initial mathematical results
+# Mathematical results and proof boundaries
 
 ## What these results establish
 
@@ -20,6 +20,10 @@ reproduce an implication without supplying evidence for its assumptions.
 | Cost-benefit boundary | Below | Integer-scaled algebra checked | Costs and benefits assumed |
 | Identical policies can conceal distinct goal labels | Below | Deterministic version checked | Does not establish meaningful goal persistence |
 | Repeated-game coordination threshold | Below | Payoff facts and cleared inequality checked | Infinite-game equilibrium argument is handwritten |
+| Investment conservation and monotonicity | Below | Conditional one-step resource facts checked | No empirical claim |
+| Uncapped recurring-purpose cost | Below | Feasible pathwise induction and cumulative floor checked | Optimized-value application is handwritten |
+| Purpose from otherwise discarded resources | Below | Conditional storage-surplus identity checked | Fixed bottleneck is an assumption |
+| Exact investment frontier | Below and in protocol | Python optimizer is not Lean-verified | Finite deterministic model only |
 
 See [`formal/README.md`](../formal/README.md) for the exact compiler, theorem
 inventory, source hashes, and axiom audit. These are elementary starting results;
@@ -297,13 +301,100 @@ selection. Imperfect observation, limited horizons, entry, exit, enforcement
 costs, or different objectives change the problem. The game also does not
 establish that an agent's terminal goal changes.
 
-## 6. What remains to be demonstrated
+## 6. Chosen investment and the cost of recurring purpose
 
-The next substantive model must make investment choices and competitive growth
-endogenous. Its outcomes should distinguish capability, competitive success,
-goal preservation, and actual goal-directed sacrifices. The key challenge is
-whether costly alternative goals remain viable after an intelligence optimizer
-is allowed its best response, including imitation and cooperation.
+The [investment protocol](investment-model.md) replaces the assumed growth-factor cost with an explicit finite allocation problem. Its arithmetic is exact over nonnegative integers. This is a deterministic planner problem, not an interacting competitive game.
+
+Let \(\Pi(q,\kappa)\) be the feasible paths satisfying \(g_t\ge q\) in every round and \(k_T\ge\kappa\). When this set is nonempty, define
+
+\[
+V(q,\kappa)=\max_{\pi\in\Pi(q,\kappa)}r_T(\pi),
+\qquad C(q,\kappa)=V(0,\kappa)-V(q,\kappa).
+\]
+
+Every comparison holds \(\kappa\) fixed. The resource-optimal \(q=0\) endpoint supplies the displayed reference capability, with capability maximized among resource ties.
+
+### Proposition 5: tightening the goal requirement cannot improve the resource optimum
+
+If \(q_2\ge q_1\) and both constrained sets are nonempty, then
+
+\[
+V(q_2,\kappa)\le V(q_1,\kappa).
+\]
+
+**Handwritten proof.** Every path satisfying the stronger recurring requirement also satisfies the weaker one. Thus \(\Pi(q_2,\kappa)\subseteq\Pi(q_1,\kappa)\). Maximizing the same function over a subset cannot increase its value. This optimizer-set theorem is not a Lean declaration in the current package.
+
+In particular, \(C(q,\kappa)\ge0\). A negative computed cost would be a correctness problem or a change in the comparison criterion, not a discovery that the constrained planner beats its own unrestricted optimum.
+
+Zero cost occurs exactly when a resource-optimal path also meets the recurring goal requirement and common capability floor. This equivalence presumes the finite feasible optima exist.
+
+### Proposition 6: reducing spending to the floor is sufficient
+
+For the current dynamics, a path spending \(g_t\ge q\) can be replaced by a path spending exactly \(q\) and following the same research schedule, with identical capability and weakly more resources at every date.
+
+**Handwritten induction.** Begin from the same state. At a given date, common research implies common capability and income. More available resources and a lower goal bill preserve affordability. Subtracting the lower bill and applying the same monotone storage clipping gives weakly more next resources. Research yields identical next capability, so the argument repeats.
+
+Lean checks the one-step resource/affordability fact as **investment_lower_goal_preserves_feasibility_and_resources**. The full capped-path induction, capability bridge, and optimizer reduction remain handwritten.
+
+This reduction would generally fail if spending changed income, partners, or future opportunities. Those effects must be modeled before using it in a cooperation extension.
+
+### Proposition 7: exact uncapped path cost and an optimized lower bound
+
+For a feasible path with unbounded storage, keep its research schedule and remove goal expenditure. Common research yields common income and research expenses. The comparison path is feasible and satisfies
+
+\[
+r^0_T=r^G_T+\sum_{t=0}^{T-1}g_t.
+\]
+
+If every \(g_t\ge q\), then
+
+\[
+r^0_T-r^G_T\ge Tq.
+\]
+
+**Proof.** The one-round gap increases by exactly \(g_t\); induction sums the gap over the horizon. Explicit affordability prevents natural-number subtraction from concealing an impossible action. The new Lean file checks the full uncapped path induction, feasibility of the zero-goal comparison, and the cumulative floor bound.
+
+Apply this construction to a maximizing constrained path. It meets the same terminal capability floor because research is unchanged. The unrestricted optimizer is at least as good as this feasible comparison path, so
+
+\[
+V(0,\kappa)-V(q,\kappa)\ge Tq.
+\]
+
+The final optimizer argument is handwritten. The Lean package verifies the pathwise premises and bound; it does not prove that the Python dynamic program computes the optimum.
+
+The inequality can be strict: recurring spending may also delay productive research. Equality is possible when the same research schedule stays optimal and affordable.
+
+### Proposition 8: spending otherwise discarded resources can leave the state unchanged
+
+Write \(e=m+cn\) for maintenance plus the chosen research bill. If
+
+\[
+M+e+g\le r+y,
+\]
+
+then both the goal-spending and zero-goal paths fill storage to \(M\), with the same research action and next capability. Their discarded amounts differ by exactly \(g\).
+
+This arithmetic identity is checked by **investment_goal_from_surplus_changes_only_discarded**. It locates the source of a zero-cost tie: the spending replaces a loss imposed by the storage ceiling.
+
+It does not establish that the ceiling is technologically unavoidable. It also does not establish survival despite a positive net competitive cost.
+
+### Why the finite computation is exact within its domain
+
+At each time, enumerate every affordable research action under the stated limits. For paths with \(g=q\), time and the resource/capability state determine all remaining transitions. Merging identical states therefore loses no achievable future endpoint; a deterministic action sequence is kept as a witness.
+
+At the end, remove only resource/capability outcomes dominated by another feasible outcome. Proposition 6 ensures that a path with larger spending cannot add an undominated resource/capability outcome.
+
+This is a handwritten correctness argument and is checked against an independently implemented exhaustive oracle on small cases. It is not a machine-checked proof of Python, a verification of general goal-dependent dynamics, or a claim that truncated searches are exact.
+
+
+## 7. What remains to be demonstrated
+
+Investment choices now arise from a finite exact allocation problem. Competitive
+interaction and growth in a population remain unimplemented. The next step is to
+allow the planner to buy relief from a bottleneck, before introducing an
+interacting game. Its outcomes must keep capability, resources, purpose expression,
+and survival separate. The later challenge is whether consequential alternative
+goals remain viable when competing agents can invest, imitate, and cooperate.
 
 These proofs provide checked foundations for that work. They do not justify a
 claim that Land has already been proved right or wrong. The philosophical

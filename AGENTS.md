@@ -8,7 +8,11 @@ Investigate the competitive-selection claim in Nick Land's *Against Orthogonalit
 
 The baseline's compensating benefit is exogenous. It must not be presented as demonstrated cooperation or a robust counterexample to Land's broad historical argument. Independent capability metrics and symmetric strategic opportunities are required for later models.
 
-## Engineering
+## Advisor and continuation workflow
+
+The owner has requested an active expert advisor who proposes, explains, implements, and critically reviews substantive research additions. Follow docs/advisory-protocol.md. After each substantial model, theorem package, experiment, or material interpretation change, write a detailed next-task prompt under prompts/, update prompts/README.md to identify the latest prompt, and explain the completed work in plain language. The prompt must preserve this account restriction, current evidence, limitations, reproducible commands, and concrete acceptance criteria. Routine typo fixes do not need a separate research prompt. Do not promise novelty before a literature comparison or unattended work between conversations.
+
+## Engineering standards
 
 - Keep the initial Python implementation standard-library-only and usable with Python 3.11+.
 - Make experiments deterministic and preserve configuration provenance.
@@ -28,4 +32,3 @@ python -m competition_purpose sweep --config configs/selection_sweep.json --outp
 ```
 
 Build the Lean package from `formal/` with `lake build`.
-

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1135" viewBox="0 0 1040 1135" role="img" aria-labelledby="title desc">
+<title id="title">Resource opportunity cost of recurrent goal spending</title>
+<desc id="desc">Separate panels show exact finite allocation costs while matching each world’s unconstrained reference capability. Infeasible requirements are marked below the plotting axes rather than plotted as zero.</desc>
+<rect width="1040" height="1135" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="35.00" y="38.00" font-size="25" fill="#263746" text-anchor="start" font-weight="bold">Resource cost of recurrent goal spending</text>
+<text x="35.00" y="63.00" font-size="14" fill="#263746" text-anchor="start" font-weight="normal">Exact finite model · horizon 8 · same reference capability within each world</text>
+<text x="35.00" y="86.00" font-size="13" fill="#263746" text-anchor="start" font-weight="normal">Resource cost = best resources at q = 0 minus best resources meeting the recurring requirement.</text>
+<text x="35.00" y="108.00" font-size="16" fill="#245a81" text-anchor="start" font-weight="bold">open accumulation</text>
+<line x1="130" x2="980" y1="220.00" y2="220.00" stroke="#dde4ea"/>
+<text x="118.00" y="224.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">0</text>
+<line x1="130" x2="980" y1="195.00" y2="195.00" stroke="#dde4ea"/>
+<text x="118.00" y="199.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">4</text>
+<line x1="130" x2="980" y1="170.00" y2="170.00" stroke="#dde4ea"/>
+<text x="118.00" y="174.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">8</text>
+<line x1="130" x2="980" y1="145.00" y2="145.00" stroke="#dde4ea"/>
+<text x="118.00" y="149.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">12</text>
+<line x1="130" x2="980" y1="120.00" y2="120.00" stroke="#dde4ea"/>
+<text x="118.00" y="124.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">16</text>
+<text x="130.00" y="239.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">0</text>
+<circle cx="130.00" cy="220.00" r="4" fill="#245a81"/>
+<text x="342.50" y="239.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">1</text>
+<line x1="130.00" y1="220.00" x2="342.50" y2="170.00" stroke="#245a81" stroke-width="2.5"/>
+<circle cx="342.50" cy="170.00" r="4" fill="#245a81"/>
+<text x="555.00" y="239.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">2</text>
+<line x1="342.50" y1="170.00" x2="555.00" y2="120.00" stroke="#245a81" stroke-width="2.5"/>
+<circle cx="555.00" cy="120.00" r="4" fill="#245a81"/>
+<text x="767.50" y="239.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">3</text>
+<path d="M 763.50 252.00 L 771.50 260.00 M 763.50 260.00 L 771.50 252.00" stroke="#a12d31" stroke-width="2"/>
+<text x="767.50" y="275.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">capability floor infeasible</text>
+<text x="980.00" y="239.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">4</text>
+<path d="M 976.00 252.00 L 984.00 260.00 M 976.00 260.00 L 984.00 252.00" stroke="#a12d31" stroke-width="2"/>
+<text x="980.00" y="275.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="35.00" y="300.00" font-size="16" fill="#0b806f" text-anchor="start" font-weight="bold">fixed bottleneck</text>
+<line x1="130" x2="980" y1="412.00" y2="412.00" stroke="#dde4ea"/>
+<text x="118.00" y="416.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">0</text>
+<line x1="130" x2="980" y1="387.00" y2="387.00" stroke="#dde4ea"/>
+<text x="118.00" y="391.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">4</text>
+<line x1="130" x2="980" y1="362.00" y2="362.00" stroke="#dde4ea"/>
+<text x="118.00" y="366.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">8</text>
+<line x1="130" x2="980" y1="337.00" y2="337.00" stroke="#dde4ea"/>
+<text x="118.00" y="341.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">12</text>
+<line x1="130" x2="980" y1="312.00" y2="312.00" stroke="#dde4ea"/>
+<text x="118.00" y="316.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">16</text>
+<text x="130.00" y="431.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">0</text>
+<circle cx="130.00" cy="412.00" r="4" fill="#0b806f"/>
+<text x="342.50" y="431.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">1</text>
+<line x1="130.00" y1="412.00" x2="342.50" y2="412.00" stroke="#0b806f" stroke-width="2.5"/>
+<circle cx="342.50" cy="412.00" r="4" fill="#0b806f"/>
+<text x="555.00" y="431.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">2</text>
+<path d="M 551.00 444.00 L 559.00 452.00 M 551.00 452.00 L 559.00 444.00" stroke="#a12d31" stroke-width="2"/>
+<text x="555.00" y="467.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="767.50" y="431.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">3</text>
+<path d="M 763.50 444.00 L 771.50 452.00 M 763.50 452.00 L 771.50 444.00" stroke="#a12d31" stroke-width="2"/>
+<text x="767.50" y="467.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="980.00" y="431.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">4</text>
+<path d="M 976.00 444.00 L 984.00 452.00 M 976.00 452.00 L 984.00 444.00" stroke="#a12d31" stroke-width="2"/>
+<text x="980.00" y="467.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="35.00" y="492.00" font-size="16" fill="#af5a13" text-anchor="start" font-weight="bold">storage open</text>
+<line x1="130" x2="980" y1="604.00" y2="604.00" stroke="#dde4ea"/>
+<text x="118.00" y="608.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">0</text>
+<line x1="130" x2="980" y1="579.00" y2="579.00" stroke="#dde4ea"/>
+<text x="118.00" y="583.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">4</text>
+<line x1="130" x2="980" y1="554.00" y2="554.00" stroke="#dde4ea"/>
+<text x="118.00" y="558.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">8</text>
+<line x1="130" x2="980" y1="529.00" y2="529.00" stroke="#dde4ea"/>
+<text x="118.00" y="533.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">12</text>
+<line x1="130" x2="980" y1="504.00" y2="504.00" stroke="#dde4ea"/>
+<text x="118.00" y="508.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">16</text>
+<text x="130.00" y="623.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">0</text>
+<circle cx="130.00" cy="604.00" r="4" fill="#af5a13"/>
+<text x="342.50" y="623.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">1</text>
+<line x1="130.00" y1="604.00" x2="342.50" y2="554.00" stroke="#af5a13" stroke-width="2.5"/>
+<circle cx="342.50" cy="554.00" r="4" fill="#af5a13"/>
+<text x="555.00" y="623.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">2</text>
+<path d="M 551.00 636.00 L 559.00 644.00 M 551.00 644.00 L 559.00 636.00" stroke="#a12d31" stroke-width="2"/>
+<text x="555.00" y="659.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="767.50" y="623.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">3</text>
+<path d="M 763.50 636.00 L 771.50 644.00 M 763.50 644.00 L 771.50 636.00" stroke="#a12d31" stroke-width="2"/>
+<text x="767.50" y="659.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="980.00" y="623.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">4</text>
+<path d="M 976.00 636.00 L 984.00 644.00 M 976.00 644.00 L 984.00 636.00" stroke="#a12d31" stroke-width="2"/>
+<text x="980.00" y="659.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="35.00" y="684.00" font-size="16" fill="#7153a5" text-anchor="start" font-weight="bold">storage opens midway</text>
+<line x1="130" x2="980" y1="796.00" y2="796.00" stroke="#dde4ea"/>
+<text x="118.00" y="800.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">0</text>
+<line x1="130" x2="980" y1="771.00" y2="771.00" stroke="#dde4ea"/>
+<text x="118.00" y="775.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">4</text>
+<line x1="130" x2="980" y1="746.00" y2="746.00" stroke="#dde4ea"/>
+<text x="118.00" y="750.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">8</text>
+<line x1="130" x2="980" y1="721.00" y2="721.00" stroke="#dde4ea"/>
+<text x="118.00" y="725.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">12</text>
+<line x1="130" x2="980" y1="696.00" y2="696.00" stroke="#dde4ea"/>
+<text x="118.00" y="700.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">16</text>
+<text x="130.00" y="815.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">0</text>
+<circle cx="130.00" cy="796.00" r="4" fill="#7153a5"/>
+<text x="342.50" y="815.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">1</text>
+<line x1="130.00" y1="796.00" x2="342.50" y2="764.75" stroke="#7153a5" stroke-width="2.5"/>
+<circle cx="342.50" cy="764.75" r="4" fill="#7153a5"/>
+<text x="555.00" y="815.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">2</text>
+<path d="M 551.00 828.00 L 559.00 836.00 M 551.00 836.00 L 559.00 828.00" stroke="#a12d31" stroke-width="2"/>
+<text x="555.00" y="851.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="767.50" y="815.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">3</text>
+<path d="M 763.50 828.00 L 771.50 836.00 M 763.50 836.00 L 771.50 828.00" stroke="#a12d31" stroke-width="2"/>
+<text x="767.50" y="851.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="980.00" y="815.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">4</text>
+<path d="M 976.00 828.00 L 984.00 836.00 M 976.00 836.00 L 984.00 828.00" stroke="#a12d31" stroke-width="2"/>
+<text x="980.00" y="851.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="35.00" y="876.00" font-size="16" fill="#9b3b54" text-anchor="start" font-weight="bold">no surplus</text>
+<line x1="130" x2="980" y1="988.00" y2="988.00" stroke="#dde4ea"/>
+<text x="118.00" y="992.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">0</text>
+<line x1="130" x2="980" y1="963.00" y2="963.00" stroke="#dde4ea"/>
+<text x="118.00" y="967.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">4</text>
+<line x1="130" x2="980" y1="938.00" y2="938.00" stroke="#dde4ea"/>
+<text x="118.00" y="942.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">8</text>
+<line x1="130" x2="980" y1="913.00" y2="913.00" stroke="#dde4ea"/>
+<text x="118.00" y="917.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">12</text>
+<line x1="130" x2="980" y1="888.00" y2="888.00" stroke="#dde4ea"/>
+<text x="118.00" y="892.00" font-size="12" fill="#263746" text-anchor="end" font-weight="normal">16</text>
+<text x="130.00" y="1007.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">0</text>
+<circle cx="130.00" cy="988.00" r="4" fill="#9b3b54"/>
+<text x="342.50" y="1007.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">1</text>
+<path d="M 338.50 1020.00 L 346.50 1028.00 M 338.50 1028.00 L 346.50 1020.00" stroke="#a12d31" stroke-width="2"/>
+<text x="342.50" y="1043.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="555.00" y="1007.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">2</text>
+<path d="M 551.00 1020.00 L 559.00 1028.00 M 551.00 1028.00 L 559.00 1020.00" stroke="#a12d31" stroke-width="2"/>
+<text x="555.00" y="1043.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="767.50" y="1007.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">3</text>
+<path d="M 763.50 1020.00 L 771.50 1028.00 M 763.50 1028.00 L 771.50 1020.00" stroke="#a12d31" stroke-width="2"/>
+<text x="767.50" y="1043.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="980.00" y="1007.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">4</text>
+<path d="M 976.00 1020.00 L 984.00 1028.00 M 976.00 1028.00 L 984.00 1020.00" stroke="#a12d31" stroke-width="2"/>
+<text x="980.00" y="1043.00" font-size="10" fill="#a12d31" text-anchor="middle" font-weight="normal">goal infeasible</text>
+<text x="520.00" y="1104.00" font-size="14" fill="#263746" text-anchor="middle" font-weight="normal">Minimum goal spending per round (resource units)</text>
+<text x="520.00" y="1125.00" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">Idealized allocation only: no population selection, strategic equilibrium, or empirical claim.</text>
+</g>
+</svg>
