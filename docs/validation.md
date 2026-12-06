@@ -5,6 +5,20 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## Whole-project review, 6 December 2026
+
+This is an audit of pinned snapshots, not a new model release. See the [full review](reviews/2026-12-06-project-audit.md) and [consolidation prompt](../prompts/audit-001-consolidate-research.md).
+
+- **Source snapshots:** main `b83447ba007d94e6e3aaf129c17ebe61d222c54b`; identification `945c075b2615de33dd3f38788cf18d1b81554dd9`; later studies `4fe0bd2c19283e2b202849fe2e72985ec91ec3ee`. These tracks overlap and their check counts must not be added as independent discoveries.
+- **Fresh local core Python checks at `4fe0bd2`:** `python -m unittest discover -s tests -v` passed all **102 tests**.
+- **Fresh local archive checks at `4fe0bd2`:** `python studies/verify.py manifest` passed all **14 archive pins**. `python studies/verify.py python` passed the registered replays and **102 tests** across CP010–CP022, including independent arithmetic and byte-exact outputs. CP009's archive is the integrated patch, with reverse-apply validation.
+- **Fresh local identification checks at `945c075`:** `python -m unittest discover -s tests -v` passed all **143 tests**.
+- **Inspected hosted Lean evidence:** exact-head [run 47700210318](https://github.com/eidolon1222/competition-and-purpose/actions/runs/47700210318) succeeded at `4fe0bd2`. Its job logs show the core kernel build and axiom audit passing, and **73 standalone declarations** audited across CP010–CP022. The revision has **75 core declarations**. This audit did not rebuild Lean locally. Source hashes in main's and identification's recorded formal reports matched the inspected files (71 and 90 declarations respectively).
+- **Additional exact review calculations:** independently reconstructed CP010 actor cash (`-7/10` versus `1/30`), the extended purpose-value verification example (strict robust fee-adjusted gain `1/8`), and the CP020 list-versus-iterator defect (counts `1,1` versus `0,0`). These are diagnostic arithmetic/behavior checks, not new formal verification of a generalized production model. CP022's outside-grid `q=9/10` sensitivity was also evaluated using its existing exact calculator.
+- **Scope:** explicit model and proof inspection, fresh Python replays, and a targeted primary-literature comparison. This is AI-assisted review, not independent human peer review, an exhaustive line-by-line audit, empirical validation, or a claim that Lean verifies Python solver completeness.
+
+The published fixture replays pass despite the CP020 iterator-input defect because those fixtures supply reusable lists. The review preserves the original archived evidence and records a versioned repair as future work.
+
 ## Costly verification (version 0.9)
 
 - **Python (local):** 96 tests, seven new, and all 11 documented CLI

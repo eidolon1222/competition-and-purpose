@@ -2,7 +2,11 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 022 — separate audit selection from evidence resolution](022-next-research-step.md).
+**Latest advisor review prompt:** [Audit 001 — consolidate the claims and decide the next research question](audit-001-consolidate-research.md).
+
+The [whole-project review](../docs/reviews/2026-12-06-project-audit.md) recommends a consolidation checkpoint before another model increment. This review branch does not change a running schedule. The existing research sequence and its continuation remain preserved below.
+
+**Latest prompt in the CP study sequence:** [Prompt 022 — separate audit selection from evidence resolution](022-next-research-step.md).
 
 **Completed addition:** [Research increment 022 — audit exploration](../studies/README.md#cp022-audit-exploration).
 
