@@ -44,6 +44,9 @@ jobs:
       - name: Invert pure renewal choices and check identification controls
         run: python -m competition_purpose.identification_runner --config configs/objective_identification.json --output results/identification
 
+      - name: Evaluate the exact costly verification choice
+        run: python -m competition_purpose verification --config configs/costly_verification.json --output results/verification
+
   lean:
     runs-on: ubuntu-latest
     timeout-minutes: 15

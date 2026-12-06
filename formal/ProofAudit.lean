@@ -74,3 +74,9 @@ import CompetitionPurpose
 #print axioms CompetitionPurpose.identification_example_hypotheses_credible
 #print axioms CompetitionPurpose.identification_example_sets
 #print axioms CompetitionPurpose.identification_example_gap
+#print axioms CompetitionPurpose.verification_positive_fee_pool_obstruction
+#print axioms CompetitionPurpose.verification_gap_attained_bounds
+#print axioms CompetitionPurpose.verification_endpoint_choice_tests
+#print axioms CompetitionPurpose.verification_insufficient_budget_blocks_buy
+#print axioms CompetitionPurpose.verification_reference_selection_sensitive
+#print axioms CompetitionPurpose.verification_tie_support

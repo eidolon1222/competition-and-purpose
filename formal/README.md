@@ -2,12 +2,12 @@
 
 **Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
 
-This directory contains 74 theorem declarations: 16 for the initial
+This directory contains 80 theorem declarations: 16 for the initial
 baseline, seven conditional investment-accounting results, eight for
 the optional storage upgrade, five for proportional goal spending, seven
 for the escrow commitment project, seven for observable partner renewal,
-eight for noisy renewal, seven for mixed renewal, and nine for objective
-identification. All eleven source modules compiled
+eight for noisy renewal, seven for mixed renewal, nine for objective
+identification, and six for costly verification choice. All twelve source modules compiled
 successfully. The recorded
 evidence is in [`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
@@ -71,6 +71,12 @@ python formal/verify.py --record
 | `PartnerRenewal.lean` | Type-blind partner sign/tie tests, focal delivery thresholds, identical public histories under both objectives, equal-receipt and liquidity controls. | Supplied return schedules and common menus; no proof of solver equivalence, estimation, or inference about latent motives. |
 
 | `NoisyRenewal.lean` | Positive signal masses, receiver posterior threshold, fixed-rule actor thresholds, directional separation and pooling comparisons. | Interior noise, type-blind rules, common material reward, supplied mass and utility assumptions. No proof of the complete Bayesian game or Python enumeration. |
+
+| `MixedRenewal.lean` | Closed local response modes, cutoff comparisons, actor ordering, denominator-cleared payoff algebra, and two explicit response witnesses. | Supplied probability scales and masses; no proof of the complete mixed solver, equilibrium selection, or observed frequencies. |
+
+| `Identification.lean` | Inverse feasible-choice bounds, ties, known-observation intersections, the persistent-hypothesis quantifier implication, and a restricted A/B counterexample to its converse. | Integer-scaled values and supplied observation models; no rational/real interval bridge, Python refinement, or empirical inference of motives. |
+
+| `VerificationChoice.lean` | Attained continuation-gap bounds, exact tie-support comparisons, possible and robust choice tests, and upfront purchase feasibility. | Supplied independently combinable supports; no proof of support topology, continuation selection, or Python solver correctness. |
 
 The handwritten proofs, the bridge to rational growth factors, and the precise
 interpretation of these statements are in
@@ -327,3 +333,23 @@ enumeration of credible policies, full equilibrium solution, and inference of
 empirical motives remain outside the checked scope. The formal predicates
 condition on a supplied observation model; they do not establish that its
 payoffs, feasible menu, or hypothesis class are empirically correct.
+
+## Costly verification choice: exact theorem boundary
+
+Prices, liquid budget and continuation cash are cleared to common units.
+The input supports are assumed to describe independently combinable basic
+and confirming continuation cash. Bounds below require attained endpoints;
+the underlying supports may be disconnected.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `verification_positive_fee_pool_obstruction` | If both supports contain zero, comparing that pair gives a strictly negative purchase gap at positive fee, excluding strict all-pair purchase. |
+| `verification_gap_attained_bounds` | Attained extrema of the independent gap are confirming low minus fee minus basic high, and confirming high minus fee minus basic low. The result does not fill any interior holes. |
+| `verification_endpoint_choice_tests` | With attained gap bounds, strict robust buying/refusal and possible strict or weak buying/refusal follow from the corresponding strict or weak endpoint sign tests. |
+| `verification_tie_support` | A tie exists exactly when some basic cash plus fee belongs to the confirming support; opposite endpoint signs alone do not establish this membership. |
+| `verification_insufficient_budget_blocks_buy` | The fee must fit the upfront budget regardless of later payoff. Infeasibility is not a continuation payoff. |
+| `verification_reference_selection_sensitive` | With basic cash zero and confirming cash witnesses zero and one half, the quarter-unit fee yields both signed gaps, −1/4 and +1/4. The favorable comparison can support purchase at budget 1/4 but cannot at budget zero. |
+
+These statements take the support or specific witnesses as inputs. They
+do not establish the topology of the payoff image, verify the Python solver,
+select a continuation, or provide empirical evidence.

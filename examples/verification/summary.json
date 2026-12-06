@@ -1,0 +1,235 @@
+{
+  "all_continuations_allow_zero_all_n_decline": true,
+  "artifacts": {
+    "blocks-01.csv": {
+      "bytes": 5093,
+      "sha256": "1c2bd644a7bab779d2e412edaea93d85f8ac566e83033dd02fa2410c9f77c053"
+    },
+    "cells-01.csv": {
+      "bytes": 81475,
+      "sha256": "14e66872a7c1a420b75b57351288222a0acaa4183d383f6bd617ea860c7aac49"
+    },
+    "continuations-01.csv": {
+      "bytes": 2749,
+      "sha256": "6ec38fbe14b9cf958ace5762ceb7662ae4d4abe17532a08463352105e044893c"
+    },
+    "support.svg": {
+      "bytes": 1587,
+      "sha256": "5ad786dfb6e58b3110337258df4a7f99c7078cfcad1a8dddc4c851afe5deaf57"
+    }
+  },
+  "benchmark_prior_half_return_four_fee_quarter_budget_one": [
+    {
+      "basic_receiver_gross_union": "[0,0]",
+      "cell_id": 102,
+      "confirming_receiver_gross_union": "[0,0]|[1/2,1/2]",
+      "exact_tie_possible": false,
+      "independent_increment_union": "[-1/4,-1/4]|[1/4,1/4]",
+      "independent_status": "opposite_strict_choices",
+      "matched_increment_union": null,
+      "matched_status": null,
+      "technology_pair": "upgrade_from_uninformative"
+    },
+    {
+      "basic_receiver_gross_union": "[0,0]|[1/3,1/3]",
+      "cell_id": 282,
+      "confirming_receiver_gross_union": "[0,0]|[4/5,4/5]",
+      "exact_tie_possible": false,
+      "independent_increment_union": "[-7/12,-7/12]|[-1/4,-1/4]|[13/60,13/60]|[11/20,11/20]",
+      "independent_status": "opposite_strict_choices",
+      "matched_increment_union": null,
+      "matched_status": null,
+      "technology_pair": "upgrade_from_informative"
+    },
+    {
+      "basic_receiver_gross_union": "[0,0]|[1/2,1/2]",
+      "cell_id": 462,
+      "confirming_receiver_gross_union": "[0,0]|[1/2,1/2]",
+      "exact_tie_possible": false,
+      "independent_increment_union": "[-3/4,-3/4]|[-1/4,-1/4]|[1/4,1/4]",
+      "independent_status": "opposite_strict_choices",
+      "matched_increment_union": "[-1/4,-1/4]",
+      "matched_status": "strictly_robust_refusal",
+      "technology_pair": "identical_placebo"
+    },
+    {
+      "basic_receiver_gross_union": "[0,0]",
+      "cell_id": 642,
+      "confirming_receiver_gross_union": "[0,0]|[1/2,1/2]",
+      "exact_tie_possible": false,
+      "independent_increment_union": "[-1/4,-1/4]|[1/4,1/4]",
+      "independent_status": "opposite_strict_choices",
+      "matched_increment_union": null,
+      "matched_status": null,
+      "technology_pair": "reverse_confirmation"
+    }
+  ],
+  "cells": 720,
+  "continuation_geometry_blocks": 202,
+  "continuations": 75,
+  "label_reversal_matched_cells": 180,
+  "model": "costly_verification_v1",
+  "provenance": {
+    "config_sha256": "01ba13449e951003416eb9fa2a639a0e6f0d09b7eab1b77b8f039206896fc1a5",
+    "git_revision": "0878e1b033857b5954b8f9b79e78c1e3b5ec3d1a",
+    "git_worktree_dirty": true,
+    "model_source_sha256": "6fd0a5199b974c0a5cc2bf565df146f1da5f0c60e1d44bf7d662969b07865843",
+    "model_version": "constant_fitness_selection_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "timestamp": "omitted for reproducibility"
+  },
+  "scope": [
+    "The public report choice takes place before the private type is drawn; renewal stays discretionary in both continuations.",
+    "A continuation table value is a gross expected receiver payoff conditional on that technology, not an adopted outcome or simulated receipt. Vertex hull coordinates are (a_M,a_P) and (q+,q\u2212).",
+    "A purchase fee is paid upfront only if buying, regardless of later renewal; a purchase that cannot be financed is not a feasible strategy and has no increment or payoff-comparison flags.",
+    "Increment means confirming net of fee minus basic. Independent choices of continuation equilibria are a benchmark. Opposite strict signs need not imply an available exact tie.",
+    "Matched means pairing the very same continuation with itself at equal technology only; it is an imposed selection coherence control, not a prediction of which equilibrium is selected.",
+    "This is support under stipulated incentives and evidence quality, not revealed adoption, equilibrium selection, empirical evidence or welfare."
+  ],
+  "status": "ok",
+  "totals": {
+    "all": {
+      "cells": 720,
+      "funded": 420,
+      "independent_flags": {
+        "exact_tie_possible": 218,
+        "opposite_strict_choices_possible": 158,
+        "refusal_only_feasible": 300,
+        "strict_buy_possible": 227,
+        "strict_refusal_possible": 306,
+        "strictly_robust_buy": 0,
+        "strictly_robust_refusal": 112,
+        "weak_buy_possible": 308,
+        "weak_refusal_possible": 420,
+        "weakly_robust_buy": 114,
+        "weakly_robust_refusal": 193
+      },
+      "independent_status_counts": {
+        "buy_or_tie": 69,
+        "opposite_strict_choices": 158,
+        "purchase_infeasible": 300,
+        "refusal_or_tie": 36,
+        "strictly_robust_refusal": 112,
+        "tie_only": 45
+      },
+      "matched_equal_technology_status_counts": {
+        "purchase_infeasible": 75,
+        "strictly_robust_refusal": 60,
+        "tie_only": 45
+      },
+      "reversal_with_exact_tie": 68
+    },
+    "identical_placebo": {
+      "cells": 180,
+      "funded": 105,
+      "independent_flags": {
+        "exact_tie_possible": 57,
+        "opposite_strict_choices_possible": 53,
+        "refusal_only_feasible": 75,
+        "strict_buy_possible": 53,
+        "strict_refusal_possible": 93,
+        "strictly_robust_buy": 0,
+        "strictly_robust_refusal": 28,
+        "weak_buy_possible": 77,
+        "weak_refusal_possible": 105,
+        "weakly_robust_buy": 12,
+        "weakly_robust_refusal": 52
+      },
+      "independent_status_counts": {
+        "opposite_strict_choices": 53,
+        "purchase_infeasible": 75,
+        "refusal_or_tie": 12,
+        "strictly_robust_refusal": 28,
+        "tie_only": 12
+      },
+      "matched_equal_technology_status_counts": {
+        "purchase_infeasible": 75,
+        "strictly_robust_refusal": 60,
+        "tie_only": 45
+      },
+      "reversal_with_exact_tie": 33
+    },
+    "reverse_confirmation": {
+      "cells": 180,
+      "funded": 105,
+      "independent_flags": {
+        "exact_tie_possible": 57,
+        "opposite_strict_choices_possible": 20,
+        "refusal_only_feasible": 75,
+        "strict_buy_possible": 53,
+        "strict_refusal_possible": 60,
+        "strictly_robust_buy": 0,
+        "strictly_robust_refusal": 28,
+        "weak_buy_possible": 77,
+        "weak_refusal_possible": 105,
+        "weakly_robust_buy": 45,
+        "weakly_robust_refusal": 52
+      },
+      "independent_status_counts": {
+        "buy_or_tie": 33,
+        "opposite_strict_choices": 20,
+        "purchase_infeasible": 75,
+        "refusal_or_tie": 12,
+        "strictly_robust_refusal": 28,
+        "tie_only": 12
+      },
+      "matched_equal_technology_status_counts": {},
+      "reversal_with_exact_tie": 0
+    },
+    "upgrade_from_informative": {
+      "cells": 180,
+      "funded": 105,
+      "independent_flags": {
+        "exact_tie_possible": 47,
+        "opposite_strict_choices_possible": 65,
+        "refusal_only_feasible": 75,
+        "strict_buy_possible": 68,
+        "strict_refusal_possible": 93,
+        "strictly_robust_buy": 0,
+        "strictly_robust_refusal": 28,
+        "weak_buy_possible": 77,
+        "weak_refusal_possible": 105,
+        "weakly_robust_buy": 12,
+        "weakly_robust_refusal": 37
+      },
+      "independent_status_counts": {
+        "buy_or_tie": 3,
+        "opposite_strict_choices": 65,
+        "purchase_infeasible": 75,
+        "strictly_robust_refusal": 28,
+        "tie_only": 9
+      },
+      "matched_equal_technology_status_counts": {},
+      "reversal_with_exact_tie": 35
+    },
+    "upgrade_from_uninformative": {
+      "cells": 180,
+      "funded": 105,
+      "independent_flags": {
+        "exact_tie_possible": 57,
+        "opposite_strict_choices_possible": 20,
+        "refusal_only_feasible": 75,
+        "strict_buy_possible": 53,
+        "strict_refusal_possible": 60,
+        "strictly_robust_buy": 0,
+        "strictly_robust_refusal": 28,
+        "weak_buy_possible": 77,
+        "weak_refusal_possible": 105,
+        "weakly_robust_buy": 45,
+        "weakly_robust_refusal": 52
+      },
+      "independent_status_counts": {
+        "buy_or_tie": 33,
+        "opposite_strict_choices": 20,
+        "purchase_infeasible": 75,
+        "refusal_or_tie": 12,
+        "strictly_robust_refusal": 28,
+        "tie_only": 12
+      },
+      "matched_equal_technology_status_counts": {},
+      "reversal_with_exact_tie": 0
+    }
+  }
+}

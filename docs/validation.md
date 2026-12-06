@@ -1,9 +1,13 @@
 # Verification record
 
-**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.8.0.
+**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.9.0.
 
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
+
+## Integration baseline before CP-ID02
+
+On 6 December 2026, the parallel CP-ID01 revision `892e917` was combined with the primary costly-verification revision `b83447b`, preserving both models and the primary continuation 008. The combined local baseline passes **119 Python tests** (53.894 seconds) and the actual Lean 4.19.0 build/audit passes **80 declarations**. These are integration checks before the robust-identification extension, not new CP-ID02 results. Historical increment records below retain their original scope and counts.
 
 ## Parallel CP-ID01: objective identification
 
@@ -26,6 +30,28 @@ python formal/verify.py
 ```
 
 See the [mathematical note and worked examples](analysis/objective-identification.md), [design and amendment](analysis/objective-identification-protocol.md), [checked artifacts](../examples/identification/), and [parallel continuation prompt](../prompts/parallel-objective-identification-next.md). The primary track below is preserved.
+## Costly verification (version 0.9)
+
+- **Python (local):** 96 tests, seven new, and all 11 documented CLI
+  checks pass. The new tests also derive exact payoffs from individual
+  terminal events in the previous mixed-support receipts.
+- **Exact arithmetic:** 720 choice cells, linked to 75 distinct physical
+  continuations and 202 polygon-product blocks. Independent scalar active-face
+  arithmetic rederives receiver cash from joint report masses, checks full
+  profit-difference sets and signs, and does not mistake an envelope crossing
+  zero for an attainable tie. The matched identical-tech placebo and complete
+  report-label reversal are controls.
+- **Lean 4.19.0 (local):** 71 declarations, six new, pass the build and
+  compiled axiom audit. These show decision implications for supplied exact
+  supports, not Python equilibrium completeness.
+- **Reproduction:** `python -m competition_purpose verification --config configs/costly_verification.json --output results/verification`.
+  [Snapshots](../examples/verification/) index the byte-hashed CSV and SVG
+  artifacts. The JSON result is compared excluding environment-dependent
+  provenance fields. See the [design](costly-verification-model.md) and
+  [worked example](updates/008-costly-verification.md).
+- **Hosted checks:** See [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml)
+  for a job attached to the exact commit. Local results do not imply hosted
+  status.
 
 ## Exact mixed reputation (version 0.8)
 

@@ -7,9 +7,9 @@
   "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
   "kernel_build_passed": true,
   "schema_version": 1,
-  "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors, plus local escrow and partner renewal incentives, funding guards, noisy-signal pooling comparisons, and local mixed-response modes, cutoff comparisons, and two explicit witnesses. Identification adds integer inverse-choice/menu/intersection statements and an explicitly restricted persistent-institution witness; no real-valued interval bridge, real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
+  "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors, plus local escrow and partner renewal incentives, funding guards, noisy-signal pooling comparisons, and local mixed-response modes, cutoff comparisons, and two explicit witnesses. Identification adds integer inverse-choice/menu/intersection statements and an explicitly restricted persistent-institution witness. Costly verification adds conditional continuation-payoff bounds, exact tie-support comparisons, and upfront budget feasibility; no real-valued interval bridge, real-valued convergence, complete infinite game, or Python optimizer correctness formalization.",
   "source_sha256": {
-    "CompetitionPurpose.lean": "940f3fc35e56013a18679ef23094a3e74f2cc5c3a998d96812eefa3e35bb40ae",
+    "CompetitionPurpose.lean": "ee510b80b2e7427f994ac5c8ae202158950a65fe0d76a7bfd21639aae8532f21",
     "CompetitionPurpose/Behavior.lean": "557d11c685796e62410ca83957da191b8e2c9a5f1e0c708dea9171f6a5719ab6",
     "CompetitionPurpose/ContractCommitment.lean": "69ab0312109148e7a2582e9fb2b3144b40166dcba50cfe61873285527993b62b",
     "CompetitionPurpose/Identification.lean": "316ae4247fe31910a8cafc57c12a348091a090aaee8e2b59849423be8a394083",
@@ -21,12 +21,13 @@
     "CompetitionPurpose/RepeatedGame.lean": "2ad1def4e9835d377d71690a25058b986bb0e21b0e60cfca64334eecec2faf15",
     "CompetitionPurpose/Selection.lean": "1d8d037c8b80906b2c276b952b74f38df1630f2b87625a54337e7c6691bb5e97",
     "CompetitionPurpose/StorageUpgrade.lean": "3f2bbae1a8bc9529e6c69815bdf8961e90689d0eadc5697ded68f2c06bc5512f",
-    "ProofAudit.lean": "6a29391ea04ed302b4256a317db7bab08c29b0096c132450bc64f50873cb7406",
+    "CompetitionPurpose/VerificationChoice.lean": "effa85f53d8beca641143c0ae835ae5b657125a23c2e457f4703019c2ca4dbe8",
+    "ProofAudit.lean": "e9aa3c9847ad84f58a4e489d445c85c35012fb7efd9e2ebe58bb56b6fffa4a87",
     "lakefile.toml": "4321c9dcf37f8ee0b1e0e73e52fe267c554d4bb803bc4e9b83f09ac9ea440cb4",
     "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
-    "verify.py": "734013b3fd6c651fbc91849455348a79614589076c9d932f1864e415921d5645"
+    "verify.py": "92d80d40cf4ed4633ed658f2262d8a584d8cb50c57e9fd64392587e1af3219b2"
   },
-  "theorem_count": 74,
+  "theorem_count": 80,
   "theorems": {
     "CompetitionPurpose.benefit_equals_cost_iff_equal_growth": [
       "Classical.choice",
@@ -320,7 +321,32 @@
     "CompetitionPurpose.uncapped_zero_goal_schedule_feasible": [
       "Quot.sound",
       "propext"
+    ],
+    "CompetitionPurpose.verification_endpoint_choice_tests": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.verification_gap_attained_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.verification_insufficient_budget_blocks_buy": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.verification_positive_fee_pool_obstruction": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.verification_reference_selection_sensitive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CompetitionPurpose.verification_tie_support": [
+      "Quot.sound",
+      "propext"
     ]
   },
-  "verified_at_utc": "2026-12-06T12:35:18.747315+00:00"
+  "verified_at_utc": "2026-12-06T13:06:43.225149+00:00"
 }
