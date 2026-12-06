@@ -25,6 +25,9 @@ Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory wor
 
 This track proceeds alongside the primary sequence above. It does not replace the primary latest-task pointer.
 
+**Latest on this parallel track:** [Test whether upfront affordability interventions separate cost from purpose](parallel-affordability-identification-next.md).
+
 | Completed addition | Separate continuation | Status |
 | --- | --- | --- |
-| [CP-ID01: what behavior identifies under explicit assumptions](../docs/analysis/objective-identification.md) | [Can incentives separate purpose from unknown costs?](parallel-objective-identification-next.md) | Proposed CP-ID02; not yet implemented |
+| [CP-ID01: what behavior identifies under explicit assumptions](../docs/analysis/objective-identification.md) | [Can incentives separate purpose from unknown costs?](parallel-objective-identification-next.md) | Completed by CP-ID02 |
+| [CP-ID02: purpose and an unknown shared cost](../docs/analysis/robust-objective-identification.md) | [Can upfront affordability interventions separate cost from purpose?](parallel-affordability-identification-next.md) | Recommended; not yet implemented |

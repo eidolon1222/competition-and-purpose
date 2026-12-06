@@ -80,3 +80,13 @@ import CompetitionPurpose
 #print axioms CompetitionPurpose.verification_insufficient_budget_blocks_buy
 #print axioms CompetitionPurpose.verification_reference_selection_sensitive
 #print axioms CompetitionPurpose.verification_tie_support
+#print axioms CompetitionPurpose.robust_joint_inversion
+#print axioms CompetitionPurpose.robust_finite_projections
+#print axioms CompetitionPurpose.robust_shift_invariance
+#print axioms CompetitionPurpose.robust_shared_implies_varying
+#print axioms CompetitionPurpose.robust_two_observation_models
+#print axioms CompetitionPurpose.robust_reversed_record
+#print axioms CompetitionPurpose.robust_strict_separation_bounds
+#print axioms CompetitionPurpose.robust_equivalent_worlds
+#print axioms CompetitionPurpose.robust_singleton_at_upper_cost
+#print axioms CompetitionPurpose.robust_nonnegative_return_support

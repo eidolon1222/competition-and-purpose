@@ -10,3 +10,4 @@ import CompetitionPurpose.NoisyRenewal
 import CompetitionPurpose.MixedRenewal
 import CompetitionPurpose.Identification
 import CompetitionPurpose.VerificationChoice
+import CompetitionPurpose.RobustIdentification

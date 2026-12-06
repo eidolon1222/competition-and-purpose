@@ -76,7 +76,9 @@ The [costly verification extension](docs/costly-verification-model.md) lets a pa
 
 [CP-ID01: objective identification](docs/analysis/objective-identification.md) asks which stable delivery values are compatible with observed choices. Exact interval calculations retain affordability, ties, unknown off-path responses, and a common institutional hypothesis. A designed incentive sequence narrows the possible value to `[7/10,4/5]`; a separate example shows why restricting unobserved institutions can create a misleadingly narrow set. The analysis is conditional on pure partner policies and known material consequences, with an explicit mixed-policy counterexample and no empirical motive or survival claim.
 
-See the [figure and reproducible artifacts](examples/identification/), [recorded verification](docs/validation.md), and the [separate parallel continuation prompt](prompts/parallel-objective-identification-next.md). The primary track above retains its own next task.
+See the [figure and reproducible artifacts](examples/identification/), [recorded verification](docs/validation.md), and the [CP-ID01 continuation completed by CP-ID02](prompts/parallel-objective-identification-next.md). The primary track above retains its own next task.
+
+[CP-ID02: separating a purpose from an unknown cost](docs/analysis/robust-objective-identification.md) retains the joint set of a stable delivery value and an unknown shared cost. Return interventions constrain their difference; shifting both by the same admissible amount preserves every utility comparison. The exact calculation distinguishes shared from context-specific costs, retains boundary ties, and compares another return probe with an independent cost reading of stated precision. See its [analysis protocol](docs/analysis/robust-objective-identification-protocol.md), [joint-set figure and reproducible artifacts](examples/robust-identification/), and [latest parallel continuation on affordability interventions](prompts/parallel-affordability-identification-next.md). These are conditional choice-identification results, with no empirical motive or competitive-survival conclusion.
 
 ## Run it
 
@@ -98,9 +100,12 @@ python -m competition_purpose reputation --config configs/noisy_reputation.json 
 python -m competition_purpose mixing --config configs/noisy_reputation.json --output results/mixing
 python -m competition_purpose verification --config configs/costly_verification.json --output results/verification
 python -m competition_purpose.identification_runner --config configs/objective_identification.json --output results/identification
+python -m competition_purpose.robust_identification_runner --config configs/robust_objective_identification.json --output results/robust-identification
 ```
 
 The experiments produce tabular results, metadata, and SVG figures. Open an SVG in a browser to inspect it. Generated files under `results/` are excluded from Git by default; the checked baseline results are kept under [`examples/`](examples/README.md).
+
+The CP-ID02 runner requires an absent or empty output directory. Use a fresh path for each replay so obsolete shards cannot survive a changed configuration.
 
 For Lean, install the official [Lean toolchain manager](https://lean-lang.org/install/) and run:
 

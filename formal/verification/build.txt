@@ -1,15 +1,4 @@
 Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
-✔ [2/15] Built CompetitionPurpose.Behavior
-✔ [3/15] Built CompetitionPurpose.Selection
-✔ [4/15] Built CompetitionPurpose.RepeatedGame
-✔ [5/15] Built CompetitionPurpose.PartnerRenewal
-✔ [6/15] Built CompetitionPurpose.ContractCommitment
-✔ [7/15] Built CompetitionPurpose.Identification
-✔ [8/15] Built CompetitionPurpose.Investment
-✔ [9/15] Built CompetitionPurpose.NoisyRenewal
-✔ [10/15] Built CompetitionPurpose.MixedRenewal
-✔ [11/15] Built CompetitionPurpose.StorageUpgrade
-✔ [12/15] Built CompetitionPurpose.VerificationChoice
-✔ [13/15] Built CompetitionPurpose.ProportionalGoal
-✔ [14/15] Built CompetitionPurpose
+✔ [14/16] Built CompetitionPurpose.RobustIdentification
+✔ [15/16] Built CompetitionPurpose
 Build completed successfully.

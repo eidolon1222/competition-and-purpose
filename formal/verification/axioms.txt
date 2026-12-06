@@ -84,3 +84,13 @@
 'CompetitionPurpose.verification_insufficient_budget_blocks_buy' depends on axioms: [propext, Quot.sound]
 'CompetitionPurpose.verification_reference_selection_sensitive' depends on axioms: [propext, Quot.sound]
 'CompetitionPurpose.verification_tie_support' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.robust_joint_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.robust_finite_projections' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.robust_shift_invariance' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.robust_shared_implies_varying' does not depend on any axioms
+'CompetitionPurpose.robust_two_observation_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.robust_reversed_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.robust_strict_separation_bounds' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.robust_equivalent_worlds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.robust_singleton_at_upper_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.robust_nonnegative_return_support' depends on axioms: [propext, Classical.choice, Quot.sound]
