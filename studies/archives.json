@@ -181,5 +181,16 @@
     "sha256": "b204fee2fbbbd71085498fece83dc9fc1a477ca16870de0228bf41f01a822ccd",
     "theorems": 6,
     "title": "evidence-overlap"
+  },
+  {
+    "archive": "competition-purpose-cp026-verified-transfer.zip",
+    "bytes": 37168,
+    "lean_audit": "TransferAudit",
+    "lean_source": "TransferFormal",
+    "prompt_member": "prompts/026-next-research-step.md",
+    "run": "026",
+    "sha256": "2e44e117ee190951a6a304e3f37878dff8e2e8bd619dbe5d0622b1ddb8521267",
+    "theorems": 6,
+    "title": "verified-transfer"
   }
 ]

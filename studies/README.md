@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP025
+# Competition and Purpose: CP009–CP026
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -25,11 +25,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP023: audit resolution](#cp023-audit-resolution) | [Exact archive](archives/competition-purpose-cp023-audit-resolution.zip) | Can a complete census distinguish payment errors from incomplete proof? |
 | [CP024: selective resolution](#cp024-selective-resolution) | [Exact archive](archives/competition-purpose-cp024-selective-resolution.zip) | Can randomized reviews estimate a rate when mistakes are harder to verify? |
 | [CP025: evidence overlap](#cp025-evidence-overlap) | [Exact archive](archives/competition-purpose-cp025-evidence-overlap.zip) | Should a second paid attempt reach a new case or try a complementary source? |
+| [CP026: verified transfer](#cp026-verified-transfer) | [Exact archive](archives/competition-purpose-cp026-verified-transfer.zip) | Can an evidence-dependent transfer change the private winner without better service? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP025 are isolated, executable studies rather
+registration. CP010–CP026 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -175,3 +176,14 @@ full-cohort estimate remains unsupported when both sources are blind to
 the same stratum. Eight focused Python tests and six Lean statements; no
 observed overlap or policy-payoff result.
 [Next: test a matched evidence-dependent payment bridge](../prompts/025-next-research-step.md).
+
+## CP026: verified transfer
+
+At a fixed CP015 matched anchor, everyone delivers joint service with the
+same probability. Independently escrowed payment for verified service can
+make either paid offer the private winner, depending on evidence overlap.
+The original adverse result, the focal negative control, insufficient face
+reserve and exact ties are preserved. No real payments, service improvement,
+or behavioral competition was observed. Eight focused Python tests and six
+audited Lean statements.
+[Next: separate investment in service from investment in proof](../prompts/026-next-research-step.md).

@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 025 — build a matched evidence-dependent payment bridge](025-next-research-step.md).
+**Latest:** [Prompt 026 — distinguish investments in service from investments in proof](026-next-research-step.md).
 
-**Completed addition:** [Research increment 025 — evidence overlap](../studies/README.md#cp025-evidence-overlap).
+**Completed addition:** [Research increment 026 — verified transfer](../studies/README.md#cp026-verified-transfer).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -34,6 +34,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 022: audit exploration | [Separate audit selection from evidence resolution](022-next-research-step.md) | Completed by increment 023 |
 | 023: audit resolution | [Weight audit selection and resolution separately](023-next-research-step.md) | Completed by increment 024 |
 | 024: selective resolution | [Compare two evidence channels at equal cost](024-next-research-step.md) | Completed by increment 025 |
-| 025: evidence overlap | [Build a matched evidence-dependent payment bridge](025-next-research-step.md) | Recommended, not yet implemented |
+| 025: evidence overlap | [Build a matched evidence-dependent payment bridge](025-next-research-step.md) | Completed by increment 026 |
+| 026: verified transfer | [Distinguish investments in service from investments in proof](026-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
