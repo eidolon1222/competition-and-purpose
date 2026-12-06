@@ -19,3 +19,11 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 007: exact mixed reputation | [Test a partner’s costly evidence choice](007-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
+
+## Parallel objective-identification track
+
+This track proceeds alongside the primary sequence above. It does not replace the primary latest-task pointer.
+
+| Completed addition | Separate continuation | Status |
+| --- | --- | --- |
+| [CP-ID01: what behavior identifies under explicit assumptions](../docs/analysis/objective-identification.md) | [Can incentives separate purpose from unknown costs?](parallel-objective-identification-next.md) | Proposed CP-ID02; not yet implemented |

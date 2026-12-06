@@ -2,11 +2,12 @@
 
 **Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
 
-This directory contains 58 theorem declarations: 16 for the initial
+This directory contains 74 theorem declarations: 16 for the initial
 baseline, seven conditional investment-accounting results, eight for
 the optional storage upgrade, five for proportional goal spending, seven
 for the escrow commitment project, seven for observable partner renewal,
-and eight for noisy renewal. All nine source modules compiled
+eight for noisy renewal, seven for mixed renewal, and nine for objective
+identification. All eleven source modules compiled
 successfully. The recorded
 evidence is in [`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
@@ -274,3 +275,55 @@ Only the local algebra and the two witnesses are kernel checked. This does
 not verify the Python solver or its coverage of full support blocks, and does
 not prove equilibrium selection, stability under evolution, or observed
 frequencies.
+
+## Objective identification: exact theorem boundary
+
+`Identification.lean` inverts optimal choices in a supplied two-action model.
+Its observation record contains liquid budget, upfront delivery cost, the two
+material payoffs, and the observed action. Utility is `materialD + value` for
+D and `materialN` for N. N is always feasible; D is feasible exactly when the
+liquid budget covers the cost before any later receipt. Compatibility requires
+`value >= 0`, a feasible observed choice, and weak optimality against every
+feasible alternative. The material difference is
+`delta = materialD - materialN`.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `identification_choice_bounds` | For arbitrary integer inputs, D is compatible exactly when the value is nonnegative, D is funded, and `value >= -delta`. N is compatible exactly when the value is nonnegative and, if D is funded, `value <= -delta`. Equality is retained. |
+| `identification_strict_and_tied_boundary` | In a funded menu, D strictly beats N iff `value > -delta`; N strictly beats D iff `value < -delta`; both observed choices are compatible iff `value = -delta >= 0`. |
+| `identification_unaffordable_menu` | If the upfront cost exceeds liquid cash, observed N is compatible with every nonnegative integer value, independently of the counterfactual payoff; observed D is incompatible. |
+| `identification_known_constraints` | A fully specified list of observations is compatible with a common value exactly when that value is nonnegative and satisfies every feasible action bound. The empty list retains the nonnegative domain. |
+| `identification_known_intersection` | Appending known observations intersects their compatibility sets. Repeating the same dataset leaves its set unchanged. |
+| `identification_persistent_implies_independent` | For any hypothesis, context, and value types and any compatibility predicate, `(exists h, forall c, compatible h c value)` implies `(forall c, exists h, compatible h c value)`. No converse is assumed. |
+| `identification_example_hypotheses_credible` | Both explicit A/B renewal policies are credible after both possible actor actions in both example contexts and match the observed partner renewal after the observed actor action. |
+| `identification_example_sets` | In the explicit scale-four example, a single persistent A or B admits exactly integer values in `[1,2] union [4,5]`; choosing A or B separately in each context admits exactly `[1,5]`. |
+| `identification_example_gap` | Scaled values 2 and 4 admit a persistent A or B, while their integer midpoint 3 does not. Value 3 admits context-specific hypotheses. This witnesses strict inclusion and failure of the integer interval property. |
+
+The example's Boolean encodings are documented in the source: `false` names
+hypothesis A and the first context, while `true` names B and the second context.
+A declines an indifferent partner's N continuation and renews its D
+continuation; B reverses these tie conventions. Strictly favorable renewal
+overrides either convention. The two observed histories are D/R and N/R. At
+scale four, budgets and costs are 4, actor renewal returns are `(3,3)` in the
+first context and `(1,3)` in the second, and partner surpluses are `(0,4)` and
+`(4,0)`. The example's material payoffs are computed with the existing
+`deliveryCash` definition, rather than inserted as unrelated inequalities.
+
+The restriction to these **two** tie conventions is substantive. Persistence
+alone does not force a disconnected set. If all four combinations of the two
+tie decisions are admitted, the additional policy that declines both tied
+continuations is credible here and has the full scaled interval `[1,5]`.
+The all-four-conventions sensitivity is checked separately by the computational
+study; its full quantification is not a theorem in this module.
+
+All arithmetic declarations quantify over arbitrary **integers** in a supplied
+common utility scale. They are not a finite numerical grid search. Nevertheless,
+the integer model at scale four does not cover every real preference: the
+translation of `[1,2] union [4,5]` to the real intervals
+`[1/4,1/2] union [1,5/4]`, and of `[1,5]` to `[1/4,5/4]`, uses the separate
+handwritten affine-inequality argument. A rational/real normalization bridge,
+real convexity, correctness of the Python interval operations, complete
+enumeration of credible policies, full equilibrium solution, and inference of
+empirical motives remain outside the checked scope. The formal predicates
+condition on a supplied observation model; they do not establish that its
+payoffs, feasible menu, or hypothesis class are empirically correct.

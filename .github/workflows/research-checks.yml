@@ -41,6 +41,8 @@ jobs:
         run: python -m competition_purpose reputation --config configs/noisy_reputation.json --output results/reputation
       - name: Solve exact mixed reputation support
         run: python -m competition_purpose mixing --config configs/noisy_reputation.json --output results/mixing
+      - name: Invert pure renewal choices and check identification controls
+        run: python -m competition_purpose.identification_runner --config configs/objective_identification.json --output results/identification
 
   lean:
     runs-on: ubuntu-latest

@@ -71,6 +71,12 @@ The [noisy-evidence model](docs/noisy-reputation-model.md) calculates what a par
 
 The [mixed reputation extension](docs/mixed-reputation-model.md) computes probability support without a rounded grid. Positive delivery is attainable in 78 of 135 discretionary settings rather than 34 under pure policies. The attainable values can be disconnected; neither probability ranges nor equilibria supply observed frequencies.
 
+## Parallel track: inferring purpose from behavior
+
+[CP-ID01: objective identification](docs/analysis/objective-identification.md) asks which stable delivery values are compatible with observed choices. Exact interval calculations retain affordability, ties, unknown off-path responses, and a common institutional hypothesis. A designed incentive sequence narrows the possible value to `[7/10,4/5]`; a separate example shows why restricting unobserved institutions can create a misleadingly narrow set. The analysis is conditional on pure partner policies and known material consequences, with an explicit mixed-policy counterexample and no empirical motive or survival claim.
+
+See the [figure and reproducible artifacts](examples/identification/), [recorded verification](docs/validation.md), and the [separate parallel continuation prompt](prompts/parallel-objective-identification-next.md). The primary track above retains its own next task.
+
 ## Run it
 
 Requirements: **Python 3.11 or newer**. The simulation and tests use the Python standard library; no API key, GPU, paid service, or Python package installation is required.
@@ -89,6 +95,7 @@ python -m competition_purpose commitment --config configs/shared_commitment.json
 python -m competition_purpose renewal --config configs/voluntary_renewal.json --output results/renewal
 python -m competition_purpose reputation --config configs/noisy_reputation.json --output results/reputation
 python -m competition_purpose mixing --config configs/noisy_reputation.json --output results/mixing
+python -m competition_purpose.identification_runner --config configs/objective_identification.json --output results/identification
 ```
 
 The experiments produce tabular results, metadata, and SVG figures. Open an SVG in a browser to inspect it. Generated files under `results/` are excluded from Git by default; the checked baseline results are kept under [`examples/`](examples/README.md).

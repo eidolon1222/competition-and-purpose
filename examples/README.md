@@ -11,6 +11,7 @@ The files in this directory are generated from the checked-in configurations usi
 - `renewal/`: type-paired public supports, case witnesses, cash and utility outcomes, and the support figure.
 - `reputation/`: matched discretionary and binding response supports, posterior/deviation witnesses, and exact partner payoffs.
 - `mixing/`: exact mixed support regions, projections, and reference witnesses.
+- `identification/`: pure-policy inverse value sets, observation witnesses, incentive interventions, institutional sensitivity, and an exact interval figure.
 
 To reproduce:
 
@@ -24,6 +25,9 @@ python -m competition_purpose commitment --config configs/shared_commitment.json
 python -m competition_purpose renewal --config configs/voluntary_renewal.json --output results/renewal
 python -m competition_purpose reputation --config configs/noisy_reputation.json --output results/reputation
 python -m competition_purpose mixing --config configs/noisy_reputation.json --output results/mixing
+python -m competition_purpose.identification_runner --config configs/objective_identification.json --output results/identification
 ```
 
 Compare numerical data, configuration hashes, and the model-source hashes. Environment or Git-revision fields in metadata may differ between runs. The baseline and sweep snapshots preserve the initial implementation's provenance; the investment snapshot identifies version 0.2. See [the verification record](../docs/validation.md) for completed checks and [the latest research update](../docs/updates/007-mixed-reputation.md) for interpretation.
+
+For CP-ID01, use the artifact paths listed in `identification/summary.json`; the manifest is authoritative. Generate changed configurations in a fresh output directory so older shards are not mixed with a newer run. Compare source/configuration hashes and numerical artifacts; Git revision or environment fields can differ on replay. See the [identification note](../docs/analysis/objective-identification.md) for interpretation.

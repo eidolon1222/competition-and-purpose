@@ -65,3 +65,12 @@ import CompetitionPurpose
 #print axioms CompetitionPurpose.mixed_actor_gap_from_joint_mass
 #print axioms CompetitionPurpose.mixed_actor_order_cleared
 #print axioms CompetitionPurpose.mixed_r4_two_witnesses
+#print axioms CompetitionPurpose.identification_choice_bounds
+#print axioms CompetitionPurpose.identification_strict_and_tied_boundary
+#print axioms CompetitionPurpose.identification_unaffordable_menu
+#print axioms CompetitionPurpose.identification_known_constraints
+#print axioms CompetitionPurpose.identification_known_intersection
+#print axioms CompetitionPurpose.identification_persistent_implies_independent
+#print axioms CompetitionPurpose.identification_example_hypotheses_credible
+#print axioms CompetitionPurpose.identification_example_sets
+#print axioms CompetitionPurpose.identification_example_gap

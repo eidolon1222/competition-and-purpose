@@ -5,6 +5,28 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## Parallel CP-ID01: objective identification
+
+- **Python (local):** the integrated suite passes **112 tests**, including **23 identification tests**. The pre-change baseline passed 89 tests. The final integrated run completed in 41.125 seconds.
+- **Independent calculation:** a separate literal-utility oracle checks 900 typed games, 2,700 complete/action-only inverse queries, and 12,420 boundary/cell/tail membership comparisons. Returned endpoints must belong to independently derived boundaries. The 225 affordable pairs reproduce 159 equal, 56 overlapping but nonidentical, and 10 disjoint public supports; 225 unaffordable pairs have equal support.
+- **Serialized evidence:** all 450 pair rows, 1,800 complete-observation query rows, and 1,100 observation-matching pure-policy rows are checked independently. The query statuses are 886 compatible, 450 infeasible actions, 450 incredible responses, and 14 with no compatible nonnegative value. These are exhaustive model queries, not observed frequencies.
+- **Checked artifacts:** generated all six example files from clean published source `176ea708894560c790c8a8097c695b82c2a7ec7d`; all 28 declared analytical controls match. A fresh run reproduces every CSV and SVG byte-for-byte, with only the recorded Git dirty-state changing in the summary. Every manifest/source/configuration hash was checked, and the final SVG was rendered and visually inspected.
+- **Controls:** exact ties, affordability, repetition, the incentive sequence `[7/10,4/5]`, unknown off-path responses, restricted persistent A/B hypotheses, all-four convention sensitivity, joint inconsistency, and cost misspecification are checked. Configuration errors and workload limits fail before output.
+- **Lean 4.19.0 (local):** root reran the actual compiler and axiom audit successfully for **74 declarations**, including nine new identification results. The arithmetic domain is integer-scaled utilities; the real-valued bridge, Python refinement, and mixed-response identification are outside the verified claims. The generic persistence implication is logical and does not have that arithmetic restriction.
+- **Review:** independent review identified a material scope omission. The report, code, configuration, and figure now explicitly restrict continuation enumeration to pure/deterministic policies. A mixed-policy counterexample and retrospective protocol clarification document why this matters.
+- **Provenance:** the source, configuration, tests, and unchanged renewal benchmark are recorded in [the CP-ID01 check record](analysis/objective-identification-checks.json). The generated manifest records source/configuration and artifact hashes. Use its listed artifacts; generate altered configurations into a fresh output directory to avoid stale shards.
+- **Hosted checks:** [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml) must be inspected for the exact published revision. A local pass alone is not a hosted-status claim.
+
+Reproduce from the project root:
+
+```bash
+python -m unittest discover -s tests -v
+python -m competition_purpose.identification_runner --config configs/objective_identification.json --output results/identification
+python formal/verify.py
+```
+
+See the [mathematical note and worked examples](analysis/objective-identification.md), [design and amendment](analysis/objective-identification-protocol.md), [checked artifacts](../examples/identification/), and [parallel continuation prompt](../prompts/parallel-objective-identification-next.md). The primary track below is preserved.
+
 ## Exact mixed reputation (version 0.8)
 
 - **Python (local):** 89 tests, six new. The mixed solver checks all
