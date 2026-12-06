@@ -251,3 +251,26 @@ candidate pure action profile and both focal actions are feasible.
 No posterior changes for a unilateral deviation. These results do
 not establish full equilibrium completeness, availability or adoption
 of commitment, solver correctness, or an empirical reputation effect.
+
+## Mixed noisy renewal: exact theorem boundary
+
+Probability coordinates and signal rates are integer numerators at positive
+scales; these statements apply to exact rational values by clearing their
+denominators. The receiver uses its delivered versus nondelivered signal mass
+as the payoff sign; the actor compares D and N holding the receiver fixed.
+Both actions are assumed feasible for the witness.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `mixed_response_closed_modes` | On a positive probability scale, endpoint and interior local sign constraints are equivalent to the union of the two endpoint modes and the closed indifference mode. Tied endpoints may lie in more than one mode. |
+| `mixed_cutoff_receiver_sign` | The delivered-minus-nondelivered mass at each signal equals the cleared prevalence-minus-cutoff comparison. Read the mass comparison as a posterior comparison only when the total mass is positive. |
+| `mixed_cutoff_order` | With interior rates the cutoff denominators are positive; the positive signal has the lower cutoff when h>f, the higher cutoff when h<f, and the same cutoff when h=f. |
+| `mixed_actor_order` | With a common payoff term and a positive scale for the 3/4 intrinsic-value wedge, M delivering with positive probability forces P to deliver surely; both cannot mix strictly. |
+| `mixed_actor_gap_from_joint_mass` | Subtract fixed-policy expected payoffs using the signal/response masses and get the stated factored delivery gap, net of price and intrinsic value. |
+| `mixed_actor_order_cleared` | Apply that actor order and exclusion of mutual strict mixing to the denominator-cleared mixed renewal payoffs. |
+| `mixed_r4_two_witnesses` | At equal prior and h=3/4, f=1/4, r=4, both the mixed profile (1/2,1;1,1/2) and the all-zero profile pass all four local response checks. For the mixed profile, the posteriors are 9/10 and 1/2 by signal counts; M ties and P strictly prefers delivery. |
+
+Only the local algebra and the two witnesses are kernel checked. This does
+not verify the Python solver or its coverage of full support blocks, and does
+not prove equilibrium selection, stability under evolution, or observed
+frequencies.

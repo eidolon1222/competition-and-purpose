@@ -1,0 +1,314 @@
+{
+  "artifacts": {
+    "blocks-01.csv": {
+      "bytes": 32209,
+      "sha256": "052e327e6275250aa3693a18b49d4733ae29ab6be7c391c7396848bc99dc8bc7"
+    },
+    "cases-01.csv": {
+      "bytes": 19340,
+      "sha256": "f4600d2437e50e20a609f384d955247de615913cb878fea3cacea1adcea4a64b"
+    },
+    "support.svg": {
+      "bytes": 1570,
+      "sha256": "10b47573240ed538a5bdaca3e1db45105c3594ed348d3673814c9cdc64cd3996"
+    }
+  },
+  "benchmark_prior_half_hit_three_quarters_false_alarm_quarter_return_four": {
+    "binding_positive": {
+      "points": [
+        {
+          "actor_cash_m_p": [
+            "2",
+            "2"
+          ],
+          "actor_d_minus_n_utility_m_p": [
+            "1",
+            "7/4"
+          ],
+          "actor_utility_m_p": [
+            "2",
+            "11/4"
+          ],
+          "delivered_prevalence": "1",
+          "posterior_d_positive_then_negative": [
+            "1",
+            "1"
+          ],
+          "receiver_cash": "3/4",
+          "receiver_q_plus_q_minus": [
+            "1",
+            "0"
+          ],
+          "sender_a_m_a_p": [
+            "1",
+            "1"
+          ]
+        }
+      ],
+      "prevalence_union": [
+        [
+          "1",
+          "1"
+        ]
+      ]
+    },
+    "case_id": 53,
+    "discretion": {
+      "points": [
+        {
+          "actor_cash_m_p": [
+            "0",
+            "0"
+          ],
+          "actor_d_minus_n_utility_m_p": [
+            "-1",
+            "-1/4"
+          ],
+          "actor_utility_m_p": [
+            "0",
+            "0"
+          ],
+          "delivered_prevalence": "0",
+          "posterior_d_positive_then_negative": [
+            "0",
+            "0"
+          ],
+          "receiver_cash": "0",
+          "receiver_q_plus_q_minus": [
+            "0",
+            "0"
+          ],
+          "sender_a_m_a_p": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "actor_cash_m_p": [
+            "1/8",
+            "-1/4"
+          ],
+          "actor_d_minus_n_utility_m_p": [
+            "-3/4",
+            "0"
+          ],
+          "actor_utility_m_p": [
+            "1/8",
+            "1/8"
+          ],
+          "delivered_prevalence": "1/4",
+          "posterior_d_positive_then_negative": [
+            "1/2",
+            "1/10"
+          ],
+          "receiver_cash": "0",
+          "receiver_q_plus_q_minus": [
+            "1/8",
+            "0"
+          ],
+          "sender_a_m_a_p": [
+            "0",
+            "1/2"
+          ]
+        },
+        {
+          "actor_cash_m_p": [
+            "5/2",
+            "5/2"
+          ],
+          "actor_d_minus_n_utility_m_p": [
+            "0",
+            "3/4"
+          ],
+          "actor_utility_m_p": [
+            "5/2",
+            "13/4"
+          ],
+          "delivered_prevalence": "3/4",
+          "posterior_d_positive_then_negative": [
+            "9/10",
+            "1/2"
+          ],
+          "receiver_cash": "1/2",
+          "receiver_q_plus_q_minus": [
+            "1",
+            "1/2"
+          ],
+          "sender_a_m_a_p": [
+            "1/2",
+            "1"
+          ]
+        }
+      ],
+      "prevalence_union": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/4"
+        ],
+        [
+          "3/4",
+          "3/4"
+        ]
+      ]
+    }
+  },
+  "distinct_geometry_blocks": 499,
+  "institution_cells": 270,
+  "model": "noisy_reputation_mixed_support_v1",
+  "physical_cells": 135,
+  "provenance": {
+    "config_sha256": "723c6aee2e15f346b7026a2517b079446ceb4e4d6103d4f8d5c5a1b38fb99274",
+    "git_revision": "3f4711b089be675eeaf048ff958d3ffbfa9db4c9",
+    "git_worktree_dirty": true,
+    "model_source_sha256": "cb19e884bfafcf255f0dafcfc2dbe02ecdaf9a66a4a30d76152fe932d3097a6c",
+    "model_version": "constant_fitness_selection_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "timestamp": "omitted for reproducibility"
+  },
+  "pure_boolean_parity_with_cp006": true,
+  "scope": [
+    "Each geometry row is a product of the closed convex hulls of listed vertices, not only vertex pairs.",
+    "The complete solution is a union of these products; identical blocks are deduplicated but different blocks may intersect or overlap.",
+    "Coordinates are sender P(D|M), P(D|P), receiver P(R|+), P(R|\u2212); type-conditional action mixing and signal-conditional renewal with no public correlation device.",
+    "Each prevalence component is a closed attainable interval, including singletons; gaps are not feasible. Extrema need not select a unique strategy.",
+    "Actor utility and material cash differ by private delivery value; receiver cash is expected material payoff, not welfare or a claim that binding renewal will be adopted.",
+    "All probabilities here describe consistent one-shot strategy support under stated assumptions; no selection, observed prevalence, learning or evolutionary claim."
+  ],
+  "status": "ok",
+  "totals": {
+    "all": {
+      "institutions": {
+        "binding_positive": {
+          "allows_negative_receiver_cash": 82,
+          "blocks": 153,
+          "disconnected": 0,
+          "higher_maximum_than_pure": 0,
+          "new_prevalence_support": 9,
+          "nondegenerate_interval": 9,
+          "positive_without_positive_pure": 0,
+          "supports_full_prevalence": 36
+        },
+        "discretion": {
+          "allows_negative_receiver_cash": 0,
+          "blocks": 346,
+          "disconnected": 78,
+          "higher_maximum_than_pure": 49,
+          "new_prevalence_support": 72,
+          "nondegenerate_interval": 10,
+          "positive_without_positive_pure": 44,
+          "supports_full_prevalence": 0
+        }
+      },
+      "paired": {
+        "every_binding_strictly_higher": 37,
+        "every_binding_strictly_lower": 0,
+        "same_prevalence_support": 54,
+        "some_binding_higher": 60,
+        "some_binding_lower": 28
+      },
+      "physical_cells": 135
+    },
+    "equal": {
+      "institutions": {
+        "binding_positive": {
+          "allows_negative_receiver_cash": 27,
+          "blocks": 27,
+          "disconnected": 0,
+          "higher_maximum_than_pure": 0,
+          "new_prevalence_support": 0,
+          "nondegenerate_interval": 0,
+          "positive_without_positive_pure": 0,
+          "supports_full_prevalence": 0
+        },
+        "discretion": {
+          "allows_negative_receiver_cash": 0,
+          "blocks": 27,
+          "disconnected": 0,
+          "higher_maximum_than_pure": 0,
+          "new_prevalence_support": 0,
+          "nondegenerate_interval": 0,
+          "positive_without_positive_pure": 0,
+          "supports_full_prevalence": 0
+        }
+      },
+      "paired": {
+        "every_binding_strictly_higher": 0,
+        "every_binding_strictly_lower": 0,
+        "same_prevalence_support": 27,
+        "some_binding_higher": 0,
+        "some_binding_lower": 0
+      },
+      "physical_cells": 27
+    },
+    "positive": {
+      "institutions": {
+        "binding_positive": {
+          "allows_negative_receiver_cash": 28,
+          "blocks": 99,
+          "disconnected": 0,
+          "higher_maximum_than_pure": 0,
+          "new_prevalence_support": 9,
+          "nondegenerate_interval": 9,
+          "positive_without_positive_pure": 0,
+          "supports_full_prevalence": 36
+        },
+        "discretion": {
+          "allows_negative_receiver_cash": 0,
+          "blocks": 224,
+          "disconnected": 57,
+          "higher_maximum_than_pure": 38,
+          "new_prevalence_support": 54,
+          "nondegenerate_interval": 6,
+          "positive_without_positive_pure": 35,
+          "supports_full_prevalence": 0
+        }
+      },
+      "paired": {
+        "every_binding_strictly_higher": 37,
+        "every_binding_strictly_lower": 0,
+        "same_prevalence_support": 21,
+        "some_binding_higher": 60,
+        "some_binding_lower": 7
+      },
+      "physical_cells": 81
+    },
+    "reverse": {
+      "institutions": {
+        "binding_positive": {
+          "allows_negative_receiver_cash": 27,
+          "blocks": 27,
+          "disconnected": 0,
+          "higher_maximum_than_pure": 0,
+          "new_prevalence_support": 0,
+          "nondegenerate_interval": 0,
+          "positive_without_positive_pure": 0,
+          "supports_full_prevalence": 0
+        },
+        "discretion": {
+          "allows_negative_receiver_cash": 0,
+          "blocks": 95,
+          "disconnected": 21,
+          "higher_maximum_than_pure": 11,
+          "new_prevalence_support": 18,
+          "nondegenerate_interval": 4,
+          "positive_without_positive_pure": 9,
+          "supports_full_prevalence": 0
+        }
+      },
+      "paired": {
+        "every_binding_strictly_higher": 0,
+        "every_binding_strictly_lower": 0,
+        "same_prevalence_support": 6,
+        "some_binding_higher": 0,
+        "some_binding_lower": 21
+      },
+      "physical_cells": 27
+    }
+  }
+}

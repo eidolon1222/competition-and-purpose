@@ -15,6 +15,7 @@ from .purpose_runner import run_purpose
 from .storage_runner import run_storage
 from .renewal_runner import run_renewal
 from .reputation_runner import run_reputation
+from .mixing_runner import run_mixing
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -25,7 +26,8 @@ def main(argv: list[str] | None = None) -> int:
                     "purpose": "Compare fixed and proportional recurring-purpose requirements exactly",
                     "commitment": "Enumerate pure support in the shared commitment game",
                     "renewal": "Compare pure public support in the voluntary renewal game",
-                    "reputation": "Compare pure noisy-signal renewal support under discretion and commitment"}
+                    "reputation": "Compare pure noisy-signal renewal support under discretion and commitment",
+                    "mixing": "Compute exact mixed-strategy support for noisy renewal"}
     for name, description in descriptions.items():
         command = subcommands.add_parser(name, help=description)
         command.add_argument("--config", required=True, type=Path)
@@ -40,7 +42,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         if args.command in descriptions:
-            runner = {"run": run_baselines, "sweep": run_sweep, "invest": run_investment, "storage": run_storage, "purpose": run_purpose, "commitment": run_commitment, "renewal": run_renewal, "reputation": run_reputation}[args.command]
+            runner = {"run": run_baselines, "sweep": run_sweep, "invest": run_investment, "storage": run_storage, "purpose": run_purpose, "commitment": run_commitment, "renewal": run_renewal, "reputation": run_reputation, "mixing": run_mixing}[args.command]
             summary = runner(args.config, args.output)
             print(json.dumps({"status": summary["status"], "output": str(args.output)}, sort_keys=True))
         else:

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="300" viewBox="0 0 870 300">
+<rect width="870" height="300" fill="#ffffff"/>
+<g font-family="sans-serif" fill="#16293a">
+<text x="24" y="34" font-size="21" font-weight="bold">Mixed strategies widen delivered-prevalence support</text>
+<text x="24" y="59" font-size="13">Exact support across 135 matched settings; counts, not observed probabilities</text>
+<text x="24" y="106" font-size="14">Discretion: new delivered prevalence</text>
+<rect x="390" y="90" width="390" height="21" rx="3" fill="#e8eef2"/>
+<rect x="390" y="90" width="208.00" height="21" rx="3" fill="#34548a"/>
+<text x="805" y="106" font-size="15" font-weight="bold">72</text>
+<text x="24" y="151" font-size="14">Discretion: positive only with mixing</text>
+<rect x="390" y="135" width="390" height="21" rx="3" fill="#e8eef2"/>
+<rect x="390" y="135" width="127.11" height="21" rx="3" fill="#655591"/>
+<text x="805" y="151" font-size="15" font-weight="bold">44</text>
+<text x="24" y="196" font-size="14">Discretion: disconnected support</text>
+<rect x="390" y="180" width="390" height="21" rx="3" fill="#e8eef2"/>
+<rect x="390" y="180" width="225.33" height="21" rx="3" fill="#1a7785"/>
+<text x="805" y="196" font-size="15" font-weight="bold">78</text>
+<text x="24" y="241" font-size="14">Binding: new delivered prevalence</text>
+<rect x="390" y="225" width="390" height="21" rx="3" fill="#e8eef2"/>
+<rect x="390" y="225" width="26.00" height="21" rx="3" fill="#a14c26"/>
+<text x="805" y="241" font-size="15" font-weight="bold">9</text>
+</g></svg>

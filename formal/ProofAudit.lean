@@ -58,3 +58,10 @@ import CompetitionPurpose
 #print axioms CompetitionPurpose.noisy_reverse_separation_impossible
 #print axioms CompetitionPurpose.noisy_delivery_pool_deviation
 #print axioms CompetitionPurpose.noisy_nondelivery_pool_no_deviation
+#print axioms CompetitionPurpose.mixed_response_closed_modes
+#print axioms CompetitionPurpose.mixed_cutoff_receiver_sign
+#print axioms CompetitionPurpose.mixed_cutoff_order
+#print axioms CompetitionPurpose.mixed_actor_order
+#print axioms CompetitionPurpose.mixed_actor_gap_from_joint_mass
+#print axioms CompetitionPurpose.mixed_actor_order_cleared
+#print axioms CompetitionPurpose.mixed_r4_two_witnesses

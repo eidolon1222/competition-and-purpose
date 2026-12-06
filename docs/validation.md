@@ -1,9 +1,34 @@
 # Verification record
 
-**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.7.0.
+**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.8.0.
 
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
+
+## Exact mixed reputation (version 0.8)
+
+- **Python (local):** 89 tests, six new. The mixed solver checks all
+  270 institution-specific settings and reproduces the pure Boolean
+  points exactly. A separate scalar chamber construction checks
+  closed ties, signal reversal and zero information, and projection
+  without filling gaps across disconnected sets.
+- **Independent comparison:** all 135 paired prevalence projections and
+  partner cash extrema; valid vertex pairs in all 499 distinct
+  polygon-product blocks, and complete coverage of independently
+  constructed active-face regions. Blocks may overlap and are not
+  selected outcomes or probability weights. The exact CLI artifacts
+  are indexed, and the figure was rendered and inspected.
+- **Lean 4.19.0 (local):** all 65 declarations compile and pass the
+  axiom audit, including seven new local cutoffs, mixed-response
+  arithmetic and witnesses. Python completeness here also relies on
+  the mathematical region argument and independent checks, not a
+  machine-checked solver refinement.
+- **Hosted checks:** inspect [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml)
+  for this exact revision; a local result does not imply hosted status.
+
+Reproduce:
+`python -m competition_purpose mixing --config configs/noisy_reputation.json --output results/mixing`.
+See [design](mixed-reputation-model.md) and [results](updates/007-mixed-reputation.md).
 
 ## Noisy reputation fixture (version 0.7)
 
