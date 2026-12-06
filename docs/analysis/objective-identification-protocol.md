@@ -46,3 +46,7 @@ No result is complete merely because files exist. Inspect independent checks and
 ## Amendments
 
 None at initial design recording. Add any substantive post-design change here, explaining its timing and effect on interpretation.
+
+## Post-analysis scope clarification
+
+After the first exact enumeration and during independent review on 6 December 2026, the report and metadata were clarified to restrict continuation enumeration to **deterministic/pure partner policies**, as in the original renewal solver. This clarification was not recorded before the computation. No grid, outcome, or target count was changed. Mixed responses by an indifferent partner are also credible in a larger model and can alter inference from a realized public receipt: with cost one, delivery return 3/4, value 3/4, decline after N, and renewal probability 1/2 after D, the actor strictly delivers with expected margin 1/8 while D/X can occur. The present pure-policy D/X set excludes value 3/4. The note records this counterexample and scopes sharpness accordingly. The generic known-consequence inequality is distinct from identifying expected consequences using one realized receipt.

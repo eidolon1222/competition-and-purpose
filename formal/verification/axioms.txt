@@ -69,3 +69,12 @@
 'CompetitionPurpose.mixed_actor_gap_from_joint_mass' depends on axioms: [propext, Quot.sound]
 'CompetitionPurpose.mixed_actor_order_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CompetitionPurpose.mixed_r4_two_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.identification_choice_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.identification_strict_and_tied_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.identification_unaffordable_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.identification_known_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.identification_known_intersection' depends on axioms: [propext, Quot.sound]
+'CompetitionPurpose.identification_persistent_implies_independent' does not depend on any axioms
+'CompetitionPurpose.identification_example_hypotheses_credible' depends on axioms: [propext]
+'CompetitionPurpose.identification_example_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompetitionPurpose.identification_example_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
