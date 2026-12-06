@@ -71,5 +71,16 @@
     "sha256": "dcfcbe46307adeba5710230780da87e2f9d834b53449205710f606c4c892c746",
     "theorems": 6,
     "title": "fee-frontier"
+  },
+  {
+    "archive": "competition-purpose-cp016-funded-service.zip",
+    "bytes": 39969,
+    "lean_audit": "FundedServiceAudit",
+    "lean_source": "FundedServiceFormal",
+    "prompt_member": "prompts/016-next-research-step.md",
+    "run": "016",
+    "sha256": "47c8c0b4af1f7ad28e78a2d5a297f177a8fa02d74e56b0d62d2f93c9e5755203",
+    "theorems": 6,
+    "title": "funded-service"
   }
 ]

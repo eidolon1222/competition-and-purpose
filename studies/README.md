@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP015
+# Competition and Purpose: CP009–CP016
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -15,11 +15,12 @@ private experiment; statements about GitHub there are **historical**.
 | CP013: effort substitution | [Exact archive](archives/competition-purpose-cp013-effort-substitution.zip) | Can a quality-only reward lower on-time, high-quality service? |
 | CP014: matched joint bonus | [Exact archive](archives/competition-purpose-cp014-matched-joint-bonus.zip) | What changes when a report targets the joint outcome at matched payment chances? |
 | [CP015: exact fee frontiers](#cp015-exact-fee-frontiers) | [Exact archive](archives/competition-purpose-cp015-fee-frontier.zip) | Does the better report beat both the paid proxy and making no offer? |
+| [CP016: funded joint service](#cp016-funded-joint-service) | [Exact archive](archives/competition-purpose-cp016-funded-service.zip) | Can a funded sponsor close the receiver's cash gap with equal eligibility? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP015 are isolated, executable studies rather
+registration. CP010–CP016 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -32,7 +33,16 @@ joint service from 40% to 60% compared with no offer, but reduced receiver
 cash from 0.30 to 0.13 even before any surcharge. No funded setting broke
 even against the better of the two alternatives at a feasible surcharge.
 The no-offer arm retained the baseline report at zero incremental cost.
-This boundary motivates [the next funded-beneficiary experiment](../prompts/015-next-research-step.md).
+This boundary motivates [the funded-beneficiary experiment](../prompts/015-next-research-step.md).
+
+## CP016: funded joint service
+
+At reserve and price 3/4, the accurate renewal-contingent rule raises
+target receiver cash to 0.58 versus 0.57 for no offer. The identical
+unconditional or noisy rule does not clear both outside options with
+that reserve. The sponsor pays 0.18 more, leaving the same net two-ledger
+shortfall of 0.17. This is a synthetic financing result, not a welfare
+estimate. [Next: settlement delays and actual collection](../prompts/016-next-research-step.md).
 
 ## Reproduce
 
