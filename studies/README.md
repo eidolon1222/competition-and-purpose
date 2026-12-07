@@ -615,3 +615,13 @@ class's own hard optimum from the matched common-cap comparison.
 Nine exact policies, an independent certificate and world replay,
 five Python regressions and five Lean declarations. Not empirical.
 [Next: compare fixed-policy fee robustness](../prompts/069-next-research-step.md).
+
+
+## CP070: frozen fee
+
+Reprice the nine CP069 witnesses over a closed exact interval without
+changing the policies. Fourteen comparisons reverse once, four favor
+adaptive throughout. Five Python regressions and five Lean declarations
+accompany the independent exact comparison; not an optimized frontier
+or evidence about real behavior.
+[Next: reoptimize at matched count and permitted loss constraints](../prompts/070-next-research-step.md).

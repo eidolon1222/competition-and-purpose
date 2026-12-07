@@ -665,5 +665,16 @@
     "sha256": "b4c45ebc5ace45a03ac840bdb044b86732c93166fdb7b50fb48021a09e4998f3",
     "theorems": 5,
     "title": "count-frontier"
+  },
+  {
+    "archive": "competition-purpose-cp070-frozen-fee.zip",
+    "bytes": 80854,
+    "lean_audit": "FeesAudit",
+    "lean_source": "FeesFormal",
+    "prompt_member": "prompts/070-next-research-step.md",
+    "run": "070",
+    "sha256": "45aeb5e767c2285e8a7e37078be506239aa2dc792c584af5709ae8c0e4a3e25b",
+    "theorems": 5,
+    "title": "frozen-fee"
   }
 ]
