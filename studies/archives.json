@@ -412,5 +412,16 @@
     "sha256": "9fbde53ad336126608af6e9518e301c923ce9b825c99758da1d9e630f16c1da4",
     "theorems": 8,
     "title": "noisy-notice"
+  },
+  {
+    "archive": "competition-purpose-cp047-notice-price.zip",
+    "bytes": 55816,
+    "lean_audit": "PriceAudit",
+    "lean_source": "PriceFormal",
+    "prompt_member": "prompts/047-next-research-step.md",
+    "run": "047",
+    "sha256": "fd0c8edf7554fb8541b06e501439bb7f97e996a7f02d8f543cd26431c5a6e8b7",
+    "theorems": 8,
+    "title": "notice-price"
   }
 ]
