@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP059: Pooled accuracy ambiguity (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp059-pooled-ambiguity) includes seven focused Python tests, bytewise report replay, and independent verification of 16 robust intervals, 4 controls, 96 fee comparisons and 497 exact dual multipliers. Seven Lean 4.19.0 declarations compiled and were audited.
+- Endpoint interpolation applies to the same fixed policy. Separately informed endpoint minima are a different comparator, not evidence on actual accuracy.
+
 ## CP058: Direction-specific clock errors (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp058-directional-errors) includes seven focused Python tests, bytewise report replay, and independent verification of 1,440 event branches, 168 fee comparisons and 263 exact dual multipliers. Eight Lean 4.19.0 declarations compiled and were audited.

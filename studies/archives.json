@@ -544,5 +544,16 @@
     "sha256": "20f1ef2d6dfa2a9f86a0c620361831c566f1f854445e34b04eced817b26b623e",
     "theorems": 8,
     "title": "directional-errors"
+  },
+  {
+    "archive": "competition-purpose-cp059-pooled-ambiguity.zip",
+    "bytes": 18597,
+    "lean_audit": "AmbiguityAudit",
+    "lean_source": "AmbiguityFormal",
+    "prompt_member": "prompts/059-next-research-step.md",
+    "run": "059",
+    "sha256": "619806edb526c25179487ad2360ed479cf199d6e794cf4ff03ba86178479494a",
+    "theorems": 7,
+    "title": "pooled-ambiguity"
   }
 ]

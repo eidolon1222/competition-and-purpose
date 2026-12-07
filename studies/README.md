@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP058
+# Competition and Purpose: CP009–CP059
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -58,6 +58,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP056: selected clocks](#cp056-selected-clocks) | [Exact archive](archives/competition-purpose-cp056-selected-clocks.zip) | Can identical timing totals hide decision-relevant selection? |
 | [CP057: clock certificate](#cp057-clock-certificate) | [Exact archive](archives/competition-purpose-cp057-clock-certificate.zip) | Can a noisy clue about timing selection justify its cost under the same cash gate? |
 | [CP058: directional errors](#cp058-directional-errors) | [Exact archive](archives/competition-purpose-cp058-directional-errors.zip) | Can fixed pooled accuracy hide an opposite decision about the same price? |
+| [CP059: pooled ambiguity](#cp059-pooled-ambiguity) | [Exact archive](archives/competition-purpose-cp059-pooled-ambiguity.zip) | Can a label have zero guaranteed value under pooled-only accuracy? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -504,3 +505,11 @@ With held cash mixed values are invariant, but pure policies can lose
 mirror symmetry. Seven Python tests, independent chronological and exact
 dual checks, and eight Lean theorems; no field estimates.
 [Next: only pooled accuracy is known](../prompts/058-next-research-step.md).
+
+## CP059: pooled ambiguity
+
+A shared policy can lose the full benefit of a directional clue when its
+two accuracies are unknown. Partial disclosure restores some value.
+Seven Python tests, independent endpoint and dual checks, and seven
+Lean theorems; no field estimates.
+[Next: sample direction-resolved validation](../prompts/059-next-research-step.md).
