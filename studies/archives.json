@@ -577,5 +577,16 @@
     "sha256": "ac0d0dc3355bc7c9e8608c8b4c8ff5c70f431f0f1a02a12eed78c728b240e9e4",
     "theorems": 4,
     "title": "validation-budget"
+  },
+  {
+    "archive": "competition-purpose-cp062-adaptive-validation.zip",
+    "bytes": 28027,
+    "lean_audit": "AdaptiveAudit",
+    "lean_source": "AdaptiveFormal",
+    "prompt_member": "prompts/062-next-research-step.md",
+    "run": "062",
+    "sha256": "fd9a20c2baf6886b9bfee3a37954adbdf636137eae85bdd4b6eafd9cd0c11d98",
+    "theorems": 12,
+    "title": "adaptive-validation"
   }
 ]

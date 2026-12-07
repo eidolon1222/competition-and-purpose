@@ -532,3 +532,14 @@ second check wins only below a shadow fee of 1/120 per check; above
 literal event and exact dual verification, and four Lean theorems.
 No empirical prices, participation or survival.
 [Next: adaptive validation sampling](../prompts/061-next-research-step.md).
+
+## CP062: adaptive validation
+
+Buying an opposite-direction check after one third of correct first
+results reaches gross regret 11/12 with 5/4 expected checks. At the
+1/60 fee probe that beats a jointly optimized fixed budget lottery
+using 4/3 checks. At the two highest tested fees that lottery beats
+forced-first adaptive sampling. Seven Python tests, literal event
+and exact dual verification, and twelve Lean declarations. No real
+prices, purchases or survival.
+[Next: allow an initial skip in both designs](../prompts/062-next-research-step.md).

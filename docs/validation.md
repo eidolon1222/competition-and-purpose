@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP062: Adaptive validation purchase (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp062-adaptive-validation) includes seven Python regressions, bytewise report replay, and independent verification of 18 policy/fee rows, three fixed controls and 2,118 exact dual multipliers. Twelve Lean 4.19.0 declarations compiled and were audited.
+- Fee and regret are averaged in the same fixed world. The forced-first adaptive benchmark and optional zero-check budget lottery are deliberately distinguished. No empirical fees, actions or survival follow.
+
 ## CP061: Validation budget (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp061-validation-budget) includes seven Python regressions, bytewise report replay, and independent verification of 18 designs, five known-law controls, eight fee probes and 772 exact dual multipliers. Four Lean 4.19.0 declarations compiled and were audited.
