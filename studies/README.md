@@ -522,3 +522,13 @@ in open cash; pooling the same draw erases its guaranteed value. Seven
 Python tests, indexed-sample and exact dual replays, and seven Lean
 theorems; no field estimates.
 [Next: minimal useful validation budget](../prompts/060-next-research-step.md).
+
+## CP061: validation budget
+
+One balanced tagged validation check has regret 37/40, between blind 1
+and the known-law floor 11/12 reached by two directional checks. The
+second check wins only below a shadow fee of 1/120 per check; above
+3/40 neither check is useful. Equalities are ties. Seven Python tests,
+literal event and exact dual verification, and four Lean theorems.
+No empirical prices, participation or survival.
+[Next: adaptive validation sampling](../prompts/061-next-research-step.md).

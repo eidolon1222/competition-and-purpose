@@ -566,5 +566,16 @@
     "sha256": "913c8d4bfed02b80f5cd260220f6ac6b2d5843c3bda1b96f96bec9d71d50d14c",
     "theorems": 7,
     "title": "validation-sample"
+  },
+  {
+    "archive": "competition-purpose-cp061-validation-budget.zip",
+    "bytes": 21303,
+    "lean_audit": "BudgetAudit",
+    "lean_source": "BudgetFormal",
+    "prompt_member": "prompts/061-next-research-step.md",
+    "run": "061",
+    "sha256": "ac0d0dc3355bc7c9e8608c8b4c8ff5c70f431f0f1a02a12eed78c728b240e9e4",
+    "theorems": 4,
+    "title": "validation-budget"
   }
 ]

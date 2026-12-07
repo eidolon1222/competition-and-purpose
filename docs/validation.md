@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP061: Validation budget (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp061-validation-budget) includes seven Python regressions, bytewise report replay, and independent verification of 18 designs, five known-law controls, eight fee probes and 772 exact dual multipliers. Four Lean 4.19.0 declarations compiled and were audited.
+- The held-fixed cohort, tagged/pooled observations and fees are synthetic. Lean checks the scaled algebra, not the solver or field validation. Fee-adjusted decisions do not change funding.
+
 ## CP060: Two-case directional validation (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp060-validation-sample) includes seven Python tests, bytewise report replay, and independent verification of eight design/gate cases, 22 conditional policies, 32 fee comparisons and 792 exact dual multipliers. Seven Lean 4.19.0 declarations compiled and were audited.
