@@ -324,5 +324,16 @@
     "sha256": "7f52dac54d52e0944d3235ecc0018b2a565be47ed953167b8f037e3cf1487b97",
     "theorems": 7,
     "title": "cash-reserve"
+  },
+  {
+    "archive": "competition-purpose-cp039-reserve-quota.zip",
+    "bytes": 61567,
+    "lean_audit": "QuotaAudit",
+    "lean_source": "QuotaFormal",
+    "prompt_member": "prompts/039-next-research-step.md",
+    "run": "039",
+    "sha256": "94f6a212ff736ef6946850eff3915d3b7ff97996d6ff7012105b3e11c23cf225",
+    "theorems": 7,
+    "title": "reserve-quota"
   }
 ]

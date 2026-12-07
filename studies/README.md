@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP038
+# Competition and Purpose: CP009–CP039
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -38,11 +38,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP036: pre-entry preview](#cp036-pre-entry-preview) | [Exact archive](archives/competition-purpose-cp036-pre-entry-preview.zip) | Can fresh information improve entry screening at the same modeled cost? |
 | [CP037: budget tiers](#cp037-budget-tiers) | [Exact archive](archives/competition-purpose-cp037-budget-tiers.zip) | Can equal expected support fund equivalent preview choices? |
 | [CP038: cash reserve](#cp038-cash-reserve) | [Exact archive](archives/competition-purpose-cp038-cash-reserve.zip) | Can net-matched preview financing survive a gross cash cutoff? |
+| [CP039: reserve quota](#cp039-reserve-quota) | [Exact archive](archives/competition-purpose-cp039-reserve-quota.zip) | When does a protected fee help or strand cash? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP038 are isolated, executable studies rather
+registration. CP010–CP039 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -329,3 +330,11 @@ More previews need not mean more eligible entries: some offers
 would enter without seeing the preview. Six Python checks and
 seven Lean statements; no observed financing or vendor behavior.
 [Next: allocate limited reserve under screening](../prompts/038-next-research-step.md).
+
+## CP039: reserve quota
+
+At identical initial reserves, a quota can protect one applicant or
+strand a fee past the cutoff. The lottery can improve minimum tier
+access without maximizing eligible entry or minimizing ineligible entry.
+Six Python checks, seven Lean statements; no observed vendor behavior.
+[Next: test availability notice before cutoff](../prompts/039-next-research-step.md).
