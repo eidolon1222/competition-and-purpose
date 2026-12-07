@@ -247,5 +247,16 @@
     "sha256": "c5f1fc03a081fea60b74155a86cd030a289cc8c486e2506592a1d92ddae3529d",
     "theorems": 6,
     "title": "pilot-predictor"
+  },
+  {
+    "archive": "competition-purpose-cp032-fixed-score.zip",
+    "bytes": 37083,
+    "lean_audit": "ContrastAudit",
+    "lean_source": "ContrastFormal",
+    "prompt_member": "prompts/032-next-research-step.md",
+    "run": "032",
+    "sha256": "c0ad9b619c9736ebc4da2b6d03884f1fab2fb4139fd984423e69c20b79d99e01",
+    "theorems": 7,
+    "title": "fixed-score"
   }
 ]
