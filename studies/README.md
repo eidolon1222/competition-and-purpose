@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP033
+# Competition and Purpose: CP009–CP034
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -33,11 +33,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP031: pilot prediction](#cp031-pilot-prediction) | [Exact archive](archives/competition-purpose-cp031-pilot-predictor.zip) | Can pilot prediction improve equal-cost inference without targeting follow-ups? |
 | [CP032: fixed scores](#cp032-fixed-scores) | [Exact archive](archives/competition-purpose-cp032-fixed-score.zip) | When is a pre-existing validation score safe against drift? |
 | [CP033: funding errors](#cp033-funding-errors) | [Exact archive](archives/competition-purpose-cp033-funding-threshold.zip) | Does lower audit variance prevent threshold mistakes? |
+| [CP034: funded entry](#cp034-funded-entry) | [Exact archive](archives/competition-purpose-cp034-funded-entry.zip) | Which offers enter when payout depends on a six-review audit? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP033 are isolated, executable studies rather
+registration. CP010–CP034 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -275,3 +276,14 @@ loss frontier under a declared synthetic mix changes with the cost
 of each mistake, including always decline. Eight Python checks and
 seven Lean statements; no observed audit, payout, or vendor response.
 [Next: compare selection into a funded audit](../prompts/033-next-research-step.md).
+
+
+## CP034: funded entry
+
+Allowing offers to decline changes the mix of paid claims at the same
+six-review budget. Each fixed score has a separating expense interval in
+the synthetic frame, but no common strict separator works for all.
+All-entry and no-entry tie conventions are retained, and insufficient
+reserve blocks all execution. Eight Python checks, seven Lean
+statements. No observed participation or payout.
+[Next: stress-test ranking under noisy beliefs](../prompts/034-next-research-step.md).

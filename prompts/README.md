@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 033 — compare selection into a funded audit](033-next-research-step.md).
+**Latest:** [Prompt 034 — stress-test ranking under noisy beliefs](034-next-research-step.md).
 
-**Completed addition:** [Research increment 033 — funding errors](../studies/README.md#cp033-funding-errors).
+**Completed addition:** [Research increment 034 — funded entry](../studies/README.md#cp034-funded-entry).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -42,6 +42,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 030: pilot allocation | [Test honest prediction-assisted estimation](030-next-research-step.md) | Completed by increment 031 |
 | 031: pilot prediction | [Quantify when a fixed validation score helps](031-next-research-step.md) | Completed by increment 032 |
 | 032: fixed scores | [Compare funding mistakes at equal audit cost](032-next-research-step.md) | Completed by increment 033 |
-| 033: funding errors | [Compare selection into a funded audit](033-next-research-step.md) | Recommended, not yet implemented |
+| 033: funding errors | [Compare selection into a funded audit](033-next-research-step.md) | Completed by increment 034 |
+| 034: funded entry | [Stress-test ranking under noisy beliefs](034-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
