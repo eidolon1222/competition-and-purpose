@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP035
+# Competition and Purpose: CP009–CP036
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -35,11 +35,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP033: funding errors](#cp033-funding-errors) | [Exact archive](archives/competition-purpose-cp033-funding-threshold.zip) | Does lower audit variance prevent threshold mistakes? |
 | [CP034: funded entry](#cp034-funded-entry) | [Exact archive](archives/competition-purpose-cp034-funded-entry.zip) | Which offers enter when payout depends on a six-review audit? |
 | [CP035: bounded beliefs](#cp035-bounded-beliefs) | [Exact archive](archives/competition-purpose-cp035-bounded-beliefs.zip) | Can a fixed expense still screen when payout beliefs are wrong? |
+| [CP036: pre-entry preview](#cp036-pre-entry-preview) | [Exact archive](archives/competition-purpose-cp036-pre-entry-preview.zip) | Can fresh information improve entry screening at the same modeled cost? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP035 are isolated, executable studies rather
+registration. CP010–CP036 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -298,3 +299,13 @@ Joint false entry and missed uptake are more constrained by shared
 than independently varying beliefs. Five Python checks, seven Lean
 statements; no measured belief errors or real market behavior.
 [Next: test before-entry information at matched cost](../prompts/035-next-research-step.md).
+
+## CP036: pre-entry preview
+
+A fresh signal with the same label frequencies and cost as a placebo
+changes entry without changing the audit. It can reduce ineligible
+entry at the cost of excluding some eligible offers, or reverse that
+trade-off. Vendor purchase can be blocked by remaining cash even when
+the same information is valuable under sponsor provision. Six Python
+checks and seven Lean statements; no observed behavior or pricing.
+[Next: test who gets priced out of learning](../prompts/036-next-research-step.md).
