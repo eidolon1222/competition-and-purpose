@@ -605,3 +605,13 @@ slice loss and reports the realized loss and same-world check counts
 of the selected optimum in each class. Exact finite model, not an
 empirical result. Five Python regressions and five Lean declarations.
 [Next: minimize check usage without giving up the matched loss](../prompts/068-next-research-step.md).
+
+
+## CP069: count frontier
+
+At three fixed easier-slice target pairs, minimize worst expected
+checks under the previously attained hard caps. Separate each
+class's own hard optimum from the matched common-cap comparison.
+Nine exact policies, an independent certificate and world replay,
+five Python regressions and five Lean declarations. Not empirical.
+[Next: compare fixed-policy fee robustness](../prompts/069-next-research-step.md).

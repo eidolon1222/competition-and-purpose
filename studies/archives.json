@@ -654,5 +654,16 @@
     "sha256": "bfd9c16ebb1d223d3fb0d627f77f5fc0b4fd4b05948afd5aa7c706eb70d2b076",
     "theorems": 5,
     "title": "equal-allowance"
+  },
+  {
+    "archive": "competition-purpose-cp069-count-frontier.zip",
+    "bytes": 72134,
+    "lean_audit": "CountsAudit",
+    "lean_source": "CountsFormal",
+    "prompt_member": "prompts/069-next-research-step.md",
+    "run": "069",
+    "sha256": "b4c45ebc5ace45a03ac840bdb044b86732c93166fdb7b50fb48021a09e4998f3",
+    "theorems": 5,
+    "title": "count-frontier"
   }
 ]
