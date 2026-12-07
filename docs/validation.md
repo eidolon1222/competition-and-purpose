@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP066: Joint disclosed ideals (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp066-joint-ideals) contains five Python regressions, six optimized policies, and seven audited Lean 4.19.0 declarations. The local gate re-optimizes CP066 and CP065; new hosted replay rebuilds the summary and independently checks 1,878 exact dual multipliers, eight direct benchmark certificates, and the pinned CP065 face comparison.
+- A single disclosed ideal can be attained by allowing the hardest modeled total to do worse. The two ideals cannot be reached together in either policy class. The classes have different targets, so the two own-target gaps are not a fair ranking.
+
 ## CP065: Exact minimax tie-breaking (7 December 2026)
 
 - The original CP065 hosted Python job reached its 10-minute limit during CP063 re-optimization, after CP062 passed; the hosted Lean job passed. The Python job now allows up to 15 minutes on the same standard runner. All commands, pins, proofs, archive checks and action permissions are unchanged.

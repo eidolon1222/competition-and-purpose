@@ -574,3 +574,13 @@ lowest-total slice still gives zero worst-case disclosure value
 at two matched fees. Six Python regressions, ten literal certificates
 and five Lean declarations; synthetic assumptions only.
 [Next: quantify the cost of relaxing the hardest slice](../prompts/065-next-research-step.md).
+
+## CP066: joint ideals
+
+At fixed fee 1/60, each easier total's disclosed ideal can be met
+separately by accepting a worse result in the hardest total.
+Neither matched policy class can attain both of its own ideals;
+their minimum common positive relaxations use different target
+vectors. Five Python regressions, six exact policies independently
+replayed, and seven Lean declarations. No empirical inference.
+[Next: compare joint ceilings against equal targets](../prompts/066-next-research-step.md).
