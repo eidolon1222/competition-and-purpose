@@ -335,5 +335,16 @@
     "sha256": "94f6a212ff736ef6946850eff3915d3b7ff97996d6ff7012105b3e11c23cf225",
     "theorems": 7,
     "title": "reserve-quota"
+  },
+  {
+    "archive": "competition-purpose-cp040-availability-notice.zip",
+    "bytes": 110911,
+    "lean_audit": "NoticeAudit",
+    "lean_source": "NoticeFormal",
+    "prompt_member": "prompts/040-next-research-step.md",
+    "run": "040",
+    "sha256": "9a874db9add5eb7bbf0b58260a80da6b09c0b802d7e68348e43e9718263596c7",
+    "theorems": 8,
+    "title": "availability-notice"
   }
 ]

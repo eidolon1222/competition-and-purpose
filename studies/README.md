@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP039
+# Competition and Purpose: CP009–CP040
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -39,11 +39,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP037: budget tiers](#cp037-budget-tiers) | [Exact archive](archives/competition-purpose-cp037-budget-tiers.zip) | Can equal expected support fund equivalent preview choices? |
 | [CP038: cash reserve](#cp038-cash-reserve) | [Exact archive](archives/competition-purpose-cp038-cash-reserve.zip) | Can net-matched preview financing survive a gross cash cutoff? |
 | [CP039: reserve quota](#cp039-reserve-quota) | [Exact archive](archives/competition-purpose-cp039-reserve-quota.zip) | When does a protected fee help or strand cash? |
+| [CP040: availability notice](#cp040-availability-notice) | [Exact archive](archives/competition-purpose-cp040-availability-notice.zip) | Can accurate advance notice justify its liquidity cost? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP039 are isolated, executable studies rather
+registration. CP010–CP040 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -338,3 +339,11 @@ strand a fee past the cutoff. The lottery can improve minimum tier
 access without maximizing eligible entry or minimizing ineligible entry.
 Six Python checks, seven Lean statements; no observed vendor behavior.
 [Next: test availability notice before cutoff](../prompts/039-next-research-step.md).
+
+## CP040: availability notice
+
+A perfectly accurate notice can eliminate wrong reservation decisions
+yet lower eligible entry when paying for it removes an affordable advance.
+Minimum tier access and eligible entry can favor different policies.
+Seven Python checks, eight Lean statements; no observed behavior.
+[Next: choose decision rules for imperfect notices](../prompts/040-next-research-step.md).
