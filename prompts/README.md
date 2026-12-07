@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 055: test timing selection at fixed unconditional margins](055-next-research-step.md).
+**Latest:** [Prompt 056: make decisions without knowing the conditional clock law](056-next-research-step.md).
 
-**Completed addition:** [Research increment 055: joint clocks](../studies/README.md#cp055-joint-clocks).
+**Completed addition:** [Research increment 056: selected clocks](../studies/README.md#cp056-selected-clocks).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -64,6 +64,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 052: selective review | [Value audit precision by decision regret](052-next-research-step.md) | Completed by increment 053 |
 | 053: audit regret | [Separate information and cash clocks](053-next-research-step.md) | Completed by increment 054 |
 | 054: refund clocks | [Vary dependence between timing events](054-next-research-step.md) | Completed by increment 055 |
-| 055: joint clocks | [Test timing selection at fixed unconditional margins](055-next-research-step.md) | Recommended, not yet implemented |
+| 055: joint clocks | [Test timing selection at fixed unconditional margins](055-next-research-step.md) | Completed by increment 056 |
+| 056: selected clocks | [Optimize without knowing timing selection direction](056-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

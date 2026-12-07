@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP055
+# Competition and Purpose: CP009–CP056
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -55,6 +55,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP053: audit regret](#cp053-audit-regret) | [Exact archive](archives/competition-purpose-cp053-audit-regret.zip) | Is a tighter approval bound worth buying against the best blind decision? |
 | [CP054: refund clocks](#cp054-refund-clocks) | [Exact archive](archives/competition-purpose-cp054-refund-clocks.zip) | Can a truthful answer and a full refund still arrive too late to act? |
 | [CP055: joint clocks](#cp055-joint-clocks) | [Exact archive](archives/competition-purpose-cp055-joint-clocks.zip) | Can fixed marginal timing hide dependence-sensitive regret? |
+| [CP056: selected clocks](#cp056-selected-clocks) | [Exact archive](archives/competition-purpose-cp056-selected-clocks.zip) | Can identical timing totals hide decision-relevant selection? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -477,3 +478,11 @@ blind coin. A timing-reactive adversary raises regret; pure rules can also
 lose a useful public split. Eight Python tests, exact independent timing
 replay, and eleven Lean theorems; no field estimates.
 [Next: timing selection with fixed unconditional margins](../prompts/055-next-research-step.md).
+
+## CP056: selected clocks
+
+Identical unconditional clock frequencies can conceal a performance-dependent
+timing cue. Letting both blind controls exploit it exposes a reversal even
+with the zero-fee audit. Seven Python tests, independent per-event decision
+frontier, and eight Lean theorems; no measured behavior.
+[Next: sign uncertainty under fixed unconditional clocks](../prompts/056-next-research-step.md).

@@ -511,5 +511,16 @@
     "sha256": "7fa0cfed8905a7d81dfd83a86deff895bb06c0b7037f338314fa299e794b8d05",
     "theorems": 11,
     "title": "joint-clocks"
+  },
+  {
+    "archive": "competition-purpose-cp056-selected-clocks.zip",
+    "bytes": 15910,
+    "lean_audit": "SelectedAudit",
+    "lean_source": "SelectedFormal",
+    "prompt_member": "prompts/056-next-research-step.md",
+    "run": "056",
+    "sha256": "83fcbefde9d7057ae4e5beed0a6dbea6c6fa462d7e31412cee5ea7d5957239e7",
+    "theorems": 8,
+    "title": "selected-clocks"
   }
 ]
