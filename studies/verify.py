@@ -75,6 +75,7 @@ PYTHON_CHECKS = {
     "041": [["map_policy.py", "--output", "replayed-map.json"], ["review_json.py", "map.json"]],
     "050": [["review.py", "--output", "replayed-review.json"], ["review_json.py", "review.json"]],
     "051": [["denial.py", "--output", "replayed-denial.json"], ["denial_json.py", "denial.json"]],
+    "052": [["selective.py", "--output", "replayed-selective-review.json"], ["review_json.py", "selective.json"]],
     "049": [["setup.py", "--output", "replayed-setup.json"], ["review_json.py", "setup.json"]],
     "048": [["provider.py", "--output", "replayed-provider.json"], ["review_json.py", "provider.json"]],
     "047": [["price.py", "--output", "replayed-price.json"], ["review_json.py", "price.json"]],
@@ -155,7 +156,7 @@ def python_checks(n, dst):
         stdout = run([PY, *check], dst, env)
         if i == 0 and n in {"010", "011", "013", "014"}:
             require(stdout == (dst / "summary.json").read_bytes(), f"Summary replay differs: CP{n}")
-        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029", "030", "031", "032", "033", "034", "035", "036", "037", "038", "039", "040", "041", "042", "043", "044", "045", "046", "047", "048", "049", "050", "051"}:
+        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029", "030", "031", "032", "033", "034", "035", "036", "037", "038", "039", "040", "041", "042", "043", "044", "045", "046", "047", "048", "049", "050", "051", "052"}:
             require(stdout == (dst / "INDEPENDENT.txt").read_bytes(), f"CP{n} oracle receipt differs")
     if n in {"013", "014"}:
         require((dst/"replayed-grid.csv").read_bytes() == (dst/"grid.csv").read_bytes(),
@@ -271,6 +272,9 @@ def python_checks(n, dst):
     if n == "051":
         require((dst/"replayed-denial.json").read_bytes() == (dst/"denial.json").read_bytes(),
                 "CP051 joint approval and demand replay differs")
+    if n == "052":
+        require((dst/"replayed-selective-review.json").read_bytes() == (dst/"selective.json").read_bytes(),
+                "CP052 selective review replay differs")
     print(f"CP{n}: {re.search(rb'Ran [0-9]+ tests?', test_run)[0].decode()}, independent replay passed",
           flush=True)
 
@@ -304,8 +308,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 52)],
-            "Expected CP009 through CP051 exactly once")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 53)],
+            "Expected CP009 through CP052 exactly once")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

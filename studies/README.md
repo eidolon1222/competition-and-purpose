@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP051
+# Competition and Purpose: CP009–CP052
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -51,6 +51,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP049: shared setup liquidity](#cp049-shared-setup-liquidity) | [Exact archive](archives/competition-purpose-cp049-shared-setup.zip) | Can a profitable shared setup fail to start or miss a sale for lack of cash? |
 | [CP050: local review clock](#cp050-local-review-clock) | [Exact archive](archives/competition-purpose-cp050-local-review.zip) | Can reusable setup coexist with a second scope check whose cutoff binds? |
 | [CP051: review denial](#cp051-review-denial) | [Exact archive](archives/competition-purpose-cp051-review-denial.zip) | Can identical demand and review-pass rates hide opposite profitability? |
+| [CP052: selective review](#cp052-selective-review) | [Exact archive](archives/competition-purpose-cp052-selective-review.zip) | Do equal-size audits tell us the same thing about which applicants would pass? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -440,3 +441,11 @@ profit from loss to gain. Paying only on request saves fees when both rules
 can fund the same sales; a later request can also fund denials and lose money.
 Eight Python checks, an independent cash ledger and eleven Lean theorems; no
 field estimate. [Next: identify selectively reviewed approvals](../prompts/051-next-research-step.md).
+
+## CP052: selective review
+
+Unreviewed requests leave demand-and-approval overlap partially identified.
+Equal-size demand and nondemand audits narrow total approval width equally,
+but only missed-demand reviews narrow overlap. Seven Python checks, a literal
+completion replay and ten Lean theorems; no field estimates.
+[Next: value audit precision by decision regret](../prompts/052-next-research-step.md).

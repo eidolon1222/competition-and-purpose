@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP052: Selective review (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp052-selective-review) contains seven focused Python checks, byte-identical result replay, an independent labeled completion check over 495 observation settings and 1,550 audit partitions, and ten Lean 4.19.0 theorem audits.
+- The finite support is sharp under a fixed offer and stable potential review outcomes. These checks do not estimate approval, participation, or long-run competitive selection.
+
 ## CP051: Review denial (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp051-review-denial) contains eight passing focused Python checks, exact output replay, an independent reconstruction of 2,592 cash paths, and eleven compiled Lean 4.19.0 theorem audits.

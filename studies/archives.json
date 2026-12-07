@@ -467,5 +467,16 @@
     "sha256": "804f6be7aa8b9d0b8cdfe11b8f12ff7ebd5cac8e3cbe42dbd770c015ff65866a",
     "theorems": 11,
     "title": "review-denial"
+  },
+  {
+    "archive": "competition-purpose-cp052-selective-review.zip",
+    "bytes": 15633,
+    "lean_audit": "SelectiveAudit",
+    "lean_source": "SelectiveFormal",
+    "prompt_member": "prompts/052-next-research-step.md",
+    "run": "052",
+    "sha256": "af7d3a0d61eae8051b47ce4fd67823c54fbd791b58663ee5bb8d7bae79f35a28",
+    "theorems": 10,
+    "title": "selective-review"
   }
 ]
