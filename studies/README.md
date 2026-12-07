@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP050
+# Competition and Purpose: CP009–CP051
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -50,6 +50,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP048: provider break-even](#cp048-provider-break-even) | [Exact archive](archives/competition-purpose-cp048-provider-bands.zip) | Can a useful notice have no break-even price at positive realized demand? |
 | [CP049: shared setup liquidity](#cp049-shared-setup-liquidity) | [Exact archive](archives/competition-purpose-cp049-shared-setup.zip) | Can a profitable shared setup fail to start or miss a sale for lack of cash? |
 | [CP050: local review clock](#cp050-local-review-clock) | [Exact archive](archives/competition-purpose-cp050-local-review.zip) | Can reusable setup coexist with a second scope check whose cutoff binds? |
+| [CP051: review denial](#cp051-review-denial) | [Exact archive](archives/competition-purpose-cp051-review-denial.zip) | Can identical demand and review-pass rates hide opposite profitability? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -431,3 +432,11 @@ Common setup does not fund the second local scope review. A receipt can
 miss preflight but still fund review at request time. Six tests,
 independent cash ledgers and eight Lean theorems; no measured behavior.
 [Next: let a funded local review decline approval](../prompts/050-next-research-step.md).
+
+## CP051: review denial
+
+At identical demand and potential-pass rates, different overlap can switch
+profit from loss to gain. Paying only on request saves fees when both rules
+can fund the same sales; a later request can also fund denials and lose money.
+Eight Python checks, an independent cash ledger and eleven Lean theorems; no
+field estimate. [Next: identify selectively reviewed approvals](../prompts/051-next-research-step.md).

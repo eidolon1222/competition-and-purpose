@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP051: Review denial (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp051-review-denial) contains eight passing focused Python checks, exact output replay, an independent reconstruction of 2,592 cash paths, and eleven compiled Lean 4.19.0 theorem audits.
+- The model distinguishes review paid, approval recorded, and second sale. Neither replay nor compilation identifies a real approval rate, validates a provider, or proves market survival.
+
 ## Costly verification (version 0.9)
 
 - **Python (local):** 96 tests, seven new, and all 11 documented CLI
