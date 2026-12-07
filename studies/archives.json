@@ -236,5 +236,16 @@
     "sha256": "1b8f5fe7e49113496ef9f2b68d3681b68251e68627f1872fe0bd2a702e3208ef",
     "theorems": 6,
     "title": "pilot-allocation"
+  },
+  {
+    "archive": "competition-purpose-cp031-pilot-predictor.zip",
+    "bytes": 40494,
+    "lean_audit": "PredictorAudit",
+    "lean_source": "PredictorFormal",
+    "prompt_member": "prompts/031-next-research-step.md",
+    "run": "031",
+    "sha256": "c5f1fc03a081fea60b74155a86cd030a289cc8c486e2506592a1d92ddae3529d",
+    "theorems": 6,
+    "title": "pilot-predictor"
   }
 ]

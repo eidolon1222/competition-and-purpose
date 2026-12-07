@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 030 — test honest prediction-assisted estimation](030-next-research-step.md).
+**Latest:** [Prompt 031 — quantify when a fixed validation score helps](031-next-research-step.md).
 
-**Completed addition:** [Research increment 030 — pilot allocation](../studies/README.md#cp030-pilot-allocation).
+**Completed addition:** [Research increment 031 — pilot prediction](../studies/README.md#cp031-pilot-prediction).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -39,6 +39,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 027: service or documentation | [Test blind validation at fixed review budget](027-next-research-step.md) | Completed by increment 028 |
 | 028: blind validation | [Allocate reviews when certificates can be false](028-next-research-step.md) | Completed by increment 029 |
 | 029: fallible certificates | [Allocate reviews after a pilot](029-next-research-step.md) | Completed by increment 030 |
-| 030: pilot allocation | [Test honest prediction-assisted estimation](030-next-research-step.md) | Recommended, not yet implemented |
+| 030: pilot allocation | [Test honest prediction-assisted estimation](030-next-research-step.md) | Completed by increment 031 |
+| 031: pilot prediction | [Quantify when a fixed validation score helps](031-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

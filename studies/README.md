@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP030
+# Competition and Purpose: CP009–CP031
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -30,11 +30,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP028: blind validation](#cp028-blind-validation) | [Exact archive](archives/competition-purpose-cp028-blind-validation.zip) | Can four equal-cost blind reviews distinguish service from documentation? |
 | [CP029: fallible certificates](#cp029-fallible-certificates) | [Exact archive](archives/competition-purpose-cp029-fallible-certificates.zip) | Where should a fixed number of blind reviews go if certificates can be wrong? |
 | [CP030: pilot allocation](#cp030-pilot-allocation) | [Exact archive](archives/competition-purpose-cp030-pilot-allocation.zip) | Can adaptive follow-up avoid misleading inference at the same review budget? |
+| [CP031: pilot prediction](#cp031-pilot-prediction) | [Exact archive](archives/competition-purpose-cp031-pilot-predictor.zip) | Can pilot prediction improve equal-cost inference without targeting follow-ups? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP030 are isolated, executable studies rather
+registration. CP010–CP031 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -239,3 +240,14 @@ the smallest worst variance. Adaptivity improves on the tested balanced
 two-stage estimator in some profiles but not others. Eight Python checks
 and six audited Lean statements; no observed audit or vendor behavior.
 [Next: test honest prediction-assisted estimation](../prompts/030-next-research-step.md).
+
+
+## CP031: pilot prediction
+
+Six reviews buy either one uniform sample or two pilot reviews and four
+uniform follow-ups. A pilot-only prediction can give an unbiased estimate
+after residual correction while raising worst-case variance. Full strength
+beats no prediction in 86 profiles and loses in 324; uniform six has the
+lowest maximum variance of the four declared procedures. Eight Python
+checks and six audited Lean statements. Synthetic, not observed audits.
+[Next: quantify when a fixed validation score helps](../prompts/031-next-research-step.md).
