@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP054
+# Competition and Purpose: CP009–CP055
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -54,6 +54,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP052: selective review](#cp052-selective-review) | [Exact archive](archives/competition-purpose-cp052-selective-review.zip) | Do equal-size audits tell us the same thing about which applicants would pass? |
 | [CP053: audit regret](#cp053-audit-regret) | [Exact archive](archives/competition-purpose-cp053-audit-regret.zip) | Is a tighter approval bound worth buying against the best blind decision? |
 | [CP054: refund clocks](#cp054-refund-clocks) | [Exact archive](archives/competition-purpose-cp054-refund-clocks.zip) | Can a truthful answer and a full refund still arrive too late to act? |
+| [CP055: joint clocks](#cp055-joint-clocks) | [Exact archive](archives/competition-purpose-cp055-joint-clocks.zip) | Can fixed marginal timing hide dependence-sensitive regret? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -467,3 +468,12 @@ service cutoff. Truthful information and spendable funds are separate gates.
 Seven Python checks, a literal event and regret replay, and nine Lean
 theorems; no field estimates.
 [Next: vary dependence between timing events](../prompts/054-next-research-step.md).
+
+## CP055: joint clocks
+
+Joint refund and report timeliness changes model regret even when the
+marginals do not. In the worked case, a paid audit still loses to the best
+blind coin. A timing-reactive adversary raises regret; pure rules can also
+lose a useful public split. Eight Python tests, exact independent timing
+replay, and eleven Lean theorems; no field estimates.
+[Next: timing selection with fixed unconditional margins](../prompts/055-next-research-step.md).

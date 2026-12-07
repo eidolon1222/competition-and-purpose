@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP055: Joint deadline timing (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp055-joint-clocks) includes eight focused Python tests, bytewise report replay, and independent event/payoff verification across 7,224 exact rows and 28,896 timing cells. Eleven Lean 4.19.0 declarations compiled and were audited.
+- Fixed latent demand and timing-reactive demand are different worst-case experiments. Neither measures actual clearing or competitive survival.
+
 ## CP054: Refund clocks (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp054-refund-clocks) contains seven focused Python tests, bytewise report replay, independent ordered-event verification across 2,592 configurations, and nine Lean 4.19.0 theorem audits.
