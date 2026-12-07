@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP037
+# Competition and Purpose: CP009–CP038
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -37,11 +37,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP035: bounded beliefs](#cp035-bounded-beliefs) | [Exact archive](archives/competition-purpose-cp035-bounded-beliefs.zip) | Can a fixed expense still screen when payout beliefs are wrong? |
 | [CP036: pre-entry preview](#cp036-pre-entry-preview) | [Exact archive](archives/competition-purpose-cp036-pre-entry-preview.zip) | Can fresh information improve entry screening at the same modeled cost? |
 | [CP037: budget tiers](#cp037-budget-tiers) | [Exact archive](archives/competition-purpose-cp037-budget-tiers.zip) | Can equal expected support fund equivalent preview choices? |
+| [CP038: cash reserve](#cp038-cash-reserve) | [Exact archive](archives/competition-purpose-cp038-cash-reserve.zip) | Can net-matched preview financing survive a gross cash cutoff? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP037 are isolated, executable studies rather
+registration. CP010–CP038 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -319,3 +320,12 @@ uptake can rise overall while falling in one budget tier. The
 assay audits repayment and upfront funds separately. Six Python
 checks and seven Lean statements; no observed financing or behavior.
 [Next: test equal support under a cash limit](../prompts/037-next-research-step.md).
+
+## CP038: cash reserve
+
+The same repayment can fund another preview or arrive too late.
+Dependence at fixed payout marginals changes access across tiers.
+More previews need not mean more eligible entries: some offers
+would enter without seeing the preview. Six Python checks and
+seven Lean statements; no observed financing or vendor behavior.
+[Next: allocate limited reserve under screening](../prompts/038-next-research-step.md).

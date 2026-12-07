@@ -313,5 +313,16 @@
     "sha256": "771c56e08166377383a3a1c51cfe418cffc2ce9eb07572605e05f38b757cb4d3",
     "theorems": 7,
     "title": "budget-tiers"
+  },
+  {
+    "archive": "competition-purpose-cp038-cash-reserve.zip",
+    "bytes": 56328,
+    "lean_audit": "ReserveAudit",
+    "lean_source": "ReserveFormal",
+    "prompt_member": "prompts/038-next-research-step.md",
+    "run": "038",
+    "sha256": "7f52dac54d52e0944d3235ecc0018b2a565be47ed953167b8f037e3cf1487b97",
+    "theorems": 7,
+    "title": "cash-reserve"
   }
 ]
