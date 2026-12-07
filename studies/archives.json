@@ -676,5 +676,16 @@
     "sha256": "45aeb5e767c2285e8a7e37078be506239aa2dc792c584af5709ae8c0e4a3e25b",
     "theorems": 5,
     "title": "frozen-fee"
+  },
+  {
+    "archive": "competition-purpose-cp071-reoptimized-fee.zip",
+    "bytes": 85478,
+    "lean_audit": "ReoptAudit",
+    "lean_source": "ReoptFormal",
+    "prompt_member": "prompts/071-next-research-step.md",
+    "run": "071",
+    "sha256": "d108bf80f373a8a6ac3727928a1d6e22fc60c7a09e2c59ee046ac55fe2211754",
+    "theorems": 5,
+    "title": "reoptimized-fee"
   }
 ]

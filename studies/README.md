@@ -625,3 +625,13 @@ adaptive throughout. Five Python regressions and five Lean declarations
 accompany the independent exact comparison; not an optimized frontier
 or evidence about real behavior.
 [Next: reoptimize at matched count and permitted loss constraints](../prompts/070-next-research-step.md).
+
+
+## CP071: reoptimized fee
+
+At four pinned fees, compare minimum hard-slice loss under equal
+easier caps and a shared per-composition check guard. Distinguish the
+reoptimized results from the earlier frozen witness comparisons.
+Eight exact policies, five Python regressions, and five Lean
+declarations. Not evidence about pricing behavior or affordability.
+[Next: vary the guard under fixed easier ceilings](../prompts/071-next-research-step.md).
