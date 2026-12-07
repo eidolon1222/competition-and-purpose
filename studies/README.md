@@ -584,3 +584,14 @@ their minimum common positive relaxations use different target
 vectors. Five Python regressions, six exact policies independently
 replayed, and seven Lean declarations. No empirical inference.
 [Next: compare joint ceilings against equal targets](../prompts/066-next-research-step.md).
+
+## CP067: equal targets
+
+Holding both loss ceilings fixed reverses the earlier own-target
+gap comparison: optional adaptive checks strictly reduce maximum
+target excess at all five tested vectors. The easier common-disclosed
+targets are exactly attainable only by adaptive checks. No primary
+ties occur. Five Python regressions, an independent exact certificate
+and shared-gate embedding check, and six Lean declarations. No
+inference about empirical behavior.
+[Next: match achieved relaxation before comparing the hardest slice](../prompts/067-next-research-step.md).

@@ -632,5 +632,16 @@
     "sha256": "311afce144235a331d766d487786f53feed9603972ed2aff01cdfaffc3eacbb1",
     "theorems": 7,
     "title": "joint-ideals"
+  },
+  {
+    "archive": "competition-purpose-cp067-equal-targets.zip",
+    "bytes": 59974,
+    "lean_audit": "EqualAudit",
+    "lean_source": "EqualFormal",
+    "prompt_member": "prompts/067-next-research-step.md",
+    "run": "067",
+    "sha256": "731f7f1a4e81ef23bc3930327faecaa6350fa49d004dc24bf4683c2225d48c12",
+    "theorems": 6,
+    "title": "equal-targets"
   }
 ]
