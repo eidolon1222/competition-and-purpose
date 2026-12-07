@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP036
+# Competition and Purpose: CP009–CP037
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -36,11 +36,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP034: funded entry](#cp034-funded-entry) | [Exact archive](archives/competition-purpose-cp034-funded-entry.zip) | Which offers enter when payout depends on a six-review audit? |
 | [CP035: bounded beliefs](#cp035-bounded-beliefs) | [Exact archive](archives/competition-purpose-cp035-bounded-beliefs.zip) | Can a fixed expense still screen when payout beliefs are wrong? |
 | [CP036: pre-entry preview](#cp036-pre-entry-preview) | [Exact archive](archives/competition-purpose-cp036-pre-entry-preview.zip) | Can fresh information improve entry screening at the same modeled cost? |
+| [CP037: budget tiers](#cp037-budget-tiers) | [Exact archive](archives/competition-purpose-cp037-budget-tiers.zip) | Can equal expected support fund equivalent preview choices? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP036 are isolated, executable studies rather
+registration. CP010–CP037 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -309,3 +310,12 @@ trade-off. Vendor purchase can be blocked by remaining cash even when
 the same information is valuable under sponsor provision. Six Python
 checks and seven Lean statements; no observed behavior or pricing.
 [Next: test who gets priced out of learning](../prompts/036-next-research-step.md).
+
+## CP037: budget tiers
+
+A contingent fee advance and grant can have the same net expected
+sponsor cost without financing the same entry choices. Eligible
+uptake can rise overall while falling in one budget tier. The
+assay audits repayment and upfront funds separately. Six Python
+checks and seven Lean statements; no observed financing or behavior.
+[Next: test equal support under a cash limit](../prompts/037-next-research-step.md).

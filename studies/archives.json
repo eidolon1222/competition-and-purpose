@@ -302,5 +302,16 @@
     "sha256": "cbf329dd7f38fea9c3b8826786ba4a53532c56c6159ae7f03b9356f037182a85",
     "theorems": 7,
     "title": "pre-entry-preview"
+  },
+  {
+    "archive": "competition-purpose-cp037-budget-tiers.zip",
+    "bytes": 52092,
+    "lean_audit": "BudgetAudit",
+    "lean_source": "BudgetFormal",
+    "prompt_member": "prompts/037-next-research-step.md",
+    "run": "037",
+    "sha256": "771c56e08166377383a3a1c51cfe418cffc2ce9eb07572605e05f38b757cb4d3",
+    "theorems": 7,
+    "title": "budget-tiers"
   }
 ]
