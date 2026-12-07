@@ -401,5 +401,16 @@
     "sha256": "8ea2e795cb0b2aa4ae3c9c5fa0c20137ed9c2e3d50edb94c6d0c5a425c22fee0",
     "theorems": 8,
     "title": "execution-notice"
+  },
+  {
+    "archive": "competition-purpose-cp046-noisy-notice.zip",
+    "bytes": 52328,
+    "lean_audit": "NoisyAudit",
+    "lean_source": "NoisyFormal",
+    "prompt_member": "prompts/046-next-research-step.md",
+    "run": "046",
+    "sha256": "9fbde53ad336126608af6e9518e301c923ce9b825c99758da1d9e630f16c1da4",
+    "theorems": 8,
+    "title": "noisy-notice"
   }
 ]

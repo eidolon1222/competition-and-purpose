@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 045: noisy execution notice](045-next-research-step.md).
+**Latest:** [Prompt 046: price execution notice](046-next-research-step.md).
 
-**Completed addition:** [Research increment 045: execution notice](../studies/README.md#cp045-execution-notice).
+**Completed addition:** [Research increment 046: noisy execution notice](../studies/README.md#cp046-noisy-execution-notice).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -54,6 +54,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 042: blind frontier | [Separate applications from funded applicants](042-next-research-step.md) | Completed by increment 043 |
 | 043: award timing | [Separate application cost from winner verification](043-next-research-step.md) | Completed by increment 044 |
 | 044: staged verification | [Reveal execution failures before verifying](044-next-research-step.md) | Completed by increment 045 |
-| 045: execution notice | [Test noisy notice and false reassurance](045-next-research-step.md) | Recommended, not yet implemented |
+| 045: execution notice | [Test noisy notice and false reassurance](045-next-research-step.md) | Completed by increment 046 |
+| 046: noisy execution notice | [Price the option to see the execution signal](046-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

@@ -73,6 +73,7 @@ PYTHON_CHECKS = {
     "039": [["quota.py", "--output", "replayed-quota.json"], ["review_json.py", "quota.json"]],
     "040": [["notice.py", "--output", "replayed-notice.json"], ["review_json.py", "notice.json"]],
     "041": [["map_policy.py", "--output", "replayed-map.json"], ["review_json.py", "map.json"]],
+    "046": [["noisy.py", "--output", "replayed-noisy.json"], ["review_json.py", "noisy.json"]],
     "045": [["notice.py", "--output", "replayed-notice.json"], ["review_json.py", "notice.json"]],
     "044": [["stage.py", "--output", "replayed-stage.json"], ["review_json.py", "stage.json"]],
     "043": [["award.py", "--output", "replayed-award.json"], ["review_json.py", "award.json"]],
@@ -149,7 +150,7 @@ def python_checks(n, dst):
         stdout = run([PY, *check], dst, env)
         if i == 0 and n in {"010", "011", "013", "014"}:
             require(stdout == (dst / "summary.json").read_bytes(), f"Summary replay differs: CP{n}")
-        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029", "030", "031", "032", "033", "034", "035", "036", "037", "038", "039", "040", "041", "042", "043", "044", "045"}:
+        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029", "030", "031", "032", "033", "034", "035", "036", "037", "038", "039", "040", "041", "042", "043", "044", "045", "046"}:
             require(stdout == (dst / "INDEPENDENT.txt").read_bytes(), f"CP{n} oracle receipt differs")
     if n in {"013", "014"}:
         require((dst/"replayed-grid.csv").read_bytes() == (dst/"grid.csv").read_bytes(),
@@ -247,6 +248,9 @@ def python_checks(n, dst):
     if n == "045":
         require((dst/"replayed-notice.json").read_bytes() == (dst/"notice.json").read_bytes(),
                 "CP045 execution notice replay differs")
+    if n == "046":
+        require((dst/"replayed-noisy.json").read_bytes() == (dst/"noisy.json").read_bytes(),
+                "CP046 noisy notice replay differs")
     print(f"CP{n}: {re.search(rb'Ran [0-9]+ tests?', test_run)[0].decode()}, independent replay passed",
           flush=True)
 
@@ -280,8 +284,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 46)],
-            "Expected CP009 through CP045 exactly once")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 47)],
+            "Expected CP009 through CP046 exactly once")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP045
+# Competition and Purpose: CP009–CP046
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -45,6 +45,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP043: award timing](#cp043-award-timing) | [Exact archive](archives/competition-purpose-cp043-award-timing.zip) | Can the same awards fund more applicants even when filing volume is unchanged? |
 | [CP044: staged verification](#cp044-staged-verification) | [Exact archive](archives/competition-purpose-cp044-staged-verification.zip) | Can shifting paperwork later fund more applicants at fixed recipient cost? |
 | [CP045: execution notice](#cp045-execution-notice) | [Exact archive](archives/competition-purpose-cp045-execution-notice.zip) | Can revealing the same latent failure earlier avoid verification expense without losing payments? |
+| [CP046: noisy execution notice](#cp046-noisy-execution-notice) | [Exact archive](archives/competition-purpose-cp046-noisy-notice.zip) | Can noisy notice raise applicant payoff while reducing sponsor payments? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -391,3 +392,10 @@ At fixed selection and execution chance, true earlier notice can avert
 failed verification costs, induce payment, or both. Six Python checks,
 independent information-set replay and eight Lean theorems; no field claim.
 [Next: test noisy notice and false reassurance](../prompts/045-next-research-step.md).
+
+## CP046: noisy execution notice
+
+At fixed odds and reserve, paying for verification only after an imperfect
+signal can save costs yet miss awards. Matched placebo, blind and perfect
+controls, six Python checks, independent replay and eight Lean theorems.
+[Next: price the option to see execution notice](../prompts/046-next-research-step.md).
