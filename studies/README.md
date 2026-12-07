@@ -595,3 +595,13 @@ ties occur. Five Python regressions, an independent exact certificate
 and shared-gate embedding check, and six Lean declarations. No
 inference about empirical behavior.
 [Next: match achieved relaxation before comparing the hardest slice](../prompts/067-next-research-step.md).
+
+
+## CP068: equal allowance
+
+Under nine matched permitted relaxations, both classes meet the same
+two easier-slice ceilings. The archive compares their minimum hardest
+slice loss and reports the realized loss and same-world check counts
+of the selected optimum in each class. Exact finite model, not an
+empirical result. Five Python regressions and five Lean declarations.
+[Next: minimize check usage without giving up the matched loss](../prompts/068-next-research-step.md).

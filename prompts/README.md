@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 067: match achieved relaxation before comparing the hardest slice](067-next-research-step.md).
+**Latest:** [Prompt 068: economize on checks without surrendering the matched loss](068-next-research-step.md).
 
-**Completed addition:** [Research increment 067: equal validation targets](../studies/README.md#cp067-equal-targets).
+**Completed addition:** [Research increment 068: identical permitted target relaxation](../studies/README.md#cp068-equal-allowance).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -76,6 +76,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 064: unknown validation total | [Stress-test ambiguity support and tie-breaking](064-next-research-step.md) | Completed by increment 065 |
 | 065: exact minimax tie-breaking | [Quantify the cost of relaxing the hardest slice](065-next-research-step.md) | Completed by increment 066 |
 | 066: joint disclosed ideals | [Compare joint ceilings against equal targets](066-next-research-step.md) | Completed by increment 067 |
-| 067: equal validation targets | [Match achieved relaxation before comparing the hardest slice](067-next-research-step.md) | Recommended, not yet implemented |
+| 067: equal validation targets | [Match achieved relaxation before comparing the hardest slice](067-next-research-step.md) | Completed by increment 068 |
+| 068: equal allowance | [Economize on checks without surrendering the matched loss](068-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

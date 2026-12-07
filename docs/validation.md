@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP068: Identical permitted target relaxation (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp068-equal-allowance) contains 18 optimized policies, five Python regressions and five audited Lean 4.19.0 declarations.
+- Hosted replay independently reconstructs certificate validity and paired check quantities and compares the published summary and literal receipt. It does not rerun the LP optimizer. Cutoffs and information are identical within every pair.
+
 ## CP067: Equal validation targets (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp067-equal-targets) contains five Python regressions, ten exact optimized policies and six audited Lean 4.19.0 declarations. The new hosted replay reconstructs the summary, all 3,370 dual multipliers, and 300 matched world losses when embedding the common policies into the adaptive class.

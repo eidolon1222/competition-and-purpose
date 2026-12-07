@@ -643,5 +643,16 @@
     "sha256": "731f7f1a4e81ef23bc3930327faecaa6350fa49d004dc24bf4683c2225d48c12",
     "theorems": 6,
     "title": "equal-targets"
+  },
+  {
+    "archive": "competition-purpose-cp068-equal-allowance.zip",
+    "bytes": 69642,
+    "lean_audit": "AllowanceAudit",
+    "lean_source": "AllowanceFormal",
+    "prompt_member": "prompts/068-next-research-step.md",
+    "run": "068",
+    "sha256": "bfd9c16ebb1d223d3fb0d627f77f5fc0b4fd4b05948afd5aa7c706eb70d2b076",
+    "theorems": 5,
+    "title": "equal-allowance"
   }
 ]
