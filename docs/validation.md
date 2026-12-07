@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP053: Audit regret (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp053-audit-regret) contains six focused Python checks, exact result replay, an independent labeled completion and loss-line check across 8,910 configurations, and nine Lean 4.19.0 theorem audits.
+- Conditional decisions, audit charges, liquidity, and worst-case regret are model quantities, not observed competitive performance.
+
 ## CP052: Selective review (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp052-selective-review) contains seven focused Python checks, byte-identical result replay, an independent labeled completion check over 495 observation settings and 1,550 audit partitions, and ten Lean 4.19.0 theorem audits.

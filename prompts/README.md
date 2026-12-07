@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 052: value audit precision by decision regret](052-next-research-step.md).
+**Latest:** [Prompt 053: separate information and cash clocks](053-next-research-step.md).
 
-**Completed addition:** [Research increment 052: selective review](../studies/README.md#cp052-selective-review).
+**Completed addition:** [Research increment 053: audit regret](../studies/README.md#cp053-audit-regret).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -61,6 +61,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 049: shared setup liquidity | [Reuse common setup, fund the second local review](049-next-research-step.md) | Completed by increment 050 |
 | 050: local review clock | [Let a funded local review decline approval](050-next-research-step.md) | Completed by increment 051 |
 | 051: review denial | [Identify selectively reviewed approvals](051-next-research-step.md) | Completed by increment 052 |
-| 052: selective review | [Value audit precision by decision regret](052-next-research-step.md) | Recommended, not yet implemented |
+| 052: selective review | [Value audit precision by decision regret](052-next-research-step.md) | Completed by increment 053 |
+| 053: audit regret | [Separate information and cash clocks](053-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

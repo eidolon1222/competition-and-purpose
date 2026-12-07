@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP052
+# Competition and Purpose: CP009–CP053
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -52,6 +52,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP050: local review clock](#cp050-local-review-clock) | [Exact archive](archives/competition-purpose-cp050-local-review.zip) | Can reusable setup coexist with a second scope check whose cutoff binds? |
 | [CP051: review denial](#cp051-review-denial) | [Exact archive](archives/competition-purpose-cp051-review-denial.zip) | Can identical demand and review-pass rates hide opposite profitability? |
 | [CP052: selective review](#cp052-selective-review) | [Exact archive](archives/competition-purpose-cp052-selective-review.zip) | Do equal-size audits tell us the same thing about which applicants would pass? |
+| [CP053: audit regret](#cp053-audit-regret) | [Exact archive](archives/competition-purpose-cp053-audit-regret.zip) | Is a tighter approval bound worth buying against the best blind decision? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -449,3 +450,11 @@ Equal-size demand and nondemand audits narrow total approval width equally,
 but only missed-demand reviews narrow overlap. Seven Python checks, a literal
 completion replay and ten Lean theorems; no field estimates.
 [Next: value audit precision by decision regret](../prompts/052-next-research-step.md).
+
+## CP053: audit regret
+
+Revealing overlap can reduce worst-case regret, yet a paid audit can tie
+the best blind coin or consume the cash needed to act. A separate total-pass
+benchmark gives both audit pools equal worst-case regret. Six Python checks,
+a literal loss-line replay and nine Lean theorems; no field estimates.
+[Next: separate information and cash clocks](../prompts/053-next-research-step.md).

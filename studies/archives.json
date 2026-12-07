@@ -478,5 +478,16 @@
     "sha256": "af7d3a0d61eae8051b47ce4fd67823c54fbd791b58663ee5bb8d7bae79f35a28",
     "theorems": 10,
     "title": "selective-review"
+  },
+  {
+    "archive": "competition-purpose-cp053-audit-regret.zip",
+    "bytes": 52727,
+    "lean_audit": "RegretAudit",
+    "lean_source": "RegretFormal",
+    "prompt_member": "prompts/053-next-research-step.md",
+    "run": "053",
+    "sha256": "3aae40486531bc9033be5c70e771d379500d5e7344dcbb9d1fee2fa50d8fdce1",
+    "theorems": 9,
+    "title": "audit-regret"
   }
 ]

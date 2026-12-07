@@ -3,7 +3,7 @@
 **Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
 
 The core Lean package contains 75 theorem declarations, including four
-matched-verification statements. A further 293 declarations are compiled and
+matched-verification statements. A further 302 declarations are compiled and
 axiom-audited separately in the [exact archived studies](../studies/README.md),
 so their historical proof sources remain byte-identical. The recorded core
 evidence is in [`verification/report.json`](verification/report.json),
