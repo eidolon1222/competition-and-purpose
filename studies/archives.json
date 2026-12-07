@@ -357,5 +357,16 @@
     "sha256": "20310ea95032b33956cb86f7b0b68f80cdc3385c297611a72a9ed60c1acef9b4",
     "theorems": 8,
     "title": "decision-map"
+  },
+  {
+    "archive": "competition-purpose-cp042-blind-frontier.zip",
+    "bytes": 70901,
+    "lean_audit": "BlindAudit",
+    "lean_source": "BlindFormal",
+    "prompt_member": "prompts/042-next-research-step.md",
+    "run": "042",
+    "sha256": "3f4fc8ebe42e819f0f4bdc47d3dcb0e769ec358e38a0ed717125babc076a33cd",
+    "theorems": 8,
+    "title": "blind-frontier"
   }
 ]

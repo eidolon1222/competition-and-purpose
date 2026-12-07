@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP041
+# Competition and Purpose: CP009–CP042
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -41,11 +41,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP039: reserve quota](#cp039-reserve-quota) | [Exact archive](archives/competition-purpose-cp039-reserve-quota.zip) | When does a protected fee help or strand cash? |
 | [CP040: availability notice](#cp040-availability-notice) | [Exact archive](archives/competition-purpose-cp040-availability-notice.zip) | Can accurate advance notice justify its liquidity cost? |
 | [CP041: decision map](#cp041-decision-map) | [Exact archive](archives/competition-purpose-cp041-decision-map.zip) | When is reversing a notice preferred under an access floor? |
+| [CP042: blind frontier](#cp042-blind-frontier) | [Exact archive](archives/competition-purpose-cp042-blind-frontier.zip) | Can notice beat optimized blind release at equal usable cash? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP041 are isolated, executable studies rather
+registration. CP010–CP042 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -356,3 +357,11 @@ more conditional denials. Signal gains over a matched placebo are
 sensitive to error uncertainty and the permitted blind controls.
 Seven Python checks, eight Lean statements; no observed behavior.
 [Next: test stronger blind and equal-cash controls](../prompts/041-next-research-step.md).
+
+## CP042: blind frontier
+
+An optimized blind release coin removes the earlier reversal advantage
+in its worked case, even with conditional block caps. Some pointwise
+signal advantages remain, but none are strict against equal cash in the
+robust boxes. Seven Python checks, eight Lean statements; no field claims.
+[Next: separate applications from funded applicants](../prompts/042-next-research-step.md).
