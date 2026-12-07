@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP044
+# Competition and Purpose: CP009–CP045
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -44,6 +44,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP042: blind frontier](#cp042-blind-frontier) | [Exact archive](archives/competition-purpose-cp042-blind-frontier.zip) | Can notice beat optimized blind release at equal usable cash? |
 | [CP043: award timing](#cp043-award-timing) | [Exact archive](archives/competition-purpose-cp043-award-timing.zip) | Can the same awards fund more applicants even when filing volume is unchanged? |
 | [CP044: staged verification](#cp044-staged-verification) | [Exact archive](archives/competition-purpose-cp044-staged-verification.zip) | Can shifting paperwork later fund more applicants at fixed recipient cost? |
+| [CP045: execution notice](#cp045-execution-notice) | [Exact archive](archives/competition-purpose-cp045-execution-notice.zip) | Can revealing the same latent failure earlier avoid verification expense without losing payments? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -383,3 +384,10 @@ raises expected payment in 46 late-disclosure grid pairs and none of the
 early controls. Total applicant expense can rise or fall. Six Python
 checks, independent backward induction, eight Lean theorems; no field claim.
 [Next: reveal execution failures before verification](../prompts/044-next-research-step.md).
+
+## CP045: execution notice
+
+At fixed selection and execution chance, true earlier notice can avert
+failed verification costs, induce payment, or both. Six Python checks,
+independent information-set replay and eight Lean theorems; no field claim.
+[Next: test noisy notice and false reassurance](../prompts/045-next-research-step.md).

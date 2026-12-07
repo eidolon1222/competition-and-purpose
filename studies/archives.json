@@ -390,5 +390,16 @@
     "sha256": "b8471424cff2a9db85a247e5caa367edf09dc6c9e2efe675c8128d01b559c411",
     "theorems": 8,
     "title": "staged-verification"
+  },
+  {
+    "archive": "competition-purpose-cp045-execution-notice.zip",
+    "bytes": 41430,
+    "lean_audit": "NoticeAudit",
+    "lean_source": "NoticeFormal",
+    "prompt_member": "prompts/045-next-research-step.md",
+    "run": "045",
+    "sha256": "8ea2e795cb0b2aa4ae3c9c5fa0c20137ed9c2e3d50edb94c6d0c5a425c22fee0",
+    "theorems": 8,
+    "title": "execution-notice"
   }
 ]
