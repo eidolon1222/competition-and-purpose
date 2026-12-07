@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP043
+# Competition and Purpose: CP009–CP044
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -43,6 +43,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP041: decision map](#cp041-decision-map) | [Exact archive](archives/competition-purpose-cp041-decision-map.zip) | When is reversing a notice preferred under an access floor? |
 | [CP042: blind frontier](#cp042-blind-frontier) | [Exact archive](archives/competition-purpose-cp042-blind-frontier.zip) | Can notice beat optimized blind release at equal usable cash? |
 | [CP043: award timing](#cp043-award-timing) | [Exact archive](archives/competition-purpose-cp043-award-timing.zip) | Can the same awards fund more applicants even when filing volume is unchanged? |
+| [CP044: staged verification](#cp044-staged-verification) | [Exact archive](archives/competition-purpose-cp044-staged-verification.zip) | Can shifting paperwork later fund more applicants at fixed recipient cost? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -374,3 +375,11 @@ application spending, or leave filings unchanged while paying more applicants.
 Six Python checks, a literal information-set replay, and eight Lean theorems;
 no observed uptake or welfare claim.
 [Next: stage application and verification costs](../prompts/043-next-research-step.md).
+
+## CP044: staged verification
+
+Deferring a matched part of the filing burden to the selected applicant
+raises expected payment in 46 late-disclosure grid pairs and none of the
+early controls. Total applicant expense can rise or fall. Six Python
+checks, independent backward induction, eight Lean theorems; no field claim.
+[Next: reveal execution failures before verification](../prompts/044-next-research-step.md).

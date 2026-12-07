@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 043: stage application and verification costs](043-next-research-step.md).
+**Latest:** [Prompt 044: reveal execution before verification](044-next-research-step.md).
 
-**Completed addition:** [Research increment 043: award timing](../studies/README.md#cp043-award-timing).
+**Completed addition:** [Research increment 044: staged verification](../studies/README.md#cp044-staged-verification).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -52,6 +52,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 040: availability notice | [Choose decision rules for imperfect notices](040-next-research-step.md) | Completed by increment 041 |
 | 041: decision maps | [Test stronger blind and equal-cash controls](041-next-research-step.md) | Completed by increment 042 |
 | 042: blind frontier | [Separate applications from funded applicants](042-next-research-step.md) | Completed by increment 043 |
-| 043: award timing | [Separate application cost from winner verification](043-next-research-step.md) | Recommended, not yet implemented |
+| 043: award timing | [Separate application cost from winner verification](043-next-research-step.md) | Completed by increment 044 |
+| 044: staged verification | [Reveal execution failures before verifying](044-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

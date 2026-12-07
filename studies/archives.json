@@ -379,5 +379,16 @@
     "sha256": "01e05b3fef0db14a2b2a015ad1af8e1c03ea84c8e00d6c95677e493c3d0ddd81",
     "theorems": 8,
     "title": "award-timing"
+  },
+  {
+    "archive": "competition-purpose-cp044-staged-verification.zip",
+    "bytes": 33701,
+    "lean_audit": "StageAudit",
+    "lean_source": "StageFormal",
+    "prompt_member": "prompts/044-next-research-step.md",
+    "run": "044",
+    "sha256": "b8471424cff2a9db85a247e5caa367edf09dc6c9e2efe675c8128d01b559c411",
+    "theorems": 8,
+    "title": "staged-verification"
   }
 ]
