@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP057
+# Competition and Purpose: CP009–CP058
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -57,6 +57,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP055: joint clocks](#cp055-joint-clocks) | [Exact archive](archives/competition-purpose-cp055-joint-clocks.zip) | Can fixed marginal timing hide dependence-sensitive regret? |
 | [CP056: selected clocks](#cp056-selected-clocks) | [Exact archive](archives/competition-purpose-cp056-selected-clocks.zip) | Can identical timing totals hide decision-relevant selection? |
 | [CP057: clock certificate](#cp057-clock-certificate) | [Exact archive](archives/competition-purpose-cp057-clock-certificate.zip) | Can a noisy clue about timing selection justify its cost under the same cash gate? |
+| [CP058: directional errors](#cp058-directional-errors) | [Exact archive](archives/competition-purpose-cp058-directional-errors.zip) | Can fixed pooled accuracy hide an opposite decision about the same price? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -495,3 +496,11 @@ mixed value in the tighter cash band. Public labels can still help pure
 rules. Seven Python tests, independent chronological and exact dual
 checks, and seven Lean theorems; no measured behavior.
 [Next: equal aggregate accuracy, different directional error](../prompts/057-next-research-step.md).
+
+## CP058: directional errors
+
+Equally accurate pooled labels can have different maximum useful fees.
+With held cash mixed values are invariant, but pure policies can lose
+mirror symmetry. Seven Python tests, independent chronological and exact
+dual checks, and eight Lean theorems; no field estimates.
+[Next: only pooled accuracy is known](../prompts/058-next-research-step.md).

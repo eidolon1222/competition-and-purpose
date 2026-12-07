@@ -533,5 +533,16 @@
     "sha256": "b57697b81351051b59694e180ef617793e353279c269d588e5ee4b3008500f7d",
     "theorems": 7,
     "title": "clock-certificate"
+  },
+  {
+    "archive": "competition-purpose-cp058-directional-errors.zip",
+    "bytes": 16949,
+    "lean_audit": "DirectionAudit",
+    "lean_source": "DirectionFormal",
+    "prompt_member": "prompts/058-next-research-step.md",
+    "run": "058",
+    "sha256": "20f1ef2d6dfa2a9f86a0c620361831c566f1f854445e34b04eced817b26b623e",
+    "theorems": 8,
+    "title": "directional-errors"
   }
 ]
