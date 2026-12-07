@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP027
+# Competition and Purpose: CP009–CP028
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -27,11 +27,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP025: evidence overlap](#cp025-evidence-overlap) | [Exact archive](archives/competition-purpose-cp025-evidence-overlap.zip) | Should a second paid attempt reach a new case or try a complementary source? |
 | [CP026: verified transfer](#cp026-verified-transfer) | [Exact archive](archives/competition-purpose-cp026-verified-transfer.zip) | Can an evidence-dependent transfer change the private winner without better service? |
 | [CP027: service or documentation](#cp027-service-or-documentation) | [Exact archive](archives/competition-purpose-cp027-service-documentation.zip) | Do matched verification bonuses reward service or only better proof? |
+| [CP028: blind validation](#cp028-blind-validation) | [Exact archive](archives/competition-purpose-cp028-blind-validation.zip) | Can four equal-cost blind reviews distinguish service from documentation? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP027 are isolated, executable studies rather
+registration. CP010–CP028 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -200,3 +201,15 @@ The decline, perfect-evidence, ineffective-documentation and insufficient
 escrow controls remain. Nine focused Python tests and seven audited Lean
 statements. No real behavior or welfare conclusion.
 [Next: test blind validation at fixed review budget](../prompts/027-next-research-step.md).
+
+
+## CP028: blind validation
+
+Four reviews of already-certified cases cannot distinguish two matched
+worlds with equal proof and different true service. Uniform, split and
+uncertified-only sampling give different laws, yet a realized sample can
+support both worlds. Selective resolution weakens separation; known joint
+weighting restores mean accuracy but not certainty. Nine focused Python
+tests and six audited Lean statements. No actual reviews or estimates of
+real organizations.
+[Next: allocate reviews when certificates can be false](../prompts/028-next-research-step.md).

@@ -203,5 +203,16 @@
     "sha256": "7ea1f0d1576019245ef663dc2a5829be75ca63a7a970e5c088f14f0fa8465ace",
     "theorems": 7,
     "title": "service-documentation"
+  },
+  {
+    "archive": "competition-purpose-cp028-blind-validation.zip",
+    "bytes": 18725,
+    "lean_audit": "ValidationAudit",
+    "lean_source": "ValidationFormal",
+    "prompt_member": "prompts/028-next-research-step.md",
+    "run": "028",
+    "sha256": "e3072b067c856dac41e84c0c44343b02dc0e4b1e08d765b96682aaf12b41b9af",
+    "theorems": 6,
+    "title": "blind-validation"
   }
 ]
