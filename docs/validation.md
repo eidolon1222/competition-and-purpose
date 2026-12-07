@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP054: Refund clocks (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp054-refund-clocks) contains seven focused Python tests, bytewise report replay, independent ordered-event verification across 2,592 configurations, and nine Lean 4.19.0 theorem audits.
+- The clocks and regret terms are stipulated conditions, not measurements of actual clearing, approval, launch, or competitive survival.
+
 ## CP053: Audit regret (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp053-audit-regret) contains six focused Python checks, exact result replay, an independent labeled completion and loss-line check across 8,910 configurations, and nine Lean 4.19.0 theorem audits.

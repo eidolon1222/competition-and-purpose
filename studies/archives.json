@@ -489,5 +489,16 @@
     "sha256": "3aae40486531bc9033be5c70e771d379500d5e7344dcbb9d1fee2fa50d8fdce1",
     "theorems": 9,
     "title": "audit-regret"
+  },
+  {
+    "archive": "competition-purpose-cp054-refund-clocks.zip",
+    "bytes": 25617,
+    "lean_audit": "ClocksAudit",
+    "lean_source": "ClocksFormal",
+    "prompt_member": "prompts/054-next-research-step.md",
+    "run": "054",
+    "sha256": "bd1b33a2184efb412aa97bf8109ec5e15f59ce9491275332f9df0953ca6663a3",
+    "theorems": 9,
+    "title": "refund-clocks"
   }
 ]

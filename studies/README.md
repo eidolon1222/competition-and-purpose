@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP053
+# Competition and Purpose: CP009–CP054
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -53,6 +53,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP051: review denial](#cp051-review-denial) | [Exact archive](archives/competition-purpose-cp051-review-denial.zip) | Can identical demand and review-pass rates hide opposite profitability? |
 | [CP052: selective review](#cp052-selective-review) | [Exact archive](archives/competition-purpose-cp052-selective-review.zip) | Do equal-size audits tell us the same thing about which applicants would pass? |
 | [CP053: audit regret](#cp053-audit-regret) | [Exact archive](archives/competition-purpose-cp053-audit-regret.zip) | Is a tighter approval bound worth buying against the best blind decision? |
+| [CP054: refund clocks](#cp054-refund-clocks) | [Exact archive](archives/competition-purpose-cp054-refund-clocks.zip) | Can a truthful answer and a full refund still arrive too late to act? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -458,3 +459,11 @@ the best blind coin or consume the cash needed to act. A separate total-pass
 benchmark gives both audit pools equal worst-case regret. Six Python checks,
 a literal loss-line replay and nine Lean theorems; no field estimates.
 [Next: separate information and cash clocks](../prompts/053-next-research-step.md).
+
+## CP054: refund clocks
+
+Full terminal refunds leave net expenses unchanged but can miss the
+service cutoff. Truthful information and spendable funds are separate gates.
+Seven Python checks, a literal event and regret replay, and nine Lean
+theorems; no field estimates.
+[Next: vary dependence between timing events](../prompts/054-next-research-step.md).
