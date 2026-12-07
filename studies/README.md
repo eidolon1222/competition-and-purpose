@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP028
+# Competition and Purpose: CP009–CP029
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -28,11 +28,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP026: verified transfer](#cp026-verified-transfer) | [Exact archive](archives/competition-purpose-cp026-verified-transfer.zip) | Can an evidence-dependent transfer change the private winner without better service? |
 | [CP027: service or documentation](#cp027-service-or-documentation) | [Exact archive](archives/competition-purpose-cp027-service-documentation.zip) | Do matched verification bonuses reward service or only better proof? |
 | [CP028: blind validation](#cp028-blind-validation) | [Exact archive](archives/competition-purpose-cp028-blind-validation.zip) | Can four equal-cost blind reviews distinguish service from documentation? |
+| [CP029: fallible certificates](#cp029-fallible-certificates) | [Exact archive](archives/competition-purpose-cp029-fallible-certificates.zip) | Where should a fixed number of blind reviews go if certificates can be wrong? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP028 are isolated, executable studies rather
+registration. CP010–CP029 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -213,3 +214,15 @@ weighting restores mean accuracy but not certainty. Nine focused Python
 tests and six audited Lean statements. No actual reviews or estimates of
 real organizations.
 [Next: allocate reviews when certificates can be false](../prompts/028-next-research-step.md).
+
+
+## CP029: fallible certificates
+
+With four complete blind reviews and a full finite profile grid, uniform
+sampling has the smallest worst-case estimator variance among the six
+declared designs, but other designs often do better in known profiles.
+One-sided audits can produce identical observations at unequal true-service
+rates, and the sound-certificate anchor is biased under false positives.
+Eight Python checks and six audited Lean statements. No observed certificate
+error or vendor-behavior estimate.
+[Next: allocate reviews after a pilot](../prompts/029-next-research-step.md).

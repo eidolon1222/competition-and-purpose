@@ -214,5 +214,16 @@
     "sha256": "e3072b067c856dac41e84c0c44343b02dc0e4b1e08d765b96682aaf12b41b9af",
     "theorems": 6,
     "title": "blind-validation"
+  },
+  {
+    "archive": "competition-purpose-cp029-fallible-certificates.zip",
+    "bytes": 25763,
+    "lean_audit": "AllocationAudit",
+    "lean_source": "AllocationFormal",
+    "prompt_member": "prompts/029-next-research-step.md",
+    "run": "029",
+    "sha256": "4de64521c68dd3fc60cb8ff6af7ac325eb9494e02a7588a00182f738820b7964",
+    "theorems": 6,
+    "title": "fallible-certificates"
   }
 ]

@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 028 — allocate blind audits when certificates can be false](028-next-research-step.md).
+**Latest:** [Prompt 029 — allocate reviews after a pilot without biasing inference](029-next-research-step.md).
 
-**Completed addition:** [Research increment 028 — blind validation](../studies/README.md#cp028-blind-validation).
+**Completed addition:** [Research increment 029 — fallible certificates](../studies/README.md#cp029-fallible-certificates).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -37,6 +37,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 025: evidence overlap | [Build a matched evidence-dependent payment bridge](025-next-research-step.md) | Completed by increment 026 |
 | 026: verified transfer | [Distinguish investments in service from investments in proof](026-next-research-step.md) | Completed by increment 027 |
 | 027: service or documentation | [Test blind validation at fixed review budget](027-next-research-step.md) | Completed by increment 028 |
-| 028: blind validation | [Allocate reviews when certificates can be false](028-next-research-step.md) | Recommended, not yet implemented |
+| 028: blind validation | [Allocate reviews when certificates can be false](028-next-research-step.md) | Completed by increment 029 |
+| 029: fallible certificates | [Allocate reviews after a pilot](029-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
