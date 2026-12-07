@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP047
+# Competition and Purpose: CP009–CP048
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -47,6 +47,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP045: execution notice](#cp045-execution-notice) | [Exact archive](archives/competition-purpose-cp045-execution-notice.zip) | Can revealing the same latent failure earlier avoid verification expense without losing payments? |
 | [CP046: noisy execution notice](#cp046-noisy-execution-notice) | [Exact archive](archives/competition-purpose-cp046-noisy-notice.zip) | Can noisy notice raise applicant payoff while reducing sponsor payments? |
 | [CP047: optional notice price](#cp047-optional-notice-price) | [Exact archive](archives/competition-purpose-cp047-notice-price.zip) | Can a selected applicant want the paid notice even though nobody applies? |
+| [CP048: provider break-even](#cp048-provider-break-even) | [Exact archive](archives/competition-purpose-cp048-provider-bands.zip) | Can a useful notice have no break-even price at positive realized demand? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -407,3 +408,10 @@ Price can deter filing before it deters buying conditional on selection.
 A high price can also revert to blind verification and raise payouts.
 Six Python checks, independent replay and eight Lean theorems.
 [Next: test provider break-even and committed-price demand](../prompts/047-next-research-step.md).
+
+## CP048: provider break-even
+
+Exact price bands separate a hypothetical buyer's willingness from realized
+demand and coverage of provider costs. Six Python checks, independent replay,
+and eight Lean theorems; no market calibration.
+[Next: share setup costs without assuming upfront cash](../prompts/048-next-research-step.md).

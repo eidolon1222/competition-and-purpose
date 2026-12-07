@@ -423,5 +423,16 @@
     "sha256": "fd0c8edf7554fb8541b06e501439bb7f97e996a7f02d8f543cd26431c5a6e8b7",
     "theorems": 8,
     "title": "notice-price"
+  },
+  {
+    "archive": "competition-purpose-cp048-provider-bands.zip",
+    "bytes": 38293,
+    "lean_audit": "ProviderAudit",
+    "lean_source": "ProviderFormal",
+    "prompt_member": "prompts/048-next-research-step.md",
+    "run": "048",
+    "sha256": "329345a09885a3651e6533ce71b3affa10dbdb73275293148ec384bf57c9ac76",
+    "theorems": 8,
+    "title": "provider-bands"
   }
 ]
