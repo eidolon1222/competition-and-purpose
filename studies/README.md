@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP029
+# Competition and Purpose: CP009–CP030
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -29,11 +29,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP027: service or documentation](#cp027-service-or-documentation) | [Exact archive](archives/competition-purpose-cp027-service-documentation.zip) | Do matched verification bonuses reward service or only better proof? |
 | [CP028: blind validation](#cp028-blind-validation) | [Exact archive](archives/competition-purpose-cp028-blind-validation.zip) | Can four equal-cost blind reviews distinguish service from documentation? |
 | [CP029: fallible certificates](#cp029-fallible-certificates) | [Exact archive](archives/competition-purpose-cp029-fallible-certificates.zip) | Where should a fixed number of blind reviews go if certificates can be wrong? |
+| [CP030: pilot allocation](#cp030-pilot-allocation) | [Exact archive](archives/competition-purpose-cp030-pilot-allocation.zip) | Can adaptive follow-up avoid misleading inference at the same review budget? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP029 are isolated, executable studies rather
+registration. CP010–CP030 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -226,3 +227,15 @@ rates, and the sound-certificate anchor is biased under false positives.
 Eight Python checks and six audited Lean statements. No observed certificate
 error or vendor-behavior estimate.
 [Next: allocate reviews after a pilot](../prompts/029-next-research-step.md).
+
+
+## CP030: pilot allocation
+
+Two-stage verification can retain unbiasedness by counting pilot truths
+once and expanding the sampled remainder using conditional inclusion.
+Ignoring pilot-dependent allocation can bias even a stratum-weighted
+estimate. Among the eight locked six-review designs, uniform review has
+the smallest worst variance. Adaptivity improves on the tested balanced
+two-stage estimator in some profiles but not others. Eight Python checks
+and six audited Lean statements; no observed audit or vendor behavior.
+[Next: test honest prediction-assisted estimation](../prompts/030-next-research-step.md).

@@ -54,6 +54,8 @@ PYTHON_CHECKS = {
             ["review_json.py", "validation.json"]],
     "029": [["allocation.py", "--output", "replayed-allocation.json"],
             ["review_json.py", "allocation.json"]],
+    "030": [["pilot.py", "--output", "replayed-pilot.json"],
+            ["review_json.py", "pilot.json"]],
 }
 
 
@@ -126,7 +128,7 @@ def python_checks(n, dst):
         stdout = run([PY, *check], dst, env)
         if i == 0 and n in {"010", "011", "013", "014"}:
             require(stdout == (dst / "summary.json").read_bytes(), f"Summary replay differs: CP{n}")
-        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029"}:
+        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029", "030"}:
             require(stdout == (dst / "INDEPENDENT.txt").read_bytes(), f"CP{n} oracle receipt differs")
     if n in {"013", "014"}:
         require((dst/"replayed-grid.csv").read_bytes() == (dst/"grid.csv").read_bytes(),
@@ -176,6 +178,9 @@ def python_checks(n, dst):
     if n == "029":
         require((dst/"replayed-allocation.json").read_bytes() == (dst/"allocation.json").read_bytes(),
                 "CP029 fallible certificates replay differs")
+    if n == "030":
+        require((dst/"replayed-pilot.json").read_bytes() == (dst/"pilot.json").read_bytes(),
+                "CP030 pilot allocation replay differs")
     print(f"CP{n}: {re.search(rb'Ran [0-9]+ tests?', test_run)[0].decode()}, independent replay passed",
           flush=True)
 
@@ -209,8 +214,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 30)],
-            "Expected CP009 through CP029 exactly once")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 31)],
+            "Expected CP009 through CP030 exactly once")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

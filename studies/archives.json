@@ -225,5 +225,16 @@
     "sha256": "4de64521c68dd3fc60cb8ff6af7ac325eb9494e02a7588a00182f738820b7964",
     "theorems": 6,
     "title": "fallible-certificates"
+  },
+  {
+    "archive": "competition-purpose-cp030-pilot-allocation.zip",
+    "bytes": 55434,
+    "lean_audit": "PilotAudit",
+    "lean_source": "PilotFormal",
+    "prompt_member": "prompts/030-next-research-step.md",
+    "run": "030",
+    "sha256": "1b8f5fe7e49113496ef9f2b68d3681b68251e68627f1872fe0bd2a702e3208ef",
+    "theorems": 6,
+    "title": "pilot-allocation"
   }
 ]
