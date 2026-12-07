@@ -543,3 +543,13 @@ forced-first adaptive sampling. Seven Python tests, literal event
 and exact dual verification, and twelve Lean declarations. No real
 prices, purchases or survival.
 [Next: allow an initial skip in both designs](../prompts/062-next-research-step.md).
+
+## CP063: optional validation
+
+With a common initial skip option, adaptive buying preserves the gross
+11/12 floor with 7/6 expected checks. It strictly beats the closest
+nonadaptive lottery between fee zero and 1/32, tying through 3/40
+above that threshold in the verified range. Seven Python tests,
+literal event and exact dual verification, and twelve Lean proofs
+of arithmetic. No real prices, purchases or survival.
+[Next: uncertainty in total correctness](../prompts/063-next-research-step.md).

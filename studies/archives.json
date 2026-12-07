@@ -588,5 +588,16 @@
     "sha256": "fd9a20c2baf6886b9bfee3a37954adbdf636137eae85bdd4b6eafd9cd0c11d98",
     "theorems": 12,
     "title": "adaptive-validation"
+  },
+  {
+    "archive": "competition-purpose-cp063-optional-validation.zip",
+    "bytes": 34100,
+    "lean_audit": "OptionalAudit",
+    "lean_source": "OptionalFormal",
+    "prompt_member": "prompts/063-next-research-step.md",
+    "run": "063",
+    "sha256": "b52a2ff90047b1377178d1ef75d7b51136f07d027db42fc2bf18dc11f4b323bd",
+    "theorems": 12,
+    "title": "optional-validation"
   }
 ]

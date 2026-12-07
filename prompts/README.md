@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 062: allow an initial skip in both designs](062-next-research-step.md).
+**Latest:** [Prompt 063: uncertainty in total correctness](063-next-research-step.md).
 
-**Completed addition:** [Research increment 062: adaptive validation](../studies/README.md#cp062-adaptive-validation).
+**Completed addition:** [Research increment 063: optional validation](../studies/README.md#cp063-optional-validation).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -71,6 +71,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 059: pooled ambiguity | [Sample direction-resolved validation](059-next-research-step.md) | Completed by increment 060 |
 | 060: validation sample | [Test minimal validation budget](060-next-research-step.md) | Completed by increment 061 |
 | 061: validation budget | [Test adaptive validation sampling](061-next-research-step.md) | Completed by increment 062 |
-| 062: adaptive validation | [Allow an initial skip in both designs](062-next-research-step.md) | Recommended, not yet implemented |
+| 062: adaptive validation | [Allow an initial skip in both designs](062-next-research-step.md) | Completed by increment 063 |
+| 063: optional validation | [Test uncertainty in total correctness](063-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

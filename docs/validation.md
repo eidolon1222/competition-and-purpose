@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP063: Optional-first validation (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp063-optional-validation) includes seven Python regressions, bytewise report replay, and independent verification of 40 policy/fee rows and 4,680 exact dual multipliers. Twelve Lean 4.19.0 declarations compiled and were audited.
+- Both policies can skip the initial check. Exact fee endpoints plus a symmetry and concavity argument delimit the continuous comparison; the Lean algebra is not a verifier for the entire model or evidence of real prices or behavior.
+
 ## CP062: Adaptive validation purchase (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp062-adaptive-validation) includes seven Python regressions, bytewise report replay, and independent verification of 18 policy/fee rows, three fixed controls and 2,118 exact dual multipliers. Twelve Lean 4.19.0 declarations compiled and were audited.
