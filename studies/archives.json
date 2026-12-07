@@ -368,5 +368,16 @@
     "sha256": "3f4fc8ebe42e819f0f4bdc47d3dcb0e769ec358e38a0ed717125babc076a33cd",
     "theorems": 8,
     "title": "blind-frontier"
+  },
+  {
+    "archive": "competition-purpose-cp043-award-timing.zip",
+    "bytes": 15769,
+    "lean_audit": "AwardAudit",
+    "lean_source": "AwardFormal",
+    "prompt_member": "prompts/043-next-research-step.md",
+    "run": "043",
+    "sha256": "01e05b3fef0db14a2b2a015ad1af8e1c03ea84c8e00d6c95677e493c3d0ddd81",
+    "theorems": 8,
+    "title": "award-timing"
   }
 ]

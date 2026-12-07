@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP042
+# Competition and Purpose: CP009–CP043
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -42,6 +42,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP040: availability notice](#cp040-availability-notice) | [Exact archive](archives/competition-purpose-cp040-availability-notice.zip) | Can accurate advance notice justify its liquidity cost? |
 | [CP041: decision map](#cp041-decision-map) | [Exact archive](archives/competition-purpose-cp041-decision-map.zip) | When is reversing a notice preferred under an access floor? |
 | [CP042: blind frontier](#cp042-blind-frontier) | [Exact archive](archives/competition-purpose-cp042-blind-frontier.zip) | Can notice beat optimized blind release at equal usable cash? |
+| [CP043: award timing](#cp043-award-timing) | [Exact archive](archives/competition-purpose-cp043-award-timing.zip) | Can the same awards fund more applicants even when filing volume is unchanged? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -365,3 +366,11 @@ in its worked case, even with conditional block caps. Some pointwise
 signal advantages remain, but none are strict against equal cash in the
 robust boxes. Seven Python checks, eight Lean statements; no field claims.
 [Next: separate applications from funded applicants](../prompts/042-next-research-step.md).
+
+## CP043: award timing
+
+Earlier disclosure of the same preassigned award can raise payments, lower
+application spending, or leave filings unchanged while paying more applicants.
+Six Python checks, a literal information-set replay, and eight Lean theorems;
+no observed uptake or welfare claim.
+[Next: stage application and verification costs](../prompts/043-next-research-step.md).
