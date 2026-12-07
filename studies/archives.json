@@ -445,5 +445,16 @@
     "sha256": "61939b172a96ae61b15b72b426dff3cb2dff9f4d3b060111632042a415a9b1ca",
     "theorems": 8,
     "title": "shared-setup"
+  },
+  {
+    "archive": "competition-purpose-cp050-local-review.zip",
+    "bytes": 77886,
+    "lean_audit": "ReviewAudit",
+    "lean_source": "ReviewFormal",
+    "prompt_member": "prompts/050-next-research-step.md",
+    "run": "050",
+    "sha256": "5045ac841f6285eccb8fc12b2925c0b04e50d3e5655000b468cbac2c9a8cd3f6",
+    "theorems": 8,
+    "title": "local-review"
   }
 ]

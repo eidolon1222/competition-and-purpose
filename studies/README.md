@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP049
+# Competition and Purpose: CP009–CP050
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -49,6 +49,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP047: optional notice price](#cp047-optional-notice-price) | [Exact archive](archives/competition-purpose-cp047-notice-price.zip) | Can a selected applicant want the paid notice even though nobody applies? |
 | [CP048: provider break-even](#cp048-provider-break-even) | [Exact archive](archives/competition-purpose-cp048-provider-bands.zip) | Can a useful notice have no break-even price at positive realized demand? |
 | [CP049: shared setup liquidity](#cp049-shared-setup-liquidity) | [Exact archive](archives/competition-purpose-cp049-shared-setup.zip) | Can a profitable shared setup fail to start or miss a sale for lack of cash? |
+| [CP050: local review clock](#cp050-local-review-clock) | [Exact archive](archives/competition-purpose-cp050-local-review.zip) | Can reusable setup coexist with a second scope check whose cutoff binds? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -423,3 +424,10 @@ Shared setup can create planned profit without paying upfront costs; a
 later receipt can leave a profitable second sale unfunded. Six Python
 checks, independent cash ledgers, eight Lean theorems; no field claim.
 [Next: fund the second local review](../prompts/049-next-research-step.md).
+
+## CP050: local review clock
+
+Common setup does not fund the second local scope review. A receipt can
+miss preflight but still fund review at request time. Six tests,
+independent cash ledgers and eight Lean theorems; no measured behavior.
+[Next: let a funded local review decline approval](../prompts/050-next-research-step.md).
