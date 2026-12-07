@@ -434,5 +434,16 @@
     "sha256": "329345a09885a3651e6533ce71b3affa10dbdb73275293148ec384bf57c9ac76",
     "theorems": 8,
     "title": "provider-bands"
+  },
+  {
+    "archive": "competition-purpose-cp049-shared-setup.zip",
+    "bytes": 37236,
+    "lean_audit": "SetupAudit",
+    "lean_source": "SetupFormal",
+    "prompt_member": "prompts/049-next-research-step.md",
+    "run": "049",
+    "sha256": "61939b172a96ae61b15b72b426dff3cb2dff9f4d3b060111632042a415a9b1ca",
+    "theorems": 8,
+    "title": "shared-setup"
   }
 ]

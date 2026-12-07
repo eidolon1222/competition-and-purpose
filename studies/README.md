@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP048
+# Competition and Purpose: CP009–CP049
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -48,6 +48,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP046: noisy execution notice](#cp046-noisy-execution-notice) | [Exact archive](archives/competition-purpose-cp046-noisy-notice.zip) | Can noisy notice raise applicant payoff while reducing sponsor payments? |
 | [CP047: optional notice price](#cp047-optional-notice-price) | [Exact archive](archives/competition-purpose-cp047-notice-price.zip) | Can a selected applicant want the paid notice even though nobody applies? |
 | [CP048: provider break-even](#cp048-provider-break-even) | [Exact archive](archives/competition-purpose-cp048-provider-bands.zip) | Can a useful notice have no break-even price at positive realized demand? |
+| [CP049: shared setup liquidity](#cp049-shared-setup-liquidity) | [Exact archive](archives/competition-purpose-cp049-shared-setup.zip) | Can a profitable shared setup fail to start or miss a sale for lack of cash? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -415,3 +416,10 @@ Exact price bands separate a hypothetical buyer's willingness from realized
 demand and coverage of provider costs. Six Python checks, independent replay,
 and eight Lean theorems; no market calibration.
 [Next: share setup costs without assuming upfront cash](../prompts/048-next-research-step.md).
+
+## CP049: shared setup liquidity
+
+Shared setup can create planned profit without paying upfront costs; a
+later receipt can leave a profitable second sale unfunded. Six Python
+checks, independent cash ledgers, eight Lean theorems; no field claim.
+[Next: fund the second local review](../prompts/049-next-research-step.md).
