@@ -553,3 +553,13 @@ above that threshold in the verified range. Seven Python tests,
 literal event and exact dual verification, and twelve Lean proofs
 of arithmetic. No real prices, purchases or survival.
 [Next: uncertainty in total correctness](../prompts/063-next-research-step.md).
+
+## CP064: unknown total
+
+Three total correctness rates are separately disclosed or hidden in
+one fixed-world union. Exact certificates keep expected price with
+its own world's regret; mirroring balances directions but need
+not equalize check frequency across totals. Seven Python tests,
+literal indexed and dual verification, and eight Lean theorems.
+No empirical prices, participation or survival.
+[Next: stress-test ambiguity support and tie-breaking](../prompts/064-next-research-step.md).

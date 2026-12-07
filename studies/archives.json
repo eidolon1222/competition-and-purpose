@@ -599,5 +599,16 @@
     "sha256": "b52a2ff90047b1377178d1ef75d7b51136f07d027db42fc2bf18dc11f4b323bd",
     "theorems": 12,
     "title": "optional-validation"
+  },
+  {
+    "archive": "competition-purpose-cp064-unknown-total.zip",
+    "bytes": 51248,
+    "lean_audit": "TotalsAudit",
+    "lean_source": "TotalsFormal",
+    "prompt_member": "prompts/064-next-research-step.md",
+    "run": "064",
+    "sha256": "b9f5323e8529d9c6cdfb6c1837cfe3b2119a8bdbc882272edecbfdbab1a4113e",
+    "theorems": 8,
+    "title": "unknown-total"
   }
 ]

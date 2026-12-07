@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP064: Unknown validation total (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp064-unknown-total) includes seven Python regressions and full exact local re-optimization. Hosted replay deterministically reconstructs the summary and independently verifies every archived primal/dual certificate against literal draws, without re-running all 56 simplex optimizations. Eight Lean 4.19.0 declarations compiled and were audited.
+- CP063's known-total control is bytewise reproduced at the seven shared fee points. A hidden total is fixed before sampling. The comparison does not imply a continuous fee frontier, empirical error rates or participation.
+
 ## CP063: Optional-first validation (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp063-optional-validation) includes seven Python regressions, bytewise report replay, and independent verification of 40 policy/fee rows and 4,680 exact dual multipliers. Twelve Lean 4.19.0 declarations compiled and were audited.
