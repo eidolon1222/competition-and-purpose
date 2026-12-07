@@ -258,5 +258,16 @@
     "sha256": "c0ad9b619c9736ebc4da2b6d03884f1fab2fb4139fd984423e69c20b79d99e01",
     "theorems": 7,
     "title": "fixed-score"
+  },
+  {
+    "archive": "competition-purpose-cp033-funding-threshold.zip",
+    "bytes": 112781,
+    "lean_audit": "ThresholdAudit",
+    "lean_source": "ThresholdFormal",
+    "prompt_member": "prompts/033-next-research-step.md",
+    "run": "033",
+    "sha256": "2367a31230a24c8c1a05e38a4d3dc72e2f99901ba50ea06d45007bdcffcee589",
+    "theorems": 7,
+    "title": "funding-threshold"
   }
 ]

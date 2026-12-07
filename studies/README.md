@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP032
+# Competition and Purpose: CP009–CP033
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -32,11 +32,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP030: pilot allocation](#cp030-pilot-allocation) | [Exact archive](archives/competition-purpose-cp030-pilot-allocation.zip) | Can adaptive follow-up avoid misleading inference at the same review budget? |
 | [CP031: pilot prediction](#cp031-pilot-prediction) | [Exact archive](archives/competition-purpose-cp031-pilot-predictor.zip) | Can pilot prediction improve equal-cost inference without targeting follow-ups? |
 | [CP032: fixed scores](#cp032-fixed-scores) | [Exact archive](archives/competition-purpose-cp032-fixed-score.zip) | When is a pre-existing validation score safe against drift? |
+| [CP033: funding errors](#cp033-funding-errors) | [Exact archive](archives/competition-purpose-cp033-funding-threshold.zip) | Does lower audit variance prevent threshold mistakes? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP032 are isolated, executable studies rather
+registration. CP010–CP033 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -264,3 +265,13 @@ validation bounds, a strict gain can be guaranteed; finite-profile
 rounding can change a boundary tie. Eight Python checks and seven Lean
 statements. External validation accuracy and cost are not measured.
 [Next: compare funding mistakes at equal audit cost](../prompts/032-next-research-step.md).
+
+
+## CP033: funding errors
+
+With the same uniform six reviews, lower variance can increase false
+approvals or false refusals at a fixed service threshold. The exact
+loss frontier under a declared synthetic mix changes with the cost
+of each mistake, including always decline. Eight Python checks and
+seven Lean statements; no observed audit, payout, or vendor response.
+[Next: compare selection into a funded audit](../prompts/033-next-research-step.md).
