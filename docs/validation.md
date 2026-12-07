@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP057: Noisy clock certificate (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp057-clock-certificate) includes seven focused Python tests, bytewise report replay, and independent verification of 1,056 event branches and 195 exact dual multipliers. Seven Lean 4.19.0 declarations compiled and were audited.
+- Identified label accuracy and budget gates are design inputs, not measured provider behavior or evidence of survival.
+
 ## CP056: Selected clock timing (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp056-selected-clocks) includes seven focused Python tests, bytewise report replay, and independent event/payoff verification across 120 exact rows and 4,320 arm-world-event tapes. Eight Lean 4.19.0 declarations compiled and were audited.

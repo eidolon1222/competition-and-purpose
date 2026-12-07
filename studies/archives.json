@@ -522,5 +522,16 @@
     "sha256": "83fcbefde9d7057ae4e5beed0a6dbea6c6fa462d7e31412cee5ea7d5957239e7",
     "theorems": 8,
     "title": "selected-clocks"
+  },
+  {
+    "archive": "competition-purpose-cp057-clock-certificate.zip",
+    "bytes": 13938,
+    "lean_audit": "CertAudit",
+    "lean_source": "CertFormal",
+    "prompt_member": "prompts/057-next-research-step.md",
+    "run": "057",
+    "sha256": "b57697b81351051b59694e180ef617793e353279c269d588e5ee4b3008500f7d",
+    "theorems": 7,
+    "title": "clock-certificate"
   }
 ]

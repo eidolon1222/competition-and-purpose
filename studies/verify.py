@@ -77,6 +77,7 @@ PYTHON_CHECKS = {
     "051": [["denial.py", "--output", "replayed-denial.json"], ["denial_json.py", "denial.json"]],
     "052": [["selective.py", "--output", "replayed-selective-review.json"], ["review_json.py", "selective.json"]],
     "053": [["regret.py", "--output", "replayed-regret.json"], ["review_json.py", "regret.json"]],
+    "057": [["certificate.py", "--output", "replayed-certificate.json"], ["review_json.py", "certificate.json"]],
     "056": [["selection.py", "--output", "replayed-selection.json"], ["review_json.py", "selection.json"]],
     "055": [["joint.py", "--output", "replayed-joint.json"], ["review_json.py", "joint.json"]],
     "054": [["clocks.py", "--output", "replayed-clocks.json"], ["review_json.py", "clocks.json"]],
@@ -160,7 +161,7 @@ def python_checks(n, dst):
         stdout = run([PY, *check], dst, env)
         if i == 0 and n in {"010", "011", "013", "014"}:
             require(stdout == (dst / "summary.json").read_bytes(), f"Summary replay differs: CP{n}")
-        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029", "030", "031", "032", "033", "034", "035", "036", "037", "038", "039", "040", "041", "042", "043", "044", "045", "046", "047", "048", "049", "050", "051", "052", "053", "054", "055", "056"}:
+        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029", "030", "031", "032", "033", "034", "035", "036", "037", "038", "039", "040", "041", "042", "043", "044", "045", "046", "047", "048", "049", "050", "051", "052", "053", "054", "055", "056", "057"}:
             require(stdout == (dst / "INDEPENDENT.txt").read_bytes(), f"CP{n} oracle receipt differs")
     if n in {"013", "014"}:
         require((dst/"replayed-grid.csv").read_bytes() == (dst/"grid.csv").read_bytes(),
@@ -282,6 +283,9 @@ def python_checks(n, dst):
     if n == "053":
         require((dst/"replayed-regret.json").read_bytes() == (dst/"regret.json").read_bytes(),
                 "CP053 audit regret replay differs")
+    if n == "057":
+        require((dst/"replayed-certificate.json").read_bytes() == (dst/"certificate.json").read_bytes(),
+                "CP057 clock certificate replay differs")
     if n == "056":
         require((dst/"replayed-selection.json").read_bytes() == (dst/"selection.json").read_bytes(),
                 "CP056 selected timing replay differs")
@@ -324,8 +328,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 57)],
-            "Expected CP009 through CP056 exactly once")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 58)],
+            "Expected CP009 through CP057 exactly once")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

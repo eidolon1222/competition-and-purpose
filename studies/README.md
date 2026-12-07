@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP056
+# Competition and Purpose: CP009–CP057
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -56,6 +56,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP054: refund clocks](#cp054-refund-clocks) | [Exact archive](archives/competition-purpose-cp054-refund-clocks.zip) | Can a truthful answer and a full refund still arrive too late to act? |
 | [CP055: joint clocks](#cp055-joint-clocks) | [Exact archive](archives/competition-purpose-cp055-joint-clocks.zip) | Can fixed marginal timing hide dependence-sensitive regret? |
 | [CP056: selected clocks](#cp056-selected-clocks) | [Exact archive](archives/competition-purpose-cp056-selected-clocks.zip) | Can identical timing totals hide decision-relevant selection? |
+| [CP057: clock certificate](#cp057-clock-certificate) | [Exact archive](archives/competition-purpose-cp057-clock-certificate.zip) | Can a noisy clue about timing selection justify its cost under the same cash gate? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -486,3 +487,11 @@ timing cue. Letting both blind controls exploit it exposes a reversal even
 with the zero-fee audit. Seven Python tests, independent per-event decision
 frontier, and eight Lean theorems; no measured behavior.
 [Next: sign uncertainty under fixed unconditional clocks](../prompts/056-next-research-step.md).
+
+## CP057: clock certificate
+
+A directional clue reduces mixed regret with open cash but brings zero
+mixed value in the tighter cash band. Public labels can still help pure
+rules. Seven Python tests, independent chronological and exact dual
+checks, and seven Lean theorems; no measured behavior.
+[Next: equal aggregate accuracy, different directional error](../prompts/057-next-research-step.md).
