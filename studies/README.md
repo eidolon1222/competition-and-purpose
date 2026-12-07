@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP034
+# Competition and Purpose: CP009–CP035
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -34,11 +34,12 @@ private experiment; statements about GitHub there are **historical**.
 | [CP032: fixed scores](#cp032-fixed-scores) | [Exact archive](archives/competition-purpose-cp032-fixed-score.zip) | When is a pre-existing validation score safe against drift? |
 | [CP033: funding errors](#cp033-funding-errors) | [Exact archive](archives/competition-purpose-cp033-funding-threshold.zip) | Does lower audit variance prevent threshold mistakes? |
 | [CP034: funded entry](#cp034-funded-entry) | [Exact archive](archives/competition-purpose-cp034-funded-entry.zip) | Which offers enter when payout depends on a six-review audit? |
+| [CP035: bounded beliefs](#cp035-bounded-beliefs) | [Exact archive](archives/competition-purpose-cp035-bounded-beliefs.zip) | Can a fixed expense still screen when payout beliefs are wrong? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
 historical patch bytes: any standalone-status wording there predates this
-registration. CP010–CP034 are isolated, executable studies rather
+registration. CP010–CP035 are isolated, executable studies rather
 than additions to the shared simulation API. Keeping the original archives
 preserves the checked byte sequence and lets each study use its frozen
 dependencies. [The continuation index](../prompts/README.md) links to the
@@ -287,3 +288,13 @@ All-entry and no-entry tie conventions are retained, and insufficient
 reserve blocks all execution. Eight Python checks, seven Lean
 statements. No observed participation or payout.
 [Next: stress-test ranking under noisy beliefs](../prompts/034-next-research-step.md).
+
+## CP035: bounded beliefs
+
+A fixed expense loses strict separation at half the approval-odds gap
+under bounded errors, even when the error is a shared unknown bias. A
+known shared bias can be priced around before clipping erases order.
+Joint false entry and missed uptake are more constrained by shared
+than independently varying beliefs. Five Python checks, seven Lean
+statements; no measured belief errors or real market behavior.
+[Next: test before-entry information at matched cost](../prompts/035-next-research-step.md).

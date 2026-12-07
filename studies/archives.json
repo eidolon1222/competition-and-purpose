@@ -280,5 +280,16 @@
     "sha256": "df304af1019e6ebf26ddb563ae89e98d17875fb6f4f83a820ee0dc63e3ff3e89",
     "theorems": 7,
     "title": "funded-entry"
+  },
+  {
+    "archive": "competition-purpose-cp035-bounded-beliefs.zip",
+    "bytes": 34655,
+    "lean_audit": "BeliefAudit",
+    "lean_source": "BeliefFormal",
+    "prompt_member": "prompts/035-next-research-step.md",
+    "run": "035",
+    "sha256": "f3c6921ea4b13f3506fa9bbcd8150454767272e44ec6b7726f4e3ea42dec9d03",
+    "theorems": 7,
+    "title": "bounded-beliefs"
   }
 ]
