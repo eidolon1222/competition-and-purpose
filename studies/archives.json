@@ -610,5 +610,16 @@
     "sha256": "b9f5323e8529d9c6cdfb6c1837cfe3b2119a8bdbc882272edecbfdbab1a4113e",
     "theorems": 8,
     "title": "unknown-total"
+  },
+  {
+    "archive": "competition-purpose-cp065-minimax-face.zip",
+    "bytes": 49606,
+    "lean_audit": "FaceAudit",
+    "lean_source": "FaceFormal",
+    "prompt_member": "prompts/065-next-research-step.md",
+    "run": "065",
+    "sha256": "27e23c70a3fc4df268e467332b114fefdd38b02399d3779a5ba1050e609c3ef4",
+    "theorems": 5,
+    "title": "minimax-face"
   }
 ]

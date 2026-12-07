@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP065: Exact minimax tie-breaking (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp065-minimax-face) contains six Python regressions, ten exact optimized policies and five audited Lean 4.19.0 declarations. Local checks rerun CP064 and solve the new lexicographic and reduced-support programs; hosted checks replay the summary and independently verify 3,016 exact multipliers against literal rows.
+- Optimal tie-breaking narrows but does not erase the worse performance on the two easier totals. That result holds on the modeled minimax face and tested fees, not for unobserved data or arbitrary validation systems.
+
 ## CP064: Unknown validation total (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp064-unknown-total) includes seven Python regressions and full exact local re-optimization. Hosted replay deterministically reconstructs the summary and independently verifies every archived primal/dual certificate against literal draws, without re-running all 56 simplex optimizations. Eight Lean 4.19.0 declarations compiled and were audited.

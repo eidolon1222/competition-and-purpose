@@ -563,3 +563,14 @@ not equalize check frequency across totals. Seven Python tests,
 literal indexed and dual verification, and eight Lean theorems.
 No empirical prices, participation or survival.
 [Next: stress-test ambiguity support and tie-breaking](../prompts/064-next-research-step.md).
+
+## CP065: minimax face
+
+Optimal tie-breaking preserves the shared minimax bound but cannot
+reach the two better totals' separate disclosed optima. The best
+constrained slice values are jointly attainable, so no trade-off
+between these slice minima arises on this face. Removing the
+lowest-total slice still gives zero worst-case disclosure value
+at two matched fees. Six Python regressions, ten literal certificates
+and five Lean declarations; synthetic assumptions only.
+[Next: quantify the cost of relaxing the hardest slice](../prompts/065-next-research-step.md).
