@@ -7,6 +7,7 @@ This record describes the initial project's observed GitHub verification and the
 
 ## CP065: Exact minimax tie-breaking (7 December 2026)
 
+- The original CP065 hosted Python job reached its 10-minute limit during CP063 re-optimization, after CP062 passed; the hosted Lean job passed. The Python job now allows up to 15 minutes on the same standard runner. All commands, pins, proofs, archive checks and action permissions are unchanged.
 - The [registered archive](../studies/README.md#cp065-minimax-face) contains six Python regressions, ten exact optimized policies and five audited Lean 4.19.0 declarations. Local checks rerun CP064 and solve the new lexicographic and reduced-support programs; hosted checks replay the summary and independently verify 3,016 exact multipliers against literal rows.
 - Optimal tie-breaking narrows but does not erase the worse performance on the two easier totals. That result holds on the modeled minimax face and tested fees, not for unobserved data or arbitrary validation systems.
 
