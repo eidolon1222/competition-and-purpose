@@ -346,5 +346,16 @@
     "sha256": "9a874db9add5eb7bbf0b58260a80da6b09c0b802d7e68348e43e9718263596c7",
     "theorems": 8,
     "title": "availability-notice"
+  },
+  {
+    "archive": "competition-purpose-cp041-decision-map.zip",
+    "bytes": 125222,
+    "lean_audit": "MapAudit",
+    "lean_source": "MapFormal",
+    "prompt_member": "prompts/041-next-research-step.md",
+    "run": "041",
+    "sha256": "20310ea95032b33956cb86f7b0b68f80cdc3385c297611a72a9ed60c1acef9b4",
+    "theorems": 8,
+    "title": "decision-map"
   }
 ]

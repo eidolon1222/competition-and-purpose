@@ -72,6 +72,7 @@ PYTHON_CHECKS = {
     "038": [["reserve.py", "--output", "replayed-reserve.json"], ["review_json.py", "reserve.json"]],
     "039": [["quota.py", "--output", "replayed-quota.json"], ["review_json.py", "quota.json"]],
     "040": [["notice.py", "--output", "replayed-notice.json"], ["review_json.py", "notice.json"]],
+    "041": [["map_policy.py", "--output", "replayed-map.json"], ["review_json.py", "map.json"]],
 }
 
 
@@ -144,7 +145,7 @@ def python_checks(n, dst):
         stdout = run([PY, *check], dst, env)
         if i == 0 and n in {"010", "011", "013", "014"}:
             require(stdout == (dst / "summary.json").read_bytes(), f"Summary replay differs: CP{n}")
-        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029", "030", "031", "032", "033", "034", "035", "036", "037", "038", "039", "040"}:
+        if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029", "030", "031", "032", "033", "034", "035", "036", "037", "038", "039", "040", "041"}:
             require(stdout == (dst / "INDEPENDENT.txt").read_bytes(), f"CP{n} oracle receipt differs")
     if n in {"013", "014"}:
         require((dst/"replayed-grid.csv").read_bytes() == (dst/"grid.csv").read_bytes(),
@@ -227,6 +228,9 @@ def python_checks(n, dst):
     if n == "040":
         require((dst/"replayed-notice.json").read_bytes() == (dst/"notice.json").read_bytes(),
                 "CP040 availability notice replay differs")
+    if n == "041":
+        require((dst/"replayed-map.json").read_bytes() == (dst/"map.json").read_bytes(),
+                "CP041 decision map replay differs")
     print(f"CP{n}: {re.search(rb'Ran [0-9]+ tests?', test_run)[0].decode()}, independent replay passed",
           flush=True)
 
@@ -260,8 +264,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 41)],
-            "Expected CP009 through CP040 exactly once")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 42)],
+            "Expected CP009 through CP041 exactly once")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 040: decision rules for imperfect notices](040-next-research-step.md).
+**Latest:** [Prompt 041: stronger blind and equal-cash controls](041-next-research-step.md).
 
-**Completed addition:** [Research increment 040: availability notice](../studies/README.md#cp040-availability-notice).
+**Completed addition:** [Research increment 041: decision maps](../studies/README.md#cp041-decision-map).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -49,6 +49,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 037: budget tiers | [Test equal support under a cash limit](037-next-research-step.md) | Completed by increment 038 |
 | 038: cash reserve | [Allocate limited reserve under screening](038-next-research-step.md) | Completed by increment 039 |
 | 039: reserve quota | [Test availability notice before cutoff](039-next-research-step.md) | Completed by increment 040 |
-| 040: availability notice | [Choose decision rules for imperfect notices](040-next-research-step.md) | Recommended, not yet implemented |
+| 040: availability notice | [Choose decision rules for imperfect notices](040-next-research-step.md) | Completed by increment 041 |
+| 041: decision maps | [Test stronger blind and equal-cash controls](041-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
