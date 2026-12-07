@@ -1,4 +1,4 @@
-# Competition and Purpose: CP009–CP059
+# Competition and Purpose: CP009–CP060
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,
@@ -59,6 +59,7 @@ private experiment; statements about GitHub there are **historical**.
 | [CP057: clock certificate](#cp057-clock-certificate) | [Exact archive](archives/competition-purpose-cp057-clock-certificate.zip) | Can a noisy clue about timing selection justify its cost under the same cash gate? |
 | [CP058: directional errors](#cp058-directional-errors) | [Exact archive](archives/competition-purpose-cp058-directional-errors.zip) | Can fixed pooled accuracy hide an opposite decision about the same price? |
 | [CP059: pooled ambiguity](#cp059-pooled-ambiguity) | [Exact archive](archives/competition-purpose-cp059-pooled-ambiguity.zip) | Can a label have zero guaranteed value under pooled-only accuracy? |
+| [CP060: validation sample](#cp060-validation-sample) | [Exact archive](archives/competition-purpose-cp060-validation-sample.zip) | Can direction labels on the same small draw make validation useful? |
 
 CP009 is also integrated directly in the repository modules, tests, examples
 and core Lean registry. Its tracked model, update, and prompt preserve the
@@ -513,3 +514,11 @@ two accuracies are unknown. Partial disclosure restores some value.
 Seven Python tests, independent endpoint and dual checks, and seven
 Lean theorems; no field estimates.
 [Next: sample direction-resolved validation](../prompts/059-next-research-step.md).
+
+## CP060: validation sample
+
+Two balanced directional outcomes reach the known-law worst-case bound
+in open cash; pooling the same draw erases its guaranteed value. Seven
+Python tests, indexed-sample and exact dual replays, and seven Lean
+theorems; no field estimates.
+[Next: minimal useful validation budget](../prompts/060-next-research-step.md).

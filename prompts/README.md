@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 059: sample direction-resolved validation](059-next-research-step.md).
+**Latest:** [Prompt 060: minimal useful validation budget](060-next-research-step.md).
 
-**Completed addition:** [Research increment 059: pooled ambiguity](../studies/README.md#cp059-pooled-ambiguity).
+**Completed addition:** [Research increment 060: validation sample](../studies/README.md#cp060-validation-sample).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -68,6 +68,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 056: selected clocks | [Optimize without knowing timing selection direction](056-next-research-step.md) | Completed by increment 057 |
 | 057: clock certificate | [Match aggregate accuracy with unequal direction errors](057-next-research-step.md) | Completed by increment 058 |
 | 058: directional errors | [Optimize with pooled-only accuracy](058-next-research-step.md) | Completed by increment 059 |
-| 059: pooled ambiguity | [Sample direction-resolved validation](059-next-research-step.md) | Recommended, not yet implemented |
+| 059: pooled ambiguity | [Sample direction-resolved validation](059-next-research-step.md) | Completed by increment 060 |
+| 060: validation sample | [Test minimal validation budget](060-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

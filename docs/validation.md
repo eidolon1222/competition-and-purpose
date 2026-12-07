@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP060: Two-case directional validation (7 December 2026)
+
+- The [registered archive](../studies/README.md#cp060-validation-sample) includes seven Python tests, bytewise report replay, and independent verification of eight design/gate cases, 22 conditional policies, 32 fee comparisons and 792 exact dual multipliers. Seven Lean 4.19.0 declarations compiled and were audited.
+- Direction-resolved and pooled reports use the same draw. Fixed-world averaging is separate from a stronger observation-reactive stress test. Accuracy here is not a sample estimate for a real provider.
+
 ## CP059: Pooled accuracy ambiguity (7 December 2026)
 
 - The [registered archive](../studies/README.md#cp059-pooled-ambiguity) includes seven focused Python tests, bytewise report replay, and independent verification of 16 robust intervals, 4 controls, 96 fee comparisons and 497 exact dual multipliers. Seven Lean 4.19.0 declarations compiled and were audited.

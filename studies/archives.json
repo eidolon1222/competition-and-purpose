@@ -555,5 +555,16 @@
     "sha256": "619806edb526c25179487ad2360ed479cf199d6e794cf4ff03ba86178479494a",
     "theorems": 7,
     "title": "pooled-ambiguity"
+  },
+  {
+    "archive": "competition-purpose-cp060-validation-sample.zip",
+    "bytes": 17998,
+    "lean_audit": "ValidateAudit",
+    "lean_source": "ValidateFormal",
+    "prompt_member": "prompts/060-next-research-step.md",
+    "run": "060",
+    "sha256": "913c8d4bfed02b80f5cd260220f6ac6b2d5843c3bda1b96f96bec9d71d50d14c",
+    "theorems": 7,
+    "title": "validation-sample"
   }
 ]
