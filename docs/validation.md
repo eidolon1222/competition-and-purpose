@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP078: Forced overage identities (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp078-exposure-identities) preserves 32 exact solves and four audited Lean 4.19.0 declarations.
+- Rebuilds the ordered matrix independently for the minimum-total and relaxed-total cases, checks exact duals and incidence, and audits the literal predecessor chain. Local solver replay is separate from hosted certificate replay.
+
 ## CP077: Minimum positive-part excess (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp077-sum-excess) preserves four matched policies, four Python regressions and five audited Lean 4.19.0 declarations.

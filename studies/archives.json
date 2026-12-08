@@ -753,5 +753,16 @@
     "sha256": "3f4d529b0684d611c6aec39d32c5d45e640bc0e1c9c4b58e34aaf1145bec734e",
     "theorems": 5,
     "title": "sum-excess"
+  },
+  {
+    "archive": "competition-purpose-cp078-exposure-identities.zip",
+    "bytes": 57855,
+    "lean_audit": "IdentityAudit",
+    "lean_source": "IdentityFormal",
+    "prompt_member": "prompts/078-next-research-step.md",
+    "run": "078",
+    "sha256": "27ae184751dcf1b959005d0c529051cbc836c8e3ad6651ac2a4d5bb0e321cd67",
+    "theorems": 4,
+    "title": "exposure-identities"
   }
 ]

@@ -690,3 +690,12 @@ hard optimum, peak and both easier caps. All four CP076
 witnesses already match the certified minimum total. Four
 Python regressions and five Lean declarations; not empirical.
 [Next: identify which worlds must carry overage](../prompts/077-next-research-step.md).
+
+
+## CP078: exposure identities
+
+Certify the minimum number of worlds over the numeric cap,
+then separate unavoidable identities on the minimum-total
+face from what can be changed by lifting that total limit.
+Exact finite policies and four Lean declarations; not empirical.
+[Next: isolate the force behind the identified exposure](../prompts/078-next-research-step.md).
