@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP091: prospective pilot add-on cost sensitivity (8 December 2026)
+
+- The [registered protocol](renewal-cost-protocol.md), [config](renewal-cost-protocol.json), and [independent review](renewal-cost-review.md) bind the exact CP090 baseline, static opening masks, matched-arm and alias rules, and computation and independent replay budgets.
+- Static checks audit plan IDs, opening costs at both balances, alias and bit counts, compatible focal-anchor recipes, predecessor hashes, and relative links. Core Python and Lean are regression checks. No new payoff, strategic comparison, Lean declaration or empirical observation was generated.
+
 ## CP090: first strategic renewal comparison (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp090-strategic-renewal) covers all 48-by-48 opening recipes and eight exact tapes in each of 32 physical settings. One complete local replay reproduced all four physical files byte-for-byte; the solver and an independent checker reproduced 96 pure support cells, including three empty cells, and all qualification bits. The independent chronology replayed 1,536 registered spot paths and 96 declared anchor paths. No qualifying pairs existed to replay.

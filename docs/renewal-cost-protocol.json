@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "CP091-renewal-cost-sensitivity-v1",
+  "status": "registered_not_executed",
+  "upstream": {
+    "commit": "b38e91064f368ece009405e8984791ac1c3fffb2",
+    "tree": "614e03046aed5506e56ebb247d5cf07d0b246f32",
+    "archive_sha256": "a2b60eac142fe696f0560b8839d5eb3c02adb68bc96c23c37cbbb59447164f7e",
+    "protocol_sha256": "a0773d3154919cc511e1bc91d52396105cd9de41de2190e7dbfcc76627ac9254",
+    "ledger_sha256": "42a4560d93e742984b58b92f9862647038ce6e597dbc0d2191ea77004c9e82a5",
+    "oracle_sha256": "25f271d2b66ac04a9714b8f5435e75c3f7e3a986bafb082eec82f5bc085d8680",
+    "matrix_sha256": "917d6b8f9b3e0ff56c6ced59807b4dc42043c1437620b0d69bfa33e08705195b",
+    "report_sha256": "07e88cf5e77a1e1cf029a7f3c56048a610fa06a4062fbe6ba828dc0935e526f7",
+    "readout_sha256": "8ced3f5c595ac5160c805100432fc2f78104bbebea19e11d17ef9039158aa343",
+    "support_sha256": "40666e23570424b0e940a4d16b4bcb53bd38c73d281e12ddfb832a64911da8d3"
+  },
+  "factor": "c1_optional_pilot_add_on_cost",
+  "factor_levels": [1, 2],
+  "keep_cp089_setting_order": ["c0", "timing", "q", "upgrades", "price"],
+  "keep_cp089_plan_and_tape_ids": true,
+  "opening_guard": "2 + c1 * d1 + verify <= c0",
+  "mask_format": "12 hexadecimal digits; integer bit i denotes global CP089 plan ID i",
+  "masks": [
+    {"c0": 4, "c1": 1, "natural": "ffffffffffff", "held": "000fffffffff"},
+    {"c0": 4, "c1": 2, "natural": "000fffffffff", "held": "000fffffffff"},
+    {"c0": 5, "c1": 1, "natural": "ffffffffffff", "held": "ffffffffffff"},
+    {"c0": 5, "c1": 2, "natural": "ffffffffffff", "held": "ffffffffffff"}
+  ],
+  "arm_ids": ["F1", "H1", "F2", "H2"],
+  "contrast_order": [
+    {"id": "held_menu_cost", "from": "H1", "to": "H2"},
+    {"id": "natural_menu_total", "from": "F1", "to": "F2"},
+    {"id": "cost_one_opening_menu_only", "from": "F1", "to": "H1"}
+  ],
+  "aliases": ["H2 = F2 everywhere", "H1 = F1 when c0 = 5"],
+  "objectives": ["M/M", "P1/M", "P3/M"],
+  "mirror": "swap roles and plan IDs, swap flip flags, invert fair tie ticket",
+  "tape_denominator": 32,
+  "tape_numerators": [9, 9, 3, 3, 3, 3, 1, 1],
+  "endpoints": ["pure_support", "joint_recurrence", "signed_cash_gap", "same_pair_qualification"],
+  "comparison_labels": ["qualifies", "nonempty_no_qualifier", "empty_unresolved"],
+  "measurement": {
+    "fixed_rival": "common feasible recipes of same arm/cell; identical ledger key and exact cash maximum over allowed A plans",
+    "qualifying": "weak pure best responses and Pr(d1_A and paid_renewal_A and d2_A)>0 and E[cash_A-cash_B]>=0 in one P/M pair",
+    "closest_recurrence_gap": "maximum signed cash gap among recurrence-positive supported P/M pairs; undefined if no such pairs",
+    "scope": "no mixed, sequential, buyer or market equilibrium; no empirical calibration"
+  },
+  "fresh_c2_matrix": {
+    "record_format": "CP090 six little-endian uint16 weighted numerators over 32",
+    "cell_index": "CP089 ordinal cell ID, first axis slowest",
+    "within_cell": "increasing global allowed A then B IDs; B changes fastest",
+    "byte_offset": "12 * (sum over earlier cells of n_k^2 + allowed_rank(A) * n_cell + allowed_rank(B))",
+    "cache": "a single type-blind matrix; CP090 c1=1 reused by verified exact bytes; no base ledger rerun at cost one",
+    "cash_numerator_ub": 384,
+    "addon_numerator_ub": 64,
+    "joint_numerator_ub": 32
+  },
+  "fresh_support": {
+    "row_order": "F2 in profile-major CP089 cell order, then H1 only c0=4 in profile-major cell order",
+    "bits_per_row": 2304,
+    "bit_index": "48*global_A+global_B; least significant bit first; unavailable IDs must be zero",
+    "qualification_order": "same unique new rows, omit M/M; corresponding archived F1 and aliased H2 remain explicit in report",
+    "changed_support_ids": "XOR full rows; direction given by the source support bit"
+  },
+  "paired_timing": {
+    "within_fresh_cost": "same c0,q,upgrades,price and global plans/tapes; neither path inferred from matrix moments",
+    "cross_cost": "expectation differences only for common recipes, no arbitrary joint per-tape cost contrast from CP090 moments",
+    "focal_names": ["early_upgrade_then_base", "verified_first_bit_drives_upgrade"],
+    "focal_plan_ids": [[29, 1], [40, 1]],
+    "focal_c0": [4, 5],
+    "focal_arms": ["both_late", "both_early", "focal_A_early"],
+    "include_both_upgrade_states": true,
+    "unaffordable_anchor": "report infeasible without replacing or replaying it"
+  },
+  "independent": {
+    "fresh_c2_pairs_by_allowed_rank": [[0, 0], [0, -1], [17, 30], [30, 17], [-1, 0], [-1, -1]],
+    "negative_one_rank": "last member in ascending allowed global plan IDs",
+    "qualifier_path_check": "lex first pair in each distinct new qualifying P/M support row, all eight tapes; retain all other pairs",
+    "focal_check": "all three arms, both upgrade settings, both declared anchors and all eight tapes",
+    "strategy_check": "independent scan of every new physical record and every support/qualification bit, reconstruct both roles and match exact F1 cache"
+  },
+  "budgets": {
+    "fresh_physical_cells": 32,
+    "fresh_physical_ordered_pairs": 57600,
+    "fresh_base_tape_calls_ub": 460800,
+    "fresh_extra_focal_calls_ub": 32,
+    "independent_fresh_base_spot_calls_ub": 1536,
+    "independent_new_qualifier_calls_ub": 768,
+    "independent_h1_qualifier_calls_within_ub": 256,
+    "independent_focal_calls_ub": 96,
+    "fresh_matrix_bytes_ub": 691200,
+    "fresh_support_rows": 144,
+    "fresh_support_bytes_ub": 41472,
+    "fresh_qualification_rows": 96,
+    "fresh_qualification_bytes_ub": 27648,
+    "logical_profile_rows_including_aliases": 384,
+    "distinct_profile_rows_including_f1": 240,
+    "archive_members_ub": 40,
+    "archive_total_uncompressed_bytes_ub": 4000000
+  }
+}

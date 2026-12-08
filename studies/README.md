@@ -807,3 +807,11 @@ Earlier payment can still make an awarded order fundable at identical
 terminal cash in a matched path. This is a fixed finite game, not a
 finding about actual firms, buyer behavior, or competitive survival.
 [Next: preregister the higher-cost sensitivity](../prompts/090-next-research-step.md).
+
+
+## CP091: registered pilot add-on cost sensitivity
+
+[Prospective protocol](../docs/renewal-cost-protocol.md) only. It fixes a
+comparison that holds the opening menu constant, and a separate one
+that lets the feasible menu shrink. No ZIP, new outcome, or proof.
+[Next: execute the locked comparison](../prompts/091-next-research-step.md).

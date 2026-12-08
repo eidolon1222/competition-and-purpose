@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [archived research through CP090](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/090-next-research-step.md).
+5. Read the [archived research through CP090](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/091-next-research-step.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -23,8 +23,10 @@ conditions for the first implementation. The [CP088 forward ledger](studies/READ
 checks declared paths, not optimal choices. The [CP089 preregistration](docs/renewal-evaluation-protocol.md)
 fixes the first strategic comparison, now [executed in CP090](studies/README.md#cp090-strategic-renewal).
 Recurring purpose and expected cash parity did not coexist on any
-of the tested pure-plan supports. This does not resolve empty pure
-supports, other market rules, or real competitive persistence.
+of the tested pure-plan supports. The [CP091 design](docs/renewal-cost-protocol.md)
+separates a higher pilot add-on cost from the loss of affordable
+opening plans. This is a prospective sensitivity, not a result
+about empty pure supports, other rules, or real competitive persistence.
 
 ## What this project tests
 
