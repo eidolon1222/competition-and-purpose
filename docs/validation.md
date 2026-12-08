@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP076: Pooled count guards at fixed loss targets (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp076-pooled-guards) contains nine exact policies, five Python regressions and five audited Lean 4.19.0 declarations.
+- Hosted replay recalculates both exact receipts, validates paired counts and certificates, and reproduces three exact CP075 maximum-guard controls. Pooled means and strict exposure remain separately reported.
+
 ## CP075: Exact affine hard-loss frontier (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp075-affine-frontier) verifies exact LP witnesses, affine supporting lines and interpolated feasible policies, five Python regressions and five audited Lean declarations.

@@ -671,3 +671,12 @@ interval using matching primal secants and dual affine lower
 bounds. Five Python regressions and five Lean declarations; no
 extrapolation outside the fixed interval or empirical inference.
 [Next: compare maximum and pooled check guards](../prompts/075-next-research-step.md).
+
+
+## CP076: pooled guards
+
+At each of three caps, enforce either the maximum expected count
+or one of two stipulated average counts. Compare certified hard
+optima and retain per-composition overages under each aggregate.
+Five Python regressions and five Lean declarations; not empirical.
+[Next: minimize peak count without losing pooled-guard performance](../prompts/076-next-research-step.md).

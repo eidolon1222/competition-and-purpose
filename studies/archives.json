@@ -731,5 +731,16 @@
     "sha256": "03508d133fe47b06cf37775497ca69a6a47bd99df259cd3d9338c050609e2951",
     "theorems": 5,
     "title": "affine-frontier"
+  },
+  {
+    "archive": "competition-purpose-cp076-pooled-guards.zip",
+    "bytes": 47112,
+    "lean_audit": "PooledAudit",
+    "lean_source": "PooledFormal",
+    "prompt_member": "prompts/076-next-research-step.md",
+    "run": "076",
+    "sha256": "3fe485ef9b5a4d803930c9da4322713b8183ce7e2e0fe2489f7f457d0696ea67",
+    "theorems": 5,
+    "title": "pooled-guards"
   }
 ]
