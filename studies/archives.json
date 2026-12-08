@@ -698,5 +698,16 @@
     "sha256": "e4b70d23b3204e7b55072cabe7415236fe0dc853b72c7c02a7fa11bc81cb4479",
     "theorems": 5,
     "title": "guard-sensitivity"
+  },
+  {
+    "archive": "competition-purpose-cp073-check-threshold.zip",
+    "bytes": 47164,
+    "lean_audit": "ThresholdAudit",
+    "lean_source": "ThresholdFormal",
+    "prompt_member": "prompts/073-next-research-step.md",
+    "run": "073",
+    "sha256": "abd8a33c32b4b9838f0e6ba3a7eb862ebbb2fb8393cfe781454869cf7659620b",
+    "theorems": 5,
+    "title": "check-threshold"
   }
 ]

@@ -644,3 +644,12 @@ count cap identically across classes and separate full attainment
 from hard-case loss conditional on attainment. Sixteen exact
 policies, five Python regressions, and five Lean declarations.
 [Next: certify minimum count caps for joint attainment](../prompts/072-next-research-step.md).
+
+
+## CP073: check threshold
+
+Certify four sharp feasibility cutoffs for count caps at the two
+fixed easier targets, and reoptimize hard loss under the matched
+common cutoff at each fee. Includes independent exact replay and
+five Lean declarations; no continuous hard frontier or real evidence.
+[Next: minimize checks subject to both easier caps and matched hard performance](../prompts/073-next-research-step.md).
