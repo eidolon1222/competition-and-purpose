@@ -653,3 +653,12 @@ fixed easier targets, and reoptimize hard loss under the matched
 common cutoff at each fee. Includes independent exact replay and
 five Lean declarations; no continuous hard frontier or real evidence.
 [Next: minimize checks subject to both easier caps and matched hard performance](../prompts/073-next-research-step.md).
+
+
+## CP074: hard count cost
+
+Minimize check peaks under all three loss limits and distinguish
+a selected witness from the certified feasible set. Report own
+hard minima separately from the identical-hard-cap comparison.
+Six exact policies, five Python regressions, and five Lean audits.
+[Next: certify an exact narrow frontier or explicitly leave gaps](../prompts/074-next-research-step.md).

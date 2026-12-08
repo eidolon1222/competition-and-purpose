@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP074: Check-count premium for preserving harder performance (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp074-hard-count-cost) contains six exact policies, five Python regressions and five audited Lean 4.19.0 declarations.
+- Hosted replay recalculates both exact receipts, validates primal/dual rows and gate copying, and confirms three original CP069 caps and objectives. It separates zero premiums from failures of individual prior witnesses.
+
 ## CP073: Sharp joint-attainment count thresholds (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp073-check-threshold) contains four exact cutoffs, four matched hard optima, five Python regressions and five audited Lean 4.19.0 declarations.

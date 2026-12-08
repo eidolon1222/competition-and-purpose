@@ -709,5 +709,16 @@
     "sha256": "abd8a33c32b4b9838f0e6ba3a7eb862ebbb2fb8393cfe781454869cf7659620b",
     "theorems": 5,
     "title": "check-threshold"
+  },
+  {
+    "archive": "competition-purpose-cp074-hard-count-cost.zip",
+    "bytes": 48716,
+    "lean_audit": "RetainedAudit",
+    "lean_source": "RetainedFormal",
+    "prompt_member": "prompts/074-next-research-step.md",
+    "run": "074",
+    "sha256": "ec264f46f46728f66665f1ff89753f5f5bea0b878ff28cd17ace4d7f56c90b98",
+    "theorems": 5,
+    "title": "hard-count-cost"
   }
 ]
