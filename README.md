@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: strategic comparison of one and two renewal orders, with a separately priced second-order strategy comparison through CP098 (CP087, CP089, CP091, CP093 and CP096 were design-only).** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: separately priced renewal strategies through CP098; buyer opt-out ledger through CP100, not yet solved strategically.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [archived research through CP098](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/099-next-research-step.md).
+5. Read the [archived research through CP100](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/100-next-research-step.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -29,7 +29,7 @@ cost rises, even with the opening menu held constant. The same
 plans pay the purpose vendor less; the rival loses a profitable
 deviation. The [CP093 design](docs/second-renewal-protocol.md) tests
 whether that coexistence depends on a single order by holding opening
-buyer reserves constant while making a second order available. [CP095](studies/README.md#cp095-slot-comparison) finds that both earlier qualifying settings lose cash parity with recurrence on pure support once the extra order gives the rival a better response. The earlier fixed plans themselves keep the same cash and recurrence. [CP096](docs/second-renewal-price-protocol.md) preregisters a separate price for the second order to test whether that change depends on its margin; it reports no new payoff. [CP097](studies/README.md#cp097-second-price-ledger) implements the receipt chronology on locked hand paths without changing delivery or first-slot timing. It does not solve the priced game. [CP098](studies/README.md#cp098-affine-price) then lets sellers reoptimize and finds qualifying pure pairs at second prices 1–3 but none at 4 or 5, given the committed-offer rule. That is not evidence of actual buyer demand or long-run survival. [CP099](docs/buyer-participation-protocol.md) preregisters an opt-out based on public capability and stipulated beliefs before the second vendor incurs delivery costs. It reports no new ledger or strategy result.
+buyer reserves constant while making a second order available. [CP095](studies/README.md#cp095-slot-comparison) finds that both earlier qualifying settings lose cash parity with recurrence on pure support once the extra order gives the rival a better response. The earlier fixed plans themselves keep the same cash and recurrence. [CP096](docs/second-renewal-price-protocol.md) preregisters a separate price for the second order to test whether that change depends on its margin; it reports no new payoff. [CP097](studies/README.md#cp097-second-price-ledger) implements the receipt chronology on locked hand paths without changing delivery or first-slot timing. It does not solve the priced game. [CP098](studies/README.md#cp098-affine-price) then lets sellers reoptimize and finds qualifying pure pairs at second prices 1–3 but none at 4 or 5, given the committed-offer rule. That is not evidence of actual buyer demand or long-run survival. [CP099](docs/buyer-participation-protocol.md) preregisters an opt-out based on public capability and stipulated beliefs before the second vendor incurs delivery costs. It reports no new ledger or strategy result. [CP100](studies/README.md#cp100-buyer-participation) independently replays 24 literal paths, including a positive buyer forecast followed by base-only delivery at a loss. It does not compute strategy or measure buyer demand.
 The [CP094 ledger](studies/README.md#cp094-second-renewal-ledger) verifies
 the literal second-order paths. The two-order strategic comparison
 has not run.

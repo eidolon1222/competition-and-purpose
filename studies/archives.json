@@ -929,5 +929,16 @@
     "sha256": "d5df4f389d1cef035f5b97bdd140fe0c8e20db2c40a41f20ed96dacb9b2c297f",
     "theorems": 8,
     "title": "affine-price"
+  },
+  {
+    "archive": "competition-purpose-cp100-buyer-participation.zip",
+    "bytes": 350220,
+    "lean_audit": "BuyerParticipationAudit",
+    "lean_source": "BuyerParticipation",
+    "prompt_member": "prompts/100-next-research-step.md",
+    "run": "100",
+    "sha256": "ff3e014222f5da19ad688febe48541f6473c584cc226c7f622b78fb3be9b2e77",
+    "theorems": 8,
+    "title": "buyer-participation"
   }
 ]

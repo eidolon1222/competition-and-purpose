@@ -5,6 +5,19 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP100: literal buyer participation ledger (8 December 2026)
+
+- The pinned [archive](../studies/README.md#cp100-buyer-participation)
+  compares both implementations byte for byte on all 12 original
+  paths and 12 mirrors, including 226 events and eight second
+  clearances. The old fixed or disabled projection matches on the
+  same inputs. Seven focused Python tests include 12 malformed-input
+  guards, exact ties, the pre-renewal gate, and private-mode isolation.
+- Eight Lean 4.19.0 declarations audit the stipulated score, role
+  relabeling, liability and reserve arithmetic. No buyer or vendor
+  best response, Python refinement proof, new payoff matrix, or
+  empirical result. Older core and archive tests remain regressions.
+
 ## CP099: prospective buyer participation protocol (8 December 2026)
 
 - Static checks verified [the protocol freeze](buyer-participation-protocol.json),

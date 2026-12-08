@@ -879,6 +879,26 @@ result or a test of long-run survival.
 - Reproduce with `python -m unittest -v`, `python replay_price.py | cmp price-report.json -`, and `python oracle_price.py | cmp INDEPENDENT.txt -` inside the extracted archive. The standalone `SecondPriceAudit.lean` checks seven arithmetic/accounting theorems against Lean 4.19.0.
 - Fixed plans can deliver base work for a loss before a low-priced receipt clears. Even a higher receipt cannot finance an otherwise unaffordable add-on. The buyer's separate account balances exactly. This is a literal verification, not new strategy results or observed buyer demand.
 
+## CP100 buyer participation
+
+[Exact archive](archives/competition-purpose-cp100-buyer-participation.zip).
+The buyer's public opt-out is evaluated after first-award selection
+and before renewal delivery costs. Across the 12 frozen paths and
+12 mirrors, an independent oracle matches all 226 events and eight
+second clearances. At posted price 4 an upgraded vendor can afford
+only the base service. Under the rising belief the buyer expects
++1/2, but the modeled realized incremental net service is −1.
+Under the falling belief the same history yields no offer. These
+are deliberate checks, not frequencies, buyer welfare evidence or
+strategic support. The [next prompt](../prompts/100-next-research-step.md)
+preregisters a bounded execution plan without solving it.
+
+Walking the archive replays both complete chronological packets
+against `TRACE.json` and audits the eight scoped Lean declarations.
+The offer rule has no access to private mode, funds, motive or
+future outcomes. No first-slot projection changes at fixed plans
+and tape. Buyer opening reserves are held fixed, not actual outlay.
+
 ## CP098: affine price
 
 - [Deterministic archive](archives/competition-purpose-cp098-affine-price.zip)

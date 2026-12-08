@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "100": [["replay_participation.py"], ["oracle_participation.py"]],
     "098": [["solve_price.py"], ["check_strategy.py"], ["check_paths.py", "--worked", "worked-replayed.json"]],
     "097": [["replay_price.py"], ["oracle_price.py"]],
     "010": [["funded_bonus.py"], ["independent_review.py", "."]],
@@ -155,6 +156,9 @@ def unpack(item, dst):
         infos = z.infolist()
         require(len(infos) <= 40 and sum(i.file_size for i in infos) <= 4_000_000,
                 f"Archive budget exceeded: {name}")
+        if item["run"] == "100":
+            require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 2_500_000,
+                    "CP100 registered archive budget exceeded")
         seen = set()
         for i in infos:
             p = PurePosixPath(i.filename)
@@ -195,6 +199,8 @@ def python_checks(n, dst):
             f"No tests discovered for CP{n}")
     for i, check in enumerate(PYTHON_CHECKS[n]):
         stdout = run([PY, *check], dst, env)
+        if n == "100":
+            require(stdout == (dst / "TRACE.json").read_bytes(), "CP100 literal packet differs")
         if n == "098":
             receipt = ("CERTIFICATE.txt", "INDEPENDENT.txt", "PATH-REVIEW.txt")[i]
             require(stdout == (dst / receipt).read_bytes(), f"CP098 receipt differs: {receipt}")
@@ -408,8 +414,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097 and CP098 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098 and CP100 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its
