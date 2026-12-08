@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "status": "hand_expectations_not_executed",
+  "config_fields": ["c0", "c1", "price", "timing", "q", "upgrades"],
+  "tape_fields": ["flipA", "flipB", "tie"],
+  "supplier_lists": "canonical A then B; add_on_suppliers denotes actual renewal add-on only",
+  "arm_value_fields": ["award_slot1", "award_slot2", "paid_suppliers", "add_on_suppliers", "cash_A", "cash_B", "buyer_total"],
+  "fixtures": [
+    {"name": "two_ready_first_A", "config": [5,2,5,"early","1",false], "plans": [26,26], "tape": [false,false,"A"], "one": ["A",null,["A"],["A"],5,3,5], "two": ["A","B",["A","B"],["A","B"],5,5,0]},
+    {"name": "two_ready_first_B", "config": [5,2,5,"early","1",false], "plans": [26,26], "tape": [false,false,"B"], "one": ["B",null,["B"],["B"],3,5,5], "two": ["B","A",["A","B"],["A","B"],5,5,0]},
+    {"name": "two_awards_both_unfunded", "config": [5,2,5,"late","1",false], "plans": [26,26], "tape": [false,false,"A"], "one": ["A",null,[],[],3,3,10], "two": ["A","B",[],[],3,3,10]},
+    {"name": "first_declines_second_independent", "config": [5,2,5,"early","1",false], "plans": [24,26], "tape": [false,false,"A"], "one": ["A",null,[],[],3,3,10], "two": ["A","B",["B"],["B"],3,5,5]},
+    {"name": "sole_true_report", "config": [5,2,5,"early","1",false], "plans": [26,0], "tape": [false,false,"A"], "one": ["A",null,["A"],["A"],5,5,5], "two": ["A",null,["A"],["A"],5,5,5]},
+    {"name": "no_true_report", "config": [5,2,5,"early","1",false], "plans": [0,0], "tape": [false,false,"A"], "one": [null,null,[],[],5,5,10], "two": [null,null,[],[],5,5,10]},
+    {"name": "late_base_only_at_lower_price", "config": [5,1,3,"late","1",false], "plans": [26,26], "tape": [false,false,"A"], "one": ["A",null,["A"],[],5,4,7], "two": ["A","B",["A","B"],[],5,5,4]},
+    {"name": "noisy_second_report_not_true_delivery", "config": [5,2,5,"early","3/4",false], "plans": [26,2], "tape": [false,true,"A"], "one": ["A",null,["A"],["A"],5,5,5], "two": ["A","B",["A","B"],["A","B"],5,7,0]},
+    {"name": "verification_removes_false_offer", "config": [5,2,5,"early","3/4",false], "plans": [26,14], "tape": [false,true,"A"], "one": ["A",null,["A"],["A"],5,4,5], "two": ["A",null,["A"],["A"],5,4,5]},
+    {"name": "unaffordable_opening_unchanged", "config": [4,2,5,"early","1",false], "plans": [40,1], "tape": [false,false,"A"], "expected_both_status": "opening_infeasible", "expected_infeasible_suppliers": ["A"], "expected_opening_cash": [4,4,14]}
+  ]
+}

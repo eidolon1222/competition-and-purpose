@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "CP093-second-renewal-slot-v1",
+  "status": "registered_not_executed",
+  "upstream": {
+    "commit": "1fb66e2ef001e7bc21bf02d1427da55f97087287",
+    "tree": "29fd0d1d92c0189f873ab482cd4f3656a1c29933",
+    "archive_sha256": "14f324d914743b8c8ad0a0d4428d0ccad93a50e1cb7f8c589ba5a231a7abb985",
+    "cost_protocol_sha256": "7f2deddd7bc0ab3a26febfe964eb8cc6753fd7716bcdf230b9dd5c105f596488",
+    "base_protocol_sha256": "a0773d3154919cc511e1bc91d52396105cd9de41de2190e7dbfcc76627ac9254",
+    "ledger_sha256": "42a4560d93e742984b58b92f9862647038ce6e597dbc0d2191ea77004c9e82a5",
+    "oracle_sha256": "25f271d2b66ac04a9714b8f5435e75c3f7e3a986bafb082eec82f5bc085d8680",
+    "result_sha256": "5ab62d99559a45d250ec2971c2ebba38667deb644d7f864968f671e087e324a5"
+  },
+  "factor": "second_separately_funded_same_price_order_enabled",
+  "treatment_levels": [false, true],
+  "keep_cp089_setting_order": ["c0", "timing", "q", "upgrades", "price"],
+  "physical_cost_order": [1, 2],
+  "recipe_menu": {
+    "basis": "CP091 common feasible intersection at both costs, for both roles and slot arms",
+    "global_ids": "CP089 labels, not renumbered",
+    "masks": {"4": "000fffffffff", "5": "ffffffffffff"}
+  },
+  "tapes": {
+    "same_cp089_ids": true,
+    "numerators": [9, 9, 3, 3, 3, 3, 1, 1],
+    "denominator": 32,
+    "mirror": "swap suppliers and flags, invert fair tie ticket"
+  },
+  "buyer": {
+    "legacy_opening_account": 9,
+    "restricted_opening_account": 5,
+    "total_opening": 14,
+    "legacy_draws": ["pilot_A", "pilot_B", "first_renewal"],
+    "restricted_draws": ["second_renewal"],
+    "early_or_late_pilots_each": 2,
+    "renewal_price_each": "same registered P in {3,5}",
+    "unused_restricted_opening_cash_is_locked": true,
+    "no_account_cross_financing": true,
+    "final_account_check": "valid opening: (5-P*paid_slot1,5-P*paid_slot2); invalid opening: (9,5)"
+  },
+  "second": {
+    "selection_stage": 4,
+    "candidate": "non-first-award supplier with finalized report bit equal to true, including noisy false positives; none if no first award or other finalized bit is false",
+    "depends_on_first_offer_only": true,
+    "no_reoffer_or_reassignment": true,
+    "mutual_exclusion_per_supplier": true,
+    "trade_preference": "same sealed plan mode for either slot",
+    "affordability": "supplier end-stage-three cash; no renewal receipt funds either action",
+    "base_cost": "2-k",
+    "add_on_cost": 1,
+    "earn_stage": 4,
+    "clear_stage": 5,
+    "invoice_key": "renewal-second-{supplier}, uniquely distinct from legacy pilot and first keys",
+    "value_if_delivered_base_and_add_on": [3, 2]
+  },
+  "projection": "remove restricted account and second-slot fields from disabled arm, leaving exactly CP088 output; remove second sidecar events from treatment to compare first-slot decisions and legacy account, not the other supplier's changed totals",
+  "objectives": ["M/M", "P1/M", "P3/M"],
+  "qualification": "positive joint pilot and paid renewal add-on and expected purpose cash at least rival cash on same pure mutual best-response pair",
+  "state_labels": ["qualifies", "nonempty_no_qualifier", "empty_unresolved"],
+  "comparison": "slot capacity compared within cost, then cost sensitivity within each arm; paired frozen recipes+tapes, same-rival cash ceilings, and reoptimized supports separately",
+  "paths_bound": {
+    "per_cost_physical_cells": 32,
+    "per_cost_ordered_pairs": 57600,
+    "shared_legacy_calls": 921600,
+    "fresh_treatment_slot_paths": 921600,
+    "fixture_groups": 10,
+    "fixture_arm_traces": 20,
+    "independent_later_prescribed_matched_tapes": 3072,
+    "independent_later_arm_projection_traces": 6144,
+    "independent_later_first_qualifier_path_ub": 1024,
+    "fresh_treatment_matrix_bytes": 1382400,
+    "fresh_treatment_support_bytes": 55296,
+    "fresh_treatment_qualification_bytes": 36864,
+    "archive_members_ub": 40,
+    "archive_total_uncompressed_bytes_ub": 4000000
+  },
+  "independent_later_pairs_by_allowed_rank": [[0, 0], [0, -1], [17, 30], [30, 17], [-1, 0], [-1, -1]],
+  "literal_fixture_expectations": "docs/second-renewal-fixtures.json",
+  "next_scope": "literal implementation, fixture and projection review only; not a new payoff table or strategic solve",
+  "out_of_scope": ["buyer optimization", "mixed strategy", "third production date", "measured market incidence", "survival forecast"]
+}

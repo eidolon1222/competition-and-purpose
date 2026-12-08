@@ -829,3 +829,12 @@ longer earn 5½ by deviating, so it stays at 5. This is coexistence within
 a single-terminal-order model, not an advantage over a material
 optimizer or a claim about real competition.
 [Next: preregister a separately funded second renewal](../prompts/092-next-research-step.md).
+
+
+## CP093: registered second renewal slot
+
+[Prospective design and manual review](../docs/second-renewal-protocol.md)
+only. Both buyer arms begin with the same 14 units; only the additional
+order can draw the restricted 5. The first order is not reoffered if
+refused or unfunded. No ZIP, new path, strategic outcome, or proof.
+[Next: implement the literal ledger and check the ten fixtures](../prompts/093-next-research-step.md).

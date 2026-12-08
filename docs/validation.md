@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP093: prospective second separately funded renewal (8 December 2026)
+
+- The [registered protocol](second-renewal-protocol.md), [config](second-renewal-protocol.json), [hand fixtures](second-renewal-fixtures.json), and [independent review](second-renewal-review.md) bind the exact CP092 baseline, a same-reserve single-order control, exact second-order rules, and bounded verification.
+- Static checks audit prior byte pins, hand expectations and account identities, the tightly scoped held menus, alias and byte budgets, and links. Existing Python/Lean and CP092 certificate checks are regressions only. No fixture execution for the new ledger, physical sweep, new payoff, theorem, or empirical observation was generated.
+
 ## CP092: registered higher pilot-cost comparison (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp092-renewal-cost) uses pinned CP090 data and one complete physical pass over each affordable high-cost recipe pair and eight exact tapes. Exact local replay duplicated all four physical outputs (460,800 new base paths and 32 focal-only paths per replay). No low-cost sweep was run.
