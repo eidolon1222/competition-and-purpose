@@ -742,5 +742,16 @@
     "sha256": "3fe485ef9b5a4d803930c9da4322713b8183ce7e2e0fe2489f7f457d0696ea67",
     "theorems": 5,
     "title": "pooled-guards"
+  },
+  {
+    "archive": "competition-purpose-cp077-sum-excess.zip",
+    "bytes": 50941,
+    "lean_audit": "ExcessAudit",
+    "lean_source": "ExcessFormal",
+    "prompt_member": "prompts/077-next-research-step.md",
+    "run": "077",
+    "sha256": "3f4d529b0684d611c6aec39d32c5d45e640bc0e1c9c4b58e34aaf1145bec734e",
+    "theorems": 5,
+    "title": "sum-excess"
   }
 ]

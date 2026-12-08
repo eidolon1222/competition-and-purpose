@@ -680,3 +680,13 @@ or one of two stipulated average counts. Compare certified hard
 optima and retain per-composition overages under each aggregate.
 Five Python regressions and five Lean declarations; not empirical.
 [Next: minimize peak count without losing pooled-guard performance](../prompts/076-next-research-step.md).
+
+
+## CP077: sum excess
+
+Minimize the total amount by which per-world expected checks
+exceed the numeric cap while preserving the previous pooled
+hard optimum, peak and both easier caps. All four CP076
+witnesses already match the certified minimum total. Four
+Python regressions and five Lean declarations; not empirical.
+[Next: identify which worlds must carry overage](../prompts/077-next-research-step.md).
