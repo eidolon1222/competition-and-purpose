@@ -5,6 +5,19 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP101: prospective capability-stratified strategy test (8 December 2026)
+
+- The [registered design](buyer-strategy-execution.md), [machine
+  freeze](buyer-strategy-execution.json) and [independent review](buyer-strategy-execution-review.md)
+  lock exact fixed-path decomposition, separate eligible and paid
+  masses, role mirrors, all-tie pure support, and deterministic
+  verification limits. Static checks use the existing CP100
+  trace as a worked example, not a new ledger or strategy replay.
+- Ordinary Python/CLI, Lean 4.19.0, and 86 archive checks are
+  **historical** regressions. No new payoff, equilibrium result,
+  theorem, empirical data or buyer calibration. [Prompt 101](../prompts/101-next-research-step.md)
+  is the bounded execution task after exact hosted verification.
+
 ## CP100: literal buyer participation ledger (8 December 2026)
 
 - The pinned [archive](../studies/README.md#cp100-buyer-participation)

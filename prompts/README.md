@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 100: preregister strategic execution under the public buyer gate](100-next-research-step.md).
+**Latest:** [Prompt 101: implement the exact, capability-stratified strategy test](101-next-research-step.md).
 
-**Completed addition:** [CP100: buyer participation ledger](../studies/README.md#cp100-buyer-participation), literal only.
+**Completed addition:** [CP101: capability-stratified strategy execution design](../docs/buyer-strategy-execution.md), design only.
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -109,6 +109,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 097: separate-price ledger | [Solve the locked affine price comparison](097-next-research-step.md) | Completed by CP098 |
 | 098: strategic second-price comparison | [Preregister optional buyer participation](098-next-research-step.md) | Completed by protocol 099 |
 | 099: buyer participation design | [Verify the literal buyer opt-out ledger](099-next-research-step.md) | Completed by ledger 100 |
-| 100: buyer opt-out ledger | [Preregister strategic execution under the buyer gate](100-next-research-step.md) | Recommended, design-only |
+| 100: buyer opt-out ledger | [Preregister strategic execution under the buyer gate](100-next-research-step.md) | Completed by protocol 101 |
+| 101: capability-stratified execution design | [Execute the locked finite strategy test](101-next-research-step.md) | Recommended, bounded strategy |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
