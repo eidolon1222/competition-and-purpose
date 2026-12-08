@@ -5,6 +5,12 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP098: exact separately priced renewal strategy (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp098-affine-price) uses 921,600 shared local paths and equal-price extensions. It checks full first-order projections in both arms and both full sets of six CP095 weighted moments. No fivefold physical expansion is run; only the role-specific paid second-order weights are retained.
+- A bounded exact certificate and distinct strategic checker verify all 960 price/profile/cell rows, role mirrors, ceilings, support and qualification membership, and both comparison transitions. Independent chronology checks 3,072 spot base tapes at all five prices plus 18 new-qualifier selectors with 40 additional unique base tapes. Five focused Python tests and eight Lean declarations check exact scoped properties. See exact commit Actions for hosted verification.
+- Results condition on posted price, exogenously available work, and pure sealed plans. No empirical measurement, buyer adoption, long-run competitive selection, or Lean refinement claim.
+
 ## CP097: literal separately priced renewal ledger (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp097-second-price-ledger) replays nine predeclared hand groups (18 paths and ten second clearances), 20 exact CP094 comparator traces, six invalid prices, and three scalar rankings. An independent literal oracle matches full events and state. Six focused Python tests check failure, loss, batch, mirrors and ties; seven Lean 4.19.0 declarations check scoped algebra and accounting.

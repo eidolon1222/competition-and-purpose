@@ -918,5 +918,16 @@
     "sha256": "60448fc0a808cde82c4d5f5b5f8dc34db483fe075dffc1d97629e152e3d89e47",
     "theorems": 7,
     "title": "second-price-ledger"
+  },
+  {
+    "archive": "competition-purpose-cp098-affine-price.zip",
+    "bytes": 253898,
+    "lean_audit": "AffinePriceAudit",
+    "lean_source": "AffinePrice",
+    "prompt_member": "prompts/098-next-research-step.md",
+    "run": "098",
+    "sha256": "d5df4f389d1cef035f5b97bdd140fe0c8e20db2c40a41f20ed96dacb9b2c297f",
+    "theorems": 8,
+    "title": "affine-price"
   }
 ]

@@ -878,3 +878,10 @@ result or a test of long-run survival.
 - [Preregistration](../docs/second-renewal-price-protocol.md) and [next prompt](../prompts/097-next-research-step.md)
 - Reproduce with `python -m unittest -v`, `python replay_price.py | cmp price-report.json -`, and `python oracle_price.py | cmp INDEPENDENT.txt -` inside the extracted archive. The standalone `SecondPriceAudit.lean` checks seven arithmetic/accounting theorems against Lean 4.19.0.
 - Fixed plans can deliver base work for a loss before a low-priced receipt clears. Even a higher receipt cannot finance an otherwise unaffordable add-on. The buyer's separate account balances exactly. This is a literal verification, not new strategy results or observed buyer demand.
+
+## CP098: affine price
+
+- [Deterministic archive](archives/competition-purpose-cp098-affine-price.zip)
+- [Preregistered protocol](../docs/second-renewal-price-protocol.md) and [next prompt](../prompts/098-next-research-step.md)
+- Independently replay the exact certificate with `python solve_price.py`, `python check_strategy.py` and `python check_paths.py --worked WORKED-replay.json` inside the extracted archive. Compare the three text receipts and worked trace, and audit the eight standalone Lean 4.19.0 declarations.
+- In the model, second prices 1/2/3/4/5 yield 156/60/64/0/0 qualifying cell–plan pairs at each purpose weight. The former pair's expected cash and recurrence do not change; at prices 4 and 5 the rival has a strictly better response. This does not identify a real buyer's price, actual market participation, or long-run survival.

@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "098": [["solve_price.py"], ["check_strategy.py"], ["check_paths.py", "--worked", "worked-replayed.json"]],
     "097": [["replay_price.py"], ["oracle_price.py"]],
     "010": [["funded_bonus.py"], ["independent_review.py", "."]],
     "011": [["bonus_bands.py"], ["independent_review.py"]],
@@ -194,6 +195,12 @@ def python_checks(n, dst):
             f"No tests discovered for CP{n}")
     for i, check in enumerate(PYTHON_CHECKS[n]):
         stdout = run([PY, *check], dst, env)
+        if n == "098":
+            receipt = ("CERTIFICATE.txt", "INDEPENDENT.txt", "PATH-REVIEW.txt")[i]
+            require(stdout == (dst / receipt).read_bytes(), f"CP098 receipt differs: {receipt}")
+            if i == 2:
+                require((dst/"worked-replayed.json").read_bytes() == (dst/"WORKED.json").read_bytes(),
+                        "CP098 worked trace replay differs")
         if n == "097":
             receipt = ("price-report.json", "INDEPENDENT.txt")[i]
             require(stdout == (dst / receipt).read_bytes(), f"CP097 receipt differs: {receipt}")
@@ -401,8 +408,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095 and CP097 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097 and CP098 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

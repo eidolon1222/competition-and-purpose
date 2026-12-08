@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 097: solve the locked affine second-price comparison](097-next-research-step.md).
+**Latest:** [Prompt 098: preregister a buyer participation test](098-next-research-step.md).
 
-**Completed addition:** [CP097: separately priced renewal ledger](../studies/README.md#cp097-second-price-ledger). [CP095](../studies/README.md#cp095-slot-comparison) remains the latest strategic result.
+**Completed addition:** [CP098: separate second-order price and strategic response](../studies/README.md#cp098-affine-price).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -106,6 +106,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 094: second renewal ledger | [Execute the locked two-order strategy comparison](094-next-research-step.md) | Completed by CP095 |
 | 095: second-order strategy | [Preregister a separate second price](095-next-research-step.md) | Completed by protocol 096 |
 | 096: separate second price | [Verify the literal separate-price ledger](096-next-research-step.md) | Completed by ledger 097 |
-| 097: separate-price ledger | [Solve the locked affine price comparison](097-next-research-step.md) | Recommended |
+| 097: separate-price ledger | [Solve the locked affine price comparison](097-next-research-step.md) | Completed by CP098 |
+| 098: strategic second-price comparison | [Preregister optional buyer participation](098-next-research-step.md) | Recommended, design-only |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
