@@ -841,5 +841,16 @@
     "sha256": "7879ed844ef244dda5593b67930f5653062d5ddf4511f7d0b567f70bfbc28e7b",
     "theorems": 5,
     "title": "easier-regret"
+  },
+  {
+    "archive": "competition-purpose-cp086-gate-information.zip",
+    "bytes": 56970,
+    "lean_audit": "GateInformationAudit",
+    "lean_source": "GateInformation",
+    "prompt_member": "prompts/086-next-research-step.md",
+    "run": "086",
+    "sha256": "a173818e8ef9b0fa92244365f49cb139be114cdb36d8c174b6595e0ff7c589af",
+    "theorems": 5,
+    "title": "gate-information"
   }
 ]

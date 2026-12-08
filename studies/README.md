@@ -763,3 +763,13 @@ at the existing hard target. A selected solo optimum has the same
 entire check vector but worse loss in the other slice, so neither the
 check vector nor one solo witness identifies the joint opportunity.
 [Next: test which first-history information matters](../prompts/085-next-research-step.md).
+
+
+## CP086: gate information
+
+The optional second check only needs its first observed outcome to
+attain both easier loss floors at the fixed hard cap. Using only
+the first label, or neither feature, misses the hard cap by 23/12480.
+Only the gate is constrained; every final decision keeps its original
+information. This is a fixed-model comparison, not observed adoption.
+[Next: design one dynamic renewal comparison](../prompts/086-next-research-step.md).

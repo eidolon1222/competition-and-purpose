@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 085: test which first-history information matters](085-next-research-step.md).
+**Latest:** [Prompt 086: design a dynamic renewal comparison](086-next-research-step.md).
 
-**Completed addition:** [Research increment 085: easier regret](../studies/README.md#cp085-easier-regret).
+**Completed addition:** [Research increment 086: gate information](../studies/README.md#cp086-gate-information).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -94,6 +94,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 082: forced quartet | [Test exposure without the peak limit](082-next-research-step.md) | Completed by increment 083 |
 | 083: hard projections | [Test overload intensity at fixed support](083-next-research-step.md) | Completed by increment 084 |
 | 084: quartet intensity | [Test what the fixed check burden hides](084-next-research-step.md) | Completed by increment 085 |
-| 085: easier regret | [Test which first-history information matters](085-next-research-step.md) | Recommended, not yet implemented |
+| 085: easier regret | [Test which first-history information matters](085-next-research-step.md) | Completed by increment 086 |
+| 086: gate information | [Design one dynamic renewal comparison before coding](086-next-research-step.md) | Recommended, design only |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

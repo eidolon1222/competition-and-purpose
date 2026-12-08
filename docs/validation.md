@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP086: Second-check information (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp086-gate-information) replays four hard floors and two easier optima, the gate constraints, 1,354 exact multipliers, 90 check/excess pairs, predecessor certificates, and five Lean 4.19.0 declarations.
+- Hosted validation checks exact recorded certificates; local validation separately re-runs the optimizer and checks byte-identical results. No modeled adoption, new observed data, or end-to-end equivalence to Lean.
+
 ## CP085: Easier-slice minimax regret (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp085-easier-regret) independently certifies two worst-loss floors and an attained common-policy minimax regret of zero. It checks safe epigraph shifts, both ordered dual objectives, matched counts, and five axiom-audited Lean 4.19.0 declarations.
