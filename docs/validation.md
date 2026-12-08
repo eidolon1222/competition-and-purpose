@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP081: Exact focal count at the hard benchmark (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp081-focal-threshold) preserves three exact policies, five Python tests and five axiom-audited Lean 4.19.0 declarations.
+- Independent replay checks 1,000 dual multipliers, 45 count/excess pairs and four predecessor controls. Both domains require the same 29/26 minimum at hard loss 499/520. Optimizer reruns are separate from hosted certificate replay.
+
 ## CP080: Focal check caps and hard loss (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp080-focal-hard-loss) contains six exact solves, five Python tests and five axiom-audited Lean 4.19.0 declarations.

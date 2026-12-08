@@ -718,3 +718,12 @@ guard sets. Joint relaxation reduces but does not erase the
 strict-cap concession. Six ordered primal/dual certificates
 are replayable; the probes are not a continuous frontier.
 [Next: invert the focal concession](../prompts/080-next-research-step.md).
+
+
+## CP081: focal threshold
+
+At hard loss 499/520 the least expected count in (13,5)
+is 29/26 under both the original and simultaneously relaxed
+guard sets. A separate tie-break minimizes peak at the joint
+focal optimum. Equal thresholds are not equal policy sets.
+[Next: test whether the exposed quartet is forced](../prompts/081-next-research-step.md).
