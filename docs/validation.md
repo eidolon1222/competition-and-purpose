@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP090: first strategic renewal comparison (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp090-strategic-renewal) covers all 48-by-48 opening recipes and eight exact tapes in each of 32 physical settings. One complete local replay reproduced all four physical files byte-for-byte; the solver and an independent checker reproduced 96 pure support cells, including three empty cells, and all qualification bits. The independent chronology replayed 1,536 registered spot paths and 96 declared anchor paths. No qualifying pairs existed to replay.
+- Hosted checks reproduce the bounded certificate, six tests, readout, and spot/anchor replays rather than rerunning the 589,824-path physical sweep. Five Lean 4.19.0 declarations check scoped algebra and accounting of chance mass, not solver refinement, empirical evidence, or competitive survival.
+
 ## CP089: Prospective strategic renewal evaluation (8 December 2026)
 
 - The [registered protocol](renewal-evaluation-protocol.md), [machine-readable design](renewal-evaluation-protocol.json) and [independent review](renewal-evaluation-review.md) freeze the scope before any strategic result. The input archive, design, ledger and fixture hashes are bound explicitly.

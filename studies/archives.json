@@ -863,5 +863,16 @@
     "sha256": "19e2a950bbbd9b2b7e939c53d865b78fd07343a057963f4700e21e9593d9655b",
     "theorems": 5,
     "title": "renewal-ledger"
+  },
+  {
+    "archive": "competition-purpose-cp090-strategic-renewal.zip",
+    "bytes": 144022,
+    "lean_audit": "RenewalStrategyAudit",
+    "lean_source": "RenewalStrategy",
+    "prompt_member": "prompts/090-next-research-step.md",
+    "run": "090",
+    "sha256": "a2b60eac142fe696f0560b8839d5eb3c02adb68bc96c23c37cbbb59447164f7e",
+    "theorems": 5,
+    "title": "strategic-renewal"
   }
 ]

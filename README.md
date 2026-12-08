@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: costly verification choice with the archived work through CP088 (CP087 is design-only).** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: first strategic renewal comparison, with archive results through CP090 (CP087 and CP089 were design-only).** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [archived research through CP088](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/089-next-research-step.md).
+5. Read the [archived research through CP090](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/090-next-research-step.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -21,7 +21,10 @@ two-vendor comparison in which settled cash can fund capability before
 renewal. The [adversarial review](docs/dynamic-renewal-review.md) sets
 conditions for the first implementation. The [CP088 forward ledger](studies/README.md#cp088-renewal-ledger)
 checks declared paths, not optimal choices. The [CP089 preregistration](docs/renewal-evaluation-protocol.md)
-fixes the first strategic comparison. No dynamic game has run.
+fixes the first strategic comparison, now [executed in CP090](studies/README.md#cp090-strategic-renewal).
+Recurring purpose and expected cash parity did not coexist on any
+of the tested pure-plan supports. This does not resolve empty pure
+supports, other market rules, or real competitive persistence.
 
 ## What this project tests
 

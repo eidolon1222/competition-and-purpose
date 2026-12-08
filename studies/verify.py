@@ -77,6 +77,7 @@ PYTHON_CHECKS = {
     "051": [["denial.py", "--output", "replayed-denial.json"], ["denial_json.py", "denial.json"]],
     "052": [["selective.py", "--output", "replayed-selective-review.json"], ["review_json.py", "selective.json"]],
     "053": [["regret.py", "--output", "replayed-regret.json"], ["review_json.py", "regret.json"]],
+    "090": [["solve.py"], ["review_strategy.py"], ["review_paths.py"], ["readout.py"]],
     "088": [["replay_ledger.py"], ["oracle.py", "fixtures.json", "report.json"]],
     "086": [["replay_gates.py", "gates.json"], ["review_gates.py", "gates.json"]],
     "085": [["replay_regret.py", "regret.json"], ["review_regret.py", "regret.json"]],
@@ -189,6 +190,9 @@ def python_checks(n, dst):
             f"No tests discovered for CP{n}")
     for i, check in enumerate(PYTHON_CHECKS[n]):
         stdout = run([PY, *check], dst, env)
+        if n == "090":
+            receipt = ("SUMMARY.txt", "INDEPENDENT.txt", "PATH-REVIEW.txt", "READOUT.json")[i]
+            require(stdout == (dst / receipt).read_bytes(), f"CP090 receipt differs: {receipt}")
         if i == 0 and n == "088":
             require(stdout == (dst / "report.json").read_bytes(), "CP088 event replay differs")
         if i == 0 and n in {"010", "011", "013", "014", "064", "065", "066", "067", "068", "069", "070", "071", "072", "073", "074", "075", "076", "077", "078", "079", "080", "081", "082", "083", "084", "085", "086"}:
@@ -378,8 +382,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088"],
-            "Expected CP009 through CP086 and CP088 exactly once (CP087 is design-only)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090"],
+            "Expected CP009 through CP086, CP088 and CP090 once (CP087 and CP089 are design-only)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

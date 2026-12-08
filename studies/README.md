@@ -793,3 +793,17 @@ strategic response, equilibrium, or a real timing effect.
 
 [Prospective protocol and review](../docs/renewal-evaluation-protocol.md)
 only. No ZIP, solver, matrix or numerical outcomes for this increment.
+
+
+## CP090: strategic renewal
+
+[Download the reproducible archive](archives/competition-purpose-cp090-strategic-renewal.zip).
+Under the [CP089 protocol](../docs/renewal-evaluation-protocol.md),
+neither purpose weight yields a supported plan pair with both positive
+recurrence and expected cash at least equal to the material rival's.
+There are 63 nonempty purpose/material cells and one empty (unresolved);
+among recurrence-positive pairs, the closest expected gap is −5/32.
+Earlier payment can still make an awarded order fundable at identical
+terminal cash in a matched path. This is a fixed finite game, not a
+finding about actual firms, buyer behavior, or competitive survival.
+[Next: preregister the higher-cost sensitivity](../prompts/090-next-research-step.md).
