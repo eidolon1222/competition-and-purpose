@@ -720,5 +720,16 @@
     "sha256": "ec264f46f46728f66665f1ff89753f5f5bea0b878ff28cd17ace4d7f56c90b98",
     "theorems": 5,
     "title": "hard-count-cost"
+  },
+  {
+    "archive": "competition-purpose-cp075-affine-frontier.zip",
+    "bytes": 48071,
+    "lean_audit": "AffineAudit",
+    "lean_source": "AffineFormal",
+    "prompt_member": "prompts/075-next-research-step.md",
+    "run": "075",
+    "sha256": "03508d133fe47b06cf37775497ca69a6a47bd99df259cd3d9338c050609e2951",
+    "theorems": 5,
+    "title": "affine-frontier"
   }
 ]

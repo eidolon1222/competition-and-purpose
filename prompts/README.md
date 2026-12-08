@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 074: certify the narrow hard-loss/count frontier](074-next-research-step.md).
+**Latest:** [Prompt 075: compare maximum and pooled check guards](075-next-research-step.md).
 
-**Completed addition:** [Research increment 074: extra checks to retain hard performance](../studies/README.md#cp074-hard-count-cost).
+**Completed addition:** [Research increment 075: exact affine hard-loss frontier](../studies/README.md#cp075-affine-frontier).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -83,6 +83,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 071: reoptimized fee | [Test whether the shared count guard changes optimal loss](071-next-research-step.md) | Completed by increment 072 |
 | 072: guard sensitivity | [Find the exact check threshold for joint attainment](072-next-research-step.md) | Completed by increment 073 |
 | 073: check threshold | [Find how much extra checking the hard optimum needs](073-next-research-step.md) | Completed by increment 074 |
-| 074: hard count cost | [Certify the narrow hard-loss/count frontier](074-next-research-step.md) | Recommended, not yet implemented |
+| 074: hard count cost | [Certify the narrow hard-loss/count frontier](074-next-research-step.md) | Completed by increment 075 |
+| 075: affine frontier | [Compare maximum and pooled check guards](075-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

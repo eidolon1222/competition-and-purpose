@@ -662,3 +662,12 @@ a selected witness from the certified feasible set. Report own
 hard minima separately from the identical-hard-cap comparison.
 Six exact policies, five Python regressions, and five Lean audits.
 [Next: certify an exact narrow frontier or explicitly leave gaps](../prompts/074-next-research-step.md).
+
+
+## CP075: affine frontier
+
+Certify the fixed adaptive validation frontier on a narrow guard
+interval using matching primal secants and dual affine lower
+bounds. Five Python regressions and five Lean declarations; no
+extrapolation outside the fixed interval or empirical inference.
+[Next: compare maximum and pooled check guards](../prompts/075-next-research-step.md).
