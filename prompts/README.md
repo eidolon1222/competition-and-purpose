@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 071: test whether the shared count guard changes optimal loss](071-next-research-step.md).
+**Latest:** [Prompt 072: find the exact check threshold for joint attainment](072-next-research-step.md).
 
-**Completed addition:** [Research increment 071: reoptimization under matched caps](../studies/README.md#cp071-reoptimized-fee).
+**Completed addition:** [Research increment 072: count-cap sensitivity at fixed targets](../studies/README.md#cp072-guard-sensitivity).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -80,6 +80,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 068: equal allowance | [Economize on checks without surrendering the matched loss](068-next-research-step.md) | Completed by increment 069 |
 | 069: count frontier | [Price the same policies without confusing uptake and cost](069-next-research-step.md) | Completed by increment 070 |
 | 070: frozen fee | [Reoptimize both classes under the same count guard](070-next-research-step.md) | Completed by increment 071 |
-| 071: reoptimized fee | [Test whether the shared count guard changes optimal loss](071-next-research-step.md) | Recommended, not yet implemented |
+| 071: reoptimized fee | [Test whether the shared count guard changes optimal loss](071-next-research-step.md) | Completed by increment 072 |
+| 072: guard sensitivity | [Find the exact check threshold for joint attainment](072-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

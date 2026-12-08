@@ -687,5 +687,16 @@
     "sha256": "d108bf80f373a8a6ac3727928a1d6e22fc60c7a09e2c59ee046ac55fe2211754",
     "theorems": 5,
     "title": "reoptimized-fee"
+  },
+  {
+    "archive": "competition-purpose-cp072-guard-sensitivity.zip",
+    "bytes": 45943,
+    "lean_audit": "GuardAudit",
+    "lean_source": "GuardFormal",
+    "prompt_member": "prompts/072-next-research-step.md",
+    "run": "072",
+    "sha256": "e4b70d23b3204e7b55072cabe7415236fe0dc853b72c7c02a7fa11bc81cb4479",
+    "theorems": 5,
+    "title": "guard-sensitivity"
   }
 ]

@@ -635,3 +635,12 @@ reoptimized results from the earlier frozen witness comparisons.
 Eight exact policies, five Python regressions, and five Lean
 declarations. Not evidence about pricing behavior or affordability.
 [Next: vary the guard under fixed easier ceilings](../prompts/071-next-research-step.md).
+
+
+## CP072: guard sensitivity
+
+Hold both easier loss ceilings fixed at each of two fees. Vary the
+count cap identically across classes and separate full attainment
+from hard-case loss conditional on attainment. Sixteen exact
+policies, five Python regressions, and five Lean declarations.
+[Next: certify minimum count caps for joint attainment](../prompts/072-next-research-step.md).
