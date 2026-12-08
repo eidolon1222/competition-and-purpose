@@ -5,6 +5,12 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP095: strategic comparison of one and two renewal orders (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp095-slot-comparison) checks all 921,600 shared paths and treatment extensions on the frozen CP093 grid, checking both full first-order projections on every path and all six CP092 one-slot moments at each held-menu pair. The full physical matrix was generated locally; the bounded certificate does not rerun it.
+- A separate solver checks both matrices, 384 strategic cells, every original-ID support and qualification bit, and frozen-rival ceilings; an independent chronology matched 3,072 predeclared tapes (6,144 arm ledgers), including investment-on cases. No new treatment qualifying pair required extra replay. Five focused Python tests and seven standalone Lean 4.19.0 declarations check exact but scoped rules. See per-commit hosted checks for their outcome.
+- This is a fixed finite game, not empirical evidence, buyer welfare, or a full Lean proof of the game solver.
+
 ## CP094: literal second-order ledger (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp094-second-renewal-ledger) reproduces the exact CP093 hand cases: 10 fixture pairs, 20 arm ledgers, 201 events and five second clearances. A separate literal chronology matches the complete report. Six focused tests check projection, restricted money, distinct outcomes, refusal, reporting, and mirrors. Six Lean 4.19.0 declarations verify scoped assignment and accounting properties, not code refinement.

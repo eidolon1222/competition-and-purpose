@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 094: execute the locked two-order strategy comparison](094-next-research-step.md).
+**Latest:** [Prompt 095: preregister a separately priced second order](095-next-research-step.md).
 
-**Completed addition:** [CP094: literal second-order ledger](../studies/README.md#cp094-second-renewal-ledger). [CP092](../studies/README.md#cp092-renewal-cost) remains the latest solved strategy comparison.
+**Completed addition:** [CP095: comparison of one and two renewal orders](../studies/README.md#cp095-slot-comparison).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -103,6 +103,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 091: registered pilot add-on cost sensitivity | [Execute the fixed-menu and full-menu comparison](091-next-research-step.md) | Completed by CP092 |
 | 092: higher pilot cost | [Preregister a separately funded second renewal slot](092-next-research-step.md) | Completed by protocol 093 |
 | 093: second renewal design | [Implement and verify the literal ledger](093-next-research-step.md) | Completed by ledger 094 |
-| 094: second renewal ledger | [Execute the locked two-order strategy comparison](094-next-research-step.md) | Recommended, only on the locked domain |
+| 094: second renewal ledger | [Execute the locked two-order strategy comparison](094-next-research-step.md) | Completed by CP095 |
+| 095: second-order strategy | [Preregister a separate second price](095-next-research-step.md) | Recommended, design only |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

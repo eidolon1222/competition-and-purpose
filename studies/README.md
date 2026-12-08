@@ -850,3 +850,24 @@ an award alone cannot cover base costs. Twenty exact traces, including
 unfunded and refused orders, were independently reconstructed. No
 payoff matrix, strategic solve, or real-market estimate was produced.
 [Next: execute the locked two-order strategy comparison](../prompts/094-next-research-step.md).
+
+## CP095: slot comparison
+
+[Exact archive](archives/competition-purpose-cp095-slot-comparison.zip) ·
+[Next design prompt](../prompts/095-next-research-step.md)
+
+The registered 64-setting comparison finds no pure response pair with
+both recurring purpose delivery and expected cash parity under two
+orders. The one-order control reproduces the 60 qualifying pairs at
+each purpose weight from CP092, all in its two high-cost cells. Those
+cells both retain other pure-support pairs with the second order.
+At one formerly qualifying pair, actual delivery and 5–5 expected cash
+remain unchanged, but the rival now has a deviation earning 6.
+This separates the effect at fixed plans from the change in incentives.
+
+The archive holds the exact two matrices, all support and qualifier bits,
+paired readouts and the results of a 3,072-tape independent chronology
+review. Its seven Lean declarations check scoped algebra, not the
+whole enumeration. Same opening wealth does not mean same final buyer
+spending. This is a committed additional order, not an empirical market
+result or a test of long-run survival.

@@ -77,6 +77,7 @@ PYTHON_CHECKS = {
     "051": [["denial.py", "--output", "replayed-denial.json"], ["denial_json.py", "denial.json"]],
     "052": [["selective.py", "--output", "replayed-selective-review.json"], ["review_json.py", "selective.json"]],
     "053": [["regret.py", "--output", "replayed-regret.json"], ["review_json.py", "regret.json"]],
+    "095": [["solve.py"], ["review_strategy.py"], ["review_paths.py", "--worked", "worked-replayed.json"]],
     "094": [["replay_second.py"], ["oracle_second.py"]],
     "092": [["solve_cost.py"], ["review_strategy.py"], ["review_paths.py"]],
     "090": [["solve.py"], ["review_strategy.py"], ["review_paths.py"], ["readout.py"]],
@@ -192,6 +193,12 @@ def python_checks(n, dst):
             f"No tests discovered for CP{n}")
     for i, check in enumerate(PYTHON_CHECKS[n]):
         stdout = run([PY, *check], dst, env)
+        if n == "095":
+            receipt = ("CERTIFICATE.txt", "INDEPENDENT.txt", "PATH-REVIEW.txt")[i]
+            require(stdout == (dst / receipt).read_bytes(), f"CP095 receipt differs: {receipt}")
+            if i == 2:
+                require((dst/"worked-replayed.json").read_bytes() == (dst/"WORKED.json").read_bytes(),
+                        "CP095 worked trace replay differs")
         if n == "094":
             receipt = ("report.json", "INDEPENDENT.txt")[i]
             require(stdout == (dst / receipt).read_bytes(), f"CP094 receipt differs: {receipt}")
@@ -390,8 +397,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094"],
-            "Expected CP009 through CP086, CP088, CP090, CP092 and CP094 once (intervening odd CPs are design-only)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094 and CP095 once (intervening odd CPs are design-only)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

@@ -896,5 +896,16 @@
     "sha256": "6b86ff6835a828d2618bf7f7f0f1d3779413fccb225852a0718bb521567b1106",
     "theorems": 6,
     "title": "second-renewal-ledger"
+  },
+  {
+    "archive": "competition-purpose-cp095-slot-comparison.zip",
+    "bytes": 134893,
+    "lean_audit": "SlotComparisonAudit",
+    "lean_source": "SlotComparison",
+    "prompt_member": "prompts/095-next-research-step.md",
+    "run": "095",
+    "sha256": "258bfd5f7eeeb26e67cbee5c905f1472c59d3e9762a091ebc049211e5b5fd7f9",
+    "theorems": 7,
+    "title": "slot-comparison"
   }
 ]
