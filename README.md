@@ -12,9 +12,14 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [archived research studies through CP086](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/086-next-research-step.md).
+5. Read the [archived research studies through CP086](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/087-next-research-step.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
+
+The [dynamic renewal design](docs/dynamic-renewal-design.md) proposes a
+two-vendor comparison in which settled cash can fund capability before
+renewal. The [adversarial review](docs/dynamic-renewal-review.md) sets
+conditions for the first implementation. No dynamic game has run.
 
 ## What this project tests
 

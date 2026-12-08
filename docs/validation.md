@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP087: Prospective dynamic renewal protocol (8 December 2026)
+
+- The [design](dynamic-renewal-design.md) and [adversarial review](dynamic-renewal-review.md) specify matched timing and information controls, a common policy menu, explicit falsifiers and a ledger-first implementation gate. This is a documentation-only increment.
+- Archive versions, Python and Lean sources, fixtures and workflows remain unchanged from CP086. No dynamic code, game matrix, proof or empirical observation was produced. Link and protocol checks apply to the design; the existing software checks are regression checks, not verification of the proposed dynamic model.
+
 ## CP086: Second-check information (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp086-gate-information) replays four hard floors and two easier optima, the gate constraints, 1,354 exact multipliers, 90 check/excess pairs, predecessor certificates, and five Lean 4.19.0 declarations.
