@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 095: preregister a separately priced second order](095-next-research-step.md).
+**Latest:** [Prompt 096: verify the literal second-price ledger](096-next-research-step.md).
 
-**Completed addition:** [CP095: comparison of one and two renewal orders](../studies/README.md#cp095-slot-comparison).
+**Completed addition:** [CP096: separately priced renewal design](../docs/second-renewal-price-protocol.md). [CP095](../studies/README.md#cp095-slot-comparison) remains the latest strategic result.
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -104,6 +104,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 092: higher pilot cost | [Preregister a separately funded second renewal slot](092-next-research-step.md) | Completed by protocol 093 |
 | 093: second renewal design | [Implement and verify the literal ledger](093-next-research-step.md) | Completed by ledger 094 |
 | 094: second renewal ledger | [Execute the locked two-order strategy comparison](094-next-research-step.md) | Completed by CP095 |
-| 095: second-order strategy | [Preregister a separate second price](095-next-research-step.md) | Recommended, design only |
+| 095: second-order strategy | [Preregister a separate second price](095-next-research-step.md) | Completed by protocol 096 |
+| 096: separate second price | [Verify the literal separate-price ledger](096-next-research-step.md) | Recommended, fixture-only |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "CP096-hand-acceptance-v1",
+  "status": "hand_expectations_not_executed",
+  "scope": "literal seam at frozen stage-3 cash and ledger state; numbers are hand expectations, not payoff-matrix rows",
+  "stage3_default": {
+    "enabled": true, "first_offer": "A", "first_paid": true, "P1": 5,
+    "A_report": true, "B_report": true, "B_pilot_add_on": true,
+    "B_cash": 3, "B_capability": 0, "B_mode": "prefer-add-on"
+  },
+  "chronologies": [
+    {"id":"disabled","override":{"enabled":false},"prices":[null],
+     "award":null,"outcome":"disabled","cost":0,"clears":false,"recurs":false,"cash_deltas":[0],"reserves":[5]},
+    {"id":"no-first-offer","override":{"first_offer":null,"first_paid":false,"A_report":false,"B_report":false,"B_pilot_add_on":false},"prices":[1,5],
+     "award":null,"outcome":"no_first_offer","cost":0,"clears":false,"recurs":false,"cash_deltas":[0,0],"reserves":[5,5]},
+    {"id":"other-final-report-false","override":{"B_report":false},"prices":[1,5],
+     "award":null,"outcome":"other_report_false","cost":0,"clears":false,"recurs":false,"cash_deltas":[0,0],"reserves":[5,5]},
+    {"id":"first-declines-second-still-offered","override":{"first_paid":false,"B_mode":"base"},"prices":[2,5],
+     "award":"B","outcome":"base","cost":2,"clears":true,"recurs":false,"cash_deltas":[0,3],"reserves":[3,0]},
+    {"id":"cash-cutoff-loss-break-even","override":{"B_cash":2},"prices":[1,2,5],
+     "award":"B","outcome":"base_add_on_unfunded","cost":2,"clears":true,"recurs":false,"cash_deltas":[-1,0,3],"reserves":[4,3,0]},
+    {"id":"base-unfunded-even-at-high-price","override":{"B_cash":1},"prices":[5],
+     "award":"B","outcome":"base_unfunded","cost":0,"clears":false,"recurs":false,"cash_deltas":[0],"reserves":[5]},
+    {"id":"paid-true-positive-equal-price-control","override":{},"prices":[1,3,5],
+     "award":"B","outcome":"base_and_add_on","cost":3,"clears":true,"recurs":true,"cash_deltas":[-2,0,2],"reserves":[4,2,0]},
+    {"id":"paid-false-positive-not-recurrence","override":{"B_pilot_add_on":false},"prices":[1,5],
+     "award":"B","outcome":"base_and_add_on","cost":3,"clears":true,"recurs":false,"cash_deltas":[-2,2],"reserves":[4,0]},
+    {"id":"decline-is-not-nonoffer","override":{"B_mode":"decline"},"prices":[3,5],
+     "award":"B","outcome":"declined","cost":0,"clears":false,"recurs":false,"cash_deltas":[0,0],"reserves":[5,5]}
+  ],
+  "reject_enabled_prices": [null, 0, -1, 6, 2.5, true],
+  "scalar_fixed_rival_case": {
+    "label":"hand arithmetic only; not a full competitor ceiling",
+    "stable_terminal_cash":5,
+    "priced_terminal_cash_before_receipt":2,
+    "prices":[2,3,4],
+    "both_weak_best_at":3,
+    "stable_strict_at":[2],
+    "priced_strict_at":[4]
+  }
+}

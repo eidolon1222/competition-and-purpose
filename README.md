@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [archived research through CP095](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/095-next-research-step.md).
+5. Read the [archived research through CP095](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/096-next-research-step.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -29,7 +29,7 @@ cost rises, even with the opening menu held constant. The same
 plans pay the purpose vendor less; the rival loses a profitable
 deviation. The [CP093 design](docs/second-renewal-protocol.md) tests
 whether that coexistence depends on a single order by holding opening
-buyer reserves constant while making a second order available. [CP095](studies/README.md#cp095-slot-comparison) finds that both earlier qualifying settings lose cash parity with recurrence on pure support once the extra order gives the rival a better response. The earlier fixed plans themselves keep the same cash and recurrence.
+buyer reserves constant while making a second order available. [CP095](studies/README.md#cp095-slot-comparison) finds that both earlier qualifying settings lose cash parity with recurrence on pure support once the extra order gives the rival a better response. The earlier fixed plans themselves keep the same cash and recurrence. [CP096](docs/second-renewal-price-protocol.md) preregisters a separate price for the second order to test whether that change depends on its margin; it reports no new payoff.
 The [CP094 ledger](studies/README.md#cp094-second-renewal-ledger) verifies
 the literal second-order paths. The two-order strategic comparison
 has not run.

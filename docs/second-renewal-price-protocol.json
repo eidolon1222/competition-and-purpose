@@ -1,0 +1,171 @@
+{
+  "bounded_future": {
+    "archive_members_ub": 40,
+    "archive_uncompressed_bytes_ub": 4000000,
+    "equal_price_extension_paths_ub": 921600,
+    "fresh_slope_bytes": 230400,
+    "independent_fresh_qualifying_selectors_ub": 512,
+    "independent_fresh_qualifying_tapes_ub": 4096,
+    "independent_literal_reprices": 15360,
+    "independent_spot_base_tapes": 3072,
+    "literal_chronology_groups": 9,
+    "literal_price_paths": 18,
+    "next_increment": "literal fixture ledger only, no payoff matrix",
+    "one_slot_controls": 64,
+    "physical_cells": 64,
+    "scalar_tie_cases": 3,
+    "shared_legacy_paths_ub": 921600,
+    "treatment_qualification_bytes": 184320,
+    "treatment_support_bytes": 276480,
+    "two_slot_changed_price_cells": 256,
+    "two_slot_equal_price_controls": 64,
+    "two_slot_price_cells": 320
+  },
+  "buyer_cash": {
+    "closing_valid": "(5-P1*paid1,5-P2*paid2)",
+    "independent_accounts": true,
+    "ordinary_opening": 9,
+    "restricted_opening": 5
+  },
+  "cash_reprice": "C_slot2_r(P1) + (P2-P1)*W_r; W_r=sum tape numerators with second payment to r",
+  "deduplicate_disabled_over_price": true,
+  "equal_price_reference": "P2=P1 for each cell",
+  "first_price": [
+    3,
+    5
+  ],
+  "fixtures_path": "docs/second-renewal-price-fixtures.json",
+  "fixtures_sha256": "8b0a0746567acf692d8a6460ecbdd81e8f680688a6881429cdc4e5d4184ef21c",
+  "held_masks": {
+    "4": "000fffffffff",
+    "5": "ffffffffffff"
+  },
+  "id": "CP096-second-renewal-price-v1",
+  "independent_pair_ranks": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      17,
+      30
+    ],
+    [
+      30,
+      17
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      -1
+    ]
+  ],
+  "objective_profiles": [
+    "M/M",
+    "P1/M",
+    "P3/M"
+  ],
+  "old_witnesses": {
+    "A_plan": 26,
+    "B_incumbent": 0,
+    "B_predeclared_deviation": 25,
+    "pilot_cost": 2,
+    "within_cost_cells": [
+      29,
+      31
+    ]
+  },
+  "out_of_scope": [
+    "new payoff calculation in CP096",
+    "reoptimize buyer",
+    "other prices or menus",
+    "empirical frequency",
+    "mixed strategy",
+    "survival forecast"
+  ],
+  "physical_order": [
+    "pilot_add_on_cost",
+    "c0",
+    "timing",
+    "q",
+    "upgrades",
+    "first_price"
+  ],
+  "pilot_add_on_costs": [
+    1,
+    2
+  ],
+  "protocol_document": {
+    "path": "docs/second-renewal-price-protocol.md",
+    "sha256": "cbcdfa332668fbbad2303cd26df89bfae0d159414f36029480531ddfa0ddd7cd"
+  },
+  "purpose_weights": [
+    1,
+    3
+  ],
+  "resolution": [
+    "qualifies",
+    "nonempty_no_qualifier",
+    "empty_unresolved"
+  ],
+  "schema": 1,
+  "second_price_disabled": null,
+  "second_price_enabled": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "state_invariance": {
+    "ex_post_veto": false,
+    "keep": "both awards and payment eligibility, all spending, service and information, ordinary account, distinct invoice keys, one-slot projection",
+    "only_change": "second earned and cleared amounts, restricted closing balance, paid seller closing balance",
+    "price_known_before_plan_seal": true
+  },
+  "status": "registered_not_executed",
+  "tapes": {
+    "denominator": 32,
+    "mirror": "swap suppliers and flags, invert fair tie ticket",
+    "weights": [
+      9,
+      9,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1
+    ]
+  },
+  "upstream": {
+    "archive": "competition-purpose-cp095-slot-comparison.zip",
+    "archive_sha256": "258bfd5f7eeeb26e67cbee5c905f1472c59d3e9762a091ebc049211e5b5fd7f9",
+    "commit": "f64701d8aff54ed430faded654bf182e6f2bb002",
+    "member_sha256": {
+      "ceilings.bin": "13c1de901123e476a50e83c3466f8851fa59669a92254cc9179cc5ba2bd3b0d6",
+      "cp091.json": "7f2deddd7bc0ab3a26febfe964eb8cc6753fd7716bcdf230b9dd5c105f596488",
+      "cp093.json": "0655e0432951ba991431cb25c6ae78f0d77cbe03129e2cb9c948717eef79c7ac",
+      "ledger.py": "42a4560d93e742984b58b92f9862647038ce6e597dbc0d2191ea77004c9e82a5",
+      "matrix.bin": "31f538bb905bbd1c89159e63cb4a227b635e7cf17711516c3a09a8d430fcc404",
+      "one-support.bin": "4af5377e0beb860bfc7dc7f2f07e966b8a58e303d2b4cac19d708a303ee37390",
+      "one.bin": "8690663885076c585b1fc0e461adfd51a657954115e8bd9817d784a714948179",
+      "oracle.py": "25f271d2b66ac04a9714b8f5435e75c3f7e3a986bafb082eec82f5bc085d8680",
+      "oracle_second.py": "c2968b4944281c89fb2094a593faf477a8d3f1d35571c46958611efe1949d33f",
+      "physical.json": "c913d33743fd576cf98a8e1db22fe54dbe204fbca485e1d37e64548d119172cc",
+      "protocol.json": "a0773d3154919cc511e1bc91d52396105cd9de41de2190e7dbfcc76627ac9254",
+      "qualifying.bin": "1c0273095382988333e2f2b5ae487cea460737ed9be65cbad9c5de537f95bf75",
+      "report.json": "ed3ab75a914b8345da461051eb84ebd33b6203dd53f502c4926a7971ae4e29e7",
+      "second_ledger.py": "49f095d7c79eee905b34f766ce21f9fbf7d9e89beb11fe773e0241fa57402078",
+      "support.bin": "ff88cb0d8bb4fb12b9a11f38bbd0228db4c500d505f04dd395cbad6dbf9fcde9"
+    },
+    "tree": "81c38f4658c6c15e9ac3378e75b1b84c803c9e48"
+  }
+}

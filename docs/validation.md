@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP096: prospective second-order pricing protocol (8 December 2026)
+
+- The [registered protocol](second-renewal-price-protocol.md), [machine-readable freeze](second-renewal-price-protocol.json), [hand cases](second-renewal-price-fixtures.json), and [independent review](second-renewal-price-review.md) bind the exact CP095 archive and keep the held menu and first-order rule. Static checks verify hash pins, the loss and exact tie examples, availability/estimate separation and execution budgets.
+- The previous exact Python/Lean and archive gates are regressions only. No new ledger execution, payoff matrix, strategic solve, Lean declaration or empirical observation was produced. CP095 remains the latest solved comparison.
+
 ## CP095: strategic comparison of one and two renewal orders (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp095-slot-comparison) checks all 921,600 shared paths and treatment extensions on the frozen CP093 grid, checking both full first-order projections on every path and all six CP092 one-slot moments at each held-menu pair. The full physical matrix was generated locally; the bounded certificate does not rerun it.
