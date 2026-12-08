@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: strategic renewal and higher-cost sensitivity, with archive results through CP092 (CP087, CP089 and CP091 were design-only).** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: strategic renewal and a checked second-order ledger, with archives through CP094 (CP087, CP089, CP091 and CP093 were design-only).** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [archived research through CP092](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/093-next-research-step.md).
+5. Read the [archived research through CP094](studies/README.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/094-next-research-step.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -30,7 +30,9 @@ plans pay the purpose vendor less; the rival loses a profitable
 deviation. The [CP093 design](docs/second-renewal-protocol.md) tests
 whether that coexistence depends on a single order by holding opening
 buyer reserves constant while making a second order available.
-No second-order outcome has been generated.
+The [CP094 ledger](studies/README.md#cp094-second-renewal-ledger) verifies
+the literal second-order paths. The two-order strategic comparison
+has not run.
 
 ## What this project tests
 

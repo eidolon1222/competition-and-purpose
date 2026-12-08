@@ -885,5 +885,16 @@
     "sha256": "14f324d914743b8c8ad0a0d4428d0ccad93a50e1cb7f8c589ba5a231a7abb985",
     "theorems": 5,
     "title": "renewal-cost"
+  },
+  {
+    "archive": "competition-purpose-cp094-second-renewal-ledger.zip",
+    "bytes": 43712,
+    "lean_audit": "SecondRenewalAudit",
+    "lean_source": "SecondRenewal",
+    "prompt_member": "prompts/094-next-research-step.md",
+    "run": "094",
+    "sha256": "6b86ff6835a828d2618bf7f7f0f1d3779413fccb225852a0718bb521567b1106",
+    "theorems": 6,
+    "title": "second-renewal-ledger"
   }
 ]

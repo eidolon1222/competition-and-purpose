@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP094: literal second-order ledger (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp094-second-renewal-ledger) reproduces the exact CP093 hand cases: 10 fixture pairs, 20 arm ledgers, 201 events and five second clearances. A separate literal chronology matches the complete report. Six focused tests check projection, restricted money, distinct outcomes, refusal, reporting, and mirrors. Six Lean 4.19.0 declarations verify scoped assignment and accounting properties, not code refinement.
+- This is a ledger-only increment. No new payoff matrix, strategic solve, measure of prevalence or market evidence was produced. CP093 remains design-only.
+
 ## CP093: prospective second separately funded renewal (8 December 2026)
 
 - The [registered protocol](second-renewal-protocol.md), [config](second-renewal-protocol.json), [hand fixtures](second-renewal-fixtures.json), and [independent review](second-renewal-review.md) bind the exact CP092 baseline, a same-reserve single-order control, exact second-order rules, and bounded verification.

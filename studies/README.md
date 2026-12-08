@@ -838,3 +838,15 @@ only. Both buyer arms begin with the same 14 units; only the additional
 order can draw the restricted 5. The first order is not reoffered if
 refused or unfunded. No ZIP, new path, strategic outcome, or proof.
 [Next: implement the literal ledger and check the ten fixtures](../prompts/093-next-research-step.md).
+
+
+## CP094: second renewal ledger
+
+[Download the reproducible archive](archives/competition-purpose-cp094-second-renewal-ledger.zip).
+Ten fixture pairs confirm that both arms start with the same buyer
+reserve and that the original ledger projects unchanged. Adding a
+second order can lead to paid delivery when the vendor already has cash;
+an award alone cannot cover base costs. Twenty exact traces, including
+unfunded and refused orders, were independently reconstructed. No
+payoff matrix, strategic solve, or real-market estimate was produced.
+[Next: execute the locked two-order strategy comparison](../prompts/094-next-research-step.md).
