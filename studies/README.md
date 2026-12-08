@@ -745,3 +745,12 @@ maxima. All stay below LO. With the four CP082 hard-only floors,
 this identifies the exact overage support for the modeled domain,
 not the maximum intensity of those four overages.
 [Next: test overload intensity at fixed support](../prompts/083-next-research-step.md).
+
+
+## CP084: quartet intensity
+
+Under the same hard-only domain, every quartet count is fixed at
+29/26. The separate maxima coexist at the common-policy sum 58/13.
+With CP083's certified support, this fixes the peak and total excess
+but does not pin down the policy or easier-slice losses.
+[Next: test what the fixed check burden hides](../prompts/084-next-research-step.md).

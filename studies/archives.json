@@ -819,5 +819,16 @@
     "sha256": "4c5f57354b24365149954173411a16f776e1c8bca1264a85135f3528745d573b",
     "theorems": 4,
     "title": "hard-projections"
+  },
+  {
+    "archive": "competition-purpose-cp084-quartet-intensity.zip",
+    "bytes": 47831,
+    "lean_audit": "IntensityAudit",
+    "lean_source": "IntensityFormal",
+    "prompt_member": "prompts/084-next-research-step.md",
+    "run": "084",
+    "sha256": "febcdffb649064066f530478b2b036bcbfe0fdd3544bef7680aedbef2a37dee0",
+    "theorems": 5,
+    "title": "quartet-intensity"
   }
 ]
