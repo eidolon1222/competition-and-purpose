@@ -5,6 +5,21 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP099: prospective buyer participation protocol (8 December 2026)
+
+- Static checks verified [the protocol freeze](buyer-participation-protocol.json),
+  both upstream archive digests and eight member pins, the held menus,
+  physical IDs and future workload caps, all twelve hand input rows
+  and mirror mappings, exact scoring/tie and account arithmetic.
+  Independent [prospective review](buyer-participation-review.md) checked
+  the hand cases and corrected the fixed-plan projection wording.
+- The existing core Python/CLI, Lean 4.19.0 and 85 registered archive
+  checks are historical regressions, not CP099 execution. No new
+  buyer ledger, payoff, equilibrium, Lean declaration or empirical
+  result was generated. See the [design](buyer-participation-protocol.md)
+  and exact commit Actions. [Prompt 099](../prompts/099-next-research-step.md)
+  permits only a bounded literal ledger next.
+
 ## CP098: exact separately priced renewal strategy (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp098-affine-price) uses 921,600 shared local paths and equal-price extensions. It checks full first-order projections in both arms and both full sets of six CP095 weighted moments. No fivefold physical expansion is run; only the role-specific paid second-order weights are retained.

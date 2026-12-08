@@ -1,0 +1,202 @@
+{
+  "buyer": {
+    "belief_addon_given_base": {
+      "falling": [
+        "1",
+        "0"
+      ],
+      "high": [
+        "1",
+        "1"
+      ],
+      "low": [
+        "0",
+        "0"
+      ],
+      "middle": [
+        "1/2",
+        "1/2"
+      ],
+      "rising": [
+        "0",
+        "1"
+      ]
+    },
+    "belief_base_probability": "1/2",
+    "candidate": "CP098 non-first-award vendor with positive finalized report (can be false positive), only if first award exists",
+    "cross_funding": false,
+    "decision": "positive offer, negative withhold, zero use the pre-announced uniform tie policy",
+    "event_position": "phase 4 after first award selection and before either renewal delivery action, with end-stage-three inputs",
+    "fallback_or_reassignment": false,
+    "knowledge": [
+      "eligible_candidate_exists",
+      "candidate_public_k",
+      "posted_P2",
+      "registered_rule"
+    ],
+    "opening_ordinary": 9,
+    "opening_restricted": 5,
+    "score": "(3 + 2*r_k - P2)/2",
+    "score_called_only_if": "optional arm, eligible candidate; never when disabled or unavailable",
+    "statuses": [
+      "disabled",
+      "no_first_offer",
+      "other_report_false",
+      "withheld",
+      "declined",
+      "base_unfunded",
+      "cleared_base",
+      "cleared_base_addon"
+    ],
+    "tie_policies": [
+      "offer",
+      "withhold"
+    ],
+    "veto_after_delivery": false
+  },
+  "comparison": {
+    "authoritative_accounting": "CP098 phase chronology and transfers at identical plans/tape; strategy changes can indirectly alter first-slot outcomes",
+    "disabled": "one CP098 disabled reference per cell, P2 absent",
+    "fixed": "same common P1/P2 post when eligible without participation rule"
+  },
+  "continuity_anchor": {
+    "pair": [
+      26,
+      0
+    ],
+    "rival_alt": 25,
+    "use": "review separately against CP098, not pooled"
+  },
+  "continuity_ids": [
+    61,
+    63
+  ],
+  "core_ids": [
+    2,
+    3,
+    10,
+    11,
+    34,
+    35,
+    42,
+    43
+  ],
+  "fixture_ids_outside_core_and_continuity": [
+    8,
+    49,
+    53,
+    57
+  ],
+  "fixture_sha256": "d8758f9852b776e4e2b51c95a14cd6a8c1261e4357782742162034cda4b2a8a3",
+  "held_masks": {
+    "4": "000fffffffff",
+    "5": "ffffffffffff"
+  },
+  "id": "CP099-buyer-participation-v1",
+  "later_separately_authorized_strategy_caps": {
+    "cells": 10,
+    "distinct_disabled_controls": 10,
+    "environment_cell_rule_rows": 340,
+    "fixed_price_extensions_ub": 359424,
+    "optional_policy_path_projections_ub": 3594240,
+    "profile_rows": 1020,
+    "unique_matched_legacy_paths_ub": 119808
+  },
+  "menu_size": 48,
+  "mirror": {
+    "roles": "swap A and B including plan, finalized evidence, and output",
+    "tape": "swap flags and invert the tie ticket"
+  },
+  "next_bounded_literal": {
+    "additional_direct_invalid_inputs_ub": 12,
+    "archive_members_ub": 38,
+    "archive_uncompressed_bytes_ub": 2500000,
+    "compute_new_payoff_or_support": false,
+    "fixture_file": "docs/buyer-participation-fixtures.json",
+    "legacy_projection_checks_ub": 24,
+    "mirrors": 12,
+    "original_cases": 12
+  },
+  "physical_axes": [
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      "late",
+      "early"
+    ],
+    [
+      "3/4",
+      "1"
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "physical_id_order": [
+    "pilot_add_on_cost",
+    "c0",
+    "timing",
+    "q",
+    "upgrades",
+    "first_price"
+  ],
+  "profiles": [
+    "M/M",
+    "P1/M",
+    "P3/M"
+  ],
+  "prose_sha256": "c915fe8c66acf3abe6c8ae6f1ca55b861fe63b1718b2878f430bb906d7757e5e",
+  "schema": 1,
+  "second_prices": [
+    3,
+    4,
+    5
+  ],
+  "status": "registered_not_executed",
+  "tape_denominator": 32,
+  "tape_numerators": [
+    9,
+    9,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1
+  ],
+  "upstream": {
+    "fixed_offer": {
+      "archive": "studies/archives/competition-purpose-cp098-affine-price.zip",
+      "members": {
+        "WORKED.json": "a0247803bf2ca3729de87b8eade422172452f4473a98ffa7c33831c0f23afe4d",
+        "cp093.json": "0655e0432951ba991431cb25c6ae78f0d77cbe03129e2cb9c948717eef79c7ac",
+        "cp096.json": "fe2c71e6dd11aa995b7dccb84bdda59c5b2067b49c490e3ff50d3eacce04f99c",
+        "ledger.py": "42a4560d93e742984b58b92f9862647038ce6e597dbc0d2191ea77004c9e82a5",
+        "price_physical.py": "69516227d33b1d2e337bad7d7289672bbe17e7d7c480d77be585e79519d60619",
+        "protocol.json": "a0773d3154919cc511e1bc91d52396105cd9de41de2190e7dbfcc76627ac9254"
+      },
+      "sha256": "d5df4f389d1cef035f5b97bdd140fe0c8e20db2c40a41f20ed96dacb9b2c297f"
+    },
+    "head": "9eb367c4f21c7162f265e5923b4afa05a5299ec4",
+    "literal_controls": {
+      "archive": "studies/archives/competition-purpose-cp097-second-price-ledger.zip",
+      "members": {
+        "hand-inputs.json": "ae221497907ad38911890986a5d277a174e8b0d90c5b60651830353403fbb52f",
+        "price-report.json": "5fd8b96d4b2d5b3a40ebb4e6128f85e8555bd375508e083634a87a730bbbcb55"
+      },
+      "sha256": "60448fc0a808cde82c4d5f5b5f8dc34db483fe075dffc1d97629e152e3d89e47"
+    },
+    "tree": "7a745177177b46761fd8c6715fd1558311edfd6c"
+  }
+}

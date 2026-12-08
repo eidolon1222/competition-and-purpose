@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "status": "hand_expectations_not_executed",
+  "fixture_source": "pinned CP098 worked case and CP097 witnesses, plus one predeclared reachable upgraded variant",
+  "common": {
+    "P2": 4,
+    "opening_accounts": [9, 5],
+    "first_only_closing_formula": "5-P1*paid1",
+    "second_restricted_closing_formula": "5-P2*paid2",
+    "expected_fields": ["candidate", "public_k", "rule_action", "terminal_reason", "vendor_B_phase3_cash", "vendor_B_phase5_cash", "cost2", "paid2", "gross_second_service", "ordinary_close", "restricted_close"]
+  },
+  "cases": [
+    {"id":"low-withholds-fundable","cell":8,"plans":[0,35],"tape":4,"arm":"optional","belief":"low","tie":"offer","expect":["B",0,"withhold","withheld",3,3,0,false,0,5,5]},
+    {"id":"high-offers-fundable","cell":8,"plans":[0,35],"tape":4,"arm":"optional","belief":"high","tie":"withhold","expect":["B",0,"offer","cleared_base_addon",3,4,3,true,5,5,1]},
+    {"id":"exact-tie-offer","cell":8,"plans":[0,35],"tape":4,"arm":"optional","belief":"middle","tie":"offer","expect":["B",0,"offer","cleared_base_addon",3,4,3,true,5,5,1]},
+    {"id":"exact-tie-withhold","cell":8,"plans":[0,35],"tape":4,"arm":"optional","belief":"middle","tie":"withhold","expect":["B",0,"withhold","withheld",3,3,0,false,0,5,5]},
+    {"id":"rising-k1-only-base","cell":10,"plans":[3,35],"tape":4,"arm":"optional","belief":"rising","tie":"withhold","expect":["B",1,"offer","cleared_base",1,4,1,true,3,5,1]},
+    {"id":"falling-same-k1-withholds","cell":10,"plans":[3,35],"tape":4,"arm":"optional","belief":"falling","tie":"offer","expect":["B",1,"withhold","withheld",1,1,0,false,0,5,5]},
+    {"id":"offer-cannot-fund-vendor","cell":49,"plans":[1,26],"tape":4,"arm":"optional","belief":"high","tie":"withhold","expect":["B",0,"offer","base_unfunded",1,3,0,false,0,0,5]},
+    {"id":"decline-no-fallback","cell":61,"plans":[25,24],"tape":0,"arm":"optional","belief":"high","tie":"withhold","expect":["B",0,"offer","declined",3,3,0,false,0,0,5]},
+    {"id":"other-final-report-false","cell":57,"plans":[25,26],"tape":2,"arm":"optional","belief":"high","tie":"offer","expect":[null,null,null,"other_report_false",3,3,0,false,0,0,5]},
+    {"id":"no-first-offer","cell":53,"plans":[1,2],"tape":0,"arm":"optional","belief":"high","tie":"offer","expect":[null,null,null,"no_first_offer",3,5,0,false,0,5,5]},
+    {"id":"fixed-cp098-same-price","cell":8,"plans":[0,35],"tape":4,"arm":"fixed","expect":["B",0,"offer","cleared_base_addon",3,4,3,true,5,5,1]},
+    {"id":"disabled-cp098-same-wealth","cell":8,"plans":[0,35],"tape":4,"arm":"disabled","P2":null,"expect":[null,null,null,"disabled",3,3,0,false,0,5,5]}
+  ]
+}
