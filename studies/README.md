@@ -708,3 +708,13 @@ and relax the pooled, easier-slice, or peak restrictions.
 Certify all 24 individual solves and disclose distributional
 changes without treating witnesses as unique or empirical.
 [Next: recover the target-relief frontier](../prompts/079-next-research-step.md).
+
+
+## CP080: focal hard loss
+
+At three focal caps for (13,5), compare the minimum worst
+slice-11 loss under the original and simultaneously relaxed
+guard sets. Joint relaxation reduces but does not erase the
+strict-cap concession. Six ordered primal/dual certificates
+are replayable; the probes are not a continuous frontier.
+[Next: invert the focal concession](../prompts/080-next-research-step.md).

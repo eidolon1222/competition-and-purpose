@@ -775,5 +775,16 @@
     "sha256": "1bfa240e71e1ded45816520bf1060b875f80eee411ecbbb4d17c486583c69858",
     "theorems": 5,
     "title": "constraint-attribution"
+  },
+  {
+    "archive": "competition-purpose-cp080-focal-hard-loss.zip",
+    "bytes": 42638,
+    "lean_audit": "ReliefAudit",
+    "lean_source": "ReliefFormal",
+    "prompt_member": "prompts/080-next-research-step.md",
+    "run": "080",
+    "sha256": "4f84ac038c2a33fc50afcd742ad3ff4e5eebc18ce10d6d9767bff5cbadf51045",
+    "theorems": 5,
+    "title": "focal-hard-loss"
   }
 ]

@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 079: recover the target-relief frontier](079-next-research-step.md).
+**Latest:** [Prompt 080: invert the focal concession](080-next-research-step.md).
 
-**Completed addition:** [Research increment 079: constraint attribution](../studies/README.md#cp079-constraint-attribution).
+**Completed addition:** [Research increment 080: focal hard loss](../studies/README.md#cp080-focal-hard-loss).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -88,6 +88,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 076: pooled guards | [Minimize strict exposure under a pooled budget](076-next-research-step.md) | Completed by increment 077 |
 | 077: sum excess | [Identify which worlds must carry overage](077-next-research-step.md) | Completed by increment 078 |
 | 078: forced exposure | [Isolate the force behind the identified exposure](078-next-research-step.md) | Completed by increment 079 |
-| 079: constraint attribution | [Recover the target-relief frontier](079-next-research-step.md) | Recommended, not yet implemented |
+| 079: constraint attribution | [Recover the target-relief frontier](079-next-research-step.md) | Completed by increment 080 |
+| 080: focal hard loss | [Invert the focal concession](080-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
