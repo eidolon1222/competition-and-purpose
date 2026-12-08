@@ -815,3 +815,17 @@ finding about actual firms, buyer behavior, or competitive survival.
 comparison that holds the opening menu constant, and a separate one
 that lets the feasible menu shrink. No ZIP, new outcome, or proof.
 [Next: execute the locked comparison](../prompts/091-next-research-step.md).
+
+
+## CP092: renewal cost
+
+[Download the reproducible archive](archives/competition-purpose-cp092-renewal-cost.zip).
+The [CP091 sensitivity](../docs/renewal-cost-protocol.md) preserves the
+zero result at pilot add-on cost one, including after both menus are
+restricted. At cost two, 60 pure plan pairs per purpose weight qualify
+in two settings even with the opening menu held fixed. In the worked
+example, A's cash falls from 6 to 5 at the same recipes, but B can no
+longer earn 5½ by deviating, so it stays at 5. This is coexistence within
+a single-terminal-order model, not an advantage over a material
+optimizer or a claim about real competition.
+[Next: preregister a separately funded second renewal](../prompts/092-next-research-step.md).

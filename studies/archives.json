@@ -874,5 +874,16 @@
     "sha256": "a2b60eac142fe696f0560b8839d5eb3c02adb68bc96c23c37cbbb59447164f7e",
     "theorems": 5,
     "title": "strategic-renewal"
+  },
+  {
+    "archive": "competition-purpose-cp092-renewal-cost.zip",
+    "bytes": 231663,
+    "lean_audit": "RenewalCostAudit",
+    "lean_source": "RenewalCost",
+    "prompt_member": "prompts/092-next-research-step.md",
+    "run": "092",
+    "sha256": "14f324d914743b8c8ad0a0d4428d0ccad93a50e1cb7f8c589ba5a231a7abb985",
+    "theorems": 5,
+    "title": "renewal-cost"
   }
 ]

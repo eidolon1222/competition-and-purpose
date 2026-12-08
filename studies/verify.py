@@ -77,6 +77,7 @@ PYTHON_CHECKS = {
     "051": [["denial.py", "--output", "replayed-denial.json"], ["denial_json.py", "denial.json"]],
     "052": [["selective.py", "--output", "replayed-selective-review.json"], ["review_json.py", "selective.json"]],
     "053": [["regret.py", "--output", "replayed-regret.json"], ["review_json.py", "regret.json"]],
+    "092": [["solve_cost.py"], ["review_strategy.py"], ["review_paths.py"]],
     "090": [["solve.py"], ["review_strategy.py"], ["review_paths.py"], ["readout.py"]],
     "088": [["replay_ledger.py"], ["oracle.py", "fixtures.json", "report.json"]],
     "086": [["replay_gates.py", "gates.json"], ["review_gates.py", "gates.json"]],
@@ -190,6 +191,9 @@ def python_checks(n, dst):
             f"No tests discovered for CP{n}")
     for i, check in enumerate(PYTHON_CHECKS[n]):
         stdout = run([PY, *check], dst, env)
+        if n == "092":
+            receipt = ("SUMMARY.txt", "INDEPENDENT.txt", "PATH-REVIEW.txt")[i]
+            require(stdout == (dst / receipt).read_bytes(), f"CP092 receipt differs: {receipt}")
         if n == "090":
             receipt = ("SUMMARY.txt", "INDEPENDENT.txt", "PATH-REVIEW.txt", "READOUT.json")[i]
             require(stdout == (dst / receipt).read_bytes(), f"CP090 receipt differs: {receipt}")
@@ -382,8 +386,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090"],
-            "Expected CP009 through CP086, CP088 and CP090 once (CP087 and CP089 are design-only)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092"],
+            "Expected CP009 through CP086, CP088, CP090 and CP092 once (CP087, CP089 and CP091 are design-only)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

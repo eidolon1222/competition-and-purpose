@@ -5,6 +5,12 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP092: registered higher pilot-cost comparison (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp092-renewal-cost) uses pinned CP090 data and one complete physical pass over each affordable high-cost recipe pair and eight exact tapes. Exact local replay duplicated all four physical outputs (460,800 new base paths and 32 focal-only paths per replay). No low-cost sweep was run.
+- A separate solver checks both matrices, 384 logical profile rows and alias logic, all 144 fresh supports and 96 qualifying bit rows. The independent chronology replays 1,536 registered spot paths, 32 first-qualifier paths, and 96 new anchor paths. Local and hosted bounded recertificate paths run six focused tests; five Lean 4.19.0 declarations check scoped algebra, not a refinement proof of the enumeration. Hosted checks do not repeat the full physical pass.
+- The result is a fixed finite game, not empirical evidence. CP091 remains design-only.
+
 ## CP091: prospective pilot add-on cost sensitivity (8 December 2026)
 
 - The [registered protocol](renewal-cost-protocol.md), [config](renewal-cost-protocol.json), and [independent review](renewal-cost-review.md) bind the exact CP090 baseline, static opening masks, matched-arm and alias rules, and computation and independent replay budgets.
