@@ -727,3 +727,11 @@ is 29/26 under both the original and simultaneously relaxed
 guard sets. A separate tie-break minimizes peak at the joint
 focal optimum. Equal thresholds are not equal policy sets.
 [Next: test whether the exposed quartet is forced](../prompts/081-next-research-step.md).
+
+
+## CP082: forced quartet
+
+Under the joint hard-target domain, optimize each size-13
+composition's check count separately. Test additional lower-cap
+overages on the distinct face that attains the minimal peak.
+[Next: test exposure without the peak limit](../prompts/082-next-research-step.md).

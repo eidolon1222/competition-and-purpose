@@ -797,5 +797,16 @@
     "sha256": "8d4d5b1dec81e0c6aca02830ecafe1d7403e4d77ffcf76cffce51f258d974475",
     "theorems": 5,
     "title": "focal-threshold"
+  },
+  {
+    "archive": "competition-purpose-cp082-forced-quartet.zip",
+    "bytes": 54825,
+    "lean_audit": "QuartetAudit",
+    "lean_source": "QuartetFormal",
+    "prompt_member": "prompts/082-next-research-step.md",
+    "run": "082",
+    "sha256": "58acb8ccf410a3826113bf11262407282c75fb7a431d5f656968e3efade93f29",
+    "theorems": 5,
+    "title": "forced-quartet"
   }
 ]

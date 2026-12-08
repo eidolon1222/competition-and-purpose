@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP082: Hard-target exposure and the peak-limited face (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp082-forced-quartet) separates hard-only count minima from peak-face count maxima. It preserves exact policies, ordered literal dual checks and five axiom-audited Lean 4.19.0 declarations.
+- Exact arithmetic verifies strict overage or a certified ceiling separately for each tested composition. Hosted checks replay certificates; the full local gate reruns the optimizer and predecessor.
+
 ## CP081: Exact focal count at the hard benchmark (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp081-focal-threshold) preserves three exact policies, five Python tests and five axiom-audited Lean 4.19.0 declarations.
