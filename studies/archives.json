@@ -830,5 +830,16 @@
     "sha256": "febcdffb649064066f530478b2b036bcbfe0fdd3544bef7680aedbef2a37dee0",
     "theorems": 5,
     "title": "quartet-intensity"
+  },
+  {
+    "archive": "competition-purpose-cp085-easier-regret.zip",
+    "bytes": 50933,
+    "lean_audit": "RegretAudit",
+    "lean_source": "RegretFormal",
+    "prompt_member": "prompts/085-next-research-step.md",
+    "run": "085",
+    "sha256": "7879ed844ef244dda5593b67930f5653062d5ddf4511f7d0b567f70bfbc28e7b",
+    "theorems": 5,
+    "title": "easier-regret"
   }
 ]

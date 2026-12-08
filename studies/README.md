@@ -754,3 +754,12 @@ Under the same hard-only domain, every quartet count is fixed at
 With CP083's certified support, this fixes the peak and total excess
 but does not pin down the policy or easier-slice losses.
 [Next: test what the fixed check burden hides](../prompts/084-next-research-step.md).
+
+
+## CP085: easier regret
+
+One common policy attains both independent easier-slice loss floors
+at the existing hard target. A selected solo optimum has the same
+entire check vector but worse loss in the other slice, so neither the
+check vector nor one solo witness identifies the joint opportunity.
+[Next: test which first-history information matters](../prompts/085-next-research-step.md).

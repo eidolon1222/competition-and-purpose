@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP085: Easier-slice minimax regret (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp085-easier-regret) independently certifies two worst-loss floors and an attained common-policy minimax regret of zero. It checks safe epigraph shifts, both ordered dual objectives, matched counts, and five axiom-audited Lean 4.19.0 declarations.
+- Hosted validation checks certificates and exact recorded results; the full local gate also reruns the CP084 and CP085 optimizers.
+
 ## CP084: Quartet check intensity (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp084-quartet-intensity) contains four independent count maxima and a joint sum maximum under the same hard-only domain. It includes a separately replayed predecessor pin, five exact policy certificates and five axiom-audited Lean 4.19.0 declarations.
