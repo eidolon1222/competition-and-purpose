@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP083: Hard-only check-count projections (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp083-hard-projections) verifies eleven composition maxima at physical peak two. It includes their matching certified peak-face controls, exact ordered duals, and four axiom-audited Lean 4.19.0 declarations.
+- Hosted validation checks certificates and recorded results, not optimizer re-execution. Local validation includes byte-identical optimizer replay for this study and CP082.
+
 ## CP082: Hard-target exposure and the peak-limited face (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp082-forced-quartet) separates hard-only count minima from peak-face count maxima. It preserves exact policies, ordered literal dual checks and five axiom-audited Lean 4.19.0 declarations.

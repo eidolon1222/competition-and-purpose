@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 082: test exposure without the peak limit](082-next-research-step.md).
+**Latest:** [Prompt 083: test overload intensity at fixed support](083-next-research-step.md).
 
-**Completed addition:** [Research increment 082: forced quartet](../studies/README.md#cp082-forced-quartet).
+**Completed addition:** [Research increment 083: hard projections](../studies/README.md#cp083-hard-projections).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -91,6 +91,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 079: constraint attribution | [Recover the target-relief frontier](079-next-research-step.md) | Completed by increment 080 |
 | 080: focal hard loss | [Invert the focal concession](080-next-research-step.md) | Completed by increment 081 |
 | 081: focal threshold | [Test whether the exposed quartet is forced](081-next-research-step.md) | Completed by increment 082 |
-| 082: forced quartet | [Test exposure without the peak limit](082-next-research-step.md) | Recommended, not yet implemented |
+| 082: forced quartet | [Test exposure without the peak limit](082-next-research-step.md) | Completed by increment 083 |
+| 083: hard projections | [Test overload intensity at fixed support](083-next-research-step.md) | Recommended, not yet implemented |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

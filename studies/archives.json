@@ -808,5 +808,16 @@
     "sha256": "58acb8ccf410a3826113bf11262407282c75fb7a431d5f656968e3efade93f29",
     "theorems": 5,
     "title": "forced-quartet"
+  },
+  {
+    "archive": "competition-purpose-cp083-hard-projections.zip",
+    "bytes": 44594,
+    "lean_audit": "ProjectionAudit",
+    "lean_source": "ProjectionFormal",
+    "prompt_member": "prompts/083-next-research-step.md",
+    "run": "083",
+    "sha256": "4c5f57354b24365149954173411a16f776e1c8bca1264a85135f3528745d573b",
+    "theorems": 4,
+    "title": "hard-projections"
   }
 ]

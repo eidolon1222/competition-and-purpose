@@ -735,3 +735,13 @@ Under the joint hard-target domain, optimize each size-13
 composition's check count separately. Test additional lower-cap
 overages on the distinct face that attains the minimal peak.
 [Next: test exposure without the peak limit](../prompts/082-next-research-step.md).
+
+
+## CP083: hard projections
+
+Removing the tighter peak limit while holding the hard target and
+physical cap fixed raises none of the eleven outside-world count
+maxima. All stay below LO. With the four CP082 hard-only floors,
+this identifies the exact overage support for the modeled domain,
+not the maximum intensity of those four overages.
+[Next: test overload intensity at fixed support](../prompts/083-next-research-step.md).
