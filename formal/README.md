@@ -61,6 +61,8 @@ python formal/verify.py --record
 | `ContractCommitment.lean` | Cleared project incentives, strict and tied contribution thresholds, both-party funding guards, specified entry and lone-offer cash comparisons, financially separate delivery. | Fixed stipulated payoffs and expected losses; no computation or proof of the full game’s equilibria. |
 | `PartnerRenewal.lean` | Type-blind partner sign/tie tests, focal delivery thresholds, identical public histories under both objectives, equal-receipt and liquidity controls. | Supplied return schedules and common menus; no proof of solver equivalence, estimation, or inference about latent motives. |
 | `NoisyRenewal.lean` | Positive signal masses, receiver posterior threshold, fixed-rule actor thresholds, directional separation and pooling comparisons. | Interior noise, type-blind rules, common material reward, supplied mass and utility assumptions. No proof of the complete Bayesian game or Python enumeration. |
+| `MixedRenewal.lean` | Local mixed response modes, exact cutoff comparisons, and explicit witnesses. | Supplied game assumptions; no proof of completeness of Python support enumeration. |
+| `VerificationChoice.lean` | Conditional verification payoff bounds and budget feasibility on supplied continuation supports. | No formal verification of the full solver or empirical choice behavior. |
 
 The handwritten proofs, the bridge to rational growth factors, and the precise
 interpretation of these statements are in

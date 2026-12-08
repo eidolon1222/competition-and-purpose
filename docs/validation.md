@@ -18,7 +18,9 @@ or integrate the identification branches.
   original snapshot. Formula contents and historical validation entries
   are preserved; the new prose states the positive-factor and interior
   share assumptions for strict changes, and distinguishes a rate from
-  a resource amount.
+  a resource amount. The GitHub preview exposed one disallowed math macro;
+  the population function now uses supported operator typography with
+  the same arguments and equality.
 - Checked source values from the core storage and renewal examples and
   the two identification notes, with exact arithmetic for the displayed
   derivations. Independently replayed the pinned CP027, CP049, CP054

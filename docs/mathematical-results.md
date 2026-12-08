@@ -92,8 +92,8 @@ If `w_L=w_G`, then `p_t=p_0` for every `t`.
 denominator of the share. Lean verifies the division-free identity
 
 $$
-\operatorname{population}(x,w,t)y
-=\operatorname{population}(y,w,t)x.
+\mathrm{population}(x,w,t)y
+=\mathrm{population}(y,w,t)x.
 $$
 
 When the initial weights and multiplier are positive, this identity expresses
