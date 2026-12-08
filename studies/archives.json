@@ -907,5 +907,16 @@
     "sha256": "258bfd5f7eeeb26e67cbee5c905f1472c59d3e9762a091ebc049211e5b5fd7f9",
     "theorems": 7,
     "title": "slot-comparison"
+  },
+  {
+    "archive": "competition-purpose-cp097-second-price-ledger.zip",
+    "bytes": 55162,
+    "lean_audit": "SecondPriceAudit",
+    "lean_source": "SecondPrice",
+    "prompt_member": "prompts/097-next-research-step.md",
+    "run": "097",
+    "sha256": "60448fc0a808cde82c4d5f5b5f8dc34db483fe075dffc1d97629e152e3d89e47",
+    "theorems": 7,
+    "title": "second-price-ledger"
   }
 ]

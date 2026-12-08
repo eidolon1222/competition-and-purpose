@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP097: literal separately priced renewal ledger (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp097-second-price-ledger) replays nine predeclared hand groups (18 paths and ten second clearances), 20 exact CP094 comparator traces, six invalid prices, and three scalar rankings. An independent literal oracle matches full events and state. Six focused Python tests check failure, loss, batch, mirrors and ties; seven Lean 4.19.0 declarations check scoped algebra and accounting.
+- Full local core Python, CLI, Lean and archive regressions are required before publication; per-commit hosted checks verify the archive. No new strategic payoff, empirical result, or Lean refinement proof of Python was produced.
+
 ## CP096: prospective second-order pricing protocol (8 December 2026)
 
 - The [registered protocol](second-renewal-price-protocol.md), [machine-readable freeze](second-renewal-price-protocol.json), [hand cases](second-renewal-price-fixtures.json), and [independent review](second-renewal-price-review.md) bind the exact CP095 archive and keep the held menu and first-order rule. Static checks verify hash pins, the loss and exact tie examples, availability/estimate separation and execution budgets.

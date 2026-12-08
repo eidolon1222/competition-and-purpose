@@ -871,3 +871,10 @@ review. Its seven Lean declarations check scoped algebra, not the
 whole enumeration. Same opening wealth does not mean same final buyer
 spending. This is a committed additional order, not an empirical market
 result or a test of long-run survival.
+
+## CP097: second price ledger
+
+- [Deterministic archive](archives/competition-purpose-cp097-second-price-ledger.zip)
+- [Preregistration](../docs/second-renewal-price-protocol.md) and [next prompt](../prompts/097-next-research-step.md)
+- Reproduce with `python -m unittest -v`, `python replay_price.py | cmp price-report.json -`, and `python oracle_price.py | cmp INDEPENDENT.txt -` inside the extracted archive. The standalone `SecondPriceAudit.lean` checks seven arithmetic/accounting theorems against Lean 4.19.0.
+- Fixed plans can deliver base work for a loss before a low-priced receipt clears. Even a higher receipt cannot finance an otherwise unaffordable add-on. The buyer's separate account balances exactly. This is a literal verification, not new strategy results or observed buyer demand.
