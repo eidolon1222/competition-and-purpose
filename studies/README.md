@@ -773,3 +773,18 @@ the first label, or neither feature, misses the hard cap by 23/12480.
 Only the gate is constrained; every final decision keeps its original
 information. This is a fixed-model comparison, not observed adoption.
 [Next: design one dynamic renewal comparison](../prompts/086-next-research-step.md).
+
+
+## CP087: dynamic renewal design
+
+[Design and review](../docs/dynamic-renewal-design.md) only. No ZIP,
+program, experiment or generated outcomes for this increment.
+
+## CP088: renewal ledger
+
+In hand-specified CP087 traces, early receipt can fund an upgrade and
+a base renewal; late receipt can leave the same awarded renewal
+unfunded even when terminal cash is equal. Fourteen fixtures are
+checked independently. These paths verify the ledger, not the
+strategic response, equilibrium, or a real timing effect.
+[Next: preregister the first strategic renewal evaluation](../prompts/088-next-research-step.md).

@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP088: Forward renewal ledger (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp088-renewal-ledger) replays 14 locked fixtures, 86 watched endpoints and 121 events. A separate literal chronology matches the complete report. Six focused tests check identical bytes, invoice guards, account transfers, position swaps, and the public award rule. Five Lean 4.19.0 declarations check scoped accounting and symmetry, not full Python refinement.
+- This is a ledger-only implementation. No payoff matrix, best-response calculation, strategic grid, estimate or real-world effect was produced. CP087 has no ZIP because it was a design-only increment.
+
 ## CP087: Prospective dynamic renewal protocol (8 December 2026)
 
 - The [design](dynamic-renewal-design.md) and [adversarial review](dynamic-renewal-review.md) specify matched timing and information controls, a common policy menu, explicit falsifiers and a ledger-first implementation gate. This is a documentation-only increment.

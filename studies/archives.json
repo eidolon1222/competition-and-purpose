@@ -852,5 +852,16 @@
     "sha256": "a173818e8ef9b0fa92244365f49cb139be114cdb36d8c174b6595e0ff7c589af",
     "theorems": 5,
     "title": "gate-information"
+  },
+  {
+    "archive": "competition-purpose-cp088-renewal-ledger.zip",
+    "bytes": 28665,
+    "lean_audit": "RenewalLedgerAudit",
+    "lean_source": "RenewalLedger",
+    "prompt_member": "prompts/088-next-research-step.md",
+    "run": "088",
+    "sha256": "19e2a950bbbd9b2b7e939c53d865b78fd07343a057963f4700e21e9593d9655b",
+    "theorems": 5,
+    "title": "renewal-ledger"
   }
 ]
