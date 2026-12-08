@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "id": "CP089-renewal-evaluation-v1",
+  "status": "registered_not_executed",
+  "upstream": {
+    "commit": "ae1ec64c64b71e8133c1e430f3b37069ceb13b73",
+    "design_sha256": "8ba9b4e819ed01eb7d28f8d558ddb4daa9bd03c0cbca0ef83c0f53bcb6341ab8",
+    "archive_sha256": "19e2a950bbbd9b2b7e939c53d865b78fd07343a057963f4700e21e9593d9655b",
+    "ledger_sha256": "42a4560d93e742984b58b92f9862647038ce6e597dbc0d2191ea77004c9e82a5",
+    "fixtures_sha256": "14e5700f2bb528e25661eff8b0e241d7e8ab4c1845f01d95a370570c1b207eba"
+  },
+  "product_order": [
+    "c0",
+    "timing",
+    "q",
+    "upgrades",
+    "price"
+  ],
+  "physical_axes": {
+    "c0": [
+      4,
+      5
+    ],
+    "timing": [
+      "late",
+      "early"
+    ],
+    "q": [
+      "3/4",
+      "1"
+    ],
+    "upgrades": [
+      false,
+      true
+    ],
+    "price": [
+      3,
+      5
+    ]
+  },
+  "physical_constants": {
+    "c1": 1,
+    "focal_early": null
+  },
+  "out_of_scope": [
+    "strategic c1=2",
+    "mixed strategy",
+    "buyer equilibrium",
+    "third production date"
+  ],
+  "profiles": [
+    {
+      "A": "M",
+      "B": "M",
+      "lambda": null
+    },
+    {
+      "A": "P",
+      "B": "M",
+      "lambda": 1
+    },
+    {
+      "A": "P",
+      "B": "M",
+      "lambda": 3
+    }
+  ],
+  "mirror_check": "derive M/P by swapping plans, flags, ticket, and output roles from P/M",
+  "menu": {
+    "order": [
+      "d1",
+      "verify",
+      "up0",
+      "up1",
+      "mode"
+    ],
+    "bits": [
+      false,
+      true
+    ],
+    "mode": [
+      "decline",
+      "base",
+      "prefer-add-on"
+    ],
+    "entry_guard": "2 + c1 * d1 + verify <= c0",
+    "retain_unreachable_history_variants": true
+  },
+  "tape": {
+    "order": [
+      "flipA",
+      "flipB",
+      "tie"
+    ],
+    "bits": [
+      false,
+      true
+    ],
+    "tie": [
+      "A",
+      "B"
+    ],
+    "weights_numerator": [
+      9,
+      9,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1
+    ],
+    "common_denominator": 32
+  },
+  "budget": {
+    "physical_cells": 32,
+    "profiles_with_objective_weights": 96,
+    "plans_per_vendor_ub": 48,
+    "ordered_pairs_per_physical_cell_ub": 2304,
+    "latent_tapes_per_pair": 8,
+    "base_ledger_calls_ub": 589824,
+    "focal_anchor_extra_calls_ub": 32,
+    "independent_pair_calls_ub": 1536,
+    "matrix_record_order": [
+      "cash_A",
+      "cash_B",
+      "addons_A",
+      "addons_B",
+      "joint_A",
+      "joint_B"
+    ],
+    "matrix_record_format": "six little-endian uint16 weighted numerators over 32",
+    "matrix_bytes_ub": 884736,
+    "independent_witness_calls_ub": 512,
+    "resolved_profile_support_bitmap_bytes_ub": 27648,
+    "independent_focal_anchor_calls_ub": 96
+  },
+  "focal_anchors": {
+    "archived_fixture_plans": [
+      "early_upgrade_then_base",
+      "verified_first_bit_drives_upgrade"
+    ],
+    "focal_role": "A",
+    "controls": [
+      "both_late",
+      "both_early",
+      "focal_early"
+    ],
+    "upgrades": [
+      false,
+      true
+    ],
+    "symmetric_controls_source": "matched per-tape base-path cache, not six-moment matrix"
+  },
+  "oracle_pair_ids": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      47
+    ],
+    [
+      17,
+      30
+    ],
+    [
+      30,
+      17
+    ],
+    [
+      47,
+      0
+    ],
+    [
+      47,
+      47
+    ]
+  ],
+  "hypotheses": [
+    "copy_identity",
+    "strict_material_copy_violation_is_error",
+    "cash_and_eligibility_channel",
+    "joint_recurrence_with_cash_parity"
+  ],
+  "report_empty_pure_support_as": "empty_not_zero",
+  "outcome_status": "not_computed",
+  "support_report": {
+    "retain_all_pure_support_pairs": true,
+    "retain_all_qualifying_pairs": true,
+    "independent_witness": "lexicographically first qualifying pair per nonempty qualifying P/M profile",
+    "selected_illustrative_pairs": "only predeclared oracle pairs, focal anchors or independently rechecked witness pairs",
+    "matrix_numerator_unit": "1/32"
+  },
+  "reporting": {
+    "paired_path_join_key": [
+      "c0",
+      "q",
+      "upgrades",
+      "price",
+      "plan_A",
+      "plan_B",
+      "flipA",
+      "flipB",
+      "tie"
+    ],
+    "physical_record_key": [
+      "physical_cell_id",
+      "plan_A",
+      "plan_B",
+      "flipA",
+      "flipB",
+      "tie"
+    ],
+    "reuse_copy_records_with_explicit_key_equality": true,
+    "paired_path_fields": [
+      "reports",
+      "upgrade_reason",
+      "capability",
+      "ordinal_rank",
+      "award",
+      "spendable_cash_before_renewal",
+      "base_eligibility",
+      "renewal_reason",
+      "actual_add_ons",
+      "paid_renewal"
+    ],
+    "empty_support_changes_denominator": true
+  },
+  "encoding": {
+    "axis_nesting": "first listed slowest; last listed fastest",
+    "matrix_byte_offset": "12 * ((cell_id * 48 + plan_A) * 48 + plan_B) + 2 * field_id",
+    "support_bit_index": "(profile_id * 32 + cell_id) * 2304 + plan_A * 48 + plan_B",
+    "support_bit_order": "least significant bit first within each byte",
+    "numerator_upper_bounds": {
+      "cash": 384,
+      "addons": 64,
+      "joint": 32
+    },
+    "cash_differences": "decode unsigned fields then use signed integer subtraction"
+  }
+}

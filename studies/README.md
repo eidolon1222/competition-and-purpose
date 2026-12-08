@@ -788,3 +788,8 @@ unfunded even when terminal cash is equal. Fourteen fixtures are
 checked independently. These paths verify the ledger, not the
 strategic response, equilibrium, or a real timing effect.
 [Next: preregister the first strategic renewal evaluation](../prompts/088-next-research-step.md).
+
+## CP089: registered renewal comparison
+
+[Prospective protocol and review](../docs/renewal-evaluation-protocol.md)
+only. No ZIP, solver, matrix or numerical outcomes for this increment.

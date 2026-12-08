@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP089: Prospective strategic renewal evaluation (8 December 2026)
+
+- The [registered protocol](renewal-evaluation-protocol.md), [machine-readable design](renewal-evaluation-protocol.json) and [independent review](renewal-evaluation-review.md) freeze the scope before any strategic result. The input archive, design, ledger and fixture hashes are bound explicitly.
+- Static checks cover registered dimensions, exact chance weights, resource limits and relative links. The existing software and archive checks are regression checks. No payoff matrix, pure support, new proof or empirical observation was produced.
+
 ## CP088: Forward renewal ledger (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp088-renewal-ledger) replays 14 locked fixtures, 86 watched endpoints and 121 events. A separate literal chronology matches the complete report. Six focused tests check identical bytes, invoice guards, account transfers, position swaps, and the public award rule. Five Lean 4.19.0 declarations check scoped accounting and symmetry, not full Python refinement.

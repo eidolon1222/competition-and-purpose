@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 088: preregister the first strategic renewal evaluation](088-next-research-step.md).
+**Latest:** [Prompt 089: execute the locked pure-plan renewal comparison](089-next-research-step.md).
 
-**Completed addition:** [CP088: forward renewal ledger](../studies/README.md#cp088-renewal-ledger), from the [CP087 design](../docs/dynamic-renewal-design.md). No strategic game has run.
+**Completed addition:** [CP089: preregistered renewal evaluation](../docs/renewal-evaluation-protocol.md), based on the verified [CP088 ledger](../studies/README.md#cp088-renewal-ledger). No strategic game has run.
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -97,6 +97,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 085: easier regret | [Test which first-history information matters](085-next-research-step.md) | Completed by increment 086 |
 | 086: gate information | [Design one dynamic renewal comparison before coding](086-next-research-step.md) | Completed by design 087 |
 | 087: dynamic renewal design | [Validate the literal event ledger before solving](087-next-research-step.md) | Completed by ledger 088 |
-| 088: renewal ledger | [Preregister the first strategic renewal evaluation](088-next-research-step.md) | Recommended, protocol only |
+| 088: renewal ledger | [Preregister the first strategic renewal evaluation](088-next-research-step.md) | Completed by protocol 089 |
+| 089: preregistration | [Execute the locked pure-plan comparison](089-next-research-step.md) | Recommended, only on the locked domain |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
