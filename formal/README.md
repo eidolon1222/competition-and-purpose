@@ -1,16 +1,12 @@
 # Formal proofs
 
-**Status: compiled and axiom-audited with Lean 4.19.0 on 6 December 2026.**
-
-This directory contains 58 theorem declarations: 16 for the initial
-baseline, seven conditional investment-accounting results, eight for
-the optional storage upgrade, five for proportional goal spending, seven
-for the escrow commitment project, seven for observable partner renewal,
-and eight for noisy renewal. All nine source modules compiled
-successfully. The recorded
-evidence is in [`verification/report.json`](verification/report.json),
+**Scope: the main Lean package through costly verification.**
+The recorded evidence and authoritative declaration count are in
+[`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
 [`verification/axioms.txt`](verification/axioms.txt).
+The [project status](../docs/project-status.md) distinguishes this
+package from the archived and identification declarations.
 
 The verified statements concern arithmetic and behavior inside explicit models.
 They do **not** prove or refute Land's philosophy, establish realistic parameter
@@ -60,15 +56,10 @@ python formal/verify.py --record
 | `Behavior.lean` | Identical policies imply identical trajectories and common fitness scores; distinct goal labels can produce the same observations. | Deterministic environment. Goal labels do not establish consequential preferences. |
 | `RepeatedGame.lean` | Strict one-shot dominance for the selected payoff table; superiority of mutual coordination; the exact cleared-denominator discount threshold. | Does not formalize an infinite extensive-form game or subgame perfection. |
 | `Investment.lean` | Resource conservation; one-step feasibility/resource dominance; exact uncapped pathwise goal cost; the recurrent-floor lower bound; a storage-surplus identity. | Income and maintenance/research schedules are supplied. Does not verify the Python optimizer, Pareto-frontier computation, full capability model, or a strategic interaction. |
-
 | `StorageUpgrade.lean` | Delayed activation, purchase-round accounting at the old cap, fixed-schedule affordability and resource monotonicity, constant-surplus accumulation, and isolated break-even and tie conditions. | No verification of the Python transition, dynamic program, choice of purchase date, strategic response, or competitive survival. |
-
 | `ProportionalGoal.lean` | Exact natural-number ceiling/complementary-floor budget accounting; one-step dominance and finite exact-floor replay for available-budget and net-flow denominators. | Supplied common capability-dependent income, maintenance, research and purchase schedules; no refinement to Python, optimization certificate, or strategic outcome. |
-
 | `ContractCommitment.lean` | Cleared project incentives, strict and tied contribution thresholds, both-party funding guards, specified entry and lone-offer cash comparisons, financially separate delivery. | Fixed stipulated payoffs and expected losses; no computation or proof of the full game’s equilibria. |
-
 | `PartnerRenewal.lean` | Type-blind partner sign/tie tests, focal delivery thresholds, identical public histories under both objectives, equal-receipt and liquidity controls. | Supplied return schedules and common menus; no proof of solver equivalence, estimation, or inference about latent motives. |
-
 | `NoisyRenewal.lean` | Positive signal masses, receiver posterior threshold, fixed-rule actor thresholds, directional separation and pooling comparisons. | Interior noise, type-blind rules, common material reward, supplied mass and utility assumptions. No proof of the complete Bayesian game or Python enumeration. |
 
 The handwritten proofs, the bridge to rational growth factors, and the precise

@@ -1,0 +1,37 @@
+# Project status and source snapshots
+
+**Consolidation cutoff: 8 December 2026, 10:20 UTC.** This is a fixed
+research citation cutoff, not a live tally or a merge of development histories.
+For the argument and its evidence boundaries, read the
+[research synthesis](research-synthesis.md). For what was checked, see the
+[verification record](validation.md#synthesis-and-formatting-review).
+
+| Track | Exact source revision used | Scope at cutoff |
+| --- | --- | --- |
+| Main | [`b83447b`][main] | Core through CP008, costly verification. |
+| Numbered research | [`7d66ce0`][numbered] | CP009–CP084, separately registered in the [pinned archive manifest][manifest]. |
+| Objective identification | [`892e917`][id1] ([PR 1][pr1]) | CP-ID01; open at cutoff, not main. |
+| Robust identification | [`945c075`][id2] ([PR 2][pr2]) | CP-ID02 plus overlapping CP-ID01 history; open at cutoff, not main. |
+| Historical project audit | [`701d6c4`][audit] | Dated review of earlier snapshots, including research through CP022. |
+
+The research registry gives exact file hashes, sizes and Lean audit membership.
+The [recorded formal report](../formal/verification/report.json) is authoritative
+for the main theorem count. Do not combine counts across overlapping
+histories. The [research studies landing page](../studies/README.md)
+points to the pinned index without importing any archives into main.
+
+[Historical prompts](../prompts/README.md) document what was proposed at each
+stage. They are not a current priority queue. The one recommendation after
+the [synthesis](research-synthesis.md#4-the-unresolved-competitive-selection-question)
+is a bounded, reviewable design for a dynamic renewal comparison. It has not
+been executed. No project-generated empirical validation or completed dynamic
+competitive-selection test is claimed.
+
+[main]: https://github.com/eidolon1222/competition-and-purpose/tree/b83447ba007d94e6e3aaf129c17ebe61d222c54b
+[numbered]: https://github.com/eidolon1222/competition-and-purpose/tree/7d66ce0d13dfdfd1b43040aeaf24d2f8cad40726
+[manifest]: https://github.com/eidolon1222/competition-and-purpose/blob/7d66ce0d13dfdfd1b43040aeaf24d2f8cad40726/studies/archives.json
+[id1]: https://github.com/eidolon1222/competition-and-purpose/tree/892e917e54d5466247a321c2eb995392969bebd9
+[id2]: https://github.com/eidolon1222/competition-and-purpose/tree/945c075b2615de33dd3f38788cf18d1b81554dd9
+[pr1]: https://github.com/eidolon1222/competition-and-purpose/pull/1
+[pr2]: https://github.com/eidolon1222/competition-and-purpose/pull/2
+[audit]: https://github.com/eidolon1222/competition-and-purpose/tree/701d6c41b5660264de6f73ca5fd9f982c279972f

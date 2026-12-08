@@ -2,11 +2,17 @@
 
 This roadmap uses completion criteria rather than promised dates. The project begins as a reproducible research foundation. Developing a justified model and obtaining relevant evidence remain research tasks.
 
-## Current position: version 0.8
+## Current position
 
-The initial question and selection baseline are established. Milestone 2 is partly implemented: the new [exact allocation model](investment-model.md) chooses research actions, reports resource/capability frontiers, and checks recurring-spending constraints against an independent exhaustive oracle. It remains a deterministic planning problem with an abstract task score, rather than competing agents with fully specified terminal objectives.
+Main contains a reproducible baseline, shared investment and storage choices,
+commitment and renewal games, noisy and mixed evidence, and costly verification.
+The separate research and identification tracks are listed in
+[project status](project-status.md); they are not merged into main.
 
-Both planners can now [buy storage under common rules](updates/002-removable-storage.md). This removes part, but not all, of the fixed-bottleneck zero-cost region. The [goal-share comparison](updates/003-proportional-purpose.md) shows why keeping a share of cash is different from keeping a share of new income. The [shared-commitment game](updates/004-shared-commitment.md) distinguishes a contract that can fund cooperation, a contract players actually choose, and a financially separate public contribution. The [renewal test](updates/005-voluntary-renewal.md) shows when delivery receives a material return and when the same public outcome is achievable with different motives. The [noisy reputation test](updates/006-noisy-reputation.md) replaces direct observation with imperfect reports and case-consistent inference. The [exact mixed extension](updates/007-mixed-reputation.md) adds partial pooling and retains disconnected support. [Costly verification](updates/008-costly-verification.md) makes the evidence choice explicit and separates upgrade cost, affordability, and the role of equilibrium selection. Next we compare upgrade value at matched delivery behavior. See the [research agenda](research-agenda.md) and [latest continuation prompt](../prompts/README.md).
+The [synthesis](research-synthesis.md) consolidates the completed work.
+Its single recommendation is to specify and challenge a small dynamic
+renewal design before coding it. The milestones below are criteria, not
+promises or automatic tasks. See the [design prompt](../prompts/consolidation-next-design.md).
 
 ## Milestone 0 — Establish the question and audit trail
 

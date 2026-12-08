@@ -1,5 +1,7 @@
 # Start here: a student's guide
 
+Read the [research synthesis](research-synthesis.md) for the project’s argument and [project status](project-status.md) for which studies are on each branch. This guide introduces the original models.
+
 ## What are we trying to find out?
 
 Imagine two organizations with the same initial resources. Both can invest in becoming more capable.
@@ -202,7 +204,7 @@ Both paths reach the same next resource and capability state. The goal spending 
 
 Now remove the storage limit. The zero-goal path can keep 5, while the goal-spending path keeps 4. The one-unit difference becomes a genuine opportunity cost.
 
-That is why the next task asks whether a capable planner could buy more storage. A favorable example that disappears once this option is available has taught us which assumption was doing the work.
+That motivated the [shared storage-upgrade study](updates/002-removable-storage.md). Giving both planners the option broke some but not all favorable ties, showing which outcomes depended on the storage limit.
 
 ### What the eight-round results say
 
@@ -230,4 +232,4 @@ Each exported frontier endpoint has a **witness**: the actual sequence of resear
 
 > We replaced assumed growth costs with an exact finite investment problem. Recurring purpose spending has a positive resource cost with unlimited storage, but it can use otherwise discarded surplus under fixed bottlenecks. We have not shown that those bottlenecks are permanent or that the resulting plans survive competition.
 
-The [detailed update](updates/001-investment-frontier.md) separates proof, computation, and limitations. The [research agenda](research-agenda.md) explains what would make the project more substantial, and the [prompt index](../prompts/README.md) contains the next executable research task.
+The [detailed update](updates/001-investment-frontier.md) separates proof, computation, and limitations. The [research agenda](research-agenda.md) explains what would make the project more substantial, and the [prompt index](../prompts/README.md) separates historical continuations from the recommended design task.

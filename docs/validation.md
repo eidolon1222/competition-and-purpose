@@ -1,9 +1,70 @@
 # Verification record
 
-**Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.9.0.
+This record distinguishes checks performed for the consolidation from
+earlier model verification. [Project status](project-status.md) fixes the
+source revisions. It is not a claim that the assembled models are
+empirically valid.
 
-This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
+## Synthesis and formatting review
 
+**8 December 2026; documentation only.** The source cutoff, branch
+distinctions and authoritative records are in [project status](project-status.md).
+The review did not rerun every research optimizer, alter an archive
+or integrate the identification branches.
+
+- Compared maintained Markdown sources, repaired broken math delimiters
+  and a split formalization table, and checked internal link targets
+  and headings. The dated audit copy is labeled and points to its
+  original snapshot. Formula contents and historical validation entries
+  are preserved; the new prose states the positive-factor and interior
+  share assumptions for strict changes, and distinguishes a rate from
+  a resource amount.
+- Checked source values from the core storage and renewal examples and
+  the two identification notes, with exact arithmetic for the displayed
+  derivations. Independently replayed the pinned CP027, CP049, CP054
+  and CP084 archive certificates. CP010 and CP015 comparisons were
+  checked against their original cases and the dated audit. No optimizer
+  was rerun for the consolidation.
+- Checked the recorded main formal count against
+  [the actual report](../formal/verification/report.json) and verified the
+  archived CP009–CP084 range, sizes and checksums from the pinned registry.
+  This is provenance verification, not a fresh local build of main.
+- Inspected hosted results from the exact published source heads:
+  [main](https://github.com/eidolon1222/competition-and-purpose/actions/runs/47680444765),
+  [numbered CP084](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48034244783),
+  [CP-ID01](https://github.com/eidolon1222/competition-and-purpose/actions/runs/47651637288)
+  and [CP-ID02](https://github.com/eidolon1222/competition-and-purpose/actions/runs/47662254575).
+  Those are historical source checks, not checks for the consolidation
+  itself. See the consolidation pull request for its own check run and
+  rendered-page verification.
+
+### Known archived CP020 iterator defect
+
+The [unchanged CP020 archive](https://github.com/eidolon1222/competition-and-purpose/blob/7d66ce0d13dfdfd1b43040aeaf24d2f8cad40726/studies/archives/competition-purpose-cp020-attempt-lineage.zip)
+has an interface edge case in `attempts.py`, `snapshot`: the day
+validation consumes a one-pass iterable before the later sort. In the
+unpacked archive, this reproducible comparison gives one attempt
+for the list, but zero for the generator:
+
+```python
+from attempts import ev, snapshot
+events = [ev("claim", "attempt", 0, "issue")]
+print(snapshot("A", {"claim"}, events, 0)["attempts"])
+print(snapshot("A", {"claim"}, (e for e in events), 0)["attempts"])
+```
+
+The published fixtures use re-iterable collections. The eight
+archive tests and independent fixture replay still passed; the edge
+case does not overturn those results. A separate versioned repair
+should make list and generator inputs agree and preserve the original
+archive provenance. This documentation change does not repair it.
+
+## Historical records
+
+The dated entries below preserve their original claims and scope.
+**Original record date:** 6 December 2026. **Baseline:** 0.1.0.
+**Extension at that recording:** 0.9.0. Per-revision results remain
+available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 ## Costly verification (version 0.9)
 

@@ -1,6 +1,6 @@
 # Research agenda: from a baseline to a defensible contribution
 
-**Owner:** eidolon1222. **Advisor workflow:** [working agreement](advisory-protocol.md). **Latest executable task:** [prompt index](../prompts/README.md).
+**Owner:** eidolon1222. **Advisor workflow:** [working agreement](advisory-protocol.md). **Current recommendation:** [review a dynamic renewal design](../prompts/consolidation-next-design.md). The [synthesis](research-synthesis.md) explains the decision; [project status](project-status.md) records the source cutoff.
 
 The aim is to discover conditions under which competitive pressures make alternative purposes costly, irrelevant, compatible with growth, or sustainable through interaction. It is an open investigation. Neither defending nor refuting Land is an acceptance criterion.
 
@@ -78,7 +78,7 @@ Replace a known capacity-opening date with a specified stochastic event. Both pl
 
 ### F. Can commitment remain useful when competitors can copy it?
 
-**First interacting baseline completed.** See [shared commitment](updates/004-shared-commitment.md). The [voluntary renewal baseline](updates/005-voluntary-renewal.md) already gives the other player a concrete renewal decision. The [noisy-evidence model](updates/006-noisy-reputation.md) makes renewal depend on consistent report beliefs. The [partial-pooling result](updates/007-mixed-reputation.md) checks mixed equilibrium support without rounding it onto a grid. The [costly verification comparison](updates/008-costly-verification.md) shows why even better evidence need not justify a fee independently of continuation selection. The [next executable prompt](../prompts/008-next-research-step.md) compares technologies at the same underlying delivery behavior.
+**First interacting baseline completed.** See [shared commitment](updates/004-shared-commitment.md). The [voluntary renewal baseline](updates/005-voluntary-renewal.md) already gives the other player a concrete renewal decision. The [noisy-evidence model](updates/006-noisy-reputation.md) makes renewal depend on consistent report beliefs. The [partial-pooling result](updates/007-mixed-reputation.md) checks mixed equilibrium support without rounding it onto a grid. The [costly verification comparison](updates/008-costly-verification.md) shows why even better evidence need not justify a fee independently of continuation selection. The [separate numbered research archive](../studies/README.md) continues with matched behavior. The remaining priority is the dynamic comparison, not another verification extension.
 
 This is the main transition to an interacting game.
 

@@ -4,15 +4,15 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: version 0.9 — costly verification choice.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Start with the [research synthesis](docs/research-synthesis.md).** It explains the strongest results, counterexamples and limits. [Project status](docs/project-status.md) distinguishes main, the separate numbered archives and the open identification PRs.
 
 ## Start here
 
-1. Read the [student guide](docs/student-guide.md) for a plain-language introduction.
+1. Read the [student guide](docs/student-guide.md) for a plain-language introduction or go straight to the [synthesis](docs/research-synthesis.md).
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Read the [latest research update](docs/updates/008-costly-verification.md), [research agenda](docs/research-agenda.md), and [detailed next-task prompt](prompts/008-next-research-step.md).
+5. Browse the [studies](studies/README.md) and [research agenda](docs/research-agenda.md), then read the [one recommended design task](prompts/consolidation-next-design.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -34,12 +34,14 @@ Let `p` be the share of an intelligence-prioritizing type and let `w_L`, `w_G` b
 p_next = p * w_L / (p * w_L + (1 - p) * w_G)
 ```
 
-The alternative-purpose type has a recurring cost `c` and an assumed compensating benefit `b`:
+The alternative-purpose type has a recurring cost rate `c` and an assumed compensating benefit rate `b`, normalized to the same resource base. The growth factor multiplies resources; it is not itself a cash amount:
 
 ```text
 w_L = 1 + r
 w_G = 1 + r - c + b
 ```
+
+For an interior initial share, the three cases are:
 
 | Scenario | Assumption | Expected baseline behavior |
 | --- | --- | --- |
@@ -47,7 +49,9 @@ w_G = 1 + r - c + b
 | Neutral | `c = b` | Relative shares remain constant. |
 | Purpose-favoring | `b > c` | The alternative-purpose type gains share. |
 
-**The benefit is an input, not a discovery.** These three cases check the model and identify its boundary. They do not show that a real institution can generate the benefit. The investment extension below derives a resource cost from actual choices; cooperation and strategic interaction remain later milestones.
+At an initial share of zero or one the share stays at that boundary, since this model has no entry.
+
+**The benefit is an input, not a discovery.** These three cases check the model and identify its boundary. They do not show that a real institution can generate the benefit. The investment extension below derives a resource cost from model choices. The subsequent commitment and renewal models add strategic interaction without closing the dynamic selection loop.
 
 A separate repeated-game calculation illustrates when restraint can be sustained in an indefinitely repeated Prisoner's Dilemma. It does not establish that a real population will coordinate, that preferences change, or that all competitive pressures can be controlled.
 
@@ -136,6 +140,6 @@ This foundation was developed with AI assistance. The owner should understand an
 
 The primary reading is Land's *Against Orthogonality* (2013), considered alongside the orthogonality and instrumental-convergence literature. See the [annotated bibliography](bibliography/README.md) for source links and limitations.
 
-The next contribution tests how much the value of verification depends on comparing different underlying delivery behavior. Follow the [latest continuation prompt](prompts/README.md) for the next executable task.
+The [synthesis](docs/research-synthesis.md) explains why the remaining question is dynamic. The [prompt index](prompts/README.md) separates historical continuations from the one recommended design task.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. No publication license has been selected for this initial research draft.
