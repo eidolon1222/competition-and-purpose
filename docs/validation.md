@@ -5,6 +5,11 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP079: Constraint ablations for forced exposure (8 December 2026)
+
+- The [registered archive](../studies/README.md#cp079-constraint-attribution) preserves 24 exact solves and five audited Lean 4.19.0 declarations.
+- Rebuilds the ordered matrix independently for six sets of constraints, checks both exact duals and the predecessor controls, and discloses non-target overage in selected witnesses. Local optimizer replay is separate from hosted certificate replay.
+
 ## CP078: Forced overage identities (8 December 2026)
 
 - The [registered archive](../studies/README.md#cp078-exposure-identities) preserves 32 exact solves and four audited Lean 4.19.0 declarations.

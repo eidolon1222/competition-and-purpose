@@ -764,5 +764,16 @@
     "sha256": "27ae184751dcf1b959005d0c529051cbc836c8e3ad6651ac2a4d5bb0e321cd67",
     "theorems": 4,
     "title": "exposure-identities"
+  },
+  {
+    "archive": "competition-purpose-cp079-constraint-attribution.zip",
+    "bytes": 65092,
+    "lean_audit": "AttributionAudit",
+    "lean_source": "AttributionFormal",
+    "prompt_member": "prompts/079-next-research-step.md",
+    "run": "079",
+    "sha256": "1bfa240e71e1ded45816520bf1060b875f80eee411ecbbb4d17c486583c69858",
+    "theorems": 5,
+    "title": "constraint-attribution"
   }
 ]

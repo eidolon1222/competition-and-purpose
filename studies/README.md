@@ -699,3 +699,12 @@ then separate unavoidable identities on the minimum-total
 face from what can be changed by lifting that total limit.
 Exact finite policies and four Lean declarations; not empirical.
 [Next: isolate the force behind the identified exposure](../prompts/078-next-research-step.md).
+
+
+## CP079: constraint attribution
+
+At the tighter world-mean guard, keep the hard target fixed
+and relax the pooled, easier-slice, or peak restrictions.
+Certify all 24 individual solves and disclose distributional
+changes without treating witnesses as unique or empirical.
+[Next: recover the target-relief frontier](../prompts/079-next-research-step.md).
