@@ -1019,3 +1019,14 @@ The archive reproduces 2,880 held path records and the exact timing
 and recipient comparisons. The packed table, both replay receipts,
 seven focused Python checks and eight local Lean proofs do not compute
 strategic entry or actual payments.
+
+## CP116: pure disclosure strategy
+
+[Result and limits](../docs/delivery-finance-disclosure-strategy.md) ·
+[Executable archive](archives/competition-purpose-cp116-disclosure-strategy.zip) ·
+[Next prompt](../prompts/116-next-research-step.md).
+
+The archive reproduces all 1,080 arm rows, exact weak pure filing
+and same-pair cash-qualification masks, complete work option sets,
+and the independently checked coherent outcome vectors. It does
+not choose an equilibrium or estimate observed take-up.

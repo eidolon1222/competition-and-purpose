@@ -5,6 +5,16 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP116: exact disclosure strategy (9 December 2026)
+
+- [Pure filing replay](delivery-finance-disclosure-strategy.md) checks
+  1,080 arm rows and all 1,522 coherent within-pair outcome vectors
+  without changing the registered physical paths. The independent
+  checker matches both exact binary masks and the outcome digest.
+- Six focused Python tests and seven exact local Lean declarations.
+  Conditional cash parity is kept separate from ex ante parity;
+  no claim of mixed equilibrium, actual selection or causal effects.
+
 ## CP115: matched disclosure ledger (9 December 2026)
 
 - [Literal replay](delivery-finance-disclosure-ledger.md) retains

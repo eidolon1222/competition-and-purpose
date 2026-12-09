@@ -2,15 +2,16 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 115: solve the pure filing game](115-next-research-step.md).
+**Latest:** [Prompt 116: preregister a matched public-signal control](116-next-research-step.md).
 
-**Completed addition:** [CP115: matched disclosure ledger](../docs/delivery-finance-disclosure-ledger.md).
+**Completed addition:** [CP116: credit disclosure filing and work support](../docs/delivery-finance-disclosure-strategy.md).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
 | After increment | Next task | Status |
 | --- | --- | --- |
-| 115: matched disclosure ledger | [Solve the pure entry and work comparison](115-next-research-step.md) | Next |
+| 116: exact credit disclosure support | [Preregister a matched public-signal control](116-next-research-step.md) | Next |
+| 115: matched disclosure ledger | [Solve the pure entry and work comparison](115-next-research-step.md) | Completed by increment 116 |
 | 114: disclosure design | [Replay the literal matched filing and award ledger](114-next-research-step.md) | Completed by increment 115 |
 | 113: optional-credit support | [Preregister finance disclosure and entry](113-next-research-step.md) | Completed by increment 114 |
 | 112: optional advance ledger | [Solve all optional-credit support intervals](112-next-research-step.md) | Completed by increment 113 |

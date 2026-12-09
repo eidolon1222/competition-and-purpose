@@ -1039,5 +1039,16 @@
     "sha256": "1cbfe89ea49fbb9ecfe932eb48acce53fbd059cf078ae539db5307d1889fb961",
     "theorems": 8,
     "title": "disclosure-ledger"
+  },
+  {
+    "archive": "competition-purpose-cp116-disclosure-strategy.zip",
+    "bytes": 39712,
+    "lean_audit": "FinanceEntryAudit",
+    "lean_source": "FinanceEntry",
+    "prompt_member": "prompts/116-next-research-step.md",
+    "run": "116",
+    "sha256": "dfe1208670581c4d25ad73e8b60708660756d44978b03e65986b1a9a84e7f629",
+    "theorems": 7,
+    "title": "disclosure-strategy"
   }
 ]
