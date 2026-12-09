@@ -5,6 +5,17 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP111: voluntary delivery credit design (9 December 2026)
+
+- The [design](optional-delivery-advance-protocol.md) and [lock](optional-delivery-advance-protocol.json)
+  freeze the role-symmetric ex ante allow/refuse flag, exact automatic
+  control, unchanged work fallback, role-local credit and phase ordering.
+- Design checks cover upstream ZIP/member pins, physical and strategic
+  dimensions, recipient-moment and interval encoding size, and exact
+  tie lifts. The existing Python, CLI, Lean and archive replays remain
+  required regression gates. This design adds no execution, new Lean
+  declaration, optional equilibrium result, or observed price.
+
 ## CP110: exact priced pure-support intervals (9 December 2026)
 
 - [Interval solve](priced-delivery-advance-support.md): exact 80 rows,
