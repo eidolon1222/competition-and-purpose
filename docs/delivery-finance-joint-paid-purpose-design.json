@@ -1,0 +1,548 @@
+{
+  "acceptance": {
+    "archive_uncompressed_max_bytes": 1600000,
+    "design_scope": "JSON lock, prose, validation note, README and next prompt/index only; existing Python and Lean verification only.",
+    "independent": "Construct literal Bernoulli/tape outcome matrices directly from CP118, independently solve bounded rational linear inequalities for all one/two-cue candidates including strict boundary and inverse witnesses; check matched frames, exact affine projections and every claim and null.",
+    "local_cold_max_seconds": 810,
+    "max_workers": 4,
+    "no_claim": [
+      "new grid solved in CP123",
+      "empirical effects",
+      "equilibrium selection",
+      "repeated purpose or survival",
+      "whole-market welfare",
+      "novelty",
+      "Land verdict"
+    ],
+    "predecessor_replay": "Replay all 1,480 CP120 pure policy pairs including 1,426 strict flags; match maximum_cash receipt index 1 [path count, recurrence mask, joint mask, sha256 canonical 21-field-window projection] in all 15 windows. Prove CP120 maximum-cash actions belong to each CP119 objective-maximizer set, not equality with that full set. Match literal CP118 packets and CP122 scalar projections.",
+    "strongest_objection": "Held work tie-breaker, payoff knowledge, fixed slot and one-shot model suppress strategy adaptation, growth and repeated selection; expected parity may average losses on exactly the paths that pay purpose."
+  },
+  "controls": [
+    {
+      "id": "same_policy_expected_not_pathwise",
+      "kind": "synthetic_readout",
+      "mass": [
+        "1/2",
+        "1/2"
+      ],
+      "paths": [
+        {
+          "cash_c": "6",
+          "cash_p": "5",
+          "paid": 1
+        },
+        {
+          "cash_c": "6",
+          "cash_p": "7",
+          "paid": 0
+        }
+      ],
+      "want": {
+        "D": "0",
+        "J": "0",
+        "Q": "1/2",
+        "R": "1/2",
+        "all_qualifies": true,
+        "each_z_shared_qualifies": false
+      }
+    },
+    {
+      "id": "marginals_and_global_hull_fail",
+      "kind": "synthetic_disconnected_policy_support",
+      "point_in_hull_not_supported": [
+        "0",
+        "1/4"
+      ],
+      "support": [
+        [
+          "-1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "0"
+        ]
+      ],
+      "want": {
+        "cash_marginal_pass": true,
+        "joint_pass": false,
+        "paid_marginal_pass": true
+      }
+    },
+    {
+      "id": "slice_policy_switch_fails",
+      "kind": "synthetic_two_policy_support",
+      "policies": [
+        [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "-1",
+            "1"
+          ]
+        ],
+        [
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ]
+      ],
+      "want": {
+        "same_policy_every_slice": false,
+        "separate_slice_exists": [
+          true,
+          true
+        ]
+      },
+      "windows": [
+        "z0",
+        "z1"
+      ]
+    },
+    {
+      "id": "zero_purpose_tie",
+      "kind": "synthetic_designated_all_abstain",
+      "path": {
+        "cash_c": "6",
+        "cash_p": "6",
+        "paid": 0
+      },
+      "want": {
+        "D": "0",
+        "J": "0",
+        "Q": "0",
+        "R": "1",
+        "joint_pass": false
+      }
+    },
+    {
+      "after": {
+        "cash_A": [
+          "6",
+          "6"
+        ],
+        "cash_B": [
+          "5",
+          "7"
+        ],
+        "paid_A": [
+          0,
+          0
+        ],
+        "paid_B": [
+          1,
+          0
+        ],
+        "purpose": "B",
+        "t": [
+          1,
+          0
+        ]
+      },
+      "before": {
+        "cash_A": [
+          "5",
+          "7"
+        ],
+        "cash_B": [
+          "6",
+          "6"
+        ],
+        "paid_A": [
+          1,
+          0
+        ],
+        "paid_B": [
+          0,
+          0
+        ],
+        "purpose": "A",
+        "t": [
+          0,
+          1
+        ]
+      },
+      "id": "mirror",
+      "kind": "synthetic_readout",
+      "want": {
+        "D": "0",
+        "J": "0",
+        "Q": "1/2",
+        "R": "1/2"
+      }
+    },
+    {
+      "box": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "false_corner_hull_point": [
+        "1/2",
+        "1/2"
+      ],
+      "id": "bilinear_tripwire",
+      "kind": "synthetic_geometry",
+      "map": [
+        "(x+y)/2",
+        "x*y"
+      ],
+      "max_second_at_first_half": "1/4",
+      "want": "must not classify hull point as attainable"
+    }
+  ],
+  "design_only": true,
+  "frame": {
+    "axes": {
+      "arms": [
+        "true",
+        "placebo",
+        "neither"
+      ],
+      "credit_probability": [
+        "0",
+        "1/2",
+        "1"
+      ],
+      "filing_fee_quarters": [
+        2,
+        6,
+        9,
+        12
+      ],
+      "finance_fee_quarters": [
+        0,
+        2,
+        4
+      ],
+      "objective_weights": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "placebo_probability": "1/2",
+      "work_cash": [
+        2,
+        3
+      ]
+    },
+    "commitments": [
+      "Both vendors have the same menu, costs, budget rules, filing opportunity and work information.",
+      "One slot, held hidden fair independent priority t, filing fees paid by every filer.",
+      "Include all CP122 support cells, including weak ties; no strict mixed-support filter.",
+      "Filing: product of private independent Bernoulli draws on the active arm cue only; independent of hidden tapes conditional on this cue.",
+      "Work: both public bits z,s; no losing filing or ticket information; held own objective then max own cash then decline/base/add-on.",
+      "Both vendors may choose the physical add-on. Do not remove any action from cash-only seller."
+    ],
+    "designated_purpose_rows": {
+      "arm_rows": 864,
+      "balanced_settings": 96,
+      "cash_only_control_rows": 216,
+      "endpoint_settings": 192,
+      "orientation_mirror": [
+        0,
+        3,
+        4,
+        1,
+        2
+      ]
+    },
+    "held_cp122_counts": {
+      "active_cues": 1560,
+      "arm_rows": 1080,
+      "balanced": 120,
+      "cells": 2176,
+      "endpoints": 240,
+      "physical": 360,
+      "strict_pure_pairs": 1426,
+      "weak_pure_pairs": 1480
+    }
+  },
+  "geometry": {
+    "attainment": "Lift points or feasible parameters back to exact probabilities, verify original Nash conditions and all chosen windows under the same packet replay.",
+    "closed_support": "Use each closure only in complete support: prove equality of finite union of closures with closed Nash set; independently check both endpoint-deviation inequalities over every closed cell. Keep original endpoint flags and origin IDs.",
+    "dependent_windows": "Tag each tuple of closed cells with a single policy box; all window readouts are affine on that same box. Do not choose separate policy parameters by window.",
+    "preregistered_premise": "At most one free probability per held active cue cell; verify all cells as a structural gate before any new joint result.",
+    "reachable_sets": "Normalize weights; within a cell tuple use exact affine image and rational feasibility, point/segment/parallelogram including degenerate; union across tuples without taking global hull.",
+    "strict_handling": "impose all target D>=0 first, then maximize common lower bound on target Q; feasibility with strictly positive exact optimum qualifies; for universal require no counterexample D<0 or Q=0.",
+    "unexpected_two_free": "Retain exact multiaffine parametrization and source cell, give obstruction receipt; no corner hull or complete-result claim. Exact joint bilinear feasibility requires separately preregistered certified semi-algebraic treatment, or an independently proved affine reduction."
+  },
+  "parent": {
+    "commit": "e98ac0c88e372fb8b23f17c1c27bdbe2fc6b0330",
+    "continuation": {
+      "bytes": 4605,
+      "path": "prompts/122-next-research-step.md",
+      "sha256": "42b83038d7550feddbbf33c389f6fb26e049f3b897a2a611631be481ac95fe2c"
+    },
+    "cp118": {
+      "bytes": 24013,
+      "members": {
+        "HELD.bin": {
+          "bytes": 14400,
+          "sha256": "faa3659b70392623b59a5b284e8bc9d0efe30b963f7ff2654eeaafa6c50e562b"
+        },
+        "SIGNALS.bin": {
+          "bytes": 432,
+          "sha256": "586d10842650d51a2945b564e4d635659648440eb5662497a8bbafb42af0a0f0"
+        },
+        "replay118.py": {
+          "bytes": 14956,
+          "sha256": "f1cacdeb499f350777bef63f2ceb6ebf33889276519f2573c1a25aec1152c6ff"
+        }
+      },
+      "path": "studies/archives/competition-purpose-cp118-public-signal-ledger.zip",
+      "sha256": "561b405ce4600c8857c039a74c910b76d522a649559f7e32a5a18279efa0dcfb"
+    },
+    "cp119": {
+      "bytes": 66580,
+      "members": {
+        "METRICS.jsonl": {
+          "bytes": 421738,
+          "sha256": "baa49e0a2a843f46e9e573e2798b8de84d3ebff769a31a28c3a8ea46563a4d96"
+        },
+        "ROWS.jsonl": {
+          "bytes": 289196,
+          "sha256": "45fbe9f31af763c82cb3c87a044be25a3b4516c9703cec212905ce1f8d8a1c46"
+        },
+        "solve119.py": {
+          "bytes": 17039,
+          "sha256": "8e98d453ddeb50f555a68d94b571bfad303146964f712821f3967f212863be44"
+        }
+      },
+      "path": "studies/archives/competition-purpose-cp119-public-signal-support.zip",
+      "sha256": "c79aece28c226bbbbf7d6a32eb3f8a69e051c228886c9ca115c7ec3f471e30cb"
+    },
+    "cp120": {
+      "bytes": 53521,
+      "members": {
+        "LOCK.json": {
+          "bytes": 5111,
+          "sha256": "02d32f5fe1327743d8f1caae7533abf1bb24f7bb5db98795a0b07c96502e47ee"
+        },
+        "REPORT.json": {
+          "bytes": 158184,
+          "sha256": "670718d878a85663572c90475c4d30424bc3bed41979fe02265da8f4520b34f3"
+        },
+        "SENSITIVITY.jsonl": {
+          "bytes": 499894,
+          "sha256": "fbfa2d8727295488ca57785269d5ec086c2aa4a495b89bd9f8da5628ae6d09e3"
+        },
+        "solve120.py": {
+          "bytes": 12303,
+          "sha256": "628dc72a32cb405b18d11c32978b2940d1d8d2a900565d10b851fd0b525515b7"
+        }
+      },
+      "path": "studies/archives/competition-purpose-cp120-tie-sensitivity.zip",
+      "sha256": "7bee8fda15db1bc52b302bc77bd223b1b61513947cc0fc8c9b8f30a4f2fcc0b8"
+    },
+    "cp121_design": {
+      "bytes": 6323,
+      "path": "docs/delivery-finance-mixed-filing-design.json",
+      "sha256": "82a1a2d536445b83e773eea945ee55c6bdf6d31c4d05948e155408d5bc8d6ef2"
+    },
+    "cp122": {
+      "bytes": 42510,
+      "members": {
+        "DESIGN.json": {
+          "bytes": 6323,
+          "sha256": "82a1a2d536445b83e773eea945ee55c6bdf6d31c4d05948e155408d5bc8d6ef2"
+        },
+        "INDEPENDENT.json": {
+          "bytes": 412,
+          "sha256": "84b076ed361268c6813dd346bbebc6be591c813c379fa07b43984c526fe25a0a"
+        },
+        "MIXED.jsonl": {
+          "bytes": 650748,
+          "sha256": "f47b4da0661e57f92fc6ab54271d686988e50e892019b853829b3d0f86cc25bf"
+        },
+        "REPORT.json": {
+          "bytes": 9208,
+          "sha256": "1fe2138b689784e42a3a25ed1e37ccce0306df3b087d5c8cfd159b18ee7d969f"
+        },
+        "solve122.py": {
+          "bytes": 16175,
+          "sha256": "3c28b73488598d8908496b36b5d23758033af29ac5ca7b612f44237c885d8c32"
+        }
+      },
+      "path": "studies/archives/competition-purpose-cp122-mixed-filing.zip",
+      "sha256": "4014cb42cf6e01cd93f5c2ba520f1b2d2263dd98306e661e4929e1b225ddeba2"
+    },
+    "successful_actions": 48387087557,
+    "tree": "6aa13ca8fed454d15de910392202552cac813d24"
+  },
+  "readout": {
+    "canonical": [
+      "D = E(C_purpose - C_cash)",
+      "Q = P(I = 1)"
+    ],
+    "cash": "C_i = (work_wallet_i + reserve_wallet_i)/4 from CP118 terminal packet quarter units; actual fees and settlement already posted; do not double count",
+    "cash_only": {
+      "D": null,
+      "Q_designated": 0,
+      "qualifier": null,
+      "retain": "literal terminal wallets, realized award and physical paid add-ons"
+    },
+    "categories": [
+      "no support or inactive: null (never zero)",
+      "every coherent policy qualifies",
+      "some but not all qualify",
+      "none qualify"
+    ],
+    "comparisons": [
+      "mixed versus maximum-cash pure restriction",
+      "true versus placebo",
+      "placebo versus neither",
+      "true versus neither"
+    ],
+    "diagnostics": [
+      "R = P(C_purpose >= C_cash)",
+      "J = P(I = 1 and C_purpose >= C_cash)",
+      "P(C_purpose > C_cash)",
+      "P(C_purpose = C_cash)",
+      "both vendors' physical paid-add-on probability",
+      "both vendors' expected cash",
+      "expected filings and award identities from held CP122"
+    ],
+    "paid": "I = 1 exactly when winner is designated positive-weight vendor, selected actual action is add_on, and CP118 reports paid (status 2)",
+    "qualify": {
+      "cash": "D >= 0",
+      "purpose": "Q > 0"
+    },
+    "report": "separate matched added/lost/unchanged qualification, positive/negative/tie margins, marginal-but-not-joint, all/some/none, unconditional versus shared-credit qualification; orientation and endpoints separate"
+  },
+  "schema": "cp123-joint-paid-purpose-design-v1",
+  "window_contract": {
+    "certificates": "keep p_A,p_B for each active prefiling cue, all positive tape weights, conditional normalizers, filing profile, actual winner, selected work and packet IDs",
+    "diagnostics_only": [
+      "z0s0",
+      "z0s1",
+      "z1s0",
+      "z1s1",
+      "z0s0t0",
+      "z0s0t1",
+      "z0s1t0",
+      "z0s1t1",
+      "z1s0t0",
+      "z1s0t1",
+      "z1s1t0",
+      "z1s1t1"
+    ],
+    "endpoint": "true equals neither after constant cue relabel on every physical projection; no separate choice within the constant cue",
+    "joint_target_sets": [
+      "all only",
+      "every active z with one policy",
+      "all plus every active z with one policy"
+    ],
+    "mirror": "swap A/B, weight orientation, p_A/p_B, packet wallets and actions, filing addresses 1/2, invert t; z and s unchanged",
+    "one_active_z": "retain, mark degenerate; do not treat as evidence of across-state robustness",
+    "order": [
+      "all",
+      "z0",
+      "z1",
+      "z0s0",
+      "z0s1",
+      "z1s0",
+      "z1s1",
+      "z0s0t0",
+      "z0s0t1",
+      "z0s1t0",
+      "z0s1t1",
+      "z1s0t0",
+      "z1s0t1",
+      "z1s1t0",
+      "z1s1t1"
+    ],
+    "partition_invariant": "Every active z plus all is equivalent to every active z alone because the same policy unconditional vector is the positive weighted sum of its z conditionals; one active z equals all.",
+    "prespecified_conditionals": [
+      "z0",
+      "z1"
+    ],
+    "primary": [
+      "all"
+    ],
+    "profiles_order": [
+      "neither",
+      "A",
+      "B",
+      "both"
+    ],
+    "tape_keys": [
+      "z",
+      "s",
+      "t"
+    ],
+    "tapes_lex_zst": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "weight_rule": "condition each window on its own positive tape mass; multiply by the same profile probabilities from the one arm policy",
+    "zero_mass": null
+  }
+}

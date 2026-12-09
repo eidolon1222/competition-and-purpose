@@ -1,0 +1,5 @@
+# Empirical continuation after E01
+
+Use only SofiyaGithub, verified as eidolon1222 (266383255), on eidolon1222/competition-and-purpose. Read AGENTS.md, the advisory and research protocols, active notes, the current status and prompt index. Verify the pinned [plan](../docs/payment-timing-plan.md), [result](../docs/payment-timing-evidence.md) and four source releases. Reproduce `python studies/payment_timing.py`. Q2's original CSV repeats Q1 and supplies a column absent from its web preview. Four payer-quarters measure timing only.
+
+Before any effect estimate, seek documentation of one supplier-level linkage with contract, invoice received, due, cash cleared, ordered investment and subsequent actual delivery, including disputes and nonpayment. Specify permitted access, treatment variation, the comparison group and adverse selection checks first. Do not contact a custodian or apply for restricted data without authorization. Stop at a feasibility finding if the join or treatment design fails. Keep H1–H3, actual outcomes and possible motives separate. A validated design would require a new prospective plan, a reproduction record and an indexed next prompt.
