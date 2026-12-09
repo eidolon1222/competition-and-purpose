@@ -1,0 +1,11 @@
+# Payment timing and delivery, empirical design E01
+
+Recorded on 9 December 2026 before extracting the agency's payment rates. The question is whether quicker receipt of contract revenue enables the supplier to fund its next delivery. A causal comparison would need exogenous timing of an otherwise identical payment, linked to subsequent supplier investment or completion. H1 and H2 motivate the question. Neither supplies a motive label for an observed firm.
+
+## One public dataset and a descriptive fallback
+
+Use the UK Department for Science, Innovation and Technology (DSIT) prompt-payment releases. The unit available from the release inventory is a payer reporting quarter. The preselected window is April 2024 through March 2025, four consecutive quarters of one payer. Use the main department's total when available, keep any separately reported entity separate, and identify any definition change. Use the percentages by invoice count paid within five and within thirty days. For each quarter with matching denominators, report the published figures, their difference (days six through thirty), and the complement of the thirty-day rate. Preserve the published precision. Report missing quarters or incompatible definitions explicitly. Do not pool quarterly percentages without invoice counts. If only equivalent monthly rows are available, report those rows separately. No significance test, treatment-effect estimator, or weighting across agencies.
+
+Before interpreting, inspect the release notes, licence, denominator, timing clock, revisions, supplier and contract identifiers, investment fields and completion outcomes. If supplier records are absent, finish with the bounded timing description and a linkage feasibility finding. A narrower timing description cannot establish that an earlier payment caused another order to be completed. The strongest objection is that even linked observed delays could reflect disputed or more complex work, cash constraints, supplier selection, or selection of paid invoices.
+
+Primary discovery source: [DSIT prompt-payment catalogue](https://www.data.gov.uk/dataset/e4fe7ab9-3ee2-429a-886e-19d2b714e412/dsit-prompt-payment-data). Record exact release URLs, published units and a machine-checkable transcription. Keep this track separate from the synthetic vendor ledger.
