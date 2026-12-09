@@ -997,3 +997,14 @@ seller refuses. The 622,080-byte basis is an input to
 [the next strategy prompt](../prompts/112-next-research-step.md), not a
 result about the optional game. No lender take-up or real price is
 inferred. The exact predecessor archives are hydrated from tracked bytes.
+
+## CP113: exact voluntary-credit support
+
+[Result and limits](../docs/optional-delivery-advance-support.md) ·
+[Executable archive](archives/competition-purpose-cp113-optional-support.zip) ·
+[Next prompt](../prompts/113-next-research-step.md).
+
+The archive preserves the exact 829,440-byte cap-one interval table,
+row and base-pair reports, both replay receipts, six focused tests and
+eight standalone Lean statements. Cap-zero flag lifts replay from the
+pinned CP110 table rather than adding duplicated archive data.

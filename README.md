@@ -4,7 +4,9 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: CP112 checks the voluntary-credit ledger. The optional strategy game is not yet solved.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: CP113 solves the voluntary-credit game exactly. No positive fee preserves both repeat add-on delivery and cash parity on the same supported pair.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+
+[CP113's exact strategy comparison](docs/optional-delivery-advance-support.md) shows why refusing can keep a plan in play without sustaining the purpose it was meant to fund.
 
 [CP112's held-path replay](docs/optional-delivery-advance-ledger.md) shows that the same buyer invoice can pay for base work without continuing a paid add-on when the seller refuses credit.
 

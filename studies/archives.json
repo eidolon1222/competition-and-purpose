@@ -1017,5 +1017,16 @@
     "sha256": "8de9fe8df23e5e003c00c8d25d1c23a7b06f09d5f734fb0d9ee119c281fe4ec6",
     "theorems": 10,
     "title": "optional-delivery-ledger"
+  },
+  {
+    "archive": "competition-purpose-cp113-optional-support.zip",
+    "bytes": 31945,
+    "lean_audit": "OptionalSupportAudit",
+    "lean_source": "OptionalSupport",
+    "prompt_member": "prompts/113-next-research-step.md",
+    "run": "113",
+    "sha256": "5ced7303ba3a7bb000c6b1240a923d0c51e00ec83834bde7b06c1f109ccd3714",
+    "theorems": 8,
+    "title": "optional-support"
   }
 ]

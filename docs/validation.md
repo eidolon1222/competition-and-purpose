@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP113: exact voluntary-credit support (9 December 2026)
+
+- [Finite solve](optional-delivery-advance-support.md) reproduces all
+  103,680 automatic intervals, 80 zero-fee mask pairs and their 48/48
+  failure split. The optional game keeps 414,720 logical pair records
+  and all cap-zero lifts. A separate exact upper-envelope oracle matches
+  both decoded streams and every cap-one weak best-reply interval.
+- Six focused Python tests and 25,680 literal endpoint/open-cell checks
+  cover boundary ties, both roles and the frozen named/nonprobe pairs.
+  Eight Lean lemmas audit local arithmetic, not the full game.
+  The registered archive reruns both independent and production receipts.
+
 ## CP112: voluntary delivery credit ledger (9 December 2026)
 
 - [Literal replay](optional-delivery-advance-ledger.md) reconstructs the
