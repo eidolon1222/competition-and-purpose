@@ -17,6 +17,8 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "104": [["solve104.py"], ["hand104.py", "--basis", "BASIS.bin"], ["check_strategy104.py"],
+            ["strategy104-oracle-report-check.py"]],
     "102": [["check_physical.py"], ["check_strategy.py"], ["readout102.py"]],
     "100": [["replay_participation.py"], ["oracle_participation.py"]],
     "098": [["solve_price.py"], ["check_strategy.py"], ["check_paths.py", "--worked", "worked-replayed.json"]],
@@ -162,6 +164,9 @@ def unpack(item, dst):
                     "CP100 registered archive budget exceeded")
         if item["run"] == "102":
             require(len(infos) <= 38, "CP102 registered member budget exceeded")
+        if item["run"] == "104":
+            require(sum(i.file_size for i in infos) <= 1_600_000,
+                    "CP104 registered uncompressed byte budget exceeded")
         seen = set()
         for i in infos:
             p = PurePosixPath(i.filename)
@@ -197,6 +202,25 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
+    if n == "104":
+        refs = {
+            "cp095.zip": HERE/"archives/competition-purpose-cp095-slot-comparison.zip",
+            "cp098.zip": HERE/"archives/competition-purpose-cp098-affine-price.zip",
+            "cp100.zip": HERE/"archives/competition-purpose-cp100-buyer-participation.zip",
+            "cp102.zip": HERE/"archives/competition-purpose-cp102-capability-strata.zip",
+            "protocol.json": ROOT/"docs/buyer-participation-protocol.json",
+            "freeze.json": ROOT/"docs/buyer-strategy-execution.json",
+        }
+        for local, reference in refs.items():
+            target = dst/local
+            require(not target.exists(), f"CP104 cannot shadow published dependency: {local}")
+            target.write_bytes(reference.read_bytes())
+        for archive_member, tracked in (
+            ("CP103.json", "docs/matched-liquidity-record-protocol.json"),
+            ("CP103.md", "docs/matched-liquidity-record-protocol.md"),
+        ):
+            require((dst/archive_member).read_bytes()==(ROOT/tracked).read_bytes(),
+                    f"CP104 protocol drift: {archive_member}")
     if n == "102":
         for local, reference in (
             ("cp098.zip", "competition-purpose-cp098-affine-price.zip"),
@@ -212,6 +236,10 @@ def python_checks(n, dst):
             f"No tests discovered for CP{n}")
     for i, check in enumerate(PYTHON_CHECKS[n]):
         stdout = run([PY, *check], dst, env)
+        if n == "104":
+            receipt = ("SOLVER-REPLAY.txt", "HAND-CHECKED.json",
+                       "strategy104-oracle-receipt.json", "REPORT-REPLAY.txt")[i]
+            require(stdout == (dst / receipt).read_bytes(), f"CP104 receipt differs: {receipt}")
         if n == "102":
             receipt = ("PHYSICAL-CHECK.json", "STRATEGY-CHECK.json", "READOUT.json")[i]
             require(stdout == (dst / receipt).read_bytes(), f"CP102 receipt differs: {receipt}")
@@ -439,8 +467,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100 and CP102 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102 and CP104 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

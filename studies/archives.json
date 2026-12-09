@@ -951,5 +951,16 @@
     "sha256": "4ba34aad6208ff3bd731f9f3dd3adea12c2305fae39f464666ed0ba45a5e8822",
     "theorems": 8,
     "title": "capability-strata"
+  },
+  {
+    "archive": "competition-purpose-cp104-matched-liquidity-record.zip",
+    "bytes": 58122,
+    "lean_audit": "MatchedLiquidityAudit",
+    "lean_source": "MatchedLiquidity",
+    "prompt_member": "prompts/104-next-research-step.md",
+    "run": "104",
+    "sha256": "c9141235943e5b3ca999a96ae66b8f3df23b88d1be4d8a972cea64bdad73e59f",
+    "theorems": 6,
+    "title": "matched-liquidity-record"
   }
 ]

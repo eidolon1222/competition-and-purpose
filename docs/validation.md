@@ -5,6 +5,26 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP104: matched liquidity and report accuracy execution (9 December 2026)
+
+- The [registered archive](../studies/README.md#cp104-matched-liquidity-and-record)
+  contains 7,200 basis records, of which 43/63 match CP102 and 47/59
+  required one bounded traversal of 28,800 base keys with 5,760
+  continuations. All records retain prior six-moment and paid-slope
+  projections, cash-invariant pre-work gate controls on held paths,
+  and explicit enabled/disabled distinctions.
+- The independent oracle replays 544 registered tape keys, 2,176
+  projections, 272 role mirrors, 224 matched cash/gate checks, 68 basis
+  records and the 24 archived CP100 controls. Independent strategy
+  and report code verifies all 120 weak-support/qualification
+  rows, 120 membership contrasts and 192 anchors, with no second
+  physical sweep. Six focused Python tests and six scoped Lean
+  assertions; no general Python correctness or market claim.
+- Cash 5 with accurate reports is the only qualifying common-menu
+  cell, and only under disabled or rising. Same-price fixed and
+  falling never qualify in this block. Expanded menus at cash 5
+  do not change these support and qualifier masks.
+
 ## CP103: matched liquidity and report accuracy design (9 December 2026)
 
 - The [prospective protocol](matched-liquidity-record-protocol.md),

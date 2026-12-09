@@ -925,3 +925,22 @@ and tape. Buyer opening reserves are held fixed, not actual outlay.
 - [Preregistered protocol](../docs/second-renewal-price-protocol.md) and [next prompt](../prompts/098-next-research-step.md)
 - Independently replay the exact certificate with `python solve_price.py`, `python check_strategy.py` and `python check_paths.py --worked WORKED-replay.json` inside the extracted archive. Compare the three text receipts and worked trace, and audit the eight standalone Lean 4.19.0 declarations.
 - In the model, second prices 1/2/3/4/5 yield 156/60/64/0/0 qualifying cell–plan pairs at each purpose weight. The former pair's expected cash and recurrence do not change; at prices 4 and 5 the rival has a strictly better response. This does not identify a real buyer's price, actual market participation, or long-run survival.
+
+
+## CP104 matched liquidity and record
+
+[Exact matched cash × accuracy archive](archives/competition-purpose-cp104-matched-liquidity-record.zip).
+The [CP103 design](../docs/matched-liquidity-record-protocol.md) held
+36 recipes identical across four cells and compared the 48-recipe
+menu only within cash 5. Only cash 5 with accurate records had
+qualifiers: 12 per purposeful profile under disabled and rising,
+zero under fixed/falling. Neither single change from cash 4/noisy
+restored any qualifier; neither larger cash-5 menu changed membership.
+These exact comparisons are not evidence of demand, welfare, survival
+or an identified field effect.
+
+The ZIP contains the independent tape seam, pinned capability basis,
+all weak supports, complete thresholds and masks, verification
+commands, and six scoped Lean audits. Run `python studies/verify.py python`
+and `python studies/verify.py lean` for the published replay.
+[Next: isolate repayable spendable cash](../prompts/104-next-research-step.md).

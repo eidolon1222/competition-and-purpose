@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 103: execute the locked cash × accuracy test](103-next-research-step.md).
+**Latest:** [Prompt 104: preregister a restricted working-capital bridge](104-next-research-step.md).
 
-**Completed addition:** [CP103: matched liquidity and record design](../docs/matched-liquidity-record-protocol.md).
+**Completed addition:** [CP104: matched liquidity and record execution](../studies/README.md#cp104-matched-liquidity-and-record).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -112,6 +112,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 100: buyer opt-out ledger | [Preregister strategic execution under the buyer gate](100-next-research-step.md) | Completed by protocol 101 |
 | 101: capability-stratified execution design | [Execute the locked finite strategy test](101-next-research-step.md) | Completed by CP102 |
 | 102: exact strategy under buyer opt-out | [Preregister matched liquidity and record comparisons](102-next-research-step.md) | Completed by protocol 103 |
-| 103: matched liquidity × record protocol | [Execute the locked finite comparison](103-next-research-step.md) | Recommended |
+| 103: matched liquidity × record protocol | [Execute the locked finite comparison](103-next-research-step.md) | Completed by CP104 |
+| 104: matched liquidity × record result | [Preregister a restricted working-capital bridge](104-next-research-step.md) | Recommended, design-only |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.
