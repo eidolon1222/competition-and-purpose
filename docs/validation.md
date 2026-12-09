@@ -5,6 +5,20 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP105: delivery-only working-capital design (9 December 2026)
+
+- The [prospective protocol](delivery-bridge-protocol.md) and
+  [exact lock](delivery-bridge-protocol.json) pin the same starting
+  cash, recipes, buyer funds and clocks for bridge cap zero and one.
+  Arithmetic fixtures are fixed in advance, not outputs of a new ledger.
+- The [independent design review](delivery-bridge-review.md) checks
+  the two slot boundaries, borrower/role symmetry, the no-bridge
+  projections, and the difference between vendor completion and
+  buyer net. The [next prompt](../prompts/105-next-research-step.md)
+  specifies the core/archive regressions and subsequent literal gate.
+  This increment adds no Python model, Lean theorem, game result,
+  or observation about credit or competitive survival.
+
 ## CP104: matched liquidity and report accuracy execution (9 December 2026)
 
 - The [registered archive](../studies/README.md#cp104-matched-liquidity-and-record)
