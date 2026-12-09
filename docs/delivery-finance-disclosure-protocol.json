@@ -1,0 +1,217 @@
+{
+  "axes": {
+    "arms": [
+      "no_credit",
+      "early",
+      "late"
+    ],
+    "availability_priors": [
+      "0",
+      "1/2",
+      "1"
+    ],
+    "delivery_cash": [
+      2,
+      3
+    ],
+    "fee": [
+      "0",
+      "1/2",
+      "1"
+    ],
+    "filing_cost": [
+      "1/2",
+      "3/2",
+      "9/4",
+      "3"
+    ],
+    "matched_settings": 360,
+    "order": [
+      "delivery_cash",
+      "availability_priors",
+      "fee",
+      "filing_cost",
+      "w"
+    ],
+    "priority_independent": true,
+    "tape_order": [
+      [
+        0,
+        "A"
+      ],
+      [
+        0,
+        "B"
+      ],
+      [
+        1,
+        "A"
+      ],
+      [
+        1,
+        "B"
+      ]
+    ],
+    "w": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ]
+  },
+  "budgets": {
+    "cold_full_gate_seconds_max": 810,
+    "max_new_archive_uncompressed": 1600000,
+    "max_workers": 4
+  },
+  "design_hands": [
+    {
+      "e": "9/4",
+      "f": "1/2",
+      "k": 2,
+      "name": "early_discourages_filing",
+      "q": "1/2",
+      "w": [
+        3,
+        0
+      ]
+    },
+    {
+      "e": "3",
+      "f": "1/2",
+      "k": 2,
+      "name": "early_encourages_filing",
+      "q": "1/2",
+      "w": [
+        3,
+        0
+      ]
+    },
+    {
+      "e": "1/2",
+      "f": "1/2",
+      "k": 2,
+      "name": "loser_cost_and_held_displacement",
+      "q": "1/2",
+      "w": [
+        3,
+        0
+      ]
+    },
+    {
+      "e": "1/2",
+      "f": "0",
+      "k": 2,
+      "name": "zero_fee_outcome_tie",
+      "q": "1/2",
+      "w": [
+        1,
+        0
+      ]
+    }
+  ],
+  "entry": {
+    "award": "sole filer else designated fair priority; zero or one award",
+    "buyer_has_no_credit_type_information": true,
+    "discretionary_reaward": false,
+    "early": "sees z only before simultaneous filing",
+    "entry_fee_refundable": false,
+    "late": "knows prior at filing; only winner learns z after award",
+    "no_credit": "latent z ignored and not revealed; effective availability zero",
+    "pilot_addon_both_given": [
+      1,
+      1
+    ],
+    "reserve": 3,
+    "reserve_not_usable_for_work": true,
+    "same_recipient_comparison": "freeze entrants and tape; compare work sets exactly",
+    "work_info_set": [
+      "winner_role",
+      "effective_availability"
+    ],
+    "zero_weight_tapes": "explicit inactive labels, not payoff conditions"
+  },
+  "evidence": {
+    "approved_payment": {
+      "doi": "10.1111/jofi.12955",
+      "role": "distinct context only"
+    },
+    "credit_disclosure_design": {
+      "not": [
+        "same loan mechanism",
+        "estimated timing effect among treated",
+        "calibration"
+      ],
+      "sections": [
+        "2.4",
+        "2.5"
+      ],
+      "source": "https://www.nber.org/system/files/working_papers/w30634/w30634.pdf#page=8"
+    }
+  },
+  "parent": {
+    "actions": 48286642254,
+    "archive": "studies/archives/competition-purpose-cp113-optional-support.zip",
+    "archive_sha256": "5ced7303ba3a7bb000c6b1240a923d0c51e00ec83834bde7b06c1f109ccd3714",
+    "branch": "research/cp009-cp015-a32315a",
+    "commit": "c7706c4902d676605002f943cced44fd44625a0d",
+    "intervals_sha256": "96316cecbb6e4c2acebf91a0bb6abbc6654dadfe182efc27dc14d65f314a2a6c",
+    "report_sha256": "6c4b9a80bf93de6ab357eb23a2a6948dd16be6e78f2077f1e592e05df6a25420",
+    "tree": "b58a51d1585d9aeb9ce5224ceacce553b9ee0325"
+  },
+  "prose_sha256": "1ca723a976db7495e752d2e51d25a8569dc673c066ecde11f17b7e836600bc3d",
+  "readout": {
+    "no_material_material_qualification": true,
+    "no_selection": true,
+    "retain": [
+      "all_ties",
+      "all_empty",
+      "role_mirrors",
+      "zero_weight_labels",
+      "inactive_finance",
+      "unawarded_entry_cost",
+      "winners_changed_or_preserved",
+      "conditional_and_unconditional"
+    ],
+    "same_pair": [
+      "weak_pure_support",
+      "positive_paid_pilot_renewal_recurrence",
+      "terminal_expected_cash_parity"
+    ]
+  },
+  "schema": "cp114-delivery-finance-disclosure-v1",
+  "status": "preregistered_design_only_no_code_or_strategy_output",
+  "work": {
+    "addon_cost": 3,
+    "base_cost": 2,
+    "choices": [
+      "decline",
+      "base",
+      "add_on"
+    ],
+    "draw": "exact positive work shortfall only under effective availability and invoice guard",
+    "draw_cap": 1,
+    "face": 4,
+    "opening_and_terminal_cash_include_reserve": true,
+    "owner_score": "terminal cash plus weight times paid renewal add-on",
+    "repayment": "escrow first after completion; full repayment assumed",
+    "undrawn_fee": 0,
+    "unfunded_work_infeasible": true
+  }
+}

@@ -5,6 +5,16 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP114: timing of finance disclosure design (9 December 2026)
+
+- [Protocol](delivery-finance-disclosure-protocol.md) and [machine lock](delivery-finance-disclosure-protocol.json)
+  specify 360 common matched settings, the separate filing wallet,
+  and a fixed awards/credit/work timeline. Four hand controls check
+  filing direction, losing application cost and the zero-fee tie.
+- Design only: no new model code, exhaustive solve, theorem, or
+  empirical result. Existing full Python and Lean regression gates
+  still apply to this change.
+
 ## CP113: exact voluntary-credit support (9 December 2026)
 
 - [Finite solve](optional-delivery-advance-support.md) reproduces all
