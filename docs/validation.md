@@ -27,6 +27,18 @@ as the `Require successful archived Python replay` dependency step.
 A local replay validates the payload, not the hosted scheduler.
 [Prompt 118](../prompts/118-next-research-step.md) remains the next research task.
 
+## CP121: design for independent mixed filing (9 December 2026)
+
+- The [design](delivery-finance-mixed-filing-design.md) and
+  [machine lock](delivery-finance-mixed-filing-design.json) pin the
+  360 CP120 physical settings, unchanged information and work choice,
+  exact response-cell conventions and three hand controls. Source and
+  hand arithmetic were checked independently.
+- Design only: no new solver, exhaustive mixed result, archive or Lean
+  declaration. Existing core Python, twelve CLI checks, core Lean and
+  both complete archive lanes are regressions, not validation of an
+  eventual mixed solver. See the [implementation prompt](../prompts/121-next-research-step.md).
+
 ## CP120: strict filing and common work tie rules (9 December 2026)
 
 - Nine focused Python checks; exact replay and a separate direct payoff
