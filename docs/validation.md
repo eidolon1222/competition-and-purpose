@@ -1,5 +1,11 @@
 # Verification record
 
+## Mixed filing under the CP121 design, 9 December 2026
+
+The [CP122 report](delivery-finance-mixed-filing-results.md) links the deterministic archive. The locked parent is b114daa2b410b07f3311feee2baece1f30ae2d05 ([three hosted jobs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48375063574)). All 100 archive manifests and the new extracted study passed locally. The six regression tests include the three hand examples, 324 signed affine/stratum checks, open-face attainment and physical role reversal. A separately implemented economic and geometric checker agreed on 1,560 pairs of payoff matrices, 14,040 support-cell classifications, 1,480 weak and 1,426 strict pure policy pairs and 240 constant-credit controls. The exact support payload has SHA-256 `07d105563ed5bb05b70a12a5f1694659c654a3a6f7664b93984e8e4d443595f2`.
+
+The local Python 3.12.14 core passed 102 tests and 12 workflow CLI commands. Windows newline expansion had previously made a CSV exceed its specified byte cap; writing the shard with its declared LF terminator restored the portable byte budget. Native Windows reproduction of the historical CP010 stdout receipt differed from the archived Linux bytes. Linux CI is the reference for the complete historical replay and Lean 4.19.0 build. The new Python and Lean evidence have distinct scopes.
+
 **Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.9.0.
 
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).

@@ -1,4 +1,6 @@
-# Competition and Purpose: CP009–CP060
+# Competition and Purpose study archives
+
+The [CP122 mixed-filing result](../docs/delivery-finance-mixed-filing-results.md) includes complete conditional support, tied boundaries, recovered pure policies and a coherent filing-to-award replay. The [registry](archives.json) lists the exact computational archives and hashes.
 
 The complete previously delivered studies are in this repository. The archive
 downloads contain the original source, exact outputs, tests, Lean statements,

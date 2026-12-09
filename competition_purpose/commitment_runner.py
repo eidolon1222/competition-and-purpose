@@ -297,7 +297,7 @@ def run_commitment(config_path: Path, output: Path):
     output.mkdir(parents=True, exist_ok=True)
     for tableset in shards.values():
         for name, text in tableset.items():
-            (output / name).write_text(text, encoding="utf-8")
+            (output / name).write_text(text, encoding="utf-8", newline="\n")
     (output / "support.svg").write_text(figures, encoding="utf-8")
     write_json(output / "summary.json", result)
     return result

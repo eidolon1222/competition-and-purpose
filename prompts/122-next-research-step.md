@@ -1,0 +1,9 @@
+# After the CP121 mixed-filing calculation
+
+Use only SofiyaGithub, verified as eidolon1222 (266383255), on eidolon1222/competition-and-purpose. Resolve live branches, PRs and active work before proceeding. Preserve the CP121 design and historical ZIPs. Do not overwrite another study or merge without the owner's specific authorization.
+
+Read [the mixed results](../docs/delivery-finance-mixed-filing-results.md), [the design](../docs/delivery-finance-mixed-filing-design.md) and [the validation record](../docs/validation.md). CP122 covers 1,080 arms, 1,560 active cues and all 1,480 archived pure pairs. Some policies give the same mean and different no-award probabilities. A checked finite equilibrium can leave repeated viability open.
+
+Reproduce the core suite with `python -m unittest discover -s tests -v`, the workflow's 12 CLI entry points, `python formal/verify.py`, and both `python studies/verify.py python` and `python studies/verify.py lean`. The latter requires Lean 4.19.0. Run the independent oracle against the exact saved support, compare all cells including the flat edge, and check the normative tie rule in the parent design. Read the actual published revision's three jobs before stating its formal status.
+
+The next substantive review is bounded by the [two-tender protocol](../docs/reinvestment-entry-design.md). Determine whether settlement can change eligibility against a responding entrant under common actions. Use its specified objectives, positive and zero costs, finite budgets, adverse controls and fixed-response copying check. Check the latest index first: if the two-tender study has been executed, use its report and successor prompt. Do not commission another filing grid or silently extend the horizon. Stop if eligibility is implied by an assigned growth rate; a longer-run result requires funded continuation and a separate mathematical argument. Record actual checks and a dated successor prompt after substantive work.
