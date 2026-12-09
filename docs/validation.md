@@ -877,3 +877,14 @@ and whether the per-history conditional hazard is `1/32`, independently.
 For this documentation-only candidate test changed links and the
 arithmetic directly. The unchanged historical Python, CLI and Lean
 gates remain required for the exact published revision.
+
+## CP126 continuing-tender registration
+
+[CP126](continuing-tender-design.md) freezes a prospective common
+ledger, exact parameters, hand examples and an analytical IID
+no-demand bound. The registered positive calendar removes a sufficient
+condition for extinction and does not demonstrate equilibrium survival.
+Check the JSON, relative links, intended event ordering, exact hand
+cash/escrow and conditional probabilities independently. There is no
+new code, simulated game, archive, theorem or field inference.
+Existing core, CLI, Lean and archive checks remain unchanged.

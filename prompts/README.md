@@ -2,7 +2,11 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 125: distinguish competitive tenure from automatic replacement](125-next-research-step.md).
+**Latest:** [Prompt 126: test the continuing-tender ledger before a solver](126-next-research-step.md).
+
+**Completed prospective design:** [CP126: continuing tenders and demand dry spells](../docs/continuing-tender-design.md). No economic solver was run.
+
+**Previous analytical handoff:** [Prompt 125](125-next-research-step.md).
 
 **Completed analytical decision:** [CP125: conditional funded-entry displacement bound](../docs/funded-entry-displacement-bound.md). No solver or new archive was started.
 
