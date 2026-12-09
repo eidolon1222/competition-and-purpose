@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Start with the [research synthesis](docs/research-synthesis.md).** It explains the strongest results, counterexamples and limits. [Project status](docs/project-status.md) distinguishes main, the separate numbered archives and the open identification PRs.
+**Start with the [research synthesis](docs/research-synthesis.md) and its [9 December update](docs/current-results.md).** The update covers the finite vendor games, the CP122 replication and four quarters of payment data. [Project status](docs/project-status.md) distinguishes main, the separate numbered archives and the open identification PRs.
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Browse the [studies](studies/README.md) and [research agenda](docs/research-agenda.md), then read the [one recommended design task](prompts/consolidation-next-design.md).
+5. Browse the [studies](studies/README.md) and [research agenda](docs/research-agenda.md), then read the [current research decision](prompts/post-consolidation-review.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -34,11 +34,12 @@ Let `p` be the share of an intelligence-prioritizing type and let `w_L`, `w_G` b
 p_next = p * w_L / (p * w_L + (1 - p) * w_G)
 ```
 
-The alternative-purpose type has a recurring cost rate `c` and an assumed compensating benefit rate `b`, normalized to the same resource base. The growth factor multiplies resources; it is not itself a cash amount:
+The resource stock is measured in units. The baseline rate `r`, recurring cost rate `c` and assumed benefit rate `b` use the same starting resource base. Their growth factor is dimensionless. Starting with 50 resource units and a factor of 1.05 gives $50 \times 1.05 = 52.5$ resource units.
 
 ```text
 w_L = 1 + r
 w_G = 1 + r - c + b
+R_next = R × (1 + r - c + b)
 ```
 
 For an interior initial share, the three cases are:
@@ -140,6 +141,6 @@ This foundation was developed with AI assistance. The owner should understand an
 
 The primary reading is Land's *Against Orthogonality* (2013), considered alongside the orthogonality and instrumental-convergence literature. See the [annotated bibliography](bibliography/README.md) for source links and limitations.
 
-The [synthesis](docs/research-synthesis.md) explains why the remaining question is dynamic. The [prompt index](prompts/README.md) separates historical continuations from the one recommended design task.
+The [current claim map](docs/current-results.md#claim-and-evidence-map) explains the remaining question about sustained competition and funded entry. The [prompt index](prompts/README.md) identifies the next decision.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. No publication license has been selected for this initial research draft.

@@ -20,12 +20,11 @@ for the main theorem count. Do not combine counts across overlapping
 histories. The [research studies landing page](../studies/README.md)
 points to the pinned index without importing any archives into main.
 
-[Historical prompts](../prompts/README.md) document what was proposed at each
-stage. They are not a current priority queue. The one recommendation after
-the [synthesis](research-synthesis.md#4-the-unresolved-competitive-selection-question)
-is a bounded, reviewable design for a dynamic renewal comparison. It has not
-been executed. No project-generated empirical validation or completed dynamic
-competitive-selection test is claimed.
+## Review status on 9 December 2026
+
+The [current synthesis](current-results.md) updates the historical cutoff above. The numbered branch's [canonical CP122](https://github.com/eidolon1222/competition-and-purpose/commit/e98ac0c88e372fb8b23f17c1c27bdbe2fc6b0330) and the [research review branch](https://github.com/eidolon1222/competition-and-purpose/commit/1656cd5e5ca4e8928d666a66a34264080d489e43) are separate from main. The review includes the complete [replication comparison](https://github.com/eidolon1222/competition-and-purpose/blob/1656cd5e5ca4e8928d666a66a34264080d489e43/docs/mixed-filing-replication.md), finite eligibility and four observed payer-quarters.
+
+PRs 1, 2 and 3 were open at this review. CP-ID01's head is an ancestor of CP-ID02. Integrate their unique work once and retain the protected original. The [current prompt](../prompts/post-consolidation-review.md) asks whether a funded long-run test is justified.
 
 [main]: https://github.com/eidolon1222/competition-and-purpose/tree/b83447ba007d94e6e3aaf129c17ebe61d222c54b
 [numbered]: https://github.com/eidolon1222/competition-and-purpose/tree/7d66ce0d13dfdfd1b43040aeaf24d2f8cad40726

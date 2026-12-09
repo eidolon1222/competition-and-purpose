@@ -1,5 +1,11 @@
 # Competition and Purpose: what the models establish
 
+**9 December 2026.** Read the [current synthesis and H1–H3 evidence map](current-results.md) for the later numbered games, CP122 replication, two-tender comparison and public payment observations. The text below retains the CP084 cutoff and its original source pins.
+
+For the baseline population-share comparisons, assume $0<p_0<1$ and constant $w_L,w_G>0$. Without entry, boundary shares are absorbing. When $r,c,b$ are rates on the same stock, $R_{t+1}=R_t(1+r-c+b)$. The multiplier is dimensionless and 50 resource units become 52.5 at a factor of 1.05.
+
+## Historical synthesis through CP084
+
 ## The conclusion
 
 A consequential purpose can cost resources without implying extinction, and it can survive a cost comparison under specified constraints without having a general competitive advantage. In these models, **a material optimizer with the same feasible strategies and the same counterpart response can copy a useful policy without valuing its purpose**. An advantage that survives this comparison needs an explicit mechanism: it cannot be inferred from cooperation, a favorable partner ledger, or better audit records alone.

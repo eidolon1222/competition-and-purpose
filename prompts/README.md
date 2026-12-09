@@ -2,7 +2,7 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Current recommendation:** [design and challenge one dynamic renewal comparison](consolidation-next-design.md), if separately commissioned. Read the [synthesis](../docs/research-synthesis.md) and [branch snapshots](../docs/project-status.md) first.
+**Current recommendation:** [review funded entry before extending the horizon](post-consolidation-review.md). Read the [dated synthesis](../docs/current-results.md) and [branch snapshots](../docs/project-status.md) first.
 
 The table is main’s historical prompt sequence. Numbered research and identification continuations remain on their respective branches.
 

@@ -9,10 +9,7 @@ commitment and renewal games, noisy and mixed evidence, and costly verification.
 The separate research and identification tracks are listed in
 [project status](project-status.md); they are not merged into main.
 
-The [synthesis](research-synthesis.md) consolidates the completed work.
-Its single recommendation is to specify and challenge a small dynamic
-renewal design before coding it. The milestones below are criteria, not
-promises or automatic tasks. See the [design prompt](../prompts/consolidation-next-design.md).
+The [current results](current-results.md) cover dynamic renewal, mixed filing, the finite reinvestment comparison, and the empirical timing description. The next decision is whether replenished demand and entry can support a limiting comparison with a competent rival. Review the [continuation](../prompts/post-consolidation-review.md) before extending the model. The milestones below list criteria for the broader program.
 
 ## Milestone 0 — Establish the question and audit trail
 

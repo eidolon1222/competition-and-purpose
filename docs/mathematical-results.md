@@ -43,6 +43,8 @@ Their growth factors `w_L` and `w_G` are fixed and strictly positive. There is n
 entry, mutation, migration, frequency dependence, or change in growth technology.
 The model does not itself optimize either type's investment decisions.
 
+For G, let $r,c,b$ be rates per period relative to the same initial stock for that period. Then $w_G=1+r-c+b$ is dimensionless and $R_{t+1}=R_t w_G$. For example, $50 \times 1.05=52.5$ resource units.
+
 The weights follow
 
 $$
@@ -394,12 +396,9 @@ This is a handwritten correctness argument and is checked against an independent
 
 ## 7. What remains to be demonstrated
 
-Investment choices now arise from a finite exact allocation problem. Competitive
-interaction and growth in a population remain unimplemented. The next step is to
-allow the planner to buy relief from a bottleneck, before introducing an
-interacting game. Its outcomes must keep capability, resources, purpose expression,
-and survival separate. The later challenge is whether consequential alternative
-goals remain viable when competing agents can invest, imitate, and cooperate.
+The allocation models solve finite tradeoffs between resources, capability and goal expenditure. Spending can replace otherwise discarded output at a fixed storage ceiling. The [removable-storage model](removable-storage-model.md) lets both policies pay to expand the ceiling and reoptimizes the comparison. The commitment, renewal and verification games already allow rivals to imitate or deviate.
+
+The [dated research update](current-results.md) follows finite games where sellers fund upgrades, compete for orders, borrow against earned receipts and decide whether to file. The two-tender study connects available cash to an upgrade, productive eligibility and a second allocation against a responding entrant. A general result still requires a funded stream of competitive opportunities, repeated reinvestment, entry or replacement, and an argument about persistence under that process. Neither a favorable terminal balance nor a finite sequence of awards supplies that argument.
 
 These proofs provide checked foundations for that work. They do not justify a
 claim that Land has already been proved right or wrong. The philosophical

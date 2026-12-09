@@ -309,3 +309,12 @@ The natural-number representation bridge to rational normalized shares, real-val
 Install the official Lean toolchain manager, then run `python formal/verify.py` from the project root. If Lake is installed in a nonstandard location, supply `--lake /absolute/path/to/lake`. The initial version used the official Lean 4.19.0 Linux release, compiler commit `6caaee842e94`.
 
 The verifier checks theorem audit coverage, builds the package, and examines compiled axiom dependencies. Add `--record` to refresh the evidence under `formal/verification/`; ordinary verification leaves the committed record unchanged. A successful run establishes the checked source revision's results under Lean's stated foundations. It does not establish that the chosen model faithfully represents a real competitive environment.
+
+
+## December 9 synthesis and integration review
+
+The [dated claim map](current-results.md) draws on immutable source revisions. The independent CP122 payload and canonical numbered payload agree on 1,080 arm rows, every cue matrix, 14,040 cell classifications, all registered scalar sets and 1,480 pure policies. No counts are added across them. See the [reconciliation and hashes](https://github.com/eidolon1222/competition-and-purpose/blob/1656cd5e5ca4e8928d666a66a34264080d489e43/docs/mixed-filing-replication.md). LR01 has 16 complete priority paths and 284 independently reconstructed decisions. E01 has four payer-quarters. Its supplier-level identification question remains open.
+
+The historical documentation head is cdb880b1e2f4d18f061e9727c7d0dcd0578a3ac1. The source of PR 1 is an ancestor of PR 2; 17 identification-specific paths, including the corrected deterministic-policy protocol, note, checked artifacts, oracle and Lean module, are byte-identical between their heads. The new documentation cites the research branches without importing their ZIPs. Its original CP084 synthesis and pins are retained.
+
+The 11 revised pages passed source checks for 126 relative link targets, 23 paths in reviewed pinned trees, 11 heading anchors, 22 continuous Markdown tables and 25 paired display-math blocks. Separately, a three-worker Windows replay checked all 100 immutable canonical archive pins and registered Python replays in 238.2 seconds with POSIX-compatible line endings and path spelling. The bounded research checkout passed 104 core tests, including its two new regressions. Hosted Linux workflows are the reference for their compiled formal statements.

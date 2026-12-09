@@ -31,7 +31,7 @@ The first experiment is deliberately simple. It tracks the relative shares of tw
 - **L** is the comparison type associated with capability growth.
 - **G** is the comparison type associated with another goal.
 
-The computer does not yet simulate either type reasoning about a strategy. We supply growth factors and calculate the resulting shares.
+In this baseline we supply the growth factors and calculate the resulting shares. Later vendor games model strategic choices explicitly.
 
 Suppose L has 50 units and G has 50 units. If L's growth factor is 1.10 and G's is 1.05, then after one round:
 
@@ -57,9 +57,13 @@ In a model with a fixed total population, shares may instead represent how a fix
 | c | Assumed recurrent cost of G's additional purpose | 1/20 = 0.05 |
 | b | Assumed compensating benefit for G | 0 |
 
-The expression `1 + r - c + b` says: begin with the current amount, add baseline growth, subtract the assumed cost, and add the assumed benefit.
+If all three rates use the same starting resource stock $R$, the next stock is
 
-These are per-round growth increments in matching units. They are not measurements of actual people or firms.
+$$
+R_{\mathrm{next}}=R(1+r-c+b).
+$$
+
+The 1 carries forward the starting stock. The expression in parentheses is a dimensionless multiplier. For $R=50$ resource units and a growth factor of $1.05$, the new stock is $50 \times 1.05 = 52.5$ resource units. The increment is $2.5$ units. These rates are assumptions of the baseline.
 
 ## Run the examples
 
@@ -86,6 +90,8 @@ python -m competition_purpose game --discount 1/2
 See the [main README](../README.md) for the complete current setup and output instructions. For an installed environment, `python3` may be the name of the Python command.
 
 ## What the three cases mean
+
+All three comparisons assume positive constant growth factors and both types present initially ($0<p_0<1$). Without entry an initial share of zero or one stays at that boundary.
 
 ### 1. Reinvestment advantage
 
