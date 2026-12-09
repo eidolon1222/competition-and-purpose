@@ -1,12 +1,10 @@
 # Formal proofs
 
-**Scope: the main Lean package through costly verification.**
-The recorded evidence and authoritative declaration count are in
+**Integrated review package.** CP-ID02 includes CP-ID01 and the costly-verification base. The 90 audited declarations are counted once across 13 source modules. The recorded evidence is in
 [`verification/report.json`](verification/report.json),
 [`verification/build.txt`](verification/build.txt), and
 [`verification/axioms.txt`](verification/axioms.txt).
-The [project status](../docs/project-status.md) distinguishes this
-package from the archived and identification declarations.
+The [project status](../docs/project-status.md) distinguishes this candidate from main at the recorded cutoff and from the separately archived numbered studies.
 
 The verified statements concern arithmetic and behavior inside explicit models.
 They do **not** prove or refute Land's philosophy, establish realistic parameter
@@ -63,6 +61,8 @@ python formal/verify.py --record
 | `NoisyRenewal.lean` | Positive signal masses, receiver posterior threshold, fixed-rule actor thresholds, directional separation and pooling comparisons. | Interior noise, type-blind rules, common material reward, supplied mass and utility assumptions. No proof of the complete Bayesian game or Python enumeration. |
 | `MixedRenewal.lean` | Local mixed response modes, exact cutoff comparisons, and explicit witnesses. | Supplied game assumptions; no proof of completeness of Python support enumeration. |
 | `VerificationChoice.lean` | Conditional verification payoff bounds and budget feasibility on supplied continuation supports. | No formal verification of the full solver or empirical choice behavior. |
+| `Identification.lean` | Inverse feasible-choice bounds, ties, known-observation intersections, the persistent-hypothesis quantifier implication, and a restricted A/B counterexample to its converse. | Integer-scaled values and supplied observation models; no rational/real interval bridge, Python refinement, or empirical inference of motives. |
+| `RobustIdentification.lean` | Joint common-cost inversion, finite-bound projections, universal integer shift invariance, shared/varying cost comparisons, strict supplied-probe cutoffs, equivalent worlds, a singleton, and nonnegative-return censoring. | Common-scale integer quantities and a fully funded cost band; no rational/real density or normalization bridge, infinite-endpoint implementation, Python refinement, or empirical inference. |
 
 The handwritten proofs, the bridge to rational growth factors, and the precise
 interpretation of these statements are in
@@ -268,6 +268,58 @@ not verify the Python solver or its coverage of full support blocks, and does
 not prove equilibrium selection, stability under evolution, or observed
 frequencies.
 
+## Objective identification: exact theorem boundary
+
+`Identification.lean` inverts optimal choices in a supplied two-action model.
+Its observation record contains liquid budget, upfront delivery cost, the two
+material payoffs, and the observed action. Utility is `materialD + value` for
+D and `materialN` for N. N is always feasible; D is feasible exactly when the
+liquid budget covers the cost before any later receipt. Compatibility requires
+`value >= 0`, a feasible observed choice, and weak optimality against every
+feasible alternative. The material difference is
+`delta = materialD - materialN`.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `identification_choice_bounds` | For arbitrary integer inputs, D is compatible exactly when the value is nonnegative, D is funded, and `value >= -delta`. N is compatible exactly when the value is nonnegative and, if D is funded, `value <= -delta`. Equality is retained. |
+| `identification_strict_and_tied_boundary` | In a funded menu, D strictly beats N iff `value > -delta`; N strictly beats D iff `value < -delta`; both observed choices are compatible iff `value = -delta >= 0`. |
+| `identification_unaffordable_menu` | If the upfront cost exceeds liquid cash, observed N is compatible with every nonnegative integer value, independently of the counterfactual payoff; observed D is incompatible. |
+| `identification_known_constraints` | A fully specified list of observations is compatible with a common value exactly when that value is nonnegative and satisfies every feasible action bound. The empty list retains the nonnegative domain. |
+| `identification_known_intersection` | Appending known observations intersects their compatibility sets. Repeating the same dataset leaves its set unchanged. |
+| `identification_persistent_implies_independent` | For any hypothesis, context, and value types and any compatibility predicate, `(exists h, forall c, compatible h c value)` implies `(forall c, exists h, compatible h c value)`. No converse is assumed. |
+| `identification_example_hypotheses_credible` | Both explicit A/B renewal policies are credible after both possible actor actions in both example contexts and match the observed partner renewal after the observed actor action. |
+| `identification_example_sets` | In the explicit scale-four example, a single persistent A or B admits exactly integer values in `[1,2] union [4,5]`; choosing A or B separately in each context admits exactly `[1,5]`. |
+| `identification_example_gap` | Scaled values 2 and 4 admit a persistent A or B, while their integer midpoint 3 does not. Value 3 admits context-specific hypotheses. This witnesses strict inclusion and failure of the integer interval property. |
+
+The example's Boolean encodings are documented in the source: `false` names
+hypothesis A and the first context, while `true` names B and the second context.
+A declines an indifferent partner's N continuation and renews its D
+continuation; B reverses these tie conventions. Strictly favorable renewal
+overrides either convention. The two observed histories are D/R and N/R. At
+scale four, budgets and costs are 4, actor renewal returns are `(3,3)` in the
+first context and `(1,3)` in the second, and partner surpluses are `(0,4)` and
+`(4,0)`. The example's material payoffs are computed with the existing
+`deliveryCash` definition, rather than inserted as unrelated inequalities.
+
+The restriction to these **two** tie conventions is substantive. Persistence
+alone does not force a disconnected set. If all four combinations of the two
+tie decisions are admitted, the additional policy that declines both tied
+continuations is credible here and has the full scaled interval `[1,5]`.
+The all-four-conventions sensitivity is checked separately by the computational
+study; its full quantification is not a theorem in this module.
+
+All arithmetic declarations quantify over arbitrary **integers** in a supplied
+common utility scale. They are not a finite numerical grid search. Nevertheless,
+the integer model at scale four does not cover every real preference: the
+translation of `[1,2] union [4,5]` to the real intervals
+`[1/4,1/2] union [1,5/4]`, and of `[1,5]` to `[1/4,5/4]`, uses the separate
+handwritten affine-inequality argument. A rational/real normalization bridge,
+real convexity, correctness of the Python interval operations, complete
+enumeration of credible policies, full equilibrium solution, and inference of
+empirical motives remain outside the checked scope. The formal predicates
+condition on a supplied observation model; they do not establish that its
+payoffs, feasible menu, or hypothesis class are empirically correct.
+
 ## Costly verification choice: exact theorem boundary
 
 Prices, liquid budget and continuation cash are cleared to common units.
@@ -287,3 +339,53 @@ the underlying supports may be disconnected.
 These statements take the support or specific witnesses as inputs. They
 do not establish the topology of the payoff image, verify the Python solver,
 select a continuation, or provide empirical evidence.
+
+## Unknown stable cost: exact theorem boundary
+
+`RobustIdentification.lean` uses a `RobustCostBand` with integer endpoints
+`a,b`, a common integer budget `B`, and proofs of `0 < a <= b <= B`.
+Admissible candidate worlds have `v >= 0` and `a <= c <= b`; the upfront
+budget guard is also retained in their definition. Every candidate world
+therefore has both actions available. All costs, returns, values, and budgets
+share one supplied utility scale. A return observation has a natural-number
+return and a Boolean action. The specified continuation gives D utility
+`r-c+v` and N utility zero. Weak optimality retains both actions at equality
+and does not impose a common actor tie-breaking convention.
+
+| Lean declaration | Exact statement and assumptions |
+|---|---|
+| `robust_joint_inversion` | For any finite observation list, one admissible `(v,c)` is compatible exactly when every D observation satisfies `c-v <= r` and every N observation satisfies `r <= c-v`. A single common cost appears in all constraints. The empty list retains the admissible-world domain. |
+| `robust_finite_projections` | For supplied finite threshold bounds `L,U`, the value projection is exactly `L <= U`, `v >= 0`, `a-U <= v <= b-L`; the cost projection is exactly `L <= U`, `a <= c <= b`, `L <= c`; the threshold projection is exactly `L <= theta <= U`, `theta <= b`. These are necessary and sufficient statements with integer witnesses, including contradictory bounds and ties. |
+| `robust_shift_invariance` | If both `(v,c)` and `(v+h,c+h)` are admissible in the same funded band, their action utilities are equal for every integer return. Their complete weak-choice supports and compatibility with every finite observation list are equal. |
+| `robust_shared_implies_varying` | A common admissible cost explaining a record supplies an admissible cost witness separately for every observation. |
+| `robust_two_observation_models` | For N at `rN` and D at `rD`, both models give the outer value restrictions `v >= 0`, `a-rD <= v <= b-rN`. Shared cost additionally requires `rN <= rD`. Consequently, the two projections coincide for order-consistent pairs. |
+| `robust_reversed_record` | At scale twenty, band `[5,20]`, budget 40, N at 6 and D at 4 admit no shared cost at any value. Varying costs admit exactly the integer value interval `[1,14]`. |
+| `robust_strict_separation_bounds` | A supplied integer return guarantees strict N for value zero and strict D for value `p` at every cost in the band iff `r >= 0` and `b-p < r < a`. Such a probe requires `b-a < p`. No converse asserting the existence of an integer probe is included. |
+| `robust_equivalent_worlds` | If `0 < p <= b-a`, the admissible worlds `(v,c)=(0,a)` and `(p,a+p)` have distinct costs, equal choice supports at every integer return, and equal compatibility with every finite record. Both use the same band and budget. |
+| `robust_singleton_at_upper_cost` | N observed at the upper cost endpoint is compatible exactly with `v=0,c=b`, even when the prior cost interval has positive width. |
+| `robust_nonnegative_return_support` | In any admissible world with `c-v < 0`, every nonnegative integer return gives strict D and excludes N. If `c-v=0`, the return-zero observation retains both actions. |
+
+The projection theorem addresses a joint set with **finite** supplied bounds
+`L <= c-v <= U`. It does not formalize extraction of dataset extrema or an
+extended number system for missing lower or upper bounds. The separate
+list-inversion theorem handles arbitrary finite records, including the empty
+record. The reversed-record witness uses the protocol's scale-twenty data:
+cost `[1/4,1]`, budget 2, N at `3/10`, and D at `1/5`; the displayed scaled
+value bounds correspond to `[1/20,7/10]` in the handwritten interpretation.
+
+These proofs quantify over arbitrary integers. An open window of positive
+width need not contain an integer: at `a=b=p=1`, the width condition `b-a<p`
+holds but the probe window is `(0,1)`. Thus the formal cutoff theorem proves
+the exact test for a **supplied** probe and the necessary width inequality.
+The rational/real existence argument uses order density and remains in the
+handwritten analysis. No theorem here establishes a rational/real
+normalization bridge, real-valued projection algorithm, or correctness of the
+Python implementation.
+
+The invariance theorem proves equality for every integer return and every
+finite observation list. It does not formalize an adaptive experiment process,
+infinite-history object, probability law for ties, noisy observations, or
+empirical identification. Negative-threshold censoring is explicit because
+the maintained intervention domain contains only nonnegative returns. The
+known deterministic continuation, stable cost, cost bounds, and cost
+measurement interpretation are maintained model assumptions.
