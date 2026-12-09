@@ -10,10 +10,20 @@ permissions:
 
 jobs:
   python:
+    needs: python_archives
+    # A failed or skipped archive replay must not become a skipped combined check.
+    if: ${{ always() }}
     runs-on: ubuntu-latest
-    # Keep full exact historical replay inside a bounded job.
     timeout-minutes: 15
     steps:
+      - name: Require successful archived Python replay
+        env:
+          ARCHIVE_RESULT: ${{ needs.python_archives.result }}
+        run: |
+          if [ "$ARCHIVE_RESULT" != success ]; then
+            printf 'Archived Python replay must succeed (got: %s).\n' "$ARCHIVE_RESULT" >&2
+            exit 1
+          fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
@@ -48,6 +58,18 @@ jobs:
 
       - name: Replay matched verification
         run: python -m competition_purpose.matched_verification --config configs/costly_verification.json --output results/matched-verification
+
+  python_archives:
+    runs-on: ubuntu-latest
+    # The complete archive replay gets its own bounded runtime.
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
       - name: Check published study archive integrity and reproduce exact Python results
         run: python studies/verify.py python
 

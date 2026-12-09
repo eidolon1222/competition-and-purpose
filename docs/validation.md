@@ -5,6 +5,28 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## Hosted check scheduling (9 December 2026)
+
+In the first attempts for [CP117](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48314471436)
+and [CP118](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48330659519),
+the Python test steps finished but the combined job was cancelled at
+its 15-minute limit. Both later retries completed successfully. The
+workflow now gives the unchanged exact Python archival replay its
+own 15-minute `python_archives` job. The existing `python` check
+starts only after that job terminates and explicitly fails unless
+the archived replay succeeded. A missing, skipped, failed or
+cancelled archive check cannot substitute for a passing one.
+The core suite, twelve CLI checks, archive registry and Lean job are
+unchanged. No branch protection, account permissions, or study
+results were changed.
+
+For new pushes under this workflow, verify all three jobs on the
+exact pushed SHA. Check the original core Python, archived Python,
+core Lean and archived Lean steps in their respective jobs, as well
+as the `Require successful archived Python replay` dependency step.
+A local replay validates the payload, not the hosted scheduler.
+[Prompt 118](../prompts/118-next-research-step.md) remains the next research task.
+
 ## CP118: literal public-signal ledger (9 December 2026)
 
 - [Literal replay](delivery-finance-public-signal-ledger.md) checks
