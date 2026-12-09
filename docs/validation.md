@@ -5,6 +5,21 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP107: matched delivery-advance game (9 December 2026)
+
+- [The game](delivery-bridge-strategy.md) checks 80 rows on the same
+  36 plans with both caps, all four buyer rules and both record
+  cells. It regenerates and checks the packed basis and all masks,
+  matches the complete CP106 probe subset and the 40 CP104 no-advance
+  strategy rows, and retains adverse and material controls.
+- Six focused Python tests and seven Lean statements are registered
+  in the exact archive. Independent arithmetic checks 2,816 bounded
+  literal projections and all 80 strategic rows. Weak best replies,
+  same-pair cash comparisons and positive recurrence are held separate
+  from empirical outcomes and from equilibrium selection.
+- Replay the full core and archive gates as shown below. Hosted
+  outcomes are listed by exact commit in GitHub Actions.
+
 ## CP106: delivery-only working-capital ledger (9 December 2026)
 
 - [The archive](../studies/README.md#cp106-delivery-advance-ledger)

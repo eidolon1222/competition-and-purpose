@@ -2,14 +2,16 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 106: solve the matched delivery-advance game](106-next-research-step.md).
+**Latest:** [Prompt 107: preregister a priced invoice advance](107-next-research-step.md).
 
-**Completed addition:** [CP106: literal delivery-advance ledger](../studies/README.md#cp106-delivery-advance-ledger).
+**Completed addition:** [CP107: delivery-advance game](../studies/README.md#cp107-delivery-advance-game).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
 | After increment | Next task | Status |
 | --- | --- | --- |
+| 107: matched delivery-advance game | [Preregister a matched priced advance](107-next-research-step.md) | Next |
+| 106: literal delivery-advance ledger | [Solve the matched game](106-next-research-step.md) | Completed by increment 107 |
 | 001: exact investment frontier | [Allow all policies to buy additional storage](001-removable-storage.md) | Completed by increment 002 |
 | 002: removable storage | [Compare fixed and proportional purpose floors](002-next-research-step.md) | Completed by increment 003 |
 | 003: proportional purpose | [Test shared commitment and copying](003-next-research-step.md) | Completed by increment 004 |

@@ -960,3 +960,29 @@ Full event and projection digests, a non-importing arithmetic oracle,
 the fixed predecessor comparisons, exact adverse controls and scoped
 Lean proofs are in the archive. [Prompt 106](../prompts/106-next-research-step.md)
 specifies the matched strategic calculation, not yet run.
+
+## CP107 delivery-advance game
+
+- [Read the evidence, worked example and strongest objection](../docs/delivery-bridge-strategy.md).
+- [Download the complete exact archive](archives/competition-purpose-cp107-delivery-advance-game.zip).
+- [Next prompt](../prompts/107-next-research-step.md): preregister a priced advance at the same wealth and authority.
+
+The archive pins the original CP106 ledger, replays its full probe
+receipt as a subset, and solves every declared cash/record/cap/rule
+row. The 58-byte moment basis, all ceilings and masks, exact report,
+verification source, and independent receipt are included. CP105 and
+earlier inputs are supplied by the verifier from their tracked copies,
+not redefined in the archive. From the repository root:
+
+```sh
+python3 studies/verify.py manifest
+python3 studies/verify.py python
+python3 studies/verify.py lean
+```
+
+For a focused replay, extract the archive to a clean directory, use
+the CP107 dependency mapping in `studies/verify.py`, then run
+`python3 game107.py --verify`, `python3 check_strategy107.py`, and
+`python3 -m unittest -v`. The two JSON receipts are compared byte
+for byte by the verifier. Neither the favorable supports nor failure
+under the other rules are evidence about actual borrowers.

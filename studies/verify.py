@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "107": [["game107.py", "--verify"], ["check_strategy107.py"]],
     "106": [["replay106.py"]],
     "104": [["solve104.py"], ["hand104.py", "--basis", "BASIS.bin"], ["check_strategy104.py"],
             ["strategy104-oracle-report-check.py"]],
@@ -165,9 +166,9 @@ def unpack(item, dst):
                     "CP100 registered archive budget exceeded")
         if item["run"] == "102":
             require(len(infos) <= 38, "CP102 registered member budget exceeded")
-        if item["run"] == "106":
+        if item["run"] in {"106", "107"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
-                    "CP106 registered archive budget exceeded")
+                    f"CP{item['run']} registered archive budget exceeded")
         if item["run"] == "104":
             require(sum(i.file_size for i in infos) <= 1_600_000,
                     "CP104 registered uncompressed byte budget exceeded")
@@ -206,7 +207,7 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
-    if n == "106":
+    if n in {"106", "107"}:
         refs = {
             "cp099.json": ROOT/"docs/buyer-participation-protocol.json",
             "cp101.json": ROOT/"docs/buyer-strategy-execution.json",
@@ -215,16 +216,32 @@ def python_checks(n, dst):
             "cp102.zip": HERE/"archives/competition-purpose-cp102-capability-strata.zip",
             "cp104.zip": HERE/"archives/competition-purpose-cp104-matched-liquidity-record.zip",
         }
+        protocol = {
+            "CP105.json": ROOT/"docs/delivery-bridge-protocol.json",
+            "CP105.md": ROOT/"docs/delivery-bridge-protocol.md",
+        }
+        if n == "107":
+            refs.update(protocol)
+            refs["cp106.zip"] = HERE/"archives/competition-purpose-cp106-delivery-advance.zip"
         for local, reference in refs.items():
             target = dst/local
-            require(not target.exists(), f"CP106 cannot shadow published dependency: {local}")
+            require(not target.exists(), f"CP{n} cannot shadow published dependency: {local}")
             target.write_bytes(reference.read_bytes())
-        for archive_member, tracked in (
-            ("CP105.json", "docs/delivery-bridge-protocol.json"),
-            ("CP105.md", "docs/delivery-bridge-protocol.md"),
-        ):
-            require((dst/archive_member).read_bytes()==(ROOT/tracked).read_bytes(),
-                    f"CP106 protocol drift: {archive_member}")
+        if n == "106":
+            for archive_member, tracked in protocol.items():
+                require((dst/archive_member).read_bytes()==tracked.read_bytes(),
+                        f"CP106 protocol drift: {archive_member}")
+        else:
+            require((dst/"docs/delivery-bridge-strategy.md").read_bytes() ==
+                    (ROOT/"docs/delivery-bridge-strategy.md").read_bytes(), "CP107 result document drift")
+            with ZipFile(dst/"cp106.zip") as previous:
+                require(sha((dst/"cp106.zip").read_bytes()) ==
+                        "e6abbaa6af09db64a7a30b0a7f2bca93816bc8fe34f3fb95040bc1985f426646",
+                        "CP107 CP106 upstream archive drift")
+                for name in ("bridge106.py", "replay106.py", "oracle106.py"):
+                    target = dst/name
+                    require(not target.exists(), f"CP107 cannot shadow published module: {name}")
+                    target.write_bytes(previous.read(name))
     if n == "104":
         refs = {
             "cp095.zip": HERE/"archives/competition-purpose-cp095-slot-comparison.zip",
@@ -259,6 +276,9 @@ def python_checks(n, dst):
             f"No tests discovered for CP{n}")
     for i, check in enumerate(PYTHON_CHECKS[n]):
         stdout = run([PY, *check], dst, env)
+        if n == "107":
+            receipt = ("REPLAY.json", "INDEPENDENT.json")[i]
+            require(stdout == (dst / receipt).read_bytes(), f"CP107 {receipt} differs")
         if n == "106":
             require(stdout == (dst / "REPORT.json").read_bytes(), "CP106 receipt differs")
         if n == "104":
@@ -492,8 +512,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102 CP104 and CP106 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, and CP107 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

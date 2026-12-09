@@ -973,5 +973,16 @@
     "sha256": "e6abbaa6af09db64a7a30b0a7f2bca93816bc8fe34f3fb95040bc1985f426646",
     "theorems": 8,
     "title": "delivery-advance"
+  },
+  {
+    "archive": "competition-purpose-cp107-delivery-advance-game.zip",
+    "bytes": 59793,
+    "lean_audit": "BridgeStrategyAudit",
+    "lean_source": "BridgeStrategy",
+    "prompt_member": "prompts/107-next-research-step.md",
+    "run": "107",
+    "sha256": "9004212d6f3b26963bc1f7a5f2403bd8a07a3a8b2855a64c72a03c20f7d7a2c5",
+    "theorems": 7,
+    "title": "delivery-advance-game"
   }
 ]
