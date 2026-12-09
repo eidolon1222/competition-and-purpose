@@ -865,3 +865,15 @@ The natural-number representation bridge to rational normalized shares, real-val
 Install the official Lean toolchain manager, then run `python formal/verify.py` from the project root. If Lake is installed in a nonstandard location, supply `--lake /absolute/path/to/lake`. The initial version used the official Lean 4.19.0 Linux release, compiler commit `6caaee842e94`.
 
 The verifier checks theorem audit coverage, builds the package, and examines compiled axiom dependencies. Add `--record` to refresh the evidence under `formal/verification/`; ordinary verification leaves the committed record unchanged. A successful run establishes the checked source revision's results under Lean's stated foundations. It does not establish that the chosen model faithfully represents a real competitive environment.
+
+## CP125 funded-entry analytical stop
+
+[CP125](funded-entry-displacement-bound.md) adds an inspectable
+conditional proof and worked accounting, not an executable economic
+model. No new Python program, solver, ZIP, Lean declaration or empirical
+data are added. Check the buyer/household/seller ledger, whether the
+`8r` upper bound requires zero future capacity when not installed,
+and whether the per-history conditional hazard is `1/32`, independently.
+For this documentation-only candidate test changed links and the
+arithmetic directly. The unchanged historical Python, CLI and Lean
+gates remain required for the exact published revision.

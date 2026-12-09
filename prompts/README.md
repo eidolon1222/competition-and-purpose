@@ -2,7 +2,11 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 124: review a distinct next-opportunity liquidity comparison](124-next-research-step.md).
+**Latest:** [Prompt 125: distinguish competitive tenure from automatic replacement](125-next-research-step.md).
+
+**Completed analytical decision:** [CP125: conditional funded-entry displacement bound](../docs/funded-entry-displacement-bound.md). No solver or new archive was started.
+
+**Previous:** [Prompt 124: review a distinct next-opportunity liquidity comparison](124-next-research-step.md).
 
 **Completed addition:** [CP124: exact same-policy cash and paid-purpose feasibility](../docs/delivery-finance-joint-paid-purpose.md).
 
