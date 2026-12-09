@@ -1,0 +1,473 @@
+{
+  "advance_caps": [
+    0,
+    1
+  ],
+  "cells": [
+    {
+      "first_face": 5,
+      "id": 43,
+      "opening_cash": 4,
+      "pilot_addon_cost": 2,
+      "pilot_clearance": "early",
+      "report_accuracy": "3/4",
+      "upgrades": true
+    },
+    {
+      "first_face": 5,
+      "id": 47,
+      "opening_cash": 4,
+      "pilot_addon_cost": 2,
+      "pilot_clearance": "early",
+      "report_accuracy": "1",
+      "upgrades": true
+    }
+  ],
+  "common_recipe_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "execution_order": [
+    "cp109_literal_and_recipient_exposure_only",
+    "later_exact_strategy"
+  ],
+  "fee": {
+    "advance_only_for_own_named_invoice_work": true,
+    "apply_only_to_paid_draws": true,
+    "charged_phase": 5,
+    "enabled_second_invoice_face": 4,
+    "endpoints_inclusive": true,
+    "exact_rational": true,
+    "first_invoice_face": 5,
+    "lender_opening_cash_per_role": 1,
+    "max_principal": 1,
+    "max_principal_plus_fee": "2",
+    "maximum": "1",
+    "mechanical_draw_same_sealed_plan_menu": true,
+    "minimum": "0",
+    "no_fee_when_principal_zero": true,
+    "no_lender_payment_when_principal_zero": true,
+    "no_voluntary_independent_credit_decision": true,
+    "nonzero_literal_grid": [
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "paid_undrawn_face_entirely_to_vendor": true,
+    "per_actual_drawn_unit": true,
+    "quote_depends_on_fee_only_via_face_guard": true,
+    "work_phase": 4
+  },
+  "hands": {
+    "face_exhaustion": {
+      "buyer_debit": "2",
+      "draw": 1,
+      "face": 2,
+      "fee": "1",
+      "lender_receipt": "2",
+      "vendor_clearance": "0"
+    },
+    "held_accurate_A26_B0": {
+      "cash_intercepts": [
+        4,
+        4
+      ],
+      "draw_weights": [
+        1,
+        0
+      ],
+      "positive_fee_cash_parity": false,
+      "positive_fee_pure_support_not_asserted": true,
+      "rules": [
+        "rising",
+        "disabled"
+      ],
+      "zero_fee_cash_tie": true
+    },
+    "held_accurate_A26_B26_falling": {
+      "cash_intercepts": [
+        "7/2",
+        "7/2"
+      ],
+      "draw_weights": [
+        1,
+        1
+      ],
+      "no_pure_support_claim": true,
+      "second_slot_buyer_net": 1
+    },
+    "held_accurate_A29_B29_rising": {
+      "draw_weights": [
+        1,
+        1
+      ],
+      "paid_renewal_addon": false,
+      "second_slot_buyer_net": -1
+    },
+    "include_role_mirrors": true,
+    "main_pairs": [
+      [
+        26,
+        0
+      ],
+      [
+        26,
+        25
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        29,
+        29
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "short_face": {
+      "corrupted_clearance_batch_atomic_rejection": true,
+      "draw": 1,
+      "face": 1,
+      "fee": "1",
+      "post": false,
+      "work_draw_authorized": false
+    }
+  },
+  "hosted_workflow_timeout_minutes": 15,
+  "literal": {
+    "frozen_cp107_nonprobe_pairs": [
+      [
+        0,
+        12
+      ],
+      [
+        4,
+        30
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        13,
+        28
+      ],
+      [
+        18,
+        9
+      ],
+      [
+        22,
+        25
+      ],
+      [
+        27,
+        12
+      ],
+      [
+        31,
+        30
+      ]
+    ],
+    "main_cap_rule_projections_max": 165888,
+    "main_prework_max": 20736,
+    "named_probe_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        26
+      ],
+      [
+        1,
+        26
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        26
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        26,
+        0
+      ],
+      [
+        26,
+        1
+      ],
+      [
+        26,
+        12
+      ],
+      [
+        26,
+        25
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        26,
+        29
+      ],
+      [
+        29,
+        26
+      ],
+      [
+        29,
+        29
+      ]
+    ],
+    "nonzero_fee_nonprobe_oracle_only_max": 1536,
+    "nonzero_fee_probe_replay_max": 2688,
+    "recipient_basis_bytes": 82944,
+    "recipient_basis_fields": [
+      "A1",
+      "B1",
+      "A2",
+      "B2"
+    ],
+    "recipient_basis_order": [
+      "cell",
+      "cap",
+      "rule",
+      "a_plan",
+      "b_plan"
+    ],
+    "recipient_basis_record_format": "<4B",
+    "recipient_basis_rows": 20736,
+    "recipient_counts_denominator": 32,
+    "scope_cells": [
+      43,
+      47
+    ]
+  },
+  "max_uncompressed_new_archive_bytes": 1600000,
+  "max_workers": 4,
+  "opening_buyer": {
+    "ordinary": 9,
+    "restricted": 5
+  },
+  "profiles": [
+    "M/M",
+    "P1/M",
+    "P3/M",
+    "M/P1",
+    "M/P3"
+  ],
+  "prose_sha256": "fa1941c127b3ceb33ebc021f83565d9ec24495f44ebfaf5df7387c5b759dc77a",
+  "rate_semantics": "toy lump fee per one-unit draw, not APR",
+  "repository": "eidolon1222/competition-and-purpose",
+  "rules": [
+    {
+      "id": "disabled",
+      "offer_mask_k0k1": "00",
+      "p2": null
+    },
+    {
+      "id": "fixed",
+      "offer_mask_k0k1": "11",
+      "p2": 4
+    },
+    {
+      "id": "rising",
+      "offer_mask_k0k1": "01",
+      "p2": 4
+    },
+    {
+      "id": "falling",
+      "offer_mask_k0k1": "10",
+      "p2": 4
+    }
+  ],
+  "schema": "cp108-priced-delivery-advance-v1",
+  "solve": {
+    "conditions": [
+      "both_weak_best_replies",
+      "positive_same_pair_recurrence",
+      "same_pair_cash_no_lower"
+    ],
+    "material_material_no_qualifier": true,
+    "nonself_inequality_max": 7257600,
+    "preserve_empty_intervals_and_singletons": true,
+    "profile_rows": 80,
+    "retain_zero_fee_masks": true
+  },
+  "status": "preregistered_design_no_priced_results",
+  "stop_on_guard_or_budget_failure": true,
+  "tapes": {
+    "accurate_q_ignore_flips": true,
+    "denominator": 32,
+    "numerators": [
+      9,
+      9,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1
+    ],
+    "order": [
+      [
+        false,
+        false,
+        "A"
+      ],
+      [
+        false,
+        false,
+        "B"
+      ],
+      [
+        false,
+        true,
+        "A"
+      ],
+      [
+        false,
+        true,
+        "B"
+      ],
+      [
+        true,
+        false,
+        "A"
+      ],
+      [
+        true,
+        false,
+        "B"
+      ],
+      [
+        true,
+        true,
+        "A"
+      ],
+      [
+        true,
+        true,
+        "B"
+      ]
+    ]
+  },
+  "upstream": {
+    "cp104": {
+      "commit": "e098b51ca7ea501c24e929a6491178a5969a37c4",
+      "member_sha256": {
+        "BASIS.bin": "3db6c43a79a7d9316aa7f64188831a9fbf272b72a6063fbaac9ca044aff145e2",
+        "CEILINGS.bin": "321350eac0c260084d28d0f0368a46fea7c75837bc38e8508b62cbb9fab9cccb",
+        "QUALIFY.bin": "a8846c211842e2251ecffc645713478c8919f2f74f9edae32c86997acb2105f1",
+        "REPORT.json": "2ccf76a63acffeebd41e237e20db03a6628d4b29fc623f15369eba312ae5a566",
+        "SUPPORT.bin": "be09087a5a2e49a7574783456560e6be0f6ceca46228cbc199f6dacccba9cf92"
+      },
+      "path": "studies/archives/competition-purpose-cp104-matched-liquidity-record.zip",
+      "sha256": "c9141235943e5b3ca999a96ae66b8f3df23b88d1be4d8a972cea64bdad73e59f"
+    },
+    "cp105": {
+      "commit": "bd278a040ac85b706d32b8eae899c7201943431a",
+      "path": "docs/delivery-bridge-protocol.json",
+      "prose_sha256": "263f6f31024dd0698c1c81a87021ced960ef6bd6b2f46c93b0b5681af763d4e3",
+      "sha256": "370b035a54560cd1a3b29ca4b4df450e234687b432ccfc072ab10368060079a1"
+    },
+    "cp106": {
+      "commit": "bd3b1a304377e2d2f72c818777a7e3ef4c489522",
+      "member_sha256": {
+        "REPORT.json": "cbfbb8f32980fd2a2f467ce7f39d43f4417fda212a9eaf4633829c592f2a57bc",
+        "bridge106.py": "559f0b430fc215d35dbe17066c99dd5f3f350fa920ccf0f93a4dd4e1c2e30f9e",
+        "oracle106.py": "4944a6f29411121eb4b72bdbb7199c973f3bfccf1b229ca40b81bd37cc913ca7",
+        "replay106.py": "0df0b81a545afae11f78d4a6a5c545cc284bcc26b968329c9135ba78b1f9dfb5"
+      },
+      "path": "studies/archives/competition-purpose-cp106-delivery-advance.zip",
+      "sha256": "e6abbaa6af09db64a7a30b0a7f2bca93816bc8fe34f3fb95040bc1985f426646",
+      "tree": "149a3b6b48a9c85bef50b72ffd9ac88657c0c545"
+    },
+    "cp107": {
+      "actions": 48232453456,
+      "commit": "41650548a2984d6fd282554f91e97e1310a8431d",
+      "member_sha256": {
+        "BASIS.bin": "42daf22434c77530201255d0a369ecd15e535d652e11369a83a90d70491f17cd",
+        "CEILINGS.bin": "88ee2c7416044d9dacf7403edcce02a6a8d6f6fa32366338eac00b4e7811ae88",
+        "EXECUTION-107.md": "438d6fb48b24d81952371d142ffb718fa4b1fe3faa9db3cfcae887a66f0d8ef2",
+        "INDEPENDENT.json": "8227e84582db8170688e8257b27e3b0a45c91b530cb4195e1123e9bdeebe9968",
+        "QUALIFY.bin": "a5bfc2aef7c0c4fe172962d64c2e8bfe6f211447b33ce02070f4d0406f9e25ec",
+        "REPORT.json": "8ecd3292a2248ac396b75bfa59efb6361eb5b23d06e9b23fd3e5d2c6d1be7e0a",
+        "SUPPORT.bin": "04a138e470fe7ab478b81872193d405ec9bc9c0d01baaada5f5a23c50fbd7fbc",
+        "game107.py": "e7748f3b24de342b7a739dbc9acdbdb06ba978535527f850875c9e1817f91aa6"
+      },
+      "path": "studies/archives/competition-purpose-cp107-delivery-advance-game.zip",
+      "sha256": "9004212d6f3b26963bc1f7a5f2403bd8a07a3a8b2855a64c72a03c20f7d7a2c5",
+      "tree": "7ec7f21c16e5444a69e8c00ae5b5ea48d2e70d9a"
+    }
+  },
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ]
+  ]
+}

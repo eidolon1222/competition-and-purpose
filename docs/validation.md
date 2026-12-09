@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP108: priced delivery-advance design (9 December 2026)
+
+- [The protocol](priced-delivery-advance-protocol.md) and [lock](priced-delivery-advance-protocol.json)
+  freeze a rational fee per actual one-unit draw, the pre-work
+  collateral and due-batch checks, a matched no-advance comparator,
+  recipient-indexed exposure, and the later exact strategy intervals.
+- This is a design change only. It adds no executable ledger,
+  priced strategic outcomes, Lean results or empirical fee.
+  Independent review checks the held examples, applicability guards
+  and exact byte pins. The existing Python, CLI, Lean and archive
+  suites are unchanged regression gates.
+
 ## CP107: matched delivery-advance game (9 December 2026)
 
 - [The game](delivery-bridge-strategy.md) checks 80 rows on the same
