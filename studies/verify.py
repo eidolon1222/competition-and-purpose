@@ -17,6 +17,8 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "124": [["solve124.py", str(ROOT), "--out", "replayed"],
+            ["solve124.py", str(ROOT), "--detail", "0,2,1,1,0,6,2,0"]],
     "122": [["solve122.py"], ["oracle122.py"]],
     "120": [["solve120.py"], ["oracle120.py"]],
     "119": [["solve119.py"], ["oracle119.py"], ["audit_metrics.py"]],
@@ -217,6 +219,10 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
+    if n == "124":
+        name = "docs/delivery-finance-joint-paid-purpose.md"
+        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP124 result document drift")
+        env = env | {"CP124_CHECKOUT": str(ROOT)}
     if n == "122":
         name = "docs/delivery-finance-mixed-filing.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP122 result document drift")
@@ -329,6 +335,13 @@ def python_checks(n, dst):
         if n == "119":
             receipt = ("REPLAY.json", "INDEPENDENT.json", "METRIC-AUDIT.json")[i]
             require(stdout == (dst / receipt).read_bytes(), f"CP119 {receipt} differs")
+        if n == "124":
+            receipt = ("REPLAY.txt", "WORKED.json")[i]
+            require(stdout == (dst / receipt).read_bytes(), f"CP124 {receipt} differs")
+            if i == 0:
+                for name in ("JOINT.jsonl", "REPORT.json"):
+                    require((dst/"replayed"/name).read_bytes() == (dst/name).read_bytes(),
+                            f"CP124 {name} differs")
         if n == "122":
             receipt = ("REPLAY.txt", "INDEPENDENT.json")[i]
             require(stdout == (dst / receipt).read_bytes(), f"CP122 {receipt} differs")
@@ -568,8 +581,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, and CP122 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, and CP124 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

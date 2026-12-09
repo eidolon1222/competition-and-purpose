@@ -10,6 +10,8 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 
 [CP123 preregisters a same-strategy cash-parity and paid-purpose test](docs/delivery-finance-joint-paid-purpose-design.md). It fixes the terminal cash and actual paid-event definitions, keeps one policy across credit slices, and rules out combining marginally favorable but incompatible outcomes. No new grid results are reported.
 
+[CP124 runs the same-policy test](docs/delivery-finance-joint-paid-purpose.md): mixing adds no qualifying case, and the one qualifying configuration (plus its role mirror) ties on expected cash while falling behind on every paid-purpose path. This holds only in the locked model.
+
 [CP121's mixed-filing design](docs/delivery-finance-mixed-filing-design.md) preregisters how to distinguish public rotation from independent private mixing, even when both average one filing.
 
 [CP120's tie sensitivity](docs/delivery-finance-tie-sensitivity.md) shows that most modeled placebo winner rotations survive strict filing, but work tie-breaking removes most average purpose/cash parity cases.

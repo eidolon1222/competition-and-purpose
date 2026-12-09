@@ -27,6 +27,20 @@ as the `Require successful archived Python replay` dependency step.
 A local replay validates the payload, not the hosted scheduler.
 [Prompt 118](../prompts/118-next-research-step.md) remains the next research task.
 
+## CP124: exact joint paid-purpose and cash feasibility (9 December 2026)
+
+- Ten focused tests include the six locked hand controls, exact clipping,
+  independent filing probabilities and a corrupted held-input rejection.
+  Replays 960 physical packets, 1,480 maximum-cash pure receipts in
+  15 windows, all 1,080 exact mixed rows with an independent geometry
+  oracle, and 240 constant endpoint controls.
+- Eight local Lean 4.19.0 declarations compile with audited axiom
+  dependencies. No claim concerns full solver correctness, field effects
+  or equilibrium selection. See the [result](delivery-finance-joint-paid-purpose.md).
+- Reproduce with core Python, twelve CLI checks, core Lean, and both
+  complete archived lanes. Exact hosted results belong to the pushed
+  revision's Research checks run.
+
 ## CP123: same-policy joint feasibility design (9 December 2026)
 
 - The [design](delivery-finance-joint-paid-purpose-design.md) and
