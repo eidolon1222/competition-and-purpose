@@ -1,0 +1,5 @@
+period,within_5_pct,within_30_pct,release
+2024-04/06,71.23,96.62,https://assets.publishing.service.gov.uk/media/66d0607b7038067f2090d721/dsit-prompt-payment-data-apr-2024.csv
+2024-07/09,93.35,99.31,https://assets.publishing.service.gov.uk/media/6728e6d9541e1dfbf71e8b26/dsit-prompt-payment-data-jul-sep-2024.csv
+2024-10/12,94.93,99.78,https://assets.publishing.service.gov.uk/media/68495ab53a2aa5ba84d1dec0/dsit-prompt-payment-data-oct-dec-2024.csv
+2025-01/03,93.29,99.21,https://assets.publishing.service.gov.uk/media/6849593538cd4b88e2c7da95/dsit-prompt-payment-data-jan-mar-2025.csv

@@ -1,5 +1,7 @@
 # Research roadmap
 
+**Review update, 9 December 2026.** The [CP122 replication](mixed-filing-replication.md), [LR01 finite result](reinvestment-entry-results.md) and [E01 descriptive study](payment-timing-evidence.md) are complete. The [current decision](../prompts/post-two-tenders-review.md) is whether a replenished market can support a meaningful limiting test. Earlier milestones below retain their original scope.
+
 This roadmap uses completion criteria rather than promised dates. The project begins as a reproducible research foundation. Developing a justified model and obtaining relevant evidence remain research tasks.
 
 ## Current position: version 0.8

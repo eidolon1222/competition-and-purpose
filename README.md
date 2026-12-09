@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: CP113 solves the voluntary-credit game exactly. No positive fee preserves both repeat add-on delivery and cash parity on the same supported pair.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Review update, 9 December 2026.** The [mixed filing comparison](docs/mixed-filing-replication.md) reconciles two exact executions of CP122. The [two-tender study](docs/reinvestment-entry-results.md) measures finite qualification after cash-funded investment, and the [payment analysis](docs/payment-timing-evidence.md) describes four UK payer-quarters. Indefinite competitive persistence remains open. See the [current continuation](prompts/post-two-tenders-review.md).
 
 [CP122's exact mixed-filing result](docs/delivery-finance-mixed-filing.md) finds that a payoff-irrelevant public bit can change the supported chance of no award while leaving average filings unchanged. The result is model support, not equilibrium selection.
 

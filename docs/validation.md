@@ -1,5 +1,11 @@
 # Verification record
 
+## Review verification, 9 December 2026
+
+[CP122 reconciliation](mixed-filing-replication.md) checks two separate, hash-pinned implementations against the fixed CP121 inputs. The canonical archive is the only CP122 registry entry on this branch. The [independent hosted checks](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48384259062) and [canonical workflow](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48387087557) identify the corresponding executable revisions. The independent ZIP is 99,775 bytes uncompressed. The machines checked eight local Lean declarations per implementation, with distinct scopes and no Python refinement claim.
+
+[LR01](reinvestment-entry-results.md) matches every one of 284 decision nodes and all 16 terminal paths against a separate exhaustive calculation. [E01](payment-timing-evidence.md) reproduces the four predeclared quarters with decimal arithmetic and directly checks the Q1 and Q2 source rows against the full Q2 CSV. The two prospective protocols were committed at 9adb1c6e43fa6c2c3d364328650db7db69d8f9ab. The initial local core passed 102 tests and 12 CLI entry points after preserving the declared LF terminator in CSV shards on Windows. The review adds two regression tests. Native Windows replay of older ZIPs encounters platform-specific newline and path-string assumptions. Use Lean 4.19.0 and the Linux workflow for the reference byte and axiom checks.
+
 **Date:** 6 December 2026. **Initial baseline:** 0.1.0. **Current extension:** 0.9.0.
 
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).

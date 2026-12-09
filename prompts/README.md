@@ -2,7 +2,7 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 122: preregister a joint cash-and-paid-purpose test](122-next-research-step.md).
+**Current review:** [Decide whether a funded long-run test is justified](post-two-tenders-review.md). [E01's linkage requirements](payment-linkage-next.md) govern any future empirical extension. The separately numbered track's [CP122 continuation](122-next-research-step.md) concerns joint cash and service.
 
 **Completed addition:** [CP122: exact private mixed-filing support](../docs/delivery-finance-mixed-filing.md).
 
@@ -132,6 +132,6 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 103: matched liquidity × record protocol | [Execute the locked finite comparison](103-next-research-step.md) | Completed by CP104 |
 | 104: matched liquidity × record result | [Preregister a restricted working-capital bridge](104-next-research-step.md) | Completed by protocol 105 |
 | 105: restricted working-capital design | [Check the literal delivery-advance ledger](105-next-research-step.md) | Completed by ledger 106 |
-| 106: delivery-advance ledger | [Solve the matched delivery-advance game](106-next-research-step.md) | Recommended; exact pure strategies on the frozen menu |
+| 106: delivery-advance ledger | [Solve the matched delivery-advance game](106-next-research-step.md) | Completed by CP107 |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

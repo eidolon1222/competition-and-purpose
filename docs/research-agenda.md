@@ -1,5 +1,7 @@
 # Research agenda: from a baseline to a defensible contribution
 
+**Review update, 9 December 2026.** The [CP122 replication](mixed-filing-replication.md), [LR01 finite result](reinvestment-entry-results.md) and [E01 descriptive study](payment-timing-evidence.md) are complete. The [current decision](../prompts/post-two-tenders-review.md) is whether a replenished market can support a meaningful limiting test. Earlier milestones below retain their original scope.
+
 **Owner:** eidolon1222. **Advisor workflow:** [working agreement](advisory-protocol.md). **Latest executable task:** [prompt index](../prompts/README.md).
 
 The aim is to discover conditions under which competitive pressures make alternative purposes costly, irrelevant, compatible with growth, or sustainable through interaction. It is an open investigation. Neither defending nor refuting Land is an acceptance criterion.
