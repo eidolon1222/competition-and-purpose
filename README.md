@@ -6,6 +6,8 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 
 **Status: CP113 solves the voluntary-credit game exactly. No positive fee preserves both repeat add-on delivery and cash parity on the same supported pair.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
+[CP120's tie sensitivity](docs/delivery-finance-tie-sensitivity.md) shows that most modeled placebo winner rotations survive strict filing, but work tie-breaking removes most average purpose/cash parity cases.
+
 [CP119's exact signal comparison](docs/delivery-finance-public-signal-support.md) finds that a placebo cue can change who wins even at the same expected filing-count support. It does not predict which supported outcome occurs.
 
 [CP118's literal public-signal ledger](docs/delivery-finance-public-signal-ledger.md) verifies that an honest notice and a placebo leave the same held transactions intact before comparing how vendors respond.

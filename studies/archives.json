@@ -1072,5 +1072,16 @@
     "sha256": "c79aece28c226bbbbf7d6a32eb3f8a69e051c228886c9ca115c7ec3f471e30cb",
     "theorems": 8,
     "title": "public-signal-support"
+  },
+  {
+    "archive": "competition-purpose-cp120-tie-sensitivity.zip",
+    "bytes": 53521,
+    "lean_audit": "FinanceSignalTiesAudit",
+    "lean_source": "FinanceSignalTies",
+    "prompt_member": "prompts/120-next-research-step.md",
+    "run": "120",
+    "sha256": "7bee8fda15db1bc52b302bc77bd223b1b61513947cc0fc8c9b8f30a4f2fcc0b8",
+    "theorems": 8,
+    "title": "tie-sensitivity"
   }
 ]

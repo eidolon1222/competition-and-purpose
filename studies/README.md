@@ -1040,3 +1040,12 @@ In the fair-prior model, an independent cue expands the possible award
 schedules in 26 settings, 24 without changing the set of expected filing
 counts. This compares supported possibilities, not observed coordination
 or equilibrium selection.
+
+## CP120: filing and work tie sensitivity
+
+[Result and reproduction](../docs/delivery-finance-tie-sensitivity.md) ·
+[Exact archive](archives/competition-purpose-cp120-tie-sensitivity.zip) ·
+[Next prompt](../prompts/120-next-research-step.md).
+
+Separates strict pure filing from two fixed work tie rules; preserves
+all null comparisons and same-path parity checks.

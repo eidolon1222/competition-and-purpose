@@ -27,6 +27,21 @@ as the `Require successful archived Python replay` dependency step.
 A local replay validates the payload, not the hosted scheduler.
 [Prompt 118](../prompts/118-next-research-step.md) remains the next research task.
 
+## CP120: strict filing and common work tie rules (9 December 2026)
+
+- Nine focused Python checks; exact replay and a separate direct payoff
+  matrix reproduce 1,080 primary/endpoint rows, 1,480 weak pairs,
+  1,426 strict pairs, 74 zero vendor/cue margins and all 15 projections.
+  Work selection changes no filing objective or nonwinner payoff.
+- Eight local Lean 4.19.0 declarations compile with warnings as errors
+  and audited axiom dependencies. Only local algebra and hand examples
+  are formalized. See the [tie audit](delivery-finance-tie-sensitivity.md)
+  and its [next prompt](../prompts/120-next-research-step.md).
+- Reproduce core Python and the twelve workflow CLI examples, core Lean
+  via `python formal/verify.py`, and the two complete archive lanes via
+  `python studies/verify.py python` and `python studies/verify.py lean`.
+  Exact hosted status belongs to this revision's Actions run.
+
 ## CP119: matched public-signal support (9 December 2026)
 
 - The focused suite checks eight cases, including exact filing and work

@@ -1,0 +1,133 @@
+{
+  "acceptance": {
+    "award_survival": "Among literal CP119 placebo/neither award-set differences only, classify both-nonempty-and-different as survived; both-nonempty-and-equal as collapsed; either empty as unassessable. Also report differences across all assessable settings and compensated differing counts/awards.",
+    "controls": [
+      "All 240 endpoint true and neither rows match under each rule and filter.",
+      "At k=3, finance fee 1/2, filing fee 3/2, weights (1,0), a sole A filer may finish with cash 6.50 via base or 5.50 via add-on. Maximum-cash chooses base, reverse chooses add-on; objectives tie and the opponent's payoff is unchanged. Check paid add-ons and cash parity separately.",
+      "At k=3, finance fee 1/2, filing fee 3/2, weights (0,0), exhibit (or refute, do not force) strictly supported cue-contingent winner rotation at one filing on each tape.",
+      "At k=2, finance fee 1/2, filing fee 9/4, weights (3,0) and funded z=1, uniquely optimal add-on stays optimal under all work rules.",
+      "Check an exact filing tie with both choices weakly supported, and ensure the strict absence remains null."
+    ],
+    "counts": "Compare exact expected filing-count sets, classifying identical, strictly separated below/above, differing nonseparated, or null if either support is empty. Preserve each arm's no-support case separately from the no-filing equilibrium.",
+    "strongest_objection": "Even strict conditional pure best replies do not choose one equilibrium. Cash tie-breaking is a common modeling convention, not a measured vendor rule. Both arms still learn both bits at work; this design isolates filing information only.",
+    "work": "The objective pair and therefore all margins and weak and strict policy identities are identical across work rules. A uniquely optimal action is never removed. Role swap also reverses priority ticket."
+  },
+  "budget": {
+    "archive_uncompressed_bytes": 1600000,
+    "max_local_cold_seconds": 810,
+    "max_workers": 4
+  },
+  "fixed": {
+    "arms": [
+      "true",
+      "placebo",
+      "neither"
+    ],
+    "axes": {
+      "filing_fee_quarters": [
+        2,
+        6,
+        9,
+        12
+      ],
+      "finance_fee_quarters": [
+        0,
+        2,
+        4
+      ],
+      "k": [
+        2,
+        3
+      ],
+      "p2": 1,
+      "q2": [
+        0,
+        1,
+        2
+      ],
+      "weights": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "endpoints": 240,
+    "filing_filters": [
+      "weak",
+      "strict"
+    ],
+    "filing_margin": "Retain iff observed conditional payoff minus the single-cue flip payoff is nonnegative for each vendor and each positive-mass cue. Strict requires all active inequalities strictly positive (two per active cue, at most four here). Record exact numerators and cue masses; report each zero by vendor and actual cue label.",
+    "final_priority": [
+      1,
+      2,
+      3
+    ],
+    "physical_settings": 360,
+    "primary": 120,
+    "windows": "All, each z, each (z,s), each (z,s,t); use same pair and same coherent work path. All bits observed at work equally; no inactive tape, role, or counterfactual-specific work observations.",
+    "work_choices": [
+      "unrestricted",
+      "maximum_cash",
+      "minimum_cash"
+    ],
+    "work_selection": "First maximize unchanged own objective; then select by terminal own cash and only then by lowest action ID. The minimum-cash diagnostic reverses only the cash preference."
+  },
+  "parent": {
+    "archive": {
+      "bytes": 66580,
+      "path": "studies/archives/competition-purpose-cp119-public-signal-support.zip",
+      "sha256": "c79aece28c226bbbbf7d6a32eb3f8a69e051c228886c9ca115c7ec3f471e30cb"
+    },
+    "commit": "9efc1001e5cebbbd848a01222bb4a1cb2ba1a7af",
+    "members": {
+      "LOCK.json": {
+        "bytes": 3491,
+        "sha256": "c75ca2c0bc5562adfa830c74ccdb799e4dff1ea27b75ffb0d93288f90244cf1a"
+      },
+      "METRICS.jsonl": {
+        "bytes": 421738,
+        "sha256": "baa49e0a2a843f46e9e573e2798b8de84d3ebff769a31a28c3a8ea46563a4d96"
+      },
+      "REPORT.json": {
+        "bytes": 21083,
+        "sha256": "68010e66d03c91e00e563689a814f21291d4505d363a22160207c38d2d2d780d"
+      },
+      "ROWS.jsonl": {
+        "bytes": 289196,
+        "sha256": "45fbe9f31af763c82cb3c87a044be25a3b4516c9703cec212905ce1f8d8a1c46"
+      },
+      "hydrate119.py": {
+        "bytes": 1958,
+        "sha256": "b6c41d6b8f444839895b9bf32249640f7c05def736664d1fb54c445c36778f21"
+      },
+      "oracle119.py": {
+        "bytes": 6553,
+        "sha256": "66dc4d3fe6e11eb7217b39bf733c364bafa85a5550e68330181db3598c1b4f99"
+      },
+      "solve119.py": {
+        "bytes": 17039,
+        "sha256": "8e98d453ddeb50f555a68d94b571bfad303146964f712821f3967f212863be44"
+      }
+    },
+    "successful_actions": 48356034892,
+    "tree": "aff60b8e9f6d7239ca42c2e96db64c1d6354b9ba"
+  },
+  "schema": "cp120-tie-sensitivity-lock-v1"
+}
