@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "109": [["replay109.py"], ["oracle109.py"]],
     "107": [["game107.py", "--verify"], ["check_strategy107.py"]],
     "106": [["replay106.py"]],
     "104": [["solve104.py"], ["hand104.py", "--basis", "BASIS.bin"], ["check_strategy104.py"],
@@ -166,7 +167,7 @@ def unpack(item, dst):
                     "CP100 registered archive budget exceeded")
         if item["run"] == "102":
             require(len(infos) <= 38, "CP102 registered member budget exceeded")
-        if item["run"] in {"106", "107"}:
+        if item["run"] in {"106", "107", "109"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
         if item["run"] == "104":
@@ -207,6 +208,10 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
+    if n == "109":
+        require((dst/"docs/priced-delivery-advance-ledger.md").read_bytes() ==
+                (ROOT/"docs/priced-delivery-advance-ledger.md").read_bytes(), "CP109 result document drift")
+        run([PY, "hydrate109.py", str(ROOT)], dst, env)
     if n in {"106", "107"}:
         refs = {
             "cp099.json": ROOT/"docs/buyer-participation-protocol.json",
@@ -276,9 +281,9 @@ def python_checks(n, dst):
             f"No tests discovered for CP{n}")
     for i, check in enumerate(PYTHON_CHECKS[n]):
         stdout = run([PY, *check], dst, env)
-        if n == "107":
+        if n in {"107", "109"}:
             receipt = ("REPLAY.json", "INDEPENDENT.json")[i]
-            require(stdout == (dst / receipt).read_bytes(), f"CP107 {receipt} differs")
+            require(stdout == (dst / receipt).read_bytes(), f"CP{n} {receipt} differs")
         if n == "106":
             require(stdout == (dst / "REPORT.json").read_bytes(), "CP106 receipt differs")
         if n == "104":
@@ -512,8 +517,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, and CP107 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, and CP109 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

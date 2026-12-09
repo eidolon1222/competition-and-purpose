@@ -2,15 +2,16 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 108: verify priced clearance and recipient exposure](108-next-research-step.md).
+**Latest:** [Prompt 109: solve the exact priced support intervals](109-next-research-step.md).
 
-**Completed addition:** [CP108: priced delivery-advance design](../docs/priced-delivery-advance-protocol.md).
+**Completed addition:** [CP109: priced delivery ledger and borrower exposure](../docs/priced-delivery-advance-ledger.md).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
 | After increment | Next task | Status |
 | --- | --- | --- |
-| 108: priced delivery-advance design | [Verify priced clearance and recipient exposure](108-next-research-step.md) | Next |
+| 109: priced delivery ledger | [Solve all exact pure-support intervals](109-next-research-step.md) | Next |
+| 108: priced delivery-advance design | [Verify priced clearance and recipient exposure](108-next-research-step.md) | Completed by increment 109 |
 | 107: matched delivery-advance game | [Preregister a matched priced advance](107-next-research-step.md) | Completed by increment 108 |
 | 106: literal delivery-advance ledger | [Solve the matched game](106-next-research-step.md) | Completed by increment 107 |
 | 001: exact investment frontier | [Allow all policies to buy additional storage](001-removable-storage.md) | Completed by increment 002 |

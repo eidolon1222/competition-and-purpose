@@ -5,6 +5,19 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP109: priced delivery ledger (9 December 2026)
+
+- [Ledger and controls](priced-delivery-advance-ledger.md), with exactly
+  one CP107 physical traversal per replay, the complete CP106 subset,
+  a role-indexed 82,944-byte basis, bounded positive-fee literal audit,
+  and non-importing independent oracle. It checks 2,688 named and
+  1,536 nonprobe paths and 528 weighted denominator/receipt groups.
+- Seven focused Python checks, including invalid-batch atomicity, and
+  16 standalone Lean statements. The registry checks archive pins,
+  nonshadowed upstream dependencies, exact replay receipts, and axioms.
+  These checks do not establish priced strategic support, actual
+  lending behavior or empirical calibration.
+
 ## CP108: priced delivery-advance design (9 December 2026)
 
 - [The protocol](priced-delivery-advance-protocol.md) and [lock](priced-delivery-advance-protocol.json)

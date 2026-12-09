@@ -984,5 +984,16 @@
     "sha256": "9004212d6f3b26963bc1f7a5f2403bd8a07a3a8b2855a64c72a03c20f7d7a2c5",
     "theorems": 7,
     "title": "delivery-advance-game"
+  },
+  {
+    "archive": "competition-purpose-cp109-priced-delivery-ledger.zip",
+    "bytes": 28855,
+    "lean_audit": "PricedAdvanceAudit",
+    "lean_source": "PricedAdvance",
+    "prompt_member": "prompts/109-next-research-step.md",
+    "run": "109",
+    "sha256": "4ff93f82f96b5945bc83acff5cc8aa473079f5c9562adfce5736648ddcef649e",
+    "theorems": 16,
+    "title": "priced-delivery-ledger"
   }
 ]

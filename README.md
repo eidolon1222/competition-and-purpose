@@ -4,7 +4,9 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: CP107 solves the fee-free delivery advance at matched opening cash. CP108 preregisters an exact fee test; no priced outcomes yet.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: CP109 verifies the priced invoice ledger and borrower exposure. Priced strategy is not yet solved.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+
+[CP109’s priced ledger](docs/priced-delivery-advance-ledger.md) verifies that the buyer pays the same invoice and only the borrower pays the fee.
 
 [CP108's priced advance protocol](docs/priced-delivery-advance-protocol.md) keeps the buyer's invoice fixed and checks whether a charge paid from the borrower's own clearance changes the same-menu result.
 
