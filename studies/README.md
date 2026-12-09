@@ -1008,3 +1008,14 @@ The archive preserves the exact 829,440-byte cap-one interval table,
 row and base-pair reports, both replay receipts, six focused tests and
 eight standalone Lean statements. Cap-zero flag lifts replay from the
 pinned CP110 table rather than adding duplicated archive data.
+
+## CP115: matched disclosure ledger
+
+[Result and limits](../docs/delivery-finance-disclosure-ledger.md) ·
+[Executable archive](archives/competition-purpose-cp115-disclosure-ledger.zip) ·
+[Next prompt](../prompts/115-next-research-step.md).
+
+The archive reproduces 2,880 held path records and the exact timing
+and recipient comparisons. The packed table, both replay receipts,
+seven focused Python checks and eight local Lean proofs do not compute
+strategic entry or actual payments.

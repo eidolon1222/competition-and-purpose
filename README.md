@@ -6,7 +6,9 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 
 **Status: CP113 solves the voluntary-credit game exactly. No positive fee preserves both repeat add-on delivery and cash parity on the same supported pair.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
-[CP114's preregistered disclosure experiment](docs/delivery-finance-disclosure-protocol.md) separates telling vendors about credit before they file from revealing the same terms after award. It is a design, not an executed game.
+[CP115's literal disclosure ledger](docs/delivery-finance-disclosure-ledger.md) verifies that changing when credit is revealed leaves a fixed award's later payments intact. It does not choose who applies.
+
+[CP114's preregistered disclosure experiment](docs/delivery-finance-disclosure-protocol.md) separates telling vendors about credit before they file from revealing the same terms after award. Its strategic game has not been solved.
 
 [CP113's exact strategy comparison](docs/optional-delivery-advance-support.md) shows why refusing can keep a plan in play without sustaining the purpose it was meant to fund.
 

@@ -1028,5 +1028,16 @@
     "sha256": "5ced7303ba3a7bb000c6b1240a923d0c51e00ec83834bde7b06c1f109ccd3714",
     "theorems": 8,
     "title": "optional-support"
+  },
+  {
+    "archive": "competition-purpose-cp115-disclosure-ledger.zip",
+    "bytes": 21305,
+    "lean_audit": "FinanceDisclosureAudit",
+    "lean_source": "FinanceDisclosure",
+    "prompt_member": "prompts/115-next-research-step.md",
+    "run": "115",
+    "sha256": "1cbfe89ea49fbb9ecfe932eb48acce53fbd059cf078ae539db5307d1889fb961",
+    "theorems": 8,
+    "title": "disclosure-ledger"
   }
 ]
