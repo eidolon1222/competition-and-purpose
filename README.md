@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Start with the [research synthesis](docs/research-synthesis.md) and its [9 December update](docs/current-results.md).** The update covers the finite vendor games, the CP122 replication and four quarters of payment data. [Project status](docs/project-status.md) distinguishes main, the separate numbered archives and the open identification PRs.
+**Start with the [current research report](docs/current-results.md).** It follows the competition argument through the two identification studies, private filing, the one-policy cash and paid-purpose test, and the two-tender and payment evidence. The worked example shows how the seller ties cash on average yet falls behind on every paid add-on. [Historical synthesis through CP084](docs/research-synthesis.md) · [Source and integration status](docs/project-status.md)
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Browse the [studies](studies/README.md) and [research agenda](docs/research-agenda.md), then read the [current research decision](prompts/post-consolidation-review.md).
+5. Browse the [studies](studies/README.md) and [research agenda](docs/research-agenda.md), then read the [current research decision](prompts/post-joint-outcomes-review.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 

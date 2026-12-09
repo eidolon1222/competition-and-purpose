@@ -1,5 +1,15 @@
 # Project status and source snapshots
 
+## Current integration on 9 December 2026
+
+| Location | Verified scope |
+| --- | --- |
+| [Main at 8e473fb](https://github.com/eidolon1222/competition-and-purpose/commit/8e473fbde7f1bf278914b6ef570ae5e284908674) | PR 3 integrated the documentation and PR 4 integrated both identification studies. Original PRs [1][pr1] and [2][pr2] retain their original heads and review histories. |
+| [Numbered result at 1ce2890](https://github.com/eidolon1222/competition-and-purpose/commit/1ce2890edf45948e3dbe45d94fa104c274b92864) | CP123 registered the joint comparison. CP124 delivered the canonical result, archive and local proofs. |
+| [Curated integration, PR 5](https://github.com/eidolon1222/competition-and-purpose/pull/5) | CP118, CP119, CP120, canonical CP122 and CP124 appear once in the curated registry. The review brings in LR01 and E01, independent checks and the [current report](current-results.md). See the [integration matrix](joint-outcome-integration.md) and [handoff](execution/joint-outcomes.md). |
+
+## Historical snapshot
+
 **Consolidation cutoff: 8 December 2026, 10:20 UTC.** This is a fixed
 research citation cutoff, not a live tally or a merge of development histories.
 For the argument and its evidence boundaries, read the
@@ -20,7 +30,7 @@ for the main theorem count. Do not combine counts across overlapping
 histories. The [research studies landing page](../studies/README.md)
 points to the pinned index without importing any archives into main.
 
-## Review status on 9 December 2026
+## Earlier review on 9 December, before the identification merge
 
 The [current synthesis](current-results.md) updates the historical cutoff above. The numbered branch's [canonical CP122](https://github.com/eidolon1222/competition-and-purpose/commit/e98ac0c88e372fb8b23f17c1c27bdbe2fc6b0330) and the [research review branch](https://github.com/eidolon1222/competition-and-purpose/commit/1656cd5e5ca4e8928d666a66a34264080d489e43) are separate from main. The review includes the complete [replication comparison](https://github.com/eidolon1222/competition-and-purpose/blob/1656cd5e5ca4e8928d666a66a34264080d489e43/docs/mixed-filing-replication.md), finite eligibility and four observed payer-quarters.
 

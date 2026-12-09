@@ -1,9 +1,10 @@
 # Research studies
 
-For a guided reading, start with the [research synthesis](../docs/research-synthesis.md)
-and [snapshot status](../docs/project-status.md). The [core examples](../examples/README.md)
-are generated outputs of the models on main. The numbered research ZIPs remain
-on their separate branch, preserving the original hashes and results.
+Start with the [current report](../docs/current-results.md) and its worked cash example.
+The [curated registry](archives.json) contains the original CP118, CP119, CP120, CP122
+and CP124 records. Their source and integration checks are in the
+[integration review](../docs/joint-outcome-integration.md). The [core examples](../examples/README.md)
+and both identification studies are on main. The following links preserve the earlier CP084 cutoff.
 
 - [Pinned numbered-study index](https://github.com/eidolon1222/competition-and-purpose/blob/7d66ce0d13dfdfd1b43040aeaf24d2f8cad40726/studies/README.md):
   browse the study notes and exact archive links as of the consolidation cutoff.
@@ -16,5 +17,5 @@ on their separate branch, preserving the original hashes and results.
 - [Identification sources](../docs/project-status.md#project-status-and-source-snapshots):
   separate exact revisions and review status.
 
-This page links to the immutable artifacts; it does not duplicate or revise
-them. A newer branch head does not change the pinned evidence in the synthesis.
+The [complete numbered registry at CP124](https://github.com/eidolon1222/competition-and-purpose/blob/1ce2890edf45948e3dbe45d94fa104c274b92864/studies/archives.json)
+contains all 101 historical archives. The five selected here retain their original bytes.

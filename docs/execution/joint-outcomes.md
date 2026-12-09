@@ -1,16 +1,13 @@
 # Joint cash and paid-purpose execution record
 
-Updated 9 December 2026 at 20:55 UTC. Work session is the coordinator for the one-policy test registered at CP123. This record advertises ownership to Dot and other Work sessions. It is advisory and does not lock a branch.
+Updated 9 December 2026. **Calculation complete. Work releases the claim on CP123/CP124.** The next owner should read the funded-entry decision before registering a new experiment.
 
-| Field | Current value |
+| Item | Durable handoff |
 | --- | --- |
-| Question | Does one supported filing policy yield positive paid purpose and at least equal expected cash? |
-| Owner and state | Work, active. Dot may advance nonoverlapping tasks. |
-| Review branch | `integration/joint-outcomes-review` based on main `8e473fbde7f1bf278914b6ef570ae5e284908674` |
-| Design source | `research/cp009-cp015-a32315a` at `9d9422fa7ca463ec68ef04d3d22ef329f25abd0a` |
-| Scope | Joint-outcome source and archive, independent replication, selected integration, current report and navigation, empirical feasibility and continuation. |
-| Coordination check | GitHub shows the design, two protected original PRs, and no queued/running check for a new result at handoff. The accessible scheduled run history has no live execution of this calculation. No repository execution claim for this study was found. |
-| Pending | Rebuild held source receipts, test geometry and exact same-policy feasibility independently, compare the numbered ref before publication, replay local and hosted verification. |
-| Next action | Hydrate CP118–CP122 and check the maximum-cash projection before interpreting any new outcomes. If another implementation appears, review its payload and preserve one canonical output. |
-
-The result and integration are under review. The previous approval covered only PRs 3 and 4.
+| Source | CP123 design at [9d9422f](https://github.com/eidolon1222/competition-and-purpose/commit/9d9422fa7ca463ec68ef04d3d22ef329f25abd0a). The authoritative numbered result is `research/cp009-cp015-a32315a` at [1ce2890edf45948e3dbe45d94fa104c274b92864](https://github.com/eidolon1222/competition-and-purpose/commit/1ce2890edf45948e3dbe45d94fa104c274b92864). [Three successful source CI jobs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48404083911) |
+| Integration | Work started `integration/joint-outcomes-review` on main `8e473fbde7f1bf278914b6ef570ae5e284908674`. The [immutable intake](https://github.com/eidolon1222/competition-and-purpose/commit/fbe4660aeeff4b717eeb9b0e4ff035a758dbcf09) preserves the research bytes. The exact integrated code and verification head is [f9d9cee70dc21c69625080e3ac2fdb36409a4df7](https://github.com/eidolon1222/competition-and-purpose/commit/f9d9cee70dc21c69625080e3ac2fdb36409a4df7). [PR 5](https://github.com/eidolon1222/competition-and-purpose/pull/5) records the final report head, rendered-page inspection and hosted runs. Its merge needs the owner's approval for that head. |
+| Ownership history | Work announced the task when the numbered source still ended at its design. During the independent check, the numbered branch published CP124. Work adopted that result and compared the exact native archive with its independent reconstruction. One numbered calculation and one CP124 registry entry cover this question. |
+| Result | The same two mirrored balanced-credit settings qualify under each disclosure rule. They already had pure witnesses. No supported common credit-state policy qualifies. In the qualifying rows the probability of paying the add-on on a cash-parity path is zero. [Current report](../current-results.md) · [Canonical archive](../../studies/archives/competition-purpose-cp124-joint-paid-purpose.zip) |
+| Checks | Local native predecessor replay, all 101 numbered Python and Lean archive gates, all 1,080 independent row reconstructions, 16,200 window entries and 2,784 stored policy certificates. The [validation record](../validation.md#joint-outcome-integration) gives commands, budgets and proof scope. The [integration matrix](../joint-outcome-integration.md) identifies source and candidate gates. |
+| Access | E01 has payer-quarters without supplier-level links. The public UK register and Quickpay study do not establish the requested sequence from clearance through investment to later accepted delivery. [Data requirements](../payment-linkage-and-literature.md) |
+| Next owner and action | Dot can take the [detailed continuation](../../prompts/post-joint-outcomes-review.md). Register or reject the funded-entry design. Freeze owner cash, voluntary buyer payments, verification costs, entrant outside options, the solvent rival's deviations and the permanent-displacement endpoint. Stop on a proof of extinction, an embedded fitness ranking, overlap with a live task, or infeasible equilibrium coverage. |

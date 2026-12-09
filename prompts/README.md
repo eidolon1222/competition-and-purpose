@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Current recommendation:** [review funded entry before extending the horizon](post-consolidation-review.md). Read the [dated synthesis](../docs/current-results.md) and [branch snapshots](../docs/project-status.md) first.
+**Current continuation.** [Register the funded-entry decision](post-joint-outcomes-review.md) after reading the [current result](../docs/current-results.md) and [execution record](../docs/execution/joint-outcomes.md). CP123's [locked prompt](123-next-research-step.md) was executed as [CP124](../docs/delivery-finance-joint-paid-purpose.md). The [numbered continuation](124-next-research-step.md) includes a distinct-value test for a next-opportunity threshold.
 
-The table is main’s historical prompt sequence. Numbered research and identification continuations remain on their respective branches.
+The table below preserves the historical core prompt sequence. Both identification studies are on main. The curated integration retains the original numbered prompts and links their independent histories.
 
 **Last core research increment on main at the cutoff:** [Research increment 008 — costly verification](../docs/updates/008-costly-verification.md).
 
