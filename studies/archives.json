@@ -1083,5 +1083,16 @@
     "sha256": "7bee8fda15db1bc52b302bc77bd223b1b61513947cc0fc8c9b8f30a4f2fcc0b8",
     "theorems": 8,
     "title": "tie-sensitivity"
+  },
+  {
+    "archive": "competition-purpose-cp122-mixed-filing.zip",
+    "bytes": 42510,
+    "lean_audit": "DeliveryFinanceMixedFilingAudit",
+    "lean_source": "DeliveryFinanceMixedFiling",
+    "prompt_member": "prompts/122-next-research-step.md",
+    "run": "122",
+    "sha256": "4014cb42cf6e01cd93f5c2ba520f1b2d2263dd98306e661e4929e1b225ddeba2",
+    "theorems": 8,
+    "title": "mixed-filing"
   }
 ]

@@ -27,6 +27,22 @@ as the `Require successful archived Python replay` dependency step.
 A local replay validates the payload, not the hosted scheduler.
 [Prompt 118](../prompts/118-next-research-step.md) remains the next research task.
 
+## CP122: exact mixed-filing support (9 December 2026)
+
+- Ten focused Python checks, a complete replay of 1,080 rows and
+  independent comparisons of 1,560 cue payoff matrices (two vendor
+  matrices per cue), 2,176 strata and all scalar interval unions.
+  Retains 1,480 weak and 1,426 strict pure pairs, 240 endpoint
+  controls, mirrors, and five worked policies across three hand cases.
+- Eight standalone Lean 4.19.0 declarations compile with warnings
+  treated as errors and exact axiom audit output. These are local
+  arithmetic identities, not a formal refinement of the solver.
+- Local regression includes 102 core Python tests, 12 CLI checks,
+  core Lean and both complete archived lanes. The
+  [result](delivery-finance-mixed-filing.md) distinguishes independent
+  verification from empirical evidence or actual equilibrium selection.
+  Hosted status belongs to the exact pushed revision's Actions run.
+
 ## CP121: design for independent mixed filing (9 December 2026)
 
 - The [design](delivery-finance-mixed-filing-design.md) and

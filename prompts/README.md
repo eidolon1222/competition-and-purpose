@@ -2,15 +2,16 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 121: build the exact conditional mixed-filing support](121-next-research-step.md).
+**Latest:** [Prompt 122: preregister a joint cash-and-paid-purpose test](122-next-research-step.md).
 
-**Completed addition:** [CP121: design for independent mixed filing](../docs/delivery-finance-mixed-filing-design.md).
+**Completed addition:** [CP122: exact private mixed-filing support](../docs/delivery-finance-mixed-filing.md).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
 | After increment | Next task | Status |
 | --- | --- | --- |
-| 121: design for independent mixed filing | [Build the exact conditional mixed-filing support](121-next-research-step.md) | Next |
+| 122: exact private mixed-filing support | [Preregister a joint cash-and-paid-purpose test](122-next-research-step.md) | Next |
+| 121: design for independent mixed filing | [Build the exact conditional mixed-filing support](121-next-research-step.md) | Completed by increment 122 |
 | 120: filing and work tie sensitivity | [Preregister independent mixed filing](120-next-research-step.md) | Completed by increment 121 |
 | 119: matched public-signal support | [Audit filing and work tie sensitivity](119-next-research-step.md) | Completed by increment 120 |
 | 118: literal public-signal ledger | [Solve matched weak pure support](118-next-research-step.md) | Completed by increment 119 |
