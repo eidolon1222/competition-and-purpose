@@ -1,0 +1,374 @@
+{
+  "axes": {
+    "e": [
+      "1/2",
+      "3/2",
+      "9/4",
+      "3"
+    ],
+    "f": [
+      "0",
+      "1/2",
+      "1"
+    ],
+    "forced_entry_order": [
+      "none",
+      "A",
+      "B",
+      "AB"
+    ],
+    "k": [
+      2,
+      3
+    ],
+    "order": [
+      "k",
+      "q",
+      "f",
+      "e",
+      "w"
+    ],
+    "primary_arm_rows": 360,
+    "primary_forced_contexts_before_work": 3840,
+    "primary_placebo_p": "1/2",
+    "primary_q": "1/2",
+    "primary_settings": 120,
+    "primary_weights": [
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8"
+    ],
+    "priority_A_p": "1/2",
+    "tape_components_mutually_independent": true,
+    "tape_order": [
+      [
+        0,
+        0,
+        "A"
+      ],
+      [
+        0,
+        0,
+        "B"
+      ],
+      [
+        0,
+        1,
+        "A"
+      ],
+      [
+        0,
+        1,
+        "B"
+      ],
+      [
+        1,
+        0,
+        "A"
+      ],
+      [
+        1,
+        0,
+        "B"
+      ],
+      [
+        1,
+        1,
+        "A"
+      ],
+      [
+        1,
+        1,
+        "B"
+      ]
+    ],
+    "tape_order_fields": [
+      "z",
+      "s",
+      "ticket"
+    ],
+    "w": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ]
+  },
+  "budget": {
+    "max_cold_path_seconds": 810,
+    "max_new_archive_uncompressed_bytes": 1600000,
+    "max_workers": 4
+  },
+  "controls": {
+    "constant_placebo": {
+      "exclude_no_credit_from_projection": true,
+      "project_to_cp116": {
+        "neither_early": "late",
+        "placebo_early": "late",
+        "true_early": "early"
+      },
+      "q": [
+        "0",
+        "1/2",
+        "1"
+      ],
+      "s_p": "0",
+      "settings": 360
+    },
+    "endpoints": {
+      "equal_information": [
+        "true_early",
+        "neither_early"
+      ],
+      "q": [
+        "0",
+        "1"
+      ],
+      "s_p": "1/2",
+      "settings": 240
+    },
+    "zero_mass": "retain label for reconciliation; never include as active payoff or strategy"
+  },
+  "hands": [
+    {
+      "e": "9/4",
+      "entry_counts": [
+        "1/2",
+        "1",
+        "1"
+      ],
+      "f": "1/2",
+      "id": "informative_discourages",
+      "k": 2,
+      "prefile_order": [
+        "true_early",
+        "placebo_early",
+        "neither_early"
+      ],
+      "q": "1/2",
+      "w": [
+        3,
+        0
+      ]
+    },
+    {
+      "e": "3",
+      "entry_counts": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "f": "1/2",
+      "id": "informative_encourages",
+      "k": 2,
+      "prefile_order": [
+        "true_early",
+        "placebo_early",
+        "neither_early"
+      ],
+      "q": "1/2",
+      "w": [
+        3,
+        0
+      ]
+    },
+    {
+      "constant_or_rotate": "both early arms can rotate; neither can retain either constant",
+      "e": "3/2",
+      "f": "1/2",
+      "file_count": "1",
+      "id": "cosmetic_rotation",
+      "k": 3,
+      "q": "1/2",
+      "w": [
+        0,
+        0
+      ]
+    },
+    {
+      "cash_A_by_s": [
+        "13/2",
+        "11/2"
+      ],
+      "cash_A_marginal_each_z": "6",
+      "cash_B_by_s": [
+        "6",
+        "6"
+      ],
+      "e": "3/2",
+      "f": "1/2",
+      "held_pair": "A alone files on all active tapes",
+      "id": "joint_parity_failure",
+      "joint_cash_parity_with_recurrence": false,
+      "k": 3,
+      "positive_recurrence_joint_s": 1,
+      "q": "1/2",
+      "w": [
+        1,
+        0
+      ],
+      "work_by_s": [
+        "base",
+        "add_on"
+      ]
+    }
+  ],
+  "info": {
+    "buyer_does_not_condition_on_signal": true,
+    "held_action_cash_equal_across_arms_and_placebo_twins": true,
+    "loser_filing_not_in_work_information": true,
+    "perfect_recall": true,
+    "prefile": {
+      "neither_early": [],
+      "placebo_early": [
+        "s"
+      ],
+      "true_early": [
+        "z"
+      ]
+    },
+    "priority_hidden": true,
+    "winner_before_work": [
+      "winner_role",
+      "z",
+      "s"
+    ]
+  },
+  "later_sequence": [
+    "literal_ledger_and_independent_audit",
+    "augmented_exact_pure_support"
+  ],
+  "parent": {
+    "actions": 48307401236,
+    "archive": "studies/archives/competition-purpose-cp116-disclosure-strategy.zip",
+    "archive_bytes": 39712,
+    "archive_sha256": "dfe1208670581c4d25ad73e8b60708660756d44978b03e65986b1a9a84e7f629",
+    "branch": "research/cp009-cp015-a32315a",
+    "commit": "1ff59da10203168726a89c03ebbb04aa5cf87f3a",
+    "members": {
+      "INDEPENDENT.json": {
+        "bytes": 348,
+        "sha256": "715b01dcd79a7dfa88209fc209dbef803989c7147797e13ac5a08dd64200796c"
+      },
+      "OUTCOMES.jsonl": {
+        "bytes": 67093,
+        "sha256": "41cae4eab6357405d3f5b7ffb03e320903097f716dcfa0117cdf6f1eaf6f7acc"
+      },
+      "REPORT.json": {
+        "bytes": 275142,
+        "sha256": "72e384e6c493bcd134a63c20484671c107b555dd6562c9804e343f10f5f34cbd"
+      },
+      "STRATEGY.bin": {
+        "bytes": 8640,
+        "sha256": "082114bfede7d27e982dc98a366433433be62944fb2aef5cdaae77a52cd575c1"
+      }
+    },
+    "tree": "a7442edaeee85c998f51e58336f08fab835663e4"
+  },
+  "physical_contract": {
+    "award_uses": [
+      "forced_entrants",
+      "priority_ticket_if_both"
+    ],
+    "docs": [
+      "delivery-finance-disclosure-protocol.json",
+      "delivery-finance-disclosure-ledger.md"
+    ],
+    "filing_nonrefundable": true,
+    "play_arm_has_no_physical_effect": true,
+    "reaward": false,
+    "separate_reserve": 3,
+    "work_menu": [
+      "decline",
+      "base",
+      "add_on"
+    ]
+  },
+  "physical_parent": {
+    "actions": 48301983703,
+    "archive": "studies/archives/competition-purpose-cp115-disclosure-ledger.zip",
+    "archive_bytes": 21305,
+    "archive_sha256": "1cbfe89ea49fbb9ecfe932eb48acce53fbd059cf078ae539db5307d1889fb961",
+    "commit": "e1cdf24255ba8df0e7bcb60f7cd8e8537d931985",
+    "members": {
+      "BASIS.bin": {
+        "bytes": 43200,
+        "sha256": "69e7ead2e11505dc83da63900b9515db0d530e065f960c311411b55786f3f860"
+      },
+      "INDEPENDENT.json": {
+        "bytes": 426,
+        "sha256": "9ffbc1d1a1fb295159842c0d1481bb425723b30bbc260736ec5400181bfceafa"
+      },
+      "REPORT.json": {
+        "bytes": 10650,
+        "sha256": "0df28fa75d657a61e171501bb75b2875a5ae04db9dd4dd51df0f0c3ef842f2c2"
+      }
+    },
+    "tree": "5ded5c0a3f7c2c39d6bc53d61e05375b2efe9e49"
+  },
+  "prose_sha256": "a83ae069e71f1bdf30a6e7fcbb8c70e45ddf8ef1ad19433d78f8b0d6ab6d55f6",
+  "readout": {
+    "conditional_positive_mass_only": true,
+    "contrasts": [
+      [
+        "true_early",
+        "placebo_early"
+      ],
+      [
+        "placebo_early",
+        "neither_early"
+      ],
+      [
+        "true_early",
+        "neither_early"
+      ]
+    ],
+    "exclude_mm_from_purpose": true,
+    "hold_same_filing_and_work_policy_for_recurrence_plus_parity": true,
+    "per_policy_axes": [
+      "z_s_ticket",
+      "z_s",
+      "z",
+      "all"
+    ],
+    "retain": [
+      "ties",
+      "empty_support",
+      "mirror",
+      "filers_by_identity",
+      "award_by_identity",
+      "acceptance_by_identity",
+      "held_action_paths",
+      "both_vendor_cash",
+      "sponsor_cash",
+      "filing_cost",
+      "credit_draw",
+      "paid_recurrence"
+    ],
+    "strict_direction": "both sets nonempty and strict separation of min/max; exact equality separate",
+    "support": "all weak pure best replies and coherent maximizing continuations, no selection"
+  },
+  "schema": "cp117-delivery-finance-public-signal-v1",
+  "status": "preregistered_design_only_no_augmented_ledger_solver_or_theorem"
+}

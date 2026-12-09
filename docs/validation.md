@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP117: matched public-signal design (9 December 2026)
+
+- [Protocol](delivery-finance-public-signal.md) and [machine lock](delivery-finance-public-signal.json)
+  freeze identical tapes, exact constant-signal controls and the
+  distinction between joint-state and marginal parity. Independent
+  review replays the four named hands and verifies parent archive
+  pins, information paths, axes, and conditional arithmetic.
+- Existing Python suite, twelve CLI commands, core Lean and all
+  registered Python/Lean archive checks are regression gates. This
+  increment adds no archive, augmented game run, new Lean theorem,
+  or measured information effect.
+
 ## CP116: exact disclosure strategy (9 December 2026)
 
 - [Pure filing replay](delivery-finance-disclosure-strategy.md) checks
