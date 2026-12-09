@@ -27,6 +27,19 @@ as the `Require successful archived Python replay` dependency step.
 A local replay validates the payload, not the hosted scheduler.
 [Prompt 118](../prompts/118-next-research-step.md) remains the next research task.
 
+## CP123: same-policy joint feasibility design (9 December 2026)
+
+- The [design](delivery-finance-joint-paid-purpose-design.md) and
+  [machine lock](delivery-finance-joint-paid-purpose-design.json) pin
+  the held data, one policy across windows, exact positivity and
+  cash-parity gates, and six constructed controls. The complete
+  15-window maximum-cash pure receipt is the execution baseline.
+- Existing 102 core Python tests, 12 CLI checks, core Lean and
+  both complete archived lanes are design regressions, not validation
+  of new payoff projections. This increment adds no solver,
+  newly solved grid, archive or Lean declaration. Hosted status belongs
+  to the exact pushed revision's Research checks run.
+
 ## CP122: exact mixed-filing support (9 December 2026)
 
 - Ten focused Python checks, a complete replay of 1,080 rows and

@@ -8,6 +8,8 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 
 [CP122's exact mixed-filing result](docs/delivery-finance-mixed-filing.md) finds that a payoff-irrelevant public bit can change the supported chance of no award while leaving average filings unchanged. The result is model support, not equilibrium selection.
 
+[CP123 preregisters a same-strategy cash-parity and paid-purpose test](docs/delivery-finance-joint-paid-purpose-design.md). It fixes the terminal cash and actual paid-event definitions, keeps one policy across credit slices, and rules out combining marginally favorable but incompatible outcomes. No new grid results are reported.
+
 [CP121's mixed-filing design](docs/delivery-finance-mixed-filing-design.md) preregisters how to distinguish public rotation from independent private mixing, even when both average one filing.
 
 [CP120's tie sensitivity](docs/delivery-finance-tie-sensitivity.md) shows that most modeled placebo winner rotations survive strict filing, but work tie-breaking removes most average purpose/cash parity cases.

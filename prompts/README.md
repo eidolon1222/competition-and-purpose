@@ -2,15 +2,16 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 122: preregister a joint cash-and-paid-purpose test](122-next-research-step.md).
+**Latest:** [Prompt 123: execute the locked joint paid-purpose feasibility test](123-next-research-step.md).
 
-**Completed addition:** [CP122: exact private mixed-filing support](../docs/delivery-finance-mixed-filing.md).
+**Completed addition:** [CP123: same-policy cash and paid-purpose preregistration](../docs/delivery-finance-joint-paid-purpose-design.md).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
 | After increment | Next task | Status |
 | --- | --- | --- |
-| 122: exact private mixed-filing support | [Preregister a joint cash-and-paid-purpose test](122-next-research-step.md) | Next |
+| 123: same-policy cash and paid-purpose preregistration | [Execute the locked joint feasibility test](123-next-research-step.md) | Next |
+| 122: exact private mixed-filing support | [Preregister a joint cash-and-paid-purpose test](122-next-research-step.md) | Completed by increment 123 |
 | 121: design for independent mixed filing | [Build the exact conditional mixed-filing support](121-next-research-step.md) | Completed by increment 122 |
 | 120: filing and work tie sensitivity | [Preregister independent mixed filing](120-next-research-step.md) | Completed by increment 121 |
 | 119: matched public-signal support | [Audit filing and work tie sensitivity](119-next-research-step.md) | Completed by increment 120 |
