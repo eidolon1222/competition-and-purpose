@@ -2,15 +2,16 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 111: replay voluntary credit before solving strategies](111-next-research-step.md).
+**Latest:** [Prompt 112: solve exact optional-credit support](112-next-research-step.md).
 
-**Completed addition:** [CP111: optional delivery credit preregistration](../docs/optional-delivery-advance-protocol.md).
+**Completed addition:** [CP112: voluntary credit ledger](../docs/optional-delivery-advance-ledger.md).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
 | After increment | Next task | Status |
 | --- | --- | --- |
-| 111: optional advance design | [Replay the voluntary credit ledger](111-next-research-step.md) | Next |
+| 112: optional advance ledger | [Solve all optional-credit support intervals](112-next-research-step.md) | Next |
+| 111: optional advance design | [Replay the voluntary credit ledger](111-next-research-step.md) | Completed by increment 112 |
 | 110: exact priced support intervals | [Preregister optional delivery credit](110-next-research-step.md) | Completed by increment 111 |
 | 109: priced delivery ledger | [Solve all exact pure-support intervals](109-next-research-step.md) | Completed by increment 110 |
 | 108: priced delivery-advance design | [Verify priced clearance and recipient exposure](108-next-research-step.md) | Completed by increment 109 |

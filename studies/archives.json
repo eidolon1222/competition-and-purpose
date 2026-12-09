@@ -1006,5 +1006,16 @@
     "sha256": "009a7599f556becba710de06b15bf1537429be2cfa5a32fcf9d4e550d06c832c",
     "theorems": 17,
     "title": "priced-support-intervals"
+  },
+  {
+    "archive": "competition-purpose-cp112-optional-delivery-ledger.zip",
+    "bytes": 44783,
+    "lean_audit": "OptionalAdvanceAudit",
+    "lean_source": "OptionalAdvance",
+    "prompt_member": "prompts/112-next-research-step.md",
+    "run": "112",
+    "sha256": "8de9fe8df23e5e003c00c8d25d1c23a7b06f09d5f734fb0d9ee119c281fe4ec6",
+    "theorems": 10,
+    "title": "optional-delivery-ledger"
   }
 ]

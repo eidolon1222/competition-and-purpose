@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP112: voluntary delivery credit ledger (9 December 2026)
+
+- [Literal replay](optional-delivery-advance-ledger.md) reconstructs the
+  CP107 rich basis and CP109 ownership and priced controls exactly, checks
+  414,720 canonical physical projections, and retains 51,840 weighted
+  records. The independent oracle replays 10,752 named and 12,288 nonprobe
+  priced paths, and checks all role and cap-zero lifts in the compact basis.
+- Seven focused Python checks and ten standalone Lean declarations cover
+  the frozen clauses and invoice arithmetic. Registered archive checks
+  reproduce exact byte receipts. This increment does not solve strategic
+  support, actual adoption, policy effects or an observed price.
+
 ## CP111: voluntary delivery credit design (9 December 2026)
 
 - The [design](optional-delivery-advance-protocol.md) and [lock](optional-delivery-advance-protocol.json)

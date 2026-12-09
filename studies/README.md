@@ -986,3 +986,14 @@ the CP107 dependency mapping in `studies/verify.py`, then run
 `python3 -m unittest -v`. The two JSON receipts are compared byte
 for byte by the verifier. Neither the favorable supports nor failure
 under the other rules are evidence about actual borrowers.
+
+## CP112 voluntary delivery advance
+
+[Exact archive](archives/competition-purpose-cp112-optional-delivery-ledger.zip)
+and [worked reading guide](../docs/optional-delivery-advance-ledger.md).
+Reconstructs the automatic CP107/109 ledger and independently checks
+held authorization, available work and recipient cash when either
+seller refuses. The 622,080-byte basis is an input to
+[the next strategy prompt](../prompts/112-next-research-step.md), not a
+result about the optional game. No lender take-up or real price is
+inferred. The exact predecessor archives are hydrated from tracked bytes.

@@ -4,9 +4,11 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: CP111 preregisters voluntary credit refusal. CP110 found same-pair purpose qualifiers only at zero fee under automatic credit.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: CP112 checks the voluntary-credit ledger. The optional strategy game is not yet solved.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
 
-[CP111's voluntary credit protocol](docs/optional-delivery-advance-protocol.md) gives both sellers the same ex ante right to refuse the advance, without changing prices, work preferences, buyer offers or repayment terms. It has not been run.
+[CP112's held-path replay](docs/optional-delivery-advance-ledger.md) shows that the same buyer invoice can pay for base work without continuing a paid add-on when the seller refuses credit.
+
+[CP111's voluntary credit protocol](docs/optional-delivery-advance-protocol.md) gives both sellers the same ex ante right to refuse the advance, without changing prices, work preferences, buyer offers or repayment terms.
 
 [CP110’s exact fee intervals](docs/priced-delivery-advance-support.md) show that pure support survives positive fees in every matched row, but no pair keeps both purpose recurrence and cash parity there.
 
