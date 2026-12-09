@@ -5,6 +5,17 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP110: exact priced pure-support intervals (9 December 2026)
+
+- [Interval solve](priced-delivery-advance-support.md): exact 80 rows,
+  103,680 interval records, 7,257,600 deviation inequalities and a
+  separate upper-envelope oracle. Preserves inactive credit, all
+  role mirrors, literal fee-zero CP107 masks, and all endpoint ties.
+- Six focused Python tests and 17 audited standalone Lean statements.
+  The independent checker reproduces each compact record exactly and
+  executes 3,564 hand/adverse endpoint and adjacent-cell checks.
+  Results are conditional on fixed automatic, fully collectible credit.
+
 ## CP109: priced delivery ledger (9 December 2026)
 
 - [Ledger and controls](priced-delivery-advance-ledger.md), with exactly

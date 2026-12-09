@@ -4,7 +4,9 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Status: CP109 verifies the priced invoice ledger and borrower exposure. Priced strategy is not yet solved.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+**Status: CP110 solves the fixed-menu price range. All same-pair purpose qualifiers are confined to zero fee in this model.** The project includes the initial selection baseline and an exact finite-horizon allocation model. These show what follows from explicit assumptions. They do not establish that Land's philosophy is true or false, and they contain no empirical data about real firms, governments, or advanced AI systems.
+
+[CP110’s exact fee intervals](docs/priced-delivery-advance-support.md) show that pure support survives positive fees in every matched row, but no pair keeps both purpose recurrence and cash parity there.
 
 [CP109’s priced ledger](docs/priced-delivery-advance-ledger.md) verifies that the buyer pays the same invoice and only the borrower pays the fee.
 

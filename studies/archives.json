@@ -995,5 +995,16 @@
     "sha256": "4ff93f82f96b5945bc83acff5cc8aa473079f5c9562adfce5736648ddcef649e",
     "theorems": 16,
     "title": "priced-delivery-ledger"
+  },
+  {
+    "archive": "competition-purpose-cp110-priced-support-intervals.zip",
+    "bytes": 30852,
+    "lean_audit": "PricedSupportAudit",
+    "lean_source": "PricedSupport",
+    "prompt_member": "prompts/110-next-research-step.md",
+    "run": "110",
+    "sha256": "009a7599f556becba710de06b15bf1537429be2cfa5a32fcf9d4e550d06c832c",
+    "theorems": 17,
+    "title": "priced-support-intervals"
   }
 ]
