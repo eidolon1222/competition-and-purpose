@@ -1,6 +1,6 @@
 # Reproducible experiment snapshots
 
-The files in this directory are generated from the checked-in configurations using the same commands as the README, with output paths directed here. They are illustrative model outputs, not empirical observations.
+The files in this directory are generated from the checked-in configurations using the same commands as the README, with output paths directed here. They are illustrative model outputs, not empirical observations. For later registered ZIPs, use the [studies landing page](../studies/README.md).
 
 - `baseline/`: three constant-growth selection scenarios.
 - `sweep/`: the cost-versus-benefit boundary under the baseline assumptions.
@@ -11,7 +11,6 @@ The files in this directory are generated from the checked-in configurations usi
 - `renewal/`: type-paired public supports, case witnesses, cash and utility outcomes, and the support figure.
 - `reputation/`: matched discretionary and binding response supports, posterior/deviation witnesses, and exact partner payoffs.
 - `mixing/`: exact mixed support regions, projections, and reference witnesses.
-
 - `verification/`: exact partner payoff and purchase-difference sets, budget flags, and placebo controls.
 
 To reproduce:
@@ -29,4 +28,4 @@ python -m competition_purpose mixing --config configs/noisy_reputation.json --ou
 python -m competition_purpose verification --config configs/costly_verification.json --output results/verification
 ```
 
-Compare numerical data, configuration hashes, and the model-source hashes. Environment or Git-revision fields in metadata may differ between runs. The baseline and sweep snapshots preserve the initial implementation's provenance; the investment snapshot identifies version 0.2. See [the verification record](../docs/validation.md) for completed checks and [the latest research update](../docs/updates/008-costly-verification.md) for interpretation.
+Compare numerical data, configuration hashes, and the model-source hashes. Environment or Git-revision fields in metadata may differ between runs. The baseline and sweep snapshots preserve the initial implementation's provenance; the investment snapshot identifies version 0.2. See [the verification record](../docs/validation.md) for completed checks and [the main costly-verification update](../docs/updates/008-costly-verification.md) for interpretation.

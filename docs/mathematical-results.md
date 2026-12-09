@@ -33,7 +33,9 @@ no novelty claim is made for them.
 
 ### Assumptions
 
-There are two types, `L` and `G`, with positive initial weights `L_0` and `G_0`.
+There are two types, `L` and `G`, with nonnegative initial weights `L_0` and `G_0`
+and positive total initial weight. For statements about an interior share,
+both initial weights must be positive.
 Type names do not affect the equations. They may be interpreted as organizational
 types or resource shares; this interpretation is a modeling choice.
 
@@ -41,25 +43,27 @@ Their growth factors `w_L` and `w_G` are fixed and strictly positive. There is n
 entry, mutation, migration, frequency dependence, or change in growth technology.
 The model does not itself optimize either type's investment decisions.
 
+For G, let $r,c,b$ be rates per period relative to the same initial stock for that period. Then $w_G=1+r-c+b$ is dimensionless and $R_{t+1}=R_t w_G$. For example, $50 \times 1.05=52.5$ resource units.
+
 The weights follow
 
-\[
+$$
 L_{t+1}=w_L L_t,\qquad G_{t+1}=w_G G_t.
-\]
+$$
 
 The share of type `L` is
 
-\[
+$$
 p_t=\frac{L_t}{L_t+G_t}.
-\]
+$$
 
 ### Proposition 1: closed form
 
 For every nonnegative integer `t`,
 
-\[
+$$
 L_t=L_0w_L^t,\qquad G_t=G_0w_G^t.
-\]
+$$
 
 **Proof.** At `t=0`, each multiplier is raised to zero and the expression equals
 the initial weight. If the expression holds at `t`, multiplying it by the growth
@@ -68,16 +72,16 @@ number version is `population_closed_form` in Lean.
 
 Substitution gives the recurrence used by the numerical model:
 
-\[
+$$
 p_{t+1}=\frac{p_tw_L}{p_tw_L+(1-p_t)w_G}.
-\]
+$$
 
 For `0<p_0<1`, the odds have the particularly transparent form
 
-\[
+$$
 \frac{p_t}{1-p_t}
 =\frac{p_0}{1-p_0}\left(\frac{w_L}{w_G}\right)^t.
-\]
+$$
 
 This equality is an algebraic consequence of the two closed forms. It separates
 initial conditions from relative growth.
@@ -89,24 +93,24 @@ If `w_L=w_G`, then `p_t=p_0` for every `t`.
 **Proof.** The common positive factor `w_L^t` cancels from the numerator and
 denominator of the share. Lean verifies the division-free identity
 
-\[
-\operatorname{population}(x,w,t)y
-=\operatorname{population}(y,w,t)x.
-\]
+$$
+\mathrm{population}(x,w,t)y
+=\mathrm{population}(y,w,t)x.
+$$
 
 When the initial weights and multiplier are positive, this identity expresses
 the same preservation of relative weight.
 
 ### Proposition 3: finite advantage and asymptotic fixation
 
-If `w_L>w_G`, then `p_t` strictly increases from an interior initial share and
-`p_t` tends to one. If `w_L<w_G`, it strictly decreases and tends to zero.
+Assume `0<p_0<1`. If `w_L>w_G`, then `p_t` strictly increases and tends
+to one. If `w_L<w_G`, then `p_t` strictly decreases and tends to zero.
 
 **Proof.** For the first case, rewrite the share as
 
-\[
+$$
 p_t=\frac{1}{1+\frac{1-p_0}{p_0}(w_G/w_L)^t}.
-\]
+$$
 
 The ratio `w_G/w_L` lies strictly between zero and one, so its powers decrease
 to zero. The denominator therefore decreases to one. The second case follows
@@ -124,17 +128,17 @@ population cannot reappear in a model that excludes entry and mutation.
 
 Suppose positive rational growth factors have a common denominator:
 
-\[
+$$
 w_L=a/d,\qquad w_G=b/d,
-\]
+$$
 
 where `a,b,d` are positive integers. Express the initial weights with a common
 positive denominator as well: `L_0=x/s` and `G_0=y/s`.
 Then the weight pair at round `t` is
 
-\[
+$$
 \left(\frac{xa^t}{sd^t},\frac{yb^t}{sd^t}\right).
-\]
+$$
 
 The positive common denominator cancels from normalized shares. Thus the
 integer pair `(x*a^t, y*b^t)` gives exactly the same shares, even when the actual
@@ -146,22 +150,25 @@ rational division.
 
 Write the fixed growth factors as
 
-\[
+$$
 w_L=1+r,\qquad w_G=1+r-c+b,
-\]
+$$
 
-and require both factors to be positive. Here `c` is a recurring competitive cost
-of pursuing the alternative purpose, and `b` is a compensating competitive
-benefit. In a substantive application we would normally require `c,b>=0` and
-explain how the costs and benefits arise.
+and require both factors to be positive. The growth factors are dimensionless
+multipliers per round. Here `r`, `c`, and `b` are per-round rates: `c` reduces
+the growth factor for pursuing the alternative purpose and `b` offsets it.
+If the weights represent wealth, monetary costs and benefits cannot be
+added directly to these multipliers; they must first be expressed relative
+to a specified wealth base. In a substantive application we would normally
+require `c,b>=0` and explain how the costs and benefits arise.
 
 The difference is exactly
 
-\[
+$$
 w_G-w_L=b-c.
-\]
+$$
 
-Consequently:
+Consequently, for an interior initial share:
 
 | Assumption | Conclusion within this model |
 |---|---|
@@ -188,11 +195,11 @@ equivalent to a permanently reduced growth factor.
 This extension is currently analytical; it is not among the Lean theorems.
 If growth factors vary by round but remain positive, then
 
-\[
+$$
 \log\frac{p_t}{1-p_t}
 =\log\frac{p_0}{1-p_0}
 +\sum_{k=0}^{t-1}\log\frac{w_{L,k}}{w_{G,k}}.
-\]
+$$
 
 Therefore `p_t` tends to one **if and only if** the accumulated log growth
 advantage tends to positive infinity, assuming an interior initial share.
@@ -200,9 +207,9 @@ advantage tends to positive infinity, assuming an interior initial share.
 Merely having a positive advantage in every round is insufficient. For example,
 take `p_0=1/2` and
 
-\[
+$$
 \frac{w_{L,k}}{w_{G,k}}=\exp(2^{-(k+1)}).
-\]
+$$
 
 Every round favors `L`, but the accumulated log advantage tends to one. Its share
 therefore tends to `e/(1+e)`, approximately `0.731`, rather than one. This
@@ -260,23 +267,23 @@ race, race forever.
 
 On a cooperative history, staying with the strategy gives
 
-\[
+$$
 V_C=\frac{3}{1-\delta}.
-\]
+$$
 
 A first deviation gives five now, followed by one per future round:
 
-\[
+$$
 V_D=5+\frac{\delta}{1-\delta}.
-\]
+$$
 
 Thus cooperation is an optimal response on cooperative histories when
 
-\[
+$$
 \frac{3}{1-\delta}\ge5+\frac{\delta}{1-\delta}
 \quad\Longleftrightarrow\quad
 \delta\ge\frac12.
-\]
+$$
 
 After punishment has begun, racing is an optimal response in each round by the
 one-shot payoff comparison. On a cooperative history, any deviating strategy
@@ -288,9 +295,9 @@ handwritten subgame-perfect-equilibrium argument for the specified game.
 For a rational discount `delta=p/q`, with `0<=p<q` and `q>0`, clearing positive
 denominators yields
 
-\[
+$$
 5q\le3q+4p\quad\Longleftrightarrow\quad q\le2p.
-\]
+$$
 
 Lean checks this exact arithmetic boundary as `grim_trigger_boundary`. It does
 not yet contain the infinite game, its strategy spaces, geometric-series
@@ -305,32 +312,32 @@ establish that an agent's terminal goal changes.
 
 The [investment protocol](investment-model.md) replaces the assumed growth-factor cost with an explicit finite allocation problem. Its arithmetic is exact over nonnegative integers. This is a deterministic planner problem, not an interacting competitive game.
 
-Let \(\Pi(q,\kappa)\) be the feasible paths satisfying \(g_t\ge q\) in every round and \(k_T\ge\kappa\). When this set is nonempty, define
+Let $\Pi(q,\kappa)$ be the feasible paths satisfying $g_t\ge q$ in every round and $k_T\ge\kappa$. When this set is nonempty, define
 
-\[
+$$
 V(q,\kappa)=\max_{\pi\in\Pi(q,\kappa)}r_T(\pi),
 \qquad C(q,\kappa)=V(0,\kappa)-V(q,\kappa).
-\]
+$$
 
-Every comparison holds \(\kappa\) fixed. The resource-optimal \(q=0\) endpoint supplies the displayed reference capability, with capability maximized among resource ties.
+Every comparison holds $\kappa$ fixed. The resource-optimal $q=0$ endpoint supplies the displayed reference capability, with capability maximized among resource ties.
 
 ### Proposition 5: tightening the goal requirement cannot improve the resource optimum
 
-If \(q_2\ge q_1\) and both constrained sets are nonempty, then
+If $q_2\ge q_1$ and both constrained sets are nonempty, then
 
-\[
+$$
 V(q_2,\kappa)\le V(q_1,\kappa).
-\]
+$$
 
-**Handwritten proof.** Every path satisfying the stronger recurring requirement also satisfies the weaker one. Thus \(\Pi(q_2,\kappa)\subseteq\Pi(q_1,\kappa)\). Maximizing the same function over a subset cannot increase its value. This optimizer-set theorem is not a Lean declaration in the current package.
+**Handwritten proof.** Every path satisfying the stronger recurring requirement also satisfies the weaker one. Thus $\Pi(q_2,\kappa)\subseteq\Pi(q_1,\kappa)$. Maximizing the same function over a subset cannot increase its value. This optimizer-set theorem is not a Lean declaration in the current package.
 
-In particular, \(C(q,\kappa)\ge0\). A negative computed cost would be a correctness problem or a change in the comparison criterion, not a discovery that the constrained planner beats its own unrestricted optimum.
+In particular, $C(q,\kappa)\ge0$. A negative computed cost would be a correctness problem or a change in the comparison criterion, not a discovery that the constrained planner beats its own unrestricted optimum.
 
 Zero cost occurs exactly when a resource-optimal path also meets the recurring goal requirement and common capability floor. This equivalence presumes the finite feasible optima exist.
 
 ### Proposition 6: reducing spending to the floor is sufficient
 
-For the current dynamics, a path spending \(g_t\ge q\) can be replaced by a path spending exactly \(q\) and following the same research schedule, with identical capability and weakly more resources at every date.
+For the current dynamics, a path spending $g_t\ge q$ can be replaced by a path spending exactly $q$ and following the same research schedule, with identical capability and weakly more resources at every date.
 
 **Handwritten induction.** Begin from the same state. At a given date, common research implies common capability and income. More available resources and a lower goal bill preserve affordability. Subtracting the lower bill and applying the same monotone storage clipping gives weakly more next resources. Research yields identical next capability, so the argument repeats.
 
@@ -342,23 +349,23 @@ This reduction would generally fail if spending changed income, partners, or fut
 
 For a feasible path with unbounded storage, keep its research schedule and remove goal expenditure. Common research yields common income and research expenses. The comparison path is feasible and satisfies
 
-\[
+$$
 r^0_T=r^G_T+\sum_{t=0}^{T-1}g_t.
-\]
+$$
 
-If every \(g_t\ge q\), then
+If every $g_t\ge q$, then
 
-\[
+$$
 r^0_T-r^G_T\ge Tq.
-\]
+$$
 
-**Proof.** The one-round gap increases by exactly \(g_t\); induction sums the gap over the horizon. Explicit affordability prevents natural-number subtraction from concealing an impossible action. The new Lean file checks the full uncapped path induction, feasibility of the zero-goal comparison, and the cumulative floor bound.
+**Proof.** The one-round gap increases by exactly $g_t$; induction sums the gap over the horizon. Explicit affordability prevents natural-number subtraction from concealing an impossible action. The new Lean file checks the full uncapped path induction, feasibility of the zero-goal comparison, and the cumulative floor bound.
 
 Apply this construction to a maximizing constrained path. It meets the same terminal capability floor because research is unchanged. The unrestricted optimizer is at least as good as this feasible comparison path, so
 
-\[
+$$
 V(0,\kappa)-V(q,\kappa)\ge Tq.
-\]
+$$
 
 The final optimizer argument is handwritten. The Lean package verifies the pathwise premises and bound; it does not prove that the Python dynamic program computes the optimum.
 
@@ -366,13 +373,13 @@ The inequality can be strict: recurring spending may also delay productive resea
 
 ### Proposition 8: spending otherwise discarded resources can leave the state unchanged
 
-Write \(e=m+cn\) for maintenance plus the chosen research bill. If
+Write $e=m+cn$ for maintenance plus the chosen research bill. If
 
-\[
+$$
 M+e+g\le r+y,
-\]
+$$
 
-then both the goal-spending and zero-goal paths fill storage to \(M\), with the same research action and next capability. Their discarded amounts differ by exactly \(g\).
+then both the goal-spending and zero-goal paths fill storage to $M$, with the same research action and next capability. Their discarded amounts differ by exactly $g$.
 
 This arithmetic identity is checked by **investment_goal_from_surplus_changes_only_discarded**. It locates the source of a zero-cost tie: the spending replaces a loss imposed by the storage ceiling.
 
@@ -380,7 +387,7 @@ It does not establish that the ceiling is technologically unavoidable. It also d
 
 ### Why the finite computation is exact within its domain
 
-At each time, enumerate every affordable research action under the stated limits. For paths with \(g=q\), time and the resource/capability state determine all remaining transitions. Merging identical states therefore loses no achievable future endpoint; a deterministic action sequence is kept as a witness.
+At each time, enumerate every affordable research action under the stated limits. For paths with $g=q$, time and the resource/capability state determine all remaining transitions. Merging identical states therefore loses no achievable future endpoint; a deterministic action sequence is kept as a witness.
 
 At the end, remove only resource/capability outcomes dominated by another feasible outcome. Proposition 6 ensures that a path with larger spending cannot add an undominated resource/capability outcome.
 
@@ -389,12 +396,9 @@ This is a handwritten correctness argument and is checked against an independent
 
 ## 7. What remains to be demonstrated
 
-Investment choices now arise from a finite exact allocation problem. Competitive
-interaction and growth in a population remain unimplemented. The next step is to
-allow the planner to buy relief from a bottleneck, before introducing an
-interacting game. Its outcomes must keep capability, resources, purpose expression,
-and survival separate. The later challenge is whether consequential alternative
-goals remain viable when competing agents can invest, imitate, and cooperate.
+The allocation models solve finite tradeoffs between resources, capability and goal expenditure. Spending can replace otherwise discarded output at a fixed storage ceiling. The [removable-storage model](removable-storage-model.md) lets both policies pay to expand the ceiling and reoptimizes the comparison. The commitment, renewal and verification games already allow rivals to imitate or deviate.
+
+The [dated research update](current-results.md) follows finite games where sellers fund upgrades, compete for orders, borrow against earned receipts and decide whether to file. The two-tender study connects available cash to an upgrade, productive eligibility and a second allocation against a responding entrant. A general result still requires a funded stream of competitive opportunities, repeated reinvestment, entry or replacement, and an argument about persistence under that process. Neither a favorable terminal balance nor a finite sequence of awards supplies that argument.
 
 These proofs provide checked foundations for that work. They do not justify a
 claim that Land has already been proved right or wrong. The philosophical

@@ -1,6 +1,6 @@
 # Research agenda: from a baseline to a defensible contribution
 
-**Owner:** eidolon1222. **Advisor workflow:** [working agreement](advisory-protocol.md). **Latest executable task:** [prompt index](../prompts/README.md).
+**Owner:** eidolon1222. **Advisor workflow:** [working agreement](advisory-protocol.md). **Current recommendation:** [review whether funded entry can support a limiting test](../prompts/post-consolidation-review.md). The [current claim map](current-results.md#claim-and-evidence-map) records the finite results and empirical boundary.
 
 The aim is to discover conditions under which competitive pressures make alternative purposes costly, irrelevant, compatible with growth, or sustainable through interaction. It is an open investigation. Neither defending nor refuting Land is an acceptance criterion.
 
@@ -16,7 +16,9 @@ A credible eventual contribution would connect five things:
 
 The early code and formal proofs support this chain; they are not a substitute for its later stages. Existing optimization and instrumental-convergence literature must be acknowledged.
 
-## 2. Research questions, in priority order
+## 2. Earlier agenda and completed milestones
+
+The original questions and experiment descriptions below record the sequence of the program. The current review decision appears above.
 
 ### A. What is the actual price of recurrent purpose?
 
@@ -78,7 +80,7 @@ Replace a known capacity-opening date with a specified stochastic event. Both pl
 
 ### F. Can commitment remain useful when competitors can copy it?
 
-**First interacting baseline completed.** See [shared commitment](updates/004-shared-commitment.md). The [voluntary renewal baseline](updates/005-voluntary-renewal.md) already gives the other player a concrete renewal decision. The [noisy-evidence model](updates/006-noisy-reputation.md) makes renewal depend on consistent report beliefs. The [partial-pooling result](updates/007-mixed-reputation.md) checks mixed equilibrium support without rounding it onto a grid. The [costly verification comparison](updates/008-costly-verification.md) shows why even better evidence need not justify a fee independently of continuation selection. The [next executable prompt](../prompts/008-next-research-step.md) compares technologies at the same underlying delivery behavior.
+**First interacting baseline completed.** See [shared commitment](updates/004-shared-commitment.md). The [voluntary renewal baseline](updates/005-voluntary-renewal.md) already gives the other player a concrete renewal decision. The [noisy-evidence model](updates/006-noisy-reputation.md) makes renewal depend on consistent report beliefs. The [partial-pooling result](updates/007-mixed-reputation.md) checks mixed equilibrium support without rounding it onto a grid. The [costly verification comparison](updates/008-costly-verification.md) shows why even better evidence need not justify a fee independently of continuation selection. The [separate numbered research archive](../studies/README.md) continues with matched behavior. The later funded dynamic games and the remaining persistence question are documented in the [dated synthesis](current-results.md).
 
 This is the main transition to an interacting game.
 
