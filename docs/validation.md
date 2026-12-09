@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP118: literal public-signal ledger (9 December 2026)
+
+- [Literal replay](delivery-finance-public-signal-ledger.md) checks
+  960 monetary rows and 48 information/mass records, with 172,800
+  held arm path views including inactive labels. The independent
+  oracle reproduces both packed streams and checks all 2,880 CP115
+  predecessor rows, 480 role mirrors and eleven hand counterparts.
+- Seven new focused Python tests and nine audited standalone Lean
+  declarations. Constant placebo reproduces the old context keys;
+  strategic masks and outcomes are not recomputed. No strategic,
+  empirical, or competitive-survival result from this run.
+
 ## CP117: matched public-signal design (9 December 2026)
 
 - [Protocol](delivery-finance-public-signal.md) and [machine lock](delivery-finance-public-signal.json)

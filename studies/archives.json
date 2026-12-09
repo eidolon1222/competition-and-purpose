@@ -1050,5 +1050,16 @@
     "sha256": "dfe1208670581c4d25ad73e8b60708660756d44978b03e65986b1a9a84e7f629",
     "theorems": 7,
     "title": "disclosure-strategy"
+  },
+  {
+    "archive": "competition-purpose-cp118-public-signal-ledger.zip",
+    "bytes": 24013,
+    "lean_audit": "FinanceSignalLedgerAudit",
+    "lean_source": "FinanceSignalLedger",
+    "prompt_member": "prompts/118-next-research-step.md",
+    "run": "118",
+    "sha256": "561b405ce4600c8857c039a74c910b76d522a649559f7e32a5a18279efa0dcfb",
+    "theorems": 9,
+    "title": "public-signal-ledger"
   }
 ]

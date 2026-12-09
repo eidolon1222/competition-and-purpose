@@ -18,6 +18,7 @@ ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
     "116": [["solve116.py"], ["oracle116.py"]],
+    "118": [["replay118.py"], ["oracle118.py"]],
     "115": [["replay115.py"], ["oracle115.py"]],
     "113": [["solve113.py"], ["oracle113.py"]],
     "112": [["replay112.py"], ["oracle112.py"]],
@@ -172,7 +173,7 @@ def unpack(item, dst):
                     "CP100 registered archive budget exceeded")
         if item["run"] == "102":
             require(len(infos) <= 38, "CP102 registered member budget exceeded")
-        if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116"}:
+        if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
         if item["run"] == "104":
@@ -213,6 +214,10 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
+    if n == "118":
+        name = "docs/delivery-finance-public-signal-ledger.md"
+        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP118 result document drift")
+        run([PY, "hydrate118.py", str(ROOT)], dst, env)
     if n == "116":
         name = "docs/delivery-finance-disclosure-strategy.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP116 result document drift")
@@ -306,7 +311,7 @@ def python_checks(n, dst):
             f"No tests discovered for CP{n}")
     for i, check in enumerate(PYTHON_CHECKS[n]):
         stdout = run([PY, *check], dst, env)
-        if n in {"107", "109", "110", "112", "113", "115", "116"}:
+        if n in {"107", "109", "110", "112", "113", "115", "116", "118"}:
             receipt = ("REPLAY.json", "INDEPENDENT.json")[i]
             require(stdout == (dst / receipt).read_bytes(), f"CP{n} {receipt} differs")
         if n == "106":
@@ -542,8 +547,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, and CP116 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, and CP118 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its
