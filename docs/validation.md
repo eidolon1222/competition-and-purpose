@@ -5,6 +5,20 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP103: matched liquidity and report accuracy design (9 December 2026)
+
+- The [prospective protocol](matched-liquidity-record-protocol.md),
+  [machine lock](matched-liquidity-record-protocol.json) and
+  [independent review](matched-liquidity-record-review.md) verify
+  the stated cell IDs, feasible common menu, budget, tape and role
+  symmetry, exact antecedent bytes and hand thresholds before any
+  new strategy calculation.
+- The core and archive Python/Lean commands in
+  [Prompt 103](../prompts/103-next-research-step.md) check the existing
+  program and published archive replays. They provide no execution
+  of the future four-cell comparison. No new model result, new
+  theorem, estimate of buyer behavior or empirical evidence.
+
 ## CP102: exact capability-stratified strategy test (9 December 2026)
 
 - The [registered archive](../studies/README.md#cp102-capability-strata)

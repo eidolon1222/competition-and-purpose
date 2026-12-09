@@ -1,0 +1,364 @@
+{
+  "anchor_commit": "766c875c7e5ec3073d300df076fc202e5037c532",
+  "anchor_tree": "9307c5f872476f099d074cbc22e1b5e9920dd622",
+  "cells": [
+    {
+      "first_face": 5,
+      "id": 43,
+      "opening_cash": 4,
+      "pilot_addon_cost": 2,
+      "pilot_clearance": "early",
+      "report_accuracy": "3/4",
+      "upgrades": true
+    },
+    {
+      "first_face": 5,
+      "id": 47,
+      "opening_cash": 4,
+      "pilot_addon_cost": 2,
+      "pilot_clearance": "early",
+      "report_accuracy": "1",
+      "upgrades": true
+    },
+    {
+      "first_face": 5,
+      "id": 59,
+      "opening_cash": 5,
+      "pilot_addon_cost": 2,
+      "pilot_clearance": "early",
+      "report_accuracy": "3/4",
+      "upgrades": true
+    },
+    {
+      "first_face": 5,
+      "id": 63,
+      "opening_cash": 5,
+      "pilot_addon_cost": 2,
+      "pilot_clearance": "early",
+      "report_accuracy": "1",
+      "upgrades": true
+    }
+  ],
+  "comparisons": {
+    "accuracy": [
+      [
+        43,
+        47
+      ],
+      [
+        59,
+        63
+      ]
+    ],
+    "cash": [
+      [
+        43,
+        59
+      ],
+      [
+        47,
+        63
+      ]
+    ],
+    "difference_direction": "later_minus_earlier",
+    "interaction": {
+      "43": 1,
+      "47": -1,
+      "59": -1,
+      "63": 1
+    },
+    "no_new_selection_rule": true,
+    "pinned_focal_pair": [
+      26,
+      0
+    ],
+    "pinned_rival_alternative": [
+      26,
+      25
+    ]
+  },
+  "geometry": {
+    "archive_members_max": 40,
+    "archive_uncompressed_bytes_max": 1600000,
+    "basis_bytes": 475200,
+    "bytes_per_basis_record": 66,
+    "combined_unique_ordered_recipe_pairs": 7200,
+    "extra_ordered_recipe_pairs": 2016,
+    "full_profile_rows": 40,
+    "primary_ordered_recipe_pairs": 5184,
+    "primary_profile_rows": 80
+  },
+  "held_menu": {
+    "common_ids": [
+      0,
+      35
+    ],
+    "common_mask_hex": "000fffffffff",
+    "full_cells": [
+      59,
+      63
+    ],
+    "full_ids": [
+      0,
+      47
+    ],
+    "full_mask_hex": "ffffffffffff",
+    "global_recipe_ids": [
+      0,
+      47
+    ],
+    "id_intervals_inclusive": true,
+    "never_screen_by_renewal_profit": true
+  },
+  "increment": "CP103",
+  "no_new": [
+    "ledger_execution",
+    "strategy_results",
+    "formal_declarations",
+    "empirical_collection",
+    "market_claim"
+  ],
+  "opening_buyer": {
+    "ordinary": 9,
+    "restricted": 5
+  },
+  "physical_axis_order": [
+    "pilot_addon_cost",
+    "opening_cash",
+    "pilot_clearance",
+    "report_accuracy",
+    "upgrades",
+    "first_face"
+  ],
+  "profiles": [
+    "M/M",
+    "P1/M",
+    "P3/M",
+    "M/P1",
+    "M/P3"
+  ],
+  "prose_path": "docs/matched-liquidity-record-protocol.md",
+  "prose_sha256": "2078354b24ae5ce457b24cb58c98f1fe52885ab86ed17808c22a33628ef6f112",
+  "replay": {
+    "archive_only_control_cells": [
+      61
+    ],
+    "basis_reuse_cells": [
+      43,
+      63
+    ],
+    "cash_five_extension_probe_pairs": [
+      [
+        1,
+        37
+      ],
+      [
+        25,
+        47
+      ],
+      [
+        26,
+        36
+      ],
+      [
+        36,
+        26
+      ],
+      [
+        37,
+        1
+      ],
+      [
+        47,
+        25
+      ]
+    ],
+    "common_probe_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        26
+      ],
+      [
+        1,
+        26
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        26
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        26,
+        0
+      ],
+      [
+        26,
+        1
+      ],
+      [
+        26,
+        12
+      ],
+      [
+        26,
+        25
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        26,
+        29
+      ],
+      [
+        29,
+        26
+      ],
+      [
+        29,
+        29
+      ]
+    ],
+    "eligible_equal_face_extensions_at_most": 28800,
+    "hosted_minutes_max": 15,
+    "independent_gate_projections_exact": 2176,
+    "independent_tape_keys_exact": 544,
+    "literal_archived_cp100_controls": 24,
+    "main_tape_keys_exact": 28800,
+    "new_cells": [
+      47,
+      59
+    ],
+    "workers_max": 8
+  },
+  "rules": [
+    {
+      "id": "disabled",
+      "offer_mask_k0k1": "00",
+      "p2": null
+    },
+    {
+      "id": "fixed",
+      "offer_mask_k0k1": "11",
+      "p2": 4
+    },
+    {
+      "id": "rising",
+      "offer_mask_k0k1": "01",
+      "p2": 4
+    },
+    {
+      "id": "falling",
+      "offer_mask_k0k1": "10",
+      "p2": 4
+    }
+  ],
+  "schema": 1,
+  "scope": "design_only_no_new_ledger_game_proof_or_data",
+  "tapes": {
+    "accurate_q_ignore_flips": true,
+    "denominator": 32,
+    "numerators": [
+      9,
+      9,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1
+    ],
+    "order": [
+      [
+        false,
+        false,
+        "A"
+      ],
+      [
+        false,
+        false,
+        "B"
+      ],
+      [
+        false,
+        true,
+        "A"
+      ],
+      [
+        false,
+        true,
+        "B"
+      ],
+      [
+        true,
+        false,
+        "A"
+      ],
+      [
+        true,
+        false,
+        "B"
+      ],
+      [
+        true,
+        true,
+        "A"
+      ],
+      [
+        true,
+        true,
+        "B"
+      ]
+    ]
+  },
+  "upstream": {
+    "cp095": {
+      "commit": "f64701d8aff54ed430faded654bf182e6f2bb002",
+      "path": "studies/archives/competition-purpose-cp095-slot-comparison.zip",
+      "sha256": "258bfd5f7eeeb26e67cbee5c905f1472c59d3e9762a091ebc049211e5b5fd7f9"
+    },
+    "cp098": {
+      "commit": "9eb367c4f21c7162f265e5923b4afa05a5299ec4",
+      "path": "studies/archives/competition-purpose-cp098-affine-price.zip",
+      "sha256": "d5df4f389d1cef035f5b97bdd140fe0c8e20db2c40a41f20ed96dacb9b2c297f"
+    },
+    "cp099": {
+      "commit": "dcf8d9e23eaf3c09fef24be40fa95b9e10b2f03b",
+      "path": "docs/buyer-participation-protocol.json",
+      "sha256": "f6442ad18e6c04197183204e81b4337a85a777f5d282e468ea15441e9aace101"
+    },
+    "cp100": {
+      "commit": "c3497fcda5aaaba40fdf88a2f29097df92dd9d56",
+      "path": "studies/archives/competition-purpose-cp100-buyer-participation.zip",
+      "sha256": "ff3e014222f5da19ad688febe48541f6473c584cc226c7f622b78fb3be9b2e77"
+    },
+    "cp101": {
+      "commit": "16ff2979a968df2886b317fc9482a1bb2d4d563f",
+      "path": "docs/buyer-strategy-execution.json",
+      "sha256": "3ced4bff923c86b675f06f63e9852297714b4e3cf319e22acd3264e815e2ef49"
+    },
+    "cp102": {
+      "commit": "766c875c7e5ec3073d300df076fc202e5037c532",
+      "member_sha256": {
+        "BASIS.bin": "acbd237cd3b4dcf52fb49f375fcfff244ebac7b88c17bf1d3dcefc2ad82f07c0",
+        "PRODUCTION.json": "899d0f6c047603acde57c0c4e89ecbe08336daab1855fda6255c5969b1ed2313",
+        "domain102.py": "4ca28c39ac4041206a223d313305e88ddee80a31bdcec8196a3d3ecc748b25fb"
+      },
+      "path": "studies/archives/competition-purpose-cp102-capability-strata.zip",
+      "sha256": "4ba34aad6208ff3bd731f9f3dd3adea12c2305fae39f464666ed0ba45a5e8822",
+      "tree": "9307c5f872476f099d074cbc22e1b5e9920dd622"
+    }
+  }
+}
