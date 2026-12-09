@@ -41,6 +41,10 @@ jobs:
         run: python -m competition_purpose reputation --config configs/noisy_reputation.json --output results/reputation
       - name: Solve exact mixed reputation support
         run: python -m competition_purpose mixing --config configs/noisy_reputation.json --output results/mixing
+      - name: Invert pure renewal choices and check identification controls
+        run: python -m competition_purpose.identification_runner --config configs/objective_identification.json --output results/identification
+      - name: Identify purpose and stable cost jointly
+        run: python -m competition_purpose.robust_identification_runner --config configs/robust_objective_identification.json --output results/robust-identification-ci
 
       - name: Evaluate the exact costly verification choice
         run: python -m competition_purpose verification --config configs/costly_verification.json --output results/verification

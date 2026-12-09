@@ -1,0 +1,47 @@
+{
+  "files": {
+    "joint-cost-value.svg": {
+      "bytes": 7461,
+      "sha256": "e336713859a182efe8dac0f1ede07366147b2981e31f4e3b3a2cf1fce862ede8"
+    },
+    "records-01.csv": {
+      "bytes": 89915,
+      "sha256": "80ac13fc3d37eb2423b76fc8e30319a6cdababe4443ffc3d3078d2ce026cfbb7"
+    },
+    "records-02.csv": {
+      "bytes": 89830,
+      "sha256": "c4ae4c0fcc7799998332e530df170ab81f853343b21b93ba1dc340ae2eccd774"
+    },
+    "records-03.csv": {
+      "bytes": 89970,
+      "sha256": "c242f10b592e93cdfe5b4b412d8570b3e247415eeda09b6cbdb45df97ae475c3"
+    },
+    "records-04.csv": {
+      "bytes": 89859,
+      "sha256": "b357dea09ad96e7fa703455bc4c99e62a6495216465480ff2f17060f4102f6d8"
+    },
+    "records-05.csv": {
+      "bytes": 89999,
+      "sha256": "d5ad6947fd90679d0a0bea630ec7f0f29c0058a6a4a6df78e66de1e7ebbf2707"
+    },
+    "records-06.csv": {
+      "bytes": 86024,
+      "sha256": "7d49d3bb78c237388e35a6b017e3897db0c078afa4290c48dd88e5e89256e024"
+    },
+    "separation-windows-01.csv": {
+      "bytes": 1214,
+      "sha256": "4ea20c658f280f70e7fa085d4a14dba00ac1244b1e27c5b1fa6d512a96c6b6fa"
+    },
+    "summary.json": {
+      "bytes": 45007,
+      "sha256": "2451d0947eedc0032ed2a024adea9f6239912ad6676fd8e60e8aad588cd67e51"
+    },
+    "supports-01.csv": {
+      "bytes": 5686,
+      "sha256": "d903c1144eb2d37b24392eba9685c5e7466b4e6ca9285d6241efe519435fa422"
+    }
+  },
+  "hash_algorithm": "sha256",
+  "model": "robust_identification_v1",
+  "self_hash": "The manifest does not hash itself, avoiding a circular digest."
+}

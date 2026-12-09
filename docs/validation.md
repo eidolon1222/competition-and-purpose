@@ -68,6 +68,54 @@ The dated entries below preserve their original claims and scope.
 **Extension at that recording:** 0.9.0. Per-revision results remain
 available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
+## Parallel CP-ID02: purpose and an unknown stable cost
+
+- **Python (local):** the combined repository passes **143 tests** in **59.971 seconds**, including 24 new robust-identification tests (17 core and seven runner tests). The combined pre-extension baseline had 119 tests. The command was `python -m unittest discover -s tests -v`, using Python 3.12.16.
+- **Independent calculation:** an oracle importing no production inversion, projection, interval, or witness routines checks all **2,532** declared records through literal utilities and independently derived boundary/cell/tail partitions. It checks 12,520 value probes, 7,842 cost probes, 18,414 threshold probes, 42,788 joint-membership probes, and 29,972 fixed-cost value-section probes, plus returned witnesses and endpoints. These counts describe different checks and are not an empirical sample size. The partition argument covers each configured instance's continuous parameter domains; it is not a formal proof of the Python implementation for arbitrary inputs.
+- **Computed classifications:** shared-cost explanations are nonempty in **1,660** cells and context-specific explanations in **1,852**. The projections coincide in **2,340** cells. All **192** differences have an empty shared-cost set and nonempty varying-cost set; no two nonempty projections differ. There are 174 value singletons, 802 bounded nonsingletons, and 684 unbounded value sets. All 633 zero-width cost cases recover CP-ID01. Six of 12 bands admit an exact guaranteed separating return.
+- **Runner checks:** every serialized record/support/window row and all named examples are checked independently. The tests verify source/configuration/artifact hashes, deterministic replay, strict artifact sizes below 90,000 bytes, explicit contradictions, open separator boundaries, nonempty-output preservation, altered valid configurations, invalid workloads before writes, and figure labels for empty and unbounded sets. The published counts are computed outcomes, not enforced targets.
+- **Checked artifacts:** all **11 files** were generated twice from clean published source `79a9660068e734c3b9c4681b3b7087c29725f5d1`. Both runs recorded a clean worktree and matched byte for byte, including the summary and manifest. The exact files were copied to [the checked examples](../examples/robust-identification/). All source/configuration/artifact hashes were validated; root independently repeated the integrity and replay comparison. There are 2,532 record rows, 128 support rows, and 18 window rows. Every artifact is below 90,000 bytes; the largest is 89,999 bytes. The final SVG was rendered and visually inspected.
+- **Lean 4.19.0 (local):** the actual compiler and axiom audit pass for **90 declarations**, including **10 new robust-identification declarations**. Root independently reran the read-only verifier after the recorded build. Statements cover integer common-cost inversion, finite-bound projections, shift equivalence, shared/varying comparisons, supplied-probe cutoffs, equivalent worlds, an endpoint singleton, and nonnegative-return support. The real/rational density argument, infinite/adaptive histories, arbitrary-record varying-cost projections, and Python refinement are outside the compiled scope. Only the documented standard axioms occur.
+- **Review:** independent mathematical and skeptical reviews found no unresolved computational or mathematical blocker. Two wording corrections distinguish failed internal consistency checks from count targets, and explain that a measured varying-cost comparison assumes the narrowed band constrains every context. A reading of one context alone would not justify that transfer. The main measurement result assumes stable cost.
+- **Design timing:** the initial protocol preceded the new production sweep. The later observation clarification, also before the first production sweep, explicitly excludes observed expenditure and net cash. Independent oracle enumeration had already begun at that clarification; no counts selected the grid or model. The [protocol](analysis/robust-objective-identification-protocol.md) preserves this timing.
+- **Provenance:** [the CP-ID02 check record](analysis/robust-objective-identification-checks.json) identifies the checked sources, inputs, tests, and compiler evidence. Historical CP-ID01 and primary-track records retain their original scope. The primary latest continuation remains 008, and the [new parallel continuation](../prompts/parallel-affordability-identification-next.md) asks about affordability interventions.
+- **Hosted checks:** source revision `79a9660068e734c3b9c4681b3b7087c29725f5d1` passed [Research checks run 47655654944](https://github.com/eidolon1222/competition-and-purpose/actions/runs/47655654944). That result is attached to the clean artifact source. Inspect [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml) for the later artifact/documentation revision being used; a different commit needs its own hosted-status check.
+
+Reproduce from the repository root, using an absent or empty output directory:
+
+```bash
+python -m competition_purpose.robust_identification_runner --config configs/robust_objective_identification.json --output results/robust-identification
+python -m unittest discover -s tests -v
+python formal/verify.py
+```
+
+See the [mathematical note and worked comparison](analysis/robust-objective-identification.md), [formal declaration scope](../formal/README.md), and [checked-artifact location](../examples/robust-identification/). These are conditional identification results, not empirical motivation or competitive-survival evidence.
+
+## Integration baseline before CP-ID02
+
+On 6 December 2026, the parallel CP-ID01 revision `892e917` was combined with the primary costly-verification revision `b83447b`, preserving both models and the primary continuation 008. The combined local baseline passes **119 Python tests** (53.894 seconds) and the actual Lean 4.19.0 build/audit passes **80 declarations**. These are integration checks before the robust-identification extension, not new CP-ID02 results. Historical increment records below retain their original scope and counts.
+
+## Parallel CP-ID01: objective identification
+
+- **Python (local):** the integrated suite passes **112 tests**, including **23 identification tests**. The pre-change baseline passed 89 tests. The final integrated run completed in 41.125 seconds.
+- **Independent calculation:** a separate literal-utility oracle checks 900 typed games, 2,700 complete/action-only inverse queries, and 12,420 boundary/cell/tail membership comparisons. Returned endpoints must belong to independently derived boundaries. The 225 affordable pairs reproduce 159 equal, 56 overlapping but nonidentical, and 10 disjoint public supports; 225 unaffordable pairs have equal support.
+- **Serialized evidence:** all 450 pair rows, 1,800 complete-observation query rows, and 1,100 observation-matching pure-policy rows are checked independently. The query statuses are 886 compatible, 450 infeasible actions, 450 incredible responses, and 14 with no compatible nonnegative value. These are exhaustive model queries, not observed frequencies.
+- **Checked artifacts:** generated all six example files from clean published source `176ea708894560c790c8a8097c695b82c2a7ec7d`; all 28 declared analytical controls match. A fresh run reproduces every CSV and SVG byte-for-byte, with only the recorded Git dirty-state changing in the summary. Every manifest/source/configuration hash was checked, and the final SVG was rendered and visually inspected.
+- **Controls:** exact ties, affordability, repetition, the incentive sequence `[7/10,4/5]`, unknown off-path responses, restricted persistent A/B hypotheses, all-four convention sensitivity, joint inconsistency, and cost misspecification are checked. Configuration errors and workload limits fail before output.
+- **Lean 4.19.0 (local):** root reran the actual compiler and axiom audit successfully for **74 declarations**, including nine new identification results. The arithmetic domain is integer-scaled utilities; the real-valued bridge, Python refinement, and mixed-response identification are outside the verified claims. The generic persistence implication is logical and does not have that arithmetic restriction.
+- **Review:** independent review identified a material scope omission. The report, code, configuration, and figure now explicitly restrict continuation enumeration to pure/deterministic policies. A mixed-policy counterexample and retrospective protocol clarification document why this matters.
+- **Provenance:** the source, configuration, tests, and unchanged renewal benchmark are recorded in [the CP-ID01 check record](analysis/objective-identification-checks.json). The generated manifest records source/configuration and artifact hashes. Use its listed artifacts; generate altered configurations into a fresh output directory to avoid stale shards.
+- **Hosted checks:** [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml) must be inspected for the exact published revision. A local pass alone is not a hosted-status claim.
+
+Reproduce from the project root:
+
+```bash
+python -m unittest discover -s tests -v
+python -m competition_purpose.identification_runner --config configs/objective_identification.json --output results/identification
+python formal/verify.py
+```
+
+See the [mathematical note and worked examples](analysis/objective-identification.md), [design and amendment](analysis/objective-identification-protocol.md), [checked artifacts](../examples/identification/), and [parallel continuation prompt](../prompts/parallel-objective-identification-next.md). The primary track below is preserved.
 ## Costly verification (version 0.9)
 
 - **Python (local):** 96 tests, seven new, and all 11 documented CLI
@@ -312,6 +360,8 @@ The verifier checks theorem audit coverage, builds the package, and examines com
 
 
 ## December 9 synthesis and integration review
+
+The [integration review](integration-review.md) records the source revisions, overlapping files, conflict resolutions, checks and proposed order for the three original pull requests.
 
 The [dated claim map](current-results.md) draws on immutable source revisions. The independent CP122 payload and canonical numbered payload agree on 1,080 arm rows, every cue matrix, 14,040 cell classifications, all registered scalar sets and 1,480 pure policies. No counts are added across them. See the [reconciliation and hashes](https://github.com/eidolon1222/competition-and-purpose/blob/1656cd5e5ca4e8928d666a66a34264080d489e43/docs/mixed-filing-replication.md). LR01 has 16 complete priority paths and 284 independently reconstructed decisions. E01 has four payer-quarters. Its supplier-level identification question remains open.
 

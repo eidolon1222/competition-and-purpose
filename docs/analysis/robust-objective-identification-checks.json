@@ -1,0 +1,116 @@
+{
+  "artifact_validation": {
+    "all_artifacts_below_90000_bytes": true,
+    "artifact_and_manifest_hashes_valid": true,
+    "clean_provenance": true,
+    "copied_files_byte_identical": true,
+    "figure_rendered_and_visually_inspected": true,
+    "file_count": 11,
+    "independent_counts_match": true,
+    "manifest": "examples/robust-identification/artifact-manifest.json",
+    "manifest_sha256": "40962c46d0536de0a694cad28d589a86182fb0617c2ff9be82a8cae95eea3ab0",
+    "maximum_artifact_bytes": 89999,
+    "no_extra_files": true,
+    "path": "examples/robust-identification",
+    "replay_byte_identical": true,
+    "reproduction": "python -m competition_purpose.robust_identification_runner --config configs/robust_objective_identification.json --output results/robust-identification-release-a",
+    "root_integrity_rerun_passed": true,
+    "source_config_and_model_hashes_valid": true,
+    "support_rows": 128,
+    "total_artifact_bytes": 596508,
+    "window_rows": 18
+  },
+  "classifications": {
+    "different_nonempty_value_projection": 0,
+    "same_value_projection": 2340,
+    "separation_bands_with_window": 6,
+    "shared_cost_singleton": 443,
+    "shared_empty": 872,
+    "shared_empty_varying_nonempty": 192,
+    "shared_nonempty": 1660,
+    "shared_threshold_singleton": 262,
+    "shared_value_bounded_nonsingleton": 802,
+    "shared_value_singleton": 174,
+    "shared_value_unbounded": 684,
+    "total_bands": 12,
+    "varying_empty": 680,
+    "varying_nonempty": 1852
+  },
+  "independent_oracle": {
+    "cases": 2532,
+    "continuum_justification": "Independent arrangement of cost boundaries a,b,r_j+v and all induced parameter breakpoints, boundaries, open cells, and tails; moving cost boundaries are parallel. Closedness/convexity sanity checks alone do not establish completeness.",
+    "cost_projection_probes": 7842,
+    "expected_helpers_import_production": false,
+    "fixed_cost_value_section_probes": 29972,
+    "joint_membership_probes": 42788,
+    "known_cost_recovery_cases": 633,
+    "threshold_projection_probes": 18414,
+    "value_partition_probes": 12520
+  },
+  "integration_baseline": {
+    "cp_id01_commit": "892e917e54d5466247a321c2eb995392969bebd9",
+    "lean_declarations": 80,
+    "primary_commit": "b83447ba007d94e6e3aaf129c17ebe61d222c54b",
+    "published_commit": "780ee7043ed4c6d8f866ab46ee9ab07b5a78dc91",
+    "python_tests": 119
+  },
+  "lean": {
+    "axiom_audit_passed": true,
+    "command": "python formal/verify.py --lake /absolute/path/to/lean-4.19.0-linux/bin/lake",
+    "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+    "declarations": 90,
+    "kernel_build_passed": true,
+    "new_declarations": 10,
+    "record": "formal/verification/report.json",
+    "record_sha256": "c33935f993343e4372f012a900711854a7917d9c555d371863186165000b6d88",
+    "root_rerun_recorded": false,
+    "scope": "Finite-time natural/integer selection arithmetic, deterministic behavior, cleared payoff inequalities, and conditional investment accounting/path costs including delayed optional storage and proportional goal floors, plus local escrow and partner renewal incentives, funding guards, noisy-signal pooling comparisons, and local mixed-response modes, cutoff comparisons, and two explicit witnesses. Identification adds integer inverse-choice/menu/intersection statements and an explicitly restricted persistent-institution witness. Costly verification adds conditional continuation-payoff bounds, exact tie-support comparisons, and upfront budget feasibility. Robust identification adds funded integer common-cost inversion, finite-bound joint projections, universal integer shift equivalence, shared/varying cost comparisons, strict supplied-probe cutoffs, equivalent worlds, a singleton, and nonnegative-return censoring; no rational/real normalization or density bridge, real-valued convergence, complete infinite game, or Python optimizer correctness formalization."
+  },
+  "model": "robust_identification_v1",
+  "protocol": {
+    "initial_local_commit": "b31f6fd6399ab84168eca47a95305a196c070787",
+    "observation_clarification_local_commit": "e6f00c46a743b0a2697d21b4f4ee18eb2df665ca",
+    "published_protocol_commit": "6bff9bf649bdfa4fc58f4d7193df1ef474b015dd",
+    "timing": "Initial protocol and observation clarification preceded the first production sweep. Independent oracle enumeration had begun by the clarification. No category count was a target or selected the grid."
+  },
+  "publication_note": "The 11 checked examples were generated twice from the clean published source anchor, compared byte for byte, and copied without alteration. The later artifact/documentation commit changes no model or test source. The listed hosted pass concerns the source anchor; inspect hosted results for the actual published final revision separately.",
+  "python": {
+    "command": "python -m unittest discover -s tests -v",
+    "elapsed_seconds": 59.971,
+    "log_sha256": "4fcb1ad710e0443193a947544730efaea98e986ed13df6240c078b2ba97c0bd7",
+    "new_tests": 24,
+    "passed": true,
+    "tests": 143,
+    "version": "3.12.16"
+  },
+  "review": {
+    "corrections": [
+      "Documented failed internal consistency checks without treating category counts as targets.",
+      "Clarified that a measured varying-cost projection applies the narrowed band to every context; a reading of one context alone does not justify this."
+    ],
+    "deferred": "Bounded context-specific cost perturbations and affordability interventions remain separate future work.",
+    "unresolved_mathematical_or_implementation_blocker": false
+  },
+  "scope": "Exact partial identification of a stable nonnegative delivery value and an unknown shared cost, conditional on known pure delivery-only renewal, noiseless weak optimality, and a common fully funded action menu. Announced returns and D/N actions are observed; actual expenditure and net cash are not. No empirical motivation or survival claim.",
+  "source_anchor": "79a9660068e734c3b9c4681b3b7087c29725f5d1",
+  "source_anchor_hosted_checks": {
+    "commit": "79a9660068e734c3b9c4681b3b7087c29725f5d1",
+    "conclusion": "success",
+    "event": "push",
+    "run_id": 47655654944,
+    "url": "https://github.com/eidolon1222/competition-and-purpose/actions/runs/47655654944"
+  },
+  "source_sha256": {
+    "competition_purpose/__init__.py": "4e0d88bf8c4ec72a92765768029ed82bd31dd01f99f3ce98209ff135933a6a24",
+    "competition_purpose/identification.py": "dd144d10393b5a5537f9d16ad4f2d7449a126999754c42a329f19ea3a2adc14e",
+    "competition_purpose/robust_identification.py": "796058c9b8e1a471ef745173ff2e45bc9ee15c0b2813b94a21466f94dda0aca5",
+    "competition_purpose/robust_identification_runner.py": "ae95ba522ea8af4cbc48cd2b629ecffdb7bda57eb26737f1131c35d12c543801",
+    "competition_purpose/runner.py": "e2eefbd9be8960b7384cc25e2f7657f5341416cdb41222ba905033639944dac2",
+    "configs/robust_objective_identification.json": "b2b47e0545f3b252441ac9975e40311b315e709ecd4ba0e286c8ced623761eda",
+    "docs/analysis/robust-objective-identification-protocol.md": "02acc16ae2c22be723b6b87517a439ab10e5bf644fbf4e4e061108cdc80b8d2b",
+    "tests/robust_identification_oracle.py": "a47d1f95d0661b72e19353b82ef0bf0cbe79e0fd0a26d4ab38fa4f29b2d96766",
+    "tests/test_robust_identification.py": "e32985701d3443258dd61834c07549d4c885d022e9aa15babfdd2d6732326971"
+  },
+  "study": "CP-ID02",
+  "verified_date": "2026-12-06"
+}

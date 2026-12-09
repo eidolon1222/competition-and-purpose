@@ -1,0 +1,2058 @@
+{
+  "analytical_targets": {
+    "all_matched": true,
+    "checks": [
+      {
+        "computed": 450,
+        "expected": 450,
+        "matched": true,
+        "name": "paired primitives"
+      },
+      {
+        "computed": 900,
+        "expected": 900,
+        "matched": true,
+        "name": "typed games"
+      },
+      {
+        "computed": {
+          "M": "0",
+          "P": "3/4"
+        },
+        "expected": {
+          "M": "0",
+          "P": "3/4"
+        },
+        "matched": true,
+        "name": "declared type values"
+      },
+      {
+        "computed": 1800,
+        "expected": 1800,
+        "matched": true,
+        "name": "all four public signatures"
+      },
+      {
+        "computed": 225,
+        "expected": 225,
+        "matched": true,
+        "name": "affordable pairs"
+      },
+      {
+        "computed": 225,
+        "expected": 225,
+        "matched": true,
+        "name": "unaffordable pairs"
+      },
+      {
+        "computed": 159,
+        "expected": 159,
+        "matched": true,
+        "name": "affordable identical_supports"
+      },
+      {
+        "computed": 56,
+        "expected": 56,
+        "matched": true,
+        "name": "affordable overlapping_nonidentical_supports"
+      },
+      {
+        "computed": 10,
+        "expected": 10,
+        "matched": true,
+        "name": "affordable disjoint_supports"
+      },
+      {
+        "computed": [
+          "0",
+          "1/4",
+          "1/2",
+          "1",
+          "3/2"
+        ],
+        "expected": [
+          "0",
+          "1/4",
+          "1/2",
+          "1",
+          "3/2"
+        ],
+        "matched": true,
+        "name": "conditional-control returns"
+      },
+      {
+        "computed": [
+          "N/X",
+          "N/X",
+          "N/X",
+          "D/R|N/X",
+          "D/R"
+        ],
+        "expected": [
+          "N/X",
+          "N/X",
+          "N/X",
+          "D/R|N/X",
+          "D/R"
+        ],
+        "matched": true,
+        "name": "conditional-control material supports"
+      },
+      {
+        "computed": [
+          "N/X",
+          "D/R|N/X",
+          "D/R",
+          "D/R",
+          "D/R"
+        ],
+        "expected": [
+          "N/X",
+          "D/R|N/X",
+          "D/R",
+          "D/R",
+          "D/R"
+        ],
+        "matched": true,
+        "name": "conditional-control purpose supports"
+      },
+      {
+        "computed": "2/5",
+        "expected": "2/5",
+        "matched": true,
+        "name": "corrected-cost witness value"
+      },
+      {
+        "computed": "[0,inf)",
+        "expected": "[0,inf)",
+        "matched": true,
+        "name": "repetition"
+      },
+      {
+        "computed": "[7/10,inf)",
+        "expected": "[7/10,inf)",
+        "matched": true,
+        "name": "intervention first"
+      },
+      {
+        "computed": "[7/10,4/5]",
+        "expected": "[7/10,4/5]",
+        "matched": true,
+        "name": "intervention final"
+      },
+      {
+        "computed": "[1/4,inf)",
+        "expected": "[1/4,inf)",
+        "matched": true,
+        "name": "unknown off-path response"
+      },
+      {
+        "computed": "[1,inf)",
+        "expected": "[1,inf)",
+        "matched": true,
+        "name": "known complete R/R policy"
+      },
+      {
+        "computed": "[1/4,inf)",
+        "expected": "[1/4,inf)",
+        "matched": true,
+        "name": "action-only observation"
+      },
+      {
+        "computed": "[1,inf)",
+        "expected": "[1,inf)",
+        "matched": true,
+        "name": "public D/X observation"
+      },
+      {
+        "computed": "[1/4,5/4]",
+        "expected": "[1/4,5/4]",
+        "matched": true,
+        "name": "A/B independent"
+      },
+      {
+        "computed": "[1/4,1/2] U [1,5/4]",
+        "expected": "[1/4,1/2] U [1,5/4]",
+        "matched": true,
+        "name": "A/B persistent"
+      },
+      {
+        "computed": "[1/4,5/4]",
+        "expected": "[1/4,5/4]",
+        "matched": true,
+        "name": "all four persistent"
+      },
+      {
+        "computed": "[1/4,3/4]",
+        "expected": "[1/4,3/4]",
+        "matched": true,
+        "name": "joint inconsistency independent"
+      },
+      {
+        "computed": "empty",
+        "expected": "empty",
+        "matched": true,
+        "name": "joint inconsistency persistent"
+      },
+      {
+        "computed": "empty",
+        "expected": "empty",
+        "matched": true,
+        "name": "assumed costs"
+      },
+      {
+        "computed": "[1/4,1/2]",
+        "expected": "[1/4,1/2]",
+        "matched": true,
+        "name": "corrected costs"
+      },
+      {
+        "computed": true,
+        "expected": true,
+        "matched": true,
+        "name": "stable value 2/5 with corrected costs"
+      }
+    ]
+  },
+  "artifacts": {
+    "compatible-values.svg": {
+      "bytes": 5836,
+      "sha256": "7be9a07e72a1b3ecf1c940ea4c69e75194e43668f9a5047575d02017f3e1e472"
+    },
+    "examples-01.csv": {
+      "bytes": 2878,
+      "sha256": "d1946dfe62942ed582793f666bf50b57e28e5243dcb4f4f78da70372aa9e5d77"
+    },
+    "pairs-01.csv": {
+      "bytes": 25628,
+      "sha256": "fb944900f81ac89366cc1d933c540e615fe580bf4a2efc391c0aac88d48167ce"
+    },
+    "queries-01.csv": {
+      "bytes": 89252,
+      "sha256": "13bfcbd14b17f878cbcd30302ada1c9338a570b76c370167f2f4e8c737cfe499"
+    },
+    "witnesses-01.csv": {
+      "bytes": 58960,
+      "sha256": "f99a4909565154208baaec00f6638a7e9d457b4f150e828125e6a3fecf991859"
+    }
+  },
+  "assumptions": [
+    "The actor has U_v(a)=m(a)+v*1{a=D}, with one stable real value v>=0 in a fixed material utility normalization.",
+    "Budgets and upfront delivery costs determine feasibility before any renewal receipt.",
+    "Material returns, costs, feasible menus and the partner's material incentives are known model inputs.",
+    "Every pure feasible-history partner best response is retained, including all exact ties; observations filter only what is observed.",
+    "Partner policies are deterministic pure continuations; randomized responses and inverse expected utility under mixed policies are outside scope.",
+    "Unknown credible policies are existential witnesses, not probabilities or estimates of institutional frequencies.",
+    "Across contexts, independent nuisance choices and a named persistent institution have different quantifier orders.",
+    "The A-or-B example explicitly restricts the admissible persistent institutions; all four tie conventions are a separate sensitivity control.",
+    "Finite rational endpoints represent exact bounds on a real-valued preference; no preference grid establishes identification.",
+    "All queried signatures and intervention choices are designed synthetic cases, not observed empirical data."
+  ],
+  "categories": {
+    "compatible": "At least one nonnegative value and credible pure observation-matching policy exist.",
+    "incredible_response": "No credible pure policy has this observed partner response (under any supplied policy restriction).",
+    "infeasible_action": "The observed D is outside the affordable menu; no preference value repairs it.",
+    "invalid_input": "Malformed, inexact or excessive-work input raises ValueError before artifacts are written.",
+    "no_nonnegative_value": "A credible pure observation-matching policy exists but no v>=0 makes the actor action optimal."
+  },
+  "compatibility_queries": 1800,
+  "counts": {
+    "affordable": {
+      "disjoint_supports": 10,
+      "identical_supports": 159,
+      "overlapping_nonidentical_supports": 56,
+      "pairs": 225,
+      "support_relations": {
+        "disjoint": 10,
+        "equal": 159,
+        "material_proper_subset": 38,
+        "partial_overlap": 4,
+        "purpose_proper_subset": 14
+      }
+    },
+    "all": {
+      "disjoint_supports": 10,
+      "identical_supports": 384,
+      "overlapping_nonidentical_supports": 56,
+      "pairs": 450,
+      "support_relations": {
+        "disjoint": 10,
+        "equal": 384,
+        "material_proper_subset": 38,
+        "partial_overlap": 4,
+        "purpose_proper_subset": 14
+      }
+    },
+    "unaffordable": {
+      "disjoint_supports": 0,
+      "identical_supports": 225,
+      "overlapping_nonidentical_supports": 0,
+      "pairs": 225,
+      "support_relations": {
+        "equal": 225
+      }
+    }
+  },
+  "description": "CP-ID01: exact inverse choice sets in the perfectly observed voluntary renewal fixture",
+  "examples": {
+    "all_four_conventions": {
+      "contexts": [
+        {
+          "hypotheses": {
+            "RR": {
+              "notation": "[1,inf)",
+              "policy": [
+                "R",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "1",
+                  "upper": null
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "D",
+                  "actor_cash": "-1/4",
+                  "delta": "-1",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "1",
+                      "upper": null
+                    }
+                  ]
+                }
+              ]
+            },
+            "RX": {
+              "notation": "[1,inf)",
+              "policy": [
+                "R",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "1",
+                  "upper": null
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "D",
+                  "actor_cash": "-1/4",
+                  "delta": "-1",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "1",
+                      "upper": null
+                    }
+                  ]
+                }
+              ]
+            },
+            "XR": {
+              "notation": "[1/4,inf)",
+              "policy": [
+                "X",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "1/4",
+                  "upper": null
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "D",
+                  "actor_cash": "-1/4",
+                  "delta": "-1/4",
+                  "partner_cash": "1",
+                  "policy": [
+                    "X",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "1/4",
+                      "upper": null
+                    }
+                  ]
+                }
+              ]
+            },
+            "XX": {
+              "notation": "[1/4,inf)",
+              "policy": [
+                "X",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "1/4",
+                  "upper": null
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "D",
+                  "actor_cash": "-1/4",
+                  "delta": "-1/4",
+                  "partner_cash": "1",
+                  "policy": [
+                    "X",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "1/4",
+                      "upper": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "observation": {
+            "action": "D",
+            "response": "R",
+            "schedule": {
+              "budget": "1",
+              "cost": "1",
+              "return_d": "3/4",
+              "return_n": "3/4",
+              "surplus_d": "1",
+              "surplus_n": "0"
+            }
+          },
+          "union": [
+            {
+              "lower": "1/4",
+              "upper": null
+            }
+          ]
+        },
+        {
+          "hypotheses": {
+            "RR": {
+              "notation": "[0,1/2]",
+              "policy": [
+                "R",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "0",
+                  "upper": "1/2"
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "N",
+                  "actor_cash": "1/4",
+                  "delta": "-1/2",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "0",
+                      "upper": "1/2"
+                    }
+                  ]
+                }
+              ]
+            },
+            "RX": {
+              "notation": "[0,5/4]",
+              "policy": [
+                "R",
+                "X"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "0",
+                  "upper": "5/4"
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "N",
+                  "actor_cash": "1/4",
+                  "delta": "-5/4",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "X"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "0",
+                      "upper": "5/4"
+                    }
+                  ]
+                }
+              ]
+            },
+            "XR": {
+              "notation": "[0,1/2]",
+              "policy": [
+                "R",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "0",
+                  "upper": "1/2"
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "N",
+                  "actor_cash": "1/4",
+                  "delta": "-1/2",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "0",
+                      "upper": "1/2"
+                    }
+                  ]
+                }
+              ]
+            },
+            "XX": {
+              "notation": "[0,5/4]",
+              "policy": [
+                "R",
+                "X"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "0",
+                  "upper": "5/4"
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "N",
+                  "actor_cash": "1/4",
+                  "delta": "-5/4",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "X"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "0",
+                      "upper": "5/4"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "observation": {
+            "action": "N",
+            "response": "R",
+            "schedule": {
+              "budget": "1",
+              "cost": "1",
+              "return_d": "3/4",
+              "return_n": "1/4",
+              "surplus_d": "0",
+              "surplus_n": "1"
+            }
+          },
+          "union": [
+            {
+              "lower": "0",
+              "upper": "5/4"
+            }
+          ]
+        }
+      ],
+      "conventions": {
+        "RR": {
+          "after_d": "R",
+          "after_n": "R"
+        },
+        "RX": {
+          "after_d": "X",
+          "after_n": "R"
+        },
+        "XR": {
+          "after_d": "R",
+          "after_n": "X"
+        },
+        "XX": {
+          "after_d": "X",
+          "after_n": "X"
+        }
+      },
+      "independent": [
+        {
+          "lower": "1/4",
+          "upper": "5/4"
+        }
+      ],
+      "independent_notation": "[1/4,5/4]",
+      "per_hypothesis_joint": {
+        "RR": [],
+        "RX": [
+          {
+            "lower": "1",
+            "upper": "5/4"
+          }
+        ],
+        "XR": [
+          {
+            "lower": "1/4",
+            "upper": "1/2"
+          }
+        ],
+        "XX": [
+          {
+            "lower": "1/4",
+            "upper": "5/4"
+          }
+        ]
+      },
+      "scope": "Sensitivity allowing every persistent deterministic tie convention; strict incentives still override ties.",
+      "shared": [
+        {
+          "lower": "1/4",
+          "upper": "5/4"
+        }
+      ],
+      "shared_notation": "[1/4,5/4]",
+      "shared_subset_of_independent": true
+    },
+    "conditional_renewal": [
+      {
+        "budget": "1",
+        "cost": "1",
+        "d_values": [
+          {
+            "lower": "1",
+            "upper": null
+          }
+        ],
+        "material_support": "N/X",
+        "material_tie": false,
+        "n_values": [
+          {
+            "lower": "0",
+            "upper": "1"
+          }
+        ],
+        "purpose_support": "N/X",
+        "purpose_tie": false,
+        "return_d": "0"
+      },
+      {
+        "budget": "1",
+        "cost": "1",
+        "d_values": [
+          {
+            "lower": "3/4",
+            "upper": null
+          }
+        ],
+        "material_support": "N/X",
+        "material_tie": false,
+        "n_values": [
+          {
+            "lower": "0",
+            "upper": "3/4"
+          }
+        ],
+        "purpose_support": "D/R|N/X",
+        "purpose_tie": true,
+        "return_d": "1/4"
+      },
+      {
+        "budget": "1",
+        "cost": "1",
+        "d_values": [
+          {
+            "lower": "1/2",
+            "upper": null
+          }
+        ],
+        "material_support": "N/X",
+        "material_tie": false,
+        "n_values": [
+          {
+            "lower": "0",
+            "upper": "1/2"
+          }
+        ],
+        "purpose_support": "D/R",
+        "purpose_tie": false,
+        "return_d": "1/2"
+      },
+      {
+        "budget": "1",
+        "cost": "1",
+        "d_values": [
+          {
+            "lower": "0",
+            "upper": null
+          }
+        ],
+        "material_support": "D/R|N/X",
+        "material_tie": true,
+        "n_values": [
+          {
+            "lower": "0",
+            "upper": "0"
+          }
+        ],
+        "purpose_support": "D/R",
+        "purpose_tie": false,
+        "return_d": "1"
+      },
+      {
+        "budget": "1",
+        "cost": "1",
+        "d_values": [
+          {
+            "lower": "0",
+            "upper": null
+          }
+        ],
+        "material_support": "D/R",
+        "material_tie": false,
+        "n_values": [],
+        "purpose_support": "D/R",
+        "purpose_tie": false,
+        "return_d": "3/2"
+      }
+    ],
+    "intervention": {
+      "final": [
+        {
+          "lower": "7/10",
+          "upper": "4/5"
+        }
+      ],
+      "final_notation": "[7/10,4/5]",
+      "observations": [
+        {
+          "context": {
+            "notation": "[7/10,inf)",
+            "status": "compatible",
+            "values": [
+              {
+                "lower": "7/10",
+                "upper": null
+              }
+            ],
+            "witnesses": [
+              {
+                "action": "D",
+                "actor_cash": "-7/10",
+                "delta": "-7/10",
+                "partner_cash": "1",
+                "policy": [
+                  "X",
+                  "R"
+                ],
+                "response": "R",
+                "values": [
+                  {
+                    "lower": "7/10",
+                    "upper": null
+                  }
+                ]
+              }
+            ]
+          },
+          "cumulative_notation": "[7/10,inf)",
+          "cumulative_values": [
+            {
+              "lower": "7/10",
+              "upper": null
+            }
+          ],
+          "observation": {
+            "action": "D",
+            "response": "R",
+            "schedule": {
+              "budget": "1",
+              "cost": "1",
+              "return_d": "3/10",
+              "return_n": "0",
+              "surplus_d": "1",
+              "surplus_n": "-1"
+            }
+          }
+        },
+        {
+          "context": {
+            "notation": "[0,4/5]",
+            "status": "compatible",
+            "values": [
+              {
+                "lower": "0",
+                "upper": "4/5"
+              }
+            ],
+            "witnesses": [
+              {
+                "action": "N",
+                "actor_cash": "0",
+                "delta": "-4/5",
+                "partner_cash": "0",
+                "policy": [
+                  "X",
+                  "R"
+                ],
+                "response": "X",
+                "values": [
+                  {
+                    "lower": "0",
+                    "upper": "4/5"
+                  }
+                ]
+              }
+            ]
+          },
+          "cumulative_notation": "[7/10,4/5]",
+          "cumulative_values": [
+            {
+              "lower": "7/10",
+              "upper": "4/5"
+            }
+          ],
+          "observation": {
+            "action": "N",
+            "response": "X",
+            "schedule": {
+              "budget": "1",
+              "cost": "1",
+              "return_d": "1/5",
+              "return_n": "0",
+              "surplus_d": "1",
+              "surplus_n": "-1"
+            }
+          }
+        }
+      ]
+    },
+    "joint_inconsistency": {
+      "contexts": [
+        {
+          "hypotheses": {
+            "A": {
+              "notation": "[1/4,inf)",
+              "policy": [
+                "X",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "1/4",
+                  "upper": null
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "D",
+                  "actor_cash": "-1/4",
+                  "delta": "-1/4",
+                  "partner_cash": "1",
+                  "policy": [
+                    "X",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "1/4",
+                      "upper": null
+                    }
+                  ]
+                }
+              ]
+            },
+            "B": {
+              "notation": "[1,inf)",
+              "policy": [
+                "R",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "1",
+                  "upper": null
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "D",
+                  "actor_cash": "-1/4",
+                  "delta": "-1",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "1",
+                      "upper": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "observation": {
+            "action": "D",
+            "response": "R",
+            "schedule": {
+              "budget": "1",
+              "cost": "1",
+              "return_d": "3/4",
+              "return_n": "3/4",
+              "surplus_d": "1",
+              "surplus_n": "0"
+            }
+          },
+          "union": [
+            {
+              "lower": "1/4",
+              "upper": null
+            }
+          ]
+        },
+        {
+          "hypotheses": {
+            "A": {
+              "notation": "[0,0]",
+              "policy": [
+                "R",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "0",
+                  "upper": "0"
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "N",
+                  "actor_cash": "0",
+                  "delta": "0",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "0",
+                      "upper": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            "B": {
+              "notation": "[0,3/4]",
+              "policy": [
+                "R",
+                "X"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "0",
+                  "upper": "3/4"
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "N",
+                  "actor_cash": "0",
+                  "delta": "-3/4",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "X"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "0",
+                      "upper": "3/4"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "observation": {
+            "action": "N",
+            "response": "R",
+            "schedule": {
+              "budget": "1",
+              "cost": "3/4",
+              "return_d": "3/4",
+              "return_n": "0",
+              "surplus_d": "0",
+              "surplus_n": "1"
+            }
+          },
+          "union": [
+            {
+              "lower": "0",
+              "upper": "3/4"
+            }
+          ]
+        }
+      ],
+      "conventions": {
+        "A": {
+          "after_d": "R",
+          "after_n": "X"
+        },
+        "B": {
+          "after_d": "X",
+          "after_n": "R"
+        }
+      },
+      "independent": [
+        {
+          "lower": "1/4",
+          "upper": "3/4"
+        }
+      ],
+      "independent_notation": "[1/4,3/4]",
+      "per_hypothesis_joint": {
+        "A": [],
+        "B": []
+      },
+      "shared": [],
+      "shared_notation": "empty",
+      "shared_subset_of_independent": true
+    },
+    "misstated_cost": {
+      "assumed_costs": {
+        "final": [],
+        "final_notation": "empty",
+        "observations": [
+          {
+            "context": {
+              "notation": "[1,inf)",
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "1",
+                  "upper": null
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "D",
+                  "actor_cash": "-1",
+                  "delta": "-1",
+                  "partner_cash": "1",
+                  "policy": [
+                    "X",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "1",
+                      "upper": null
+                    }
+                  ]
+                }
+              ]
+            },
+            "cumulative_notation": "[1,inf)",
+            "cumulative_values": [
+              {
+                "lower": "1",
+                "upper": null
+              }
+            ],
+            "observation": {
+              "action": "D",
+              "response": "R",
+              "schedule": {
+                "budget": "1",
+                "cost": "1",
+                "return_d": "0",
+                "return_n": "0",
+                "surplus_d": "1",
+                "surplus_n": "-1"
+              }
+            }
+          },
+          {
+            "context": {
+              "notation": "[0,1/2]",
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "0",
+                  "upper": "1/2"
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "N",
+                  "actor_cash": "0",
+                  "delta": "-1/2",
+                  "partner_cash": "0",
+                  "policy": [
+                    "X",
+                    "R"
+                  ],
+                  "response": "X",
+                  "values": [
+                    {
+                      "lower": "0",
+                      "upper": "1/2"
+                    }
+                  ]
+                }
+              ]
+            },
+            "cumulative_notation": "empty",
+            "cumulative_values": [],
+            "observation": {
+              "action": "N",
+              "response": "X",
+              "schedule": {
+                "budget": "1",
+                "cost": "1",
+                "return_d": "1/2",
+                "return_n": "0",
+                "surplus_d": "1",
+                "surplus_n": "-1"
+              }
+            }
+          }
+        ]
+      },
+      "corrected_costs": {
+        "final": [
+          {
+            "lower": "1/4",
+            "upper": "1/2"
+          }
+        ],
+        "final_notation": "[1/4,1/2]",
+        "observations": [
+          {
+            "context": {
+              "notation": "[1/4,inf)",
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "1/4",
+                  "upper": null
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "D",
+                  "actor_cash": "-1/4",
+                  "delta": "-1/4",
+                  "partner_cash": "1",
+                  "policy": [
+                    "X",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "1/4",
+                      "upper": null
+                    }
+                  ]
+                }
+              ]
+            },
+            "cumulative_notation": "[1/4,inf)",
+            "cumulative_values": [
+              {
+                "lower": "1/4",
+                "upper": null
+              }
+            ],
+            "observation": {
+              "action": "D",
+              "response": "R",
+              "schedule": {
+                "budget": "1",
+                "cost": "1/4",
+                "return_d": "0",
+                "return_n": "0",
+                "surplus_d": "1",
+                "surplus_n": "-1"
+              }
+            }
+          },
+          {
+            "context": {
+              "notation": "[0,1/2]",
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "0",
+                  "upper": "1/2"
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "N",
+                  "actor_cash": "0",
+                  "delta": "-1/2",
+                  "partner_cash": "0",
+                  "policy": [
+                    "X",
+                    "R"
+                  ],
+                  "response": "X",
+                  "values": [
+                    {
+                      "lower": "0",
+                      "upper": "1/2"
+                    }
+                  ]
+                }
+              ]
+            },
+            "cumulative_notation": "[1/4,1/2]",
+            "cumulative_values": [
+              {
+                "lower": "1/4",
+                "upper": "1/2"
+              }
+            ],
+            "observation": {
+              "action": "N",
+              "response": "X",
+              "schedule": {
+                "budget": "1",
+                "cost": "1",
+                "return_d": "1/2",
+                "return_n": "0",
+                "surplus_d": "1",
+                "surplus_n": "-1"
+              }
+            }
+          }
+        ]
+      },
+      "interpretation": "An empty set rejects this joint model of stable values and inputs; it does not identify which assumption failed.",
+      "stable_value": "2/5",
+      "stable_value_compatible_with_assumed_costs": false,
+      "stable_value_compatible_with_corrected_costs": true
+    },
+    "off_path": {
+      "complete_policy": [
+        "R",
+        "R"
+      ],
+      "conditioned_on_complete_policy": {
+        "notation": "[1,inf)",
+        "status": "compatible",
+        "values": [
+          {
+            "lower": "1",
+            "upper": null
+          }
+        ],
+        "witnesses": [
+          {
+            "action": "D",
+            "actor_cash": "-1/4",
+            "delta": "-1",
+            "partner_cash": "1",
+            "policy": [
+              "R",
+              "R"
+            ],
+            "response": "R",
+            "values": [
+              {
+                "lower": "1",
+                "upper": null
+              }
+            ]
+          }
+        ]
+      },
+      "observation": {
+        "action": "D",
+        "response": "R",
+        "schedule": {
+          "budget": "1",
+          "cost": "1",
+          "return_d": "3/4",
+          "return_n": "3/4",
+          "surplus_d": "1",
+          "surplus_n": "0"
+        }
+      },
+      "observed_response_only": {
+        "notation": "[1/4,inf)",
+        "status": "compatible",
+        "values": [
+          {
+            "lower": "1/4",
+            "upper": null
+          }
+        ],
+        "witnesses": [
+          {
+            "action": "D",
+            "actor_cash": "-1/4",
+            "delta": "-1/4",
+            "partner_cash": "1",
+            "policy": [
+              "X",
+              "R"
+            ],
+            "response": "R",
+            "values": [
+              {
+                "lower": "1/4",
+                "upper": null
+              }
+            ]
+          },
+          {
+            "action": "D",
+            "actor_cash": "-1/4",
+            "delta": "-1",
+            "partner_cash": "1",
+            "policy": [
+              "R",
+              "R"
+            ],
+            "response": "R",
+            "values": [
+              {
+                "lower": "1",
+                "upper": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "public_information": {
+      "action_and_response": {
+        "notation": "[1,inf)",
+        "status": "compatible",
+        "values": [
+          {
+            "lower": "1",
+            "upper": null
+          }
+        ],
+        "witnesses": [
+          {
+            "action": "D",
+            "actor_cash": "-1",
+            "delta": "-1",
+            "partner_cash": "0",
+            "policy": [
+              "X",
+              "X"
+            ],
+            "response": "X",
+            "values": [
+              {
+                "lower": "1",
+                "upper": null
+              }
+            ]
+          },
+          {
+            "action": "D",
+            "actor_cash": "-1",
+            "delta": "-7/4",
+            "partner_cash": "0",
+            "policy": [
+              "R",
+              "X"
+            ],
+            "response": "X",
+            "values": [
+              {
+                "lower": "7/4",
+                "upper": null
+              }
+            ]
+          }
+        ]
+      },
+      "action_only": {
+        "notation": "[1/4,inf)",
+        "status": "compatible",
+        "values": [
+          {
+            "lower": "1/4",
+            "upper": null
+          }
+        ],
+        "witnesses": [
+          {
+            "action": "D",
+            "actor_cash": "-1",
+            "delta": "-1",
+            "partner_cash": "0",
+            "policy": [
+              "X",
+              "X"
+            ],
+            "response": "X",
+            "values": [
+              {
+                "lower": "1",
+                "upper": null
+              }
+            ]
+          },
+          {
+            "action": "D",
+            "actor_cash": "-1/4",
+            "delta": "-1/4",
+            "partner_cash": "0",
+            "policy": [
+              "X",
+              "R"
+            ],
+            "response": "R",
+            "values": [
+              {
+                "lower": "1/4",
+                "upper": null
+              }
+            ]
+          },
+          {
+            "action": "D",
+            "actor_cash": "-1",
+            "delta": "-7/4",
+            "partner_cash": "0",
+            "policy": [
+              "R",
+              "X"
+            ],
+            "response": "X",
+            "values": [
+              {
+                "lower": "7/4",
+                "upper": null
+              }
+            ]
+          },
+          {
+            "action": "D",
+            "actor_cash": "-1/4",
+            "delta": "-1",
+            "partner_cash": "0",
+            "policy": [
+              "R",
+              "R"
+            ],
+            "response": "R",
+            "values": [
+              {
+                "lower": "1",
+                "upper": null
+              }
+            ]
+          }
+        ]
+      },
+      "action_only_equals_response_union": true,
+      "by_response": {
+        "R": {
+          "notation": "[1/4,inf)",
+          "status": "compatible",
+          "values": [
+            {
+              "lower": "1/4",
+              "upper": null
+            }
+          ],
+          "witnesses": [
+            {
+              "action": "D",
+              "actor_cash": "-1/4",
+              "delta": "-1/4",
+              "partner_cash": "0",
+              "policy": [
+                "X",
+                "R"
+              ],
+              "response": "R",
+              "values": [
+                {
+                  "lower": "1/4",
+                  "upper": null
+                }
+              ]
+            },
+            {
+              "action": "D",
+              "actor_cash": "-1/4",
+              "delta": "-1",
+              "partner_cash": "0",
+              "policy": [
+                "R",
+                "R"
+              ],
+              "response": "R",
+              "values": [
+                {
+                  "lower": "1",
+                  "upper": null
+                }
+              ]
+            }
+          ]
+        },
+        "X": {
+          "notation": "[1,inf)",
+          "status": "compatible",
+          "values": [
+            {
+              "lower": "1",
+              "upper": null
+            }
+          ],
+          "witnesses": [
+            {
+              "action": "D",
+              "actor_cash": "-1",
+              "delta": "-1",
+              "partner_cash": "0",
+              "policy": [
+                "X",
+                "X"
+              ],
+              "response": "X",
+              "values": [
+                {
+                  "lower": "1",
+                  "upper": null
+                }
+              ]
+            },
+            {
+              "action": "D",
+              "actor_cash": "-1",
+              "delta": "-7/4",
+              "partner_cash": "0",
+              "policy": [
+                "R",
+                "X"
+              ],
+              "response": "X",
+              "values": [
+                {
+                  "lower": "7/4",
+                  "upper": null
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "observation": {
+        "action": "D",
+        "response": "X",
+        "schedule": {
+          "budget": "1",
+          "cost": "1",
+          "return_d": "3/4",
+          "return_n": "3/4",
+          "surplus_d": "0",
+          "surplus_n": "0"
+        }
+      }
+    },
+    "repetition": {
+      "final": [
+        {
+          "lower": "0",
+          "upper": null
+        }
+      ],
+      "final_notation": "[0,inf)",
+      "observations": [
+        {
+          "context": {
+            "notation": "[0,inf)",
+            "status": "compatible",
+            "values": [
+              {
+                "lower": "0",
+                "upper": null
+              }
+            ],
+            "witnesses": [
+              {
+                "action": "D",
+                "actor_cash": "1/2",
+                "delta": "1/2",
+                "partner_cash": "1",
+                "policy": [
+                  "X",
+                  "R"
+                ],
+                "response": "R",
+                "values": [
+                  {
+                    "lower": "0",
+                    "upper": null
+                  }
+                ]
+              }
+            ]
+          },
+          "cumulative_notation": "[0,inf)",
+          "cumulative_values": [
+            {
+              "lower": "0",
+              "upper": null
+            }
+          ],
+          "observation": {
+            "action": "D",
+            "response": "R",
+            "schedule": {
+              "budget": "1",
+              "cost": "1",
+              "return_d": "3/2",
+              "return_n": "0",
+              "surplus_d": "1",
+              "surplus_n": "-1"
+            }
+          }
+        },
+        {
+          "context": {
+            "notation": "[0,inf)",
+            "status": "compatible",
+            "values": [
+              {
+                "lower": "0",
+                "upper": null
+              }
+            ],
+            "witnesses": [
+              {
+                "action": "D",
+                "actor_cash": "1/2",
+                "delta": "1/2",
+                "partner_cash": "1",
+                "policy": [
+                  "X",
+                  "R"
+                ],
+                "response": "R",
+                "values": [
+                  {
+                    "lower": "0",
+                    "upper": null
+                  }
+                ]
+              }
+            ]
+          },
+          "cumulative_notation": "[0,inf)",
+          "cumulative_values": [
+            {
+              "lower": "0",
+              "upper": null
+            }
+          ],
+          "observation": {
+            "action": "D",
+            "response": "R",
+            "schedule": {
+              "budget": "1",
+              "cost": "1",
+              "return_d": "3/2",
+              "return_n": "0",
+              "surplus_d": "1",
+              "surplus_n": "-1"
+            }
+          }
+        },
+        {
+          "context": {
+            "notation": "[0,inf)",
+            "status": "compatible",
+            "values": [
+              {
+                "lower": "0",
+                "upper": null
+              }
+            ],
+            "witnesses": [
+              {
+                "action": "D",
+                "actor_cash": "1/2",
+                "delta": "1/2",
+                "partner_cash": "1",
+                "policy": [
+                  "X",
+                  "R"
+                ],
+                "response": "R",
+                "values": [
+                  {
+                    "lower": "0",
+                    "upper": null
+                  }
+                ]
+              }
+            ]
+          },
+          "cumulative_notation": "[0,inf)",
+          "cumulative_values": [
+            {
+              "lower": "0",
+              "upper": null
+            }
+          ],
+          "observation": {
+            "action": "D",
+            "response": "R",
+            "schedule": {
+              "budget": "1",
+              "cost": "1",
+              "return_d": "3/2",
+              "return_n": "0",
+              "surplus_d": "1",
+              "surplus_n": "-1"
+            }
+          }
+        }
+      ]
+    },
+    "restricted_hypotheses": {
+      "contexts": [
+        {
+          "hypotheses": {
+            "A": {
+              "notation": "[1/4,inf)",
+              "policy": [
+                "X",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "1/4",
+                  "upper": null
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "D",
+                  "actor_cash": "-1/4",
+                  "delta": "-1/4",
+                  "partner_cash": "1",
+                  "policy": [
+                    "X",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "1/4",
+                      "upper": null
+                    }
+                  ]
+                }
+              ]
+            },
+            "B": {
+              "notation": "[1,inf)",
+              "policy": [
+                "R",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "1",
+                  "upper": null
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "D",
+                  "actor_cash": "-1/4",
+                  "delta": "-1",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "1",
+                      "upper": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "observation": {
+            "action": "D",
+            "response": "R",
+            "schedule": {
+              "budget": "1",
+              "cost": "1",
+              "return_d": "3/4",
+              "return_n": "3/4",
+              "surplus_d": "1",
+              "surplus_n": "0"
+            }
+          },
+          "union": [
+            {
+              "lower": "1/4",
+              "upper": null
+            }
+          ]
+        },
+        {
+          "hypotheses": {
+            "A": {
+              "notation": "[0,1/2]",
+              "policy": [
+                "R",
+                "R"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "0",
+                  "upper": "1/2"
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "N",
+                  "actor_cash": "1/4",
+                  "delta": "-1/2",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "R"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "0",
+                      "upper": "1/2"
+                    }
+                  ]
+                }
+              ]
+            },
+            "B": {
+              "notation": "[0,5/4]",
+              "policy": [
+                "R",
+                "X"
+              ],
+              "status": "compatible",
+              "values": [
+                {
+                  "lower": "0",
+                  "upper": "5/4"
+                }
+              ],
+              "witnesses": [
+                {
+                  "action": "N",
+                  "actor_cash": "1/4",
+                  "delta": "-5/4",
+                  "partner_cash": "1",
+                  "policy": [
+                    "R",
+                    "X"
+                  ],
+                  "response": "R",
+                  "values": [
+                    {
+                      "lower": "0",
+                      "upper": "5/4"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "observation": {
+            "action": "N",
+            "response": "R",
+            "schedule": {
+              "budget": "1",
+              "cost": "1",
+              "return_d": "3/4",
+              "return_n": "1/4",
+              "surplus_d": "0",
+              "surplus_n": "1"
+            }
+          },
+          "union": [
+            {
+              "lower": "0",
+              "upper": "5/4"
+            }
+          ]
+        }
+      ],
+      "conventions": {
+        "A": {
+          "after_d": "R",
+          "after_n": "X"
+        },
+        "B": {
+          "after_d": "X",
+          "after_n": "R"
+        }
+      },
+      "independent": [
+        {
+          "lower": "1/4",
+          "upper": "5/4"
+        }
+      ],
+      "independent_notation": "[1/4,5/4]",
+      "per_hypothesis_joint": {
+        "A": [
+          {
+            "lower": "1/4",
+            "upper": "1/2"
+          }
+        ],
+        "B": [
+          {
+            "lower": "1",
+            "upper": "5/4"
+          }
+        ]
+      },
+      "scope": "Only the explicitly declared A/B joint hypotheses are admissible.",
+      "shared": [
+        {
+          "lower": "1/4",
+          "upper": "1/2"
+        },
+        {
+          "lower": "1",
+          "upper": "5/4"
+        }
+      ],
+      "shared_notation": "[1/4,1/2] U [1,5/4]",
+      "shared_subset_of_independent": true
+    }
+  },
+  "model": "identification_v1",
+  "observation_matching_policy_rows": 1100,
+  "paired_primitives": 450,
+  "provenance": {
+    "config_sha256": "8373e0ef757054c7ec82a43414a247a494e24531a4396f7ec097979d9dc7f0ec",
+    "git_revision": "176ea708894560c790c8a8097c695b82c2a7ec7d",
+    "git_worktree_dirty": false,
+    "model_source_sha256": "9d7cdfec14de4ad264818b6ebd8c2b987ca69d4f8c16377a625fcb96ef6089ec",
+    "model_version": "identification_v1",
+    "package_version": "0.2.0",
+    "python_version": "3.12.16",
+    "randomness": "none; deterministic model",
+    "source_files_sha256": {
+      "competition_purpose/__init__.py": "4e0d88bf8c4ec72a92765768029ed82bd31dd01f99f3ce98209ff135933a6a24",
+      "competition_purpose/identification.py": "dd144d10393b5a5537f9d16ad4f2d7449a126999754c42a329f19ea3a2adc14e",
+      "competition_purpose/identification_runner.py": "6fda1bd368642f36e5004f3393c625eef0c259ace658b6b18f8fd52bb276bc9a",
+      "competition_purpose/renewal.py": "00022c43bd665918c1d9e0ae30339163f9b3ecd8e72e44b77956c18ebbbe447d",
+      "competition_purpose/runner.py": "e2eefbd9be8960b7384cc25e2f7657f5341416cdb41222ba905033639944dac2",
+      "competition_purpose/selection.py": "87ee9113fa625da256e7162063ec64edf6fd16468b51df64e24a6baa157549d0",
+      "docs/analysis/objective-identification-protocol.md": "4416225fe75084f87125905386f6d37e76dadd05bb34fc90738cd348b35b283b"
+    },
+    "timestamp": "omitted for reproducibility"
+  },
+  "query_status_counts": {
+    "compatible": 886,
+    "incredible_response": 450,
+    "infeasible_action": 450,
+    "no_nonnegative_value": 14
+  },
+  "scope": [
+    "Queries include all four action/response signatures per primitive and are not observed empirical data.",
+    "Only deterministic/pure partner policies are enumerated; randomized policies and inverse expected utility from their realized responses are outside scope.",
+    "Actor and partner cash are fixed by a signature within a primitive, so signature support comparisons match full public receipt support.",
+    "Witness policies retain off-path decisions only at feasible histories; a blank D response or delta is undefined, not a tie.",
+    "Closed endpoints preserve weak optimality and exact ties. Null upper endpoints denote infinity, never a large cutoff.",
+    "No equilibrium weights, population selection, noisy observation, learned motives or claim of empirical identification is introduced.",
+    "The finite type values 0 and 3/4 check a paired benchmark; exact inequalities, not those two probes, determine whole compatibility sets."
+  ],
+  "status": "ok",
+  "type_values": {
+    "M": "0",
+    "P": "3/4"
+  },
+  "typed_games": 900
+}
