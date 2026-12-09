@@ -944,3 +944,19 @@ all weak supports, complete thresholds and masks, verification
 commands, and six scoped Lean audits. Run `python studies/verify.py python`
 and `python studies/verify.py lean` for the published replay.
 [Next: isolate repayable spendable cash](../prompts/104-next-research-step.md).
+
+## CP106 delivery-advance ledger
+
+[CP105's design](../docs/delivery-bridge-protocol.md) is now implemented
+on the registered literal probes in the
+[standalone archive](archives/competition-purpose-cp106-delivery-advance.zip).
+The same two units of work cash can fund a base-plus-add-on with a
+one-unit own-invoice advance; seller terminal cash still falls by the
+add-on cost relative to base only. For the second order, rising adds
+ten paid base-only paths with negative buyer net, and falling adds
+44 add-ons on already paid paths with higher buyer net and no new
+outlay. These are finite probe-path counts, not a strategic result.
+Full event and projection digests, a non-importing arithmetic oracle,
+the fixed predecessor comparisons, exact adverse controls and scoped
+Lean proofs are in the archive. [Prompt 106](../prompts/106-next-research-step.md)
+specifies the matched strategic calculation, not yet run.

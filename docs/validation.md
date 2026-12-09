@@ -5,6 +5,20 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP106: delivery-only working-capital ledger (9 December 2026)
+
+- [The archive](../studies/README.md#cp106-delivery-advance-ledger)
+  reproduces 224 shared literal keys, 1,792 cap/rule projections,
+  896 cap pairs, 112 role mirrors, and 112 bridge-off weighted
+  projections against CP104. The independent literal implementation
+  matches the staged transaction ledger's outcomes, with full event
+  digest and the same phase 0–3 projection as the predecessor.
+- Eleven prespecified hand checks, seven Python tests, and eight
+  compiled Lean arithmetic claims cover the distinct cash, buyer
+  debit, lender repayment, and cost events. Buyer net can worsen
+  when newly financed work is only base. No strategic solution,
+  empirical adoption result, or competitive-survival claim.
+
 ## CP105: delivery-only working-capital design (9 December 2026)
 
 - The [prospective protocol](delivery-bridge-protocol.md) and

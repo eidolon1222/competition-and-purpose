@@ -962,5 +962,16 @@
     "sha256": "c9141235943e5b3ca999a96ae66b8f3df23b88d1be4d8a972cea64bdad73e59f",
     "theorems": 6,
     "title": "matched-liquidity-record"
+  },
+  {
+    "archive": "competition-purpose-cp106-delivery-advance.zip",
+    "bytes": 28589,
+    "lean_audit": "DeliveryBridgeAudit",
+    "lean_source": "DeliveryBridge",
+    "prompt_member": "prompts/106-next-research-step.md",
+    "run": "106",
+    "sha256": "e6abbaa6af09db64a7a30b0a7f2bca93816bc8fe34f3fb95040bc1985f426646",
+    "theorems": 8,
+    "title": "delivery-advance"
   }
 ]
