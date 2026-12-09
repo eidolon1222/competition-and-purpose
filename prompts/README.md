@@ -2,9 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 101: implement the exact, capability-stratified strategy test](101-next-research-step.md).
+**Latest:** [Prompt 102: isolate what differs between core and continuity cells](102-next-research-step.md).
 
-**Completed addition:** [CP101: capability-stratified strategy execution design](../docs/buyer-strategy-execution.md), design only.
+**Completed addition:** [CP102: exact capability-stratified strategy test](../studies/README.md#cp102-capability-strata).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
@@ -110,6 +110,7 @@ The prompt preserves context, the authorized account, evidence, limitations, imp
 | 098: strategic second-price comparison | [Preregister optional buyer participation](098-next-research-step.md) | Completed by protocol 099 |
 | 099: buyer participation design | [Verify the literal buyer opt-out ledger](099-next-research-step.md) | Completed by ledger 100 |
 | 100: buyer opt-out ledger | [Preregister strategic execution under the buyer gate](100-next-research-step.md) | Completed by protocol 101 |
-| 101: capability-stratified execution design | [Execute the locked finite strategy test](101-next-research-step.md) | Recommended, bounded strategy |
+| 101: capability-stratified execution design | [Execute the locked finite strategy test](101-next-research-step.md) | Completed by CP102 |
+| 102: exact strategy under buyer opt-out | [Preregister matched liquidity and record comparisons](102-next-research-step.md) | Recommended, design-only |
 
 Use the [template](TEMPLATE.md) to create the next prompt. See the [advisory workflow](../docs/advisory-protocol.md) for what counts as a substantial increment.

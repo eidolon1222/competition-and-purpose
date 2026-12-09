@@ -5,6 +5,27 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP102: exact capability-stratified strategy test (9 December 2026)
+
+- The [registered archive](../studies/README.md#cp102-capability-strata)
+  stores a single main physical pass: 119,808 legacy keys and 18,432
+  eligible equal-price extensions, 14,976 compact records, exact CP095
+  six-moment and CP098 overall-slope controls. An independent physical
+  checker verifies 1,284 distinct base keys, 3,852 literal prices,
+  160 complete paired records, 24 archived controls and structural
+  partitions of all records. It did not repeat the whole physical pass.
+- Distinct strategic replay verifies every ceiling, support and
+  qualification mask for 1,020 profiles, including role mirrors,
+  empty support checks, price-specific physical aliases, and legacy
+  fixed/disabled controls. Seven focused Python checks and eight
+  scoped Lean axiom audits; replay uses the packed basis and exact
+  earlier archive dependencies, not a second production sweep.
+- No core qualifier; the rising rule at price 4 recovers the disabled
+  qualifier masks in the two continuity settings. Not empirical,
+  buyer welfare, full equilibrium refinement in Lean, or an isolated
+  liquidity effect. [Prompt 102](../prompts/102-next-research-step.md)
+  next locks the matched liquidity/record comparison before solving.
+
 ## CP101: prospective capability-stratified strategy test (8 December 2026)
 
 - The [registered design](buyer-strategy-execution.md), [machine

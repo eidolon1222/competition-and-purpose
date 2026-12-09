@@ -940,5 +940,16 @@
     "sha256": "ff3e014222f5da19ad688febe48541f6473c584cc226c7f622b78fb3be9b2e77",
     "theorems": 8,
     "title": "buyer-participation"
+  },
+  {
+    "archive": "competition-purpose-cp102-capability-strata.zip",
+    "bytes": 92616,
+    "lean_audit": "CapabilityStrataAudit",
+    "lean_source": "CapabilityStrata",
+    "prompt_member": "prompts/102-next-research-step.md",
+    "run": "102",
+    "sha256": "4ba34aad6208ff3bd731f9f3dd3adea12c2305fae39f464666ed0ba45a5e8822",
+    "theorems": 8,
+    "title": "capability-strata"
   }
 ]

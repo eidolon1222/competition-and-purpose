@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "102": [["check_physical.py"], ["check_strategy.py"], ["readout102.py"]],
     "100": [["replay_participation.py"], ["oracle_participation.py"]],
     "098": [["solve_price.py"], ["check_strategy.py"], ["check_paths.py", "--worked", "worked-replayed.json"]],
     "097": [["replay_price.py"], ["oracle_price.py"]],
@@ -159,6 +160,8 @@ def unpack(item, dst):
         if item["run"] == "100":
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 2_500_000,
                     "CP100 registered archive budget exceeded")
+        if item["run"] == "102":
+            require(len(infos) <= 38, "CP102 registered member budget exceeded")
         seen = set()
         for i in infos:
             p = PurePosixPath(i.filename)
@@ -194,11 +197,24 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
+    if n == "102":
+        for local, reference in (
+            ("cp098.zip", "competition-purpose-cp098-affine-price.zip"),
+            ("cp100.zip", "competition-purpose-cp100-buyer-participation.zip"),
+        ):
+            target = dst / local
+            require(not target.exists(), f"CP102 cannot shadow published dependency: {local}")
+            target.write_bytes((HERE / "archives" / reference).read_bytes())
+        require((dst / "REPORT.json").stat().st_size <= 450_000, "CP102 report budget exceeded")
+
     test_run = run([PY, "-m", "unittest", "-v"], dst, env)
     require(b"Ran 0 tests" not in test_run and re.search(rb"Ran [1-9][0-9]* tests?", test_run),
             f"No tests discovered for CP{n}")
     for i, check in enumerate(PYTHON_CHECKS[n]):
         stdout = run([PY, *check], dst, env)
+        if n == "102":
+            receipt = ("PHYSICAL-CHECK.json", "STRATEGY-CHECK.json", "READOUT.json")[i]
+            require(stdout == (dst / receipt).read_bytes(), f"CP102 receipt differs: {receipt}")
         if n == "100":
             require(stdout == (dst / "TRACE.json").read_bytes(), "CP100 literal packet differs")
         if n == "098":
@@ -231,6 +247,15 @@ def python_checks(n, dst):
             require(stdout == (dst / "summary.json").read_bytes(), f"Summary replay differs: CP{n}")
         if i == 1 and n in {"014", "016", "017", "018", "019", "020", "021", "022", "023", "024", "025", "026", "027", "028", "029", "030", "031", "032", "033", "034", "035", "036", "037", "038", "039", "040", "041", "042", "043", "044", "045", "046", "047", "048", "049", "050", "051", "052", "053", "054", "055", "056", "057", "058", "059", "060", "061", "062", "063", "064", "065", "066", "067", "068", "069", "070", "071", "072", "073", "074", "075", "076", "077", "078", "079", "080", "081", "082", "083", "084", "085", "086", "088"}:
             require(stdout == (dst / "INDEPENDENT.txt").read_bytes(), f"CP{n} oracle receipt differs")
+    if n == "102":
+        with tempfile.TemporaryDirectory() as isolated:
+            out = Path(isolated)
+            (out / "BASIS.bin").write_bytes((dst / "BASIS.bin").read_bytes())
+            text = run([PY, "solve102.py", "--out", str(out)], dst, env)
+            require(text == (dst / "STRATEGY-REPLAY.json").read_bytes(), "CP102 solver receipt differs")
+            for filename in ("REPORT.json", "CEILINGS.bin", "SUPPORT.bin", "QUALIFY.bin"):
+                require((out / filename).read_bytes() == (dst / filename).read_bytes(),
+                        f"CP102 solver output differs: {filename}")
     if n in {"013", "014"}:
         require((dst/"replayed-grid.csv").read_bytes() == (dst/"grid.csv").read_bytes(),
                 f"Grid replay differs: CP{n}")
@@ -414,8 +439,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098 and CP100 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100 and CP102 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

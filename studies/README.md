@@ -879,6 +879,26 @@ result or a test of long-run survival.
 - Reproduce with `python -m unittest -v`, `python replay_price.py | cmp price-report.json -`, and `python oracle_price.py | cmp INDEPENDENT.txt -` inside the extracted archive. The standalone `SecondPriceAudit.lean` checks seven arithmetic/accounting theorems against Lean 4.19.0.
 - Fixed plans can deliver base work for a loss before a low-priced receipt clears. Even a higher receipt cannot finance an otherwise unaffordable add-on. The buyer's separate account balances exactly. This is a literal verification, not new strategy results or observed buyer demand.
 
+## CP102 capability strata
+
+[Exact archive](archives/competition-purpose-cp102-capability-strata.zip).
+At the shared price 4 and either purpose weight, the rising rule
+retains 60 qualifying plan pairs in the two continuity cells; fixed
+and falling retain none, and none of the eight core cells qualifies
+under any rule. The rising qualifier masks match the disabled arm.
+In the upgraded continuity cell the rule nevertheless changes
+fixed-plan moments on 80 pairs relative to disabled. The gain
+restores a previously possible type of outcome under this model;
+it does not identify a real demand response or a general advantage.
+
+The 66-byte exact basis stores public-capability eligible outcomes
+separately from paid weights. A distinct physical oracle verifies
+1,284 base paths and 3,852 literal priced projections, while the
+strategy oracle verifies every ceiling and both masks for all 1,020
+rows. Use the existing CP098 and CP100 published ZIPs as pinned
+dependencies when replaying a fresh extraction. [Prompt 102](../prompts/102-next-research-step.md)
+next freezes the matched liquidity and record-precision comparison.
+
 ## CP100 buyer participation
 
 [Exact archive](archives/competition-purpose-cp100-buyer-participation.zip).
