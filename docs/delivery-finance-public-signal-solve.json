@@ -1,0 +1,110 @@
+{
+  "budget": {
+    "max_cold_path_seconds": 810,
+    "max_uncompressed_archive_bytes": 1600000,
+    "max_worker_processes": 4
+  },
+  "cp116": {
+    "archive": {
+      "bytes": 39712,
+      "sha256": "dfe1208670581c4d25ad73e8b60708660756d44978b03e65986b1a9a84e7f629"
+    },
+    "commit": "1ff59da10203168726a89c03ebbb04aa5cf87f3a",
+    "members": {
+      "OUTCOMES.jsonl": {
+        "bytes": 67093,
+        "sha256": "41cae4eab6357405d3f5b7ffb03e320903097f716dcfa0117cdf6f1eaf6f7acc"
+      },
+      "REPORT.json": {
+        "bytes": 275142,
+        "sha256": "72e384e6c493bcd134a63c20484671c107b555dd6562c9804e343f10f5f34cbd"
+      },
+      "STRATEGY.bin": {
+        "bytes": 8640,
+        "sha256": "082114bfede7d27e982dc98a366433433be62944fb2aef5cdaae77a52cd575c1"
+      }
+    },
+    "path": "studies/archives/competition-purpose-cp116-disclosure-strategy.zip"
+  },
+  "cp118": {
+    "archive": {
+      "bytes": 24013,
+      "sha256": "561b405ce4600c8857c039a74c910b76d522a649559f7e32a5a18279efa0dcfb"
+    },
+    "commit": "de878b42a399b7ee0642d2fd24a57dc7797a7fca",
+    "members": {
+      "HELD.bin": {
+        "bytes": 14400,
+        "sha256": "faa3659b70392623b59a5b284e8bc9d0efe30b963f7ff2654eeaafa6c50e562b"
+      },
+      "INDEPENDENT.json": {
+        "bytes": 683,
+        "sha256": "2504fc39dbacfbbb05c41fff92cf3e4d8a755a66a863e521f9f33cff3d21e21c"
+      },
+      "REPLAY.json": {
+        "bytes": 242,
+        "sha256": "ed1098320737c4e60d3b2f188734b7aa14c7e0b0b6b20dd19bd52b35b0ba8bb0"
+      },
+      "REPORT.json": {
+        "bytes": 31064,
+        "sha256": "126af097a02122f4eb71510f677cb9d6bf013abe9bf0dd773dcc38df4b7592ac"
+      },
+      "SIGNALS.bin": {
+        "bytes": 432,
+        "sha256": "586d10842650d51a2945b564e4d635659648440eb5662497a8bbafb42af0a0f0"
+      }
+    },
+    "path": "studies/archives/competition-purpose-cp118-public-signal-ledger.zip"
+  },
+  "design": {
+    "bytes": 7682,
+    "path": "docs/delivery-finance-public-signal.json",
+    "sha256": "e3ed9b2c5593c15dc3168ba714d91d13b49be7aadf1ecf1cdfeba104fc238f58"
+  },
+  "implementation_parent": {
+    "actions": 48342639919,
+    "commit": "919d2301f21cacfa9c1d75da4e4e2ac114482671",
+    "tree": "2026e4bd70f3f291fb8606f8ca9ff8cc868a89ff"
+  },
+  "method": {
+    "entry": "one bit per sorted positive-mass cue; conditional weak pure best replies; true z, placebo s, neither constant",
+    "projection": "true to CP116 early; placebo and neither to CP116 late; no no_credit",
+    "readout": "exact support and all active coherent action paths; same-policy recurrence and weak cash parity at all, z, z/s, z/s/t",
+    "strict": "min above max or max below min for two nonempty supports; neither overlap nor identical sets are strict",
+    "strongest_objection": "Publicly understood frictionless coordination and discretionary work ties support possibilities, not equilibrium selection or empirical take-up.",
+    "work": "all feasible terminal cash + own weight times paid add-on maximizers, same winner/z/s across all hidden histories"
+  },
+  "passes": [
+    {
+      "id": 0,
+      "name": "primary",
+      "p2": 1,
+      "q2": [
+        1
+      ],
+      "settings": 120
+    },
+    {
+      "id": 1,
+      "name": "endpoint",
+      "p2": 1,
+      "q2": [
+        0,
+        2
+      ],
+      "settings": 240
+    },
+    {
+      "id": 2,
+      "name": "constant",
+      "p2": 0,
+      "q2": [
+        0,
+        1,
+        2
+      ],
+      "settings": 360
+    }
+  ],
+  "schema": "cp119-signal-support-lock-v1"
+}

@@ -2,15 +2,16 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 118: solve matched weak pure support](118-next-research-step.md).
+**Latest:** [Prompt 119: audit sensitivity to filing and work ties](119-next-research-step.md).
 
-**Completed addition:** [CP118: literal public-signal ledger](../docs/delivery-finance-public-signal-ledger.md).
+**Completed addition:** [CP119: matched public-signal support](../docs/delivery-finance-public-signal-support.md).
 
 The prompt preserves context, the authorized account, evidence, limitations, implementation requirements, and acceptance criteria. Read the actual current remote state before acting; a prompt is not a guarantee that later code or permissions remain unchanged.
 
 | After increment | Next task | Status |
 | --- | --- | --- |
-| 118: literal public-signal ledger | [Solve matched weak pure support](118-next-research-step.md) | Next |
+| 119: matched public-signal support | [Audit filing and work tie sensitivity](119-next-research-step.md) | Next |
+| 118: literal public-signal ledger | [Solve matched weak pure support](118-next-research-step.md) | Completed by increment 119 |
 | 117: matched public-signal design | [Replay the literal public-signal ledger](117-next-research-step.md) | Completed by increment 118 |
 | 116: exact credit disclosure support | [Preregister a matched public-signal control](116-next-research-step.md) | Completed by increment 117 |
 | 115: matched disclosure ledger | [Solve the pure entry and work comparison](115-next-research-step.md) | Completed by increment 116 |

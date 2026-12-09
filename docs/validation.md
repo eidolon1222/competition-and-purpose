@@ -27,6 +27,24 @@ as the `Require successful archived Python replay` dependency step.
 A local replay validates the payload, not the hosted scheduler.
 [Prompt 118](../prompts/118-next-research-step.md) remains the next research task.
 
+## CP119: matched public-signal support (9 December 2026)
+
+- The focused suite checks eight cases, including exact filing and work
+  ties, the hidden-ticket boundary, inactive histories and a paired
+  cash/recurrence example. A directly built transaction/conditional
+  payoff matrix matches all 960 CP118 packets and all 2,160 CP119
+  support rows. The independent metric audit rebuilds the exact
+  2,816 filing pairs, 3,972 coherent action paths, all 15 windows and
+  award/filing identities; all 1,080 CP116 control rows project exactly.
+- The standalone Lean 4.19.0 proof file passes warnings-as-errors and
+  audits all eight declarations. It checks local arithmetic and
+  information structure, not the solver or empirical take-up.
+- Commands: `python studies/verify.py python` and
+  `python studies/verify.py lean`. The registered ZIP expands to
+  794,151 bytes, below its 1.6 MB bound. See the [result](delivery-finance-public-signal-support.md)
+  and [next prompt](../prompts/119-next-research-step.md).
+  The exact hosted status belongs to the revision's Actions run.
+
 ## CP118: literal public-signal ledger (9 December 2026)
 
 - [Literal replay](delivery-finance-public-signal-ledger.md) checks

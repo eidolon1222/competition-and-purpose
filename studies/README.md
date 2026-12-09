@@ -1030,3 +1030,13 @@ The archive reproduces all 1,080 arm rows, exact weak pure filing
 and same-pair cash-qualification masks, complete work option sets,
 and the independently checked coherent outcome vectors. It does
 not choose an equilibrium or estimate observed take-up.
+
+## CP119: matched public-signal support
+
+[Result and worked examples](../docs/delivery-finance-public-signal-support.md) ·
+[Exact archive](archives/competition-purpose-cp119-public-signal-support.zip) ·
+[Next prompt](../prompts/119-next-research-step.md).
+In the fair-prior model, an independent cue expands the possible award
+schedules in 26 settings, 24 without changing the set of expected filing
+counts. This compares supported possibilities, not observed coordination
+or equilibrium selection.

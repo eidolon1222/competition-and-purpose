@@ -1061,5 +1061,16 @@
     "sha256": "561b405ce4600c8857c039a74c910b76d522a649559f7e32a5a18279efa0dcfb",
     "theorems": 9,
     "title": "public-signal-ledger"
+  },
+  {
+    "archive": "competition-purpose-cp119-public-signal-support.zip",
+    "bytes": 66580,
+    "lean_audit": "FinanceSignalSupportAudit",
+    "lean_source": "FinanceSignalSupport",
+    "prompt_member": "prompts/119-next-research-step.md",
+    "run": "119",
+    "sha256": "c79aece28c226bbbbf7d6a32eb3f8a69e051c228886c9ca115c7ec3f471e30cb",
+    "theorems": 8,
+    "title": "public-signal-support"
   }
 ]
