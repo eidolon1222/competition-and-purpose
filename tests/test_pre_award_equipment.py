@@ -49,6 +49,12 @@ class EquipmentCreditTests(unittest.TestCase):
         self.assertIn(Plan(reserve=True, bid=3, addon=True), menu(firm, True, "H", 1))
         self.assertNotIn(Plan(buy=True), menu(firm, True, "H", 1))
 
+    def test_longest_dry_window_contains_at_most_four_or_seven_tenders(self):
+        for cap, maximum in [(4, 4), (8, 7)]:
+            counts = [sum("HHHL"[(start + i) % 4] == "H" for i in range(cap + 1))
+                      for start in range(4)]
+            self.assertEqual(max(counts), maximum)
+
     def test_both_objectives_match_the_separate_scaled_integer_solution(self):
         counts = Counter()
         graph, root = build(3, 4, 1, True, counts)

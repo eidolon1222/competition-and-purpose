@@ -190,4 +190,4 @@ jobs:
       - name: Check the equipment-credit regressions
         run: python -m unittest discover -s tests -p test_pre_award_equipment.py -v
       - name: Solve the registered equipment comparison and verify its balances
-        run: timeout 810s python -m studies.verify_pre_award_equipment
+        run: timeout 810s python -m studies.verify_pre_award_equipment --check studies/pre-award-equipment-results.json

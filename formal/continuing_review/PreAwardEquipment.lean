@@ -25,6 +25,11 @@ theorem named_maturity_threshold (debt : Int) (h : debt = 0 ∨ debt = 1) :
 theorem no_early_policy_exceeds_old_floor (bidders : Int) (h : bidders ≥ 3) :
     2 * (bidders + 1) < 3 * bidders := by omega
 
+theorem dry_date_drain (opening closing kit fee principal : Int)
+    (k : 0 ≤ kit) (f : 0 ≤ fee) (p : 0 ≤ principal)
+    (account : closing = opening - kit - fee - principal - 1) :
+    closing + 1 ≤ opening := by omega
+
 end PreAwardEquipment
 
 #print axioms PreAwardEquipment.single_unit_ration
@@ -33,3 +38,4 @@ end PreAwardEquipment
 #print axioms PreAwardEquipment.seed_after_one_losing_date
 #print axioms PreAwardEquipment.named_maturity_threshold
 #print axioms PreAwardEquipment.no_early_policy_exceeds_old_floor
+#print axioms PreAwardEquipment.dry_date_drain

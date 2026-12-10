@@ -49,6 +49,9 @@ def verify_resolution(firms, bank, plans, *, demand, cap, cost, enabled, applica
     expected = direct(firms, bank, plans, grant, selected, complete, cap, cost)
     require((o.firms, o.bank, {n: o.owner[n] for n in firms}, o.exits, o.unpaid, o.sold,
              o.input_draw) == expected, "Posted accounts disagree with independent balances")
+    for name, end in o.firms.items():
+        if o.sold != name:
+            require(end.cash + 1 <= firms[name].cash, "Live receipt-free cash must fall by one")
     if not enabled:
         invited = {} if founder is None else {founder[0]: founder[1]}
         old = {n: Firm(f.cash, f.kit) for n, f in firms.items() if n not in invited}
@@ -166,9 +169,9 @@ def solve(graph, root, weight):
         return memo[node]
 
     v = best([visit(root), (0, 3, *ZERO[2:])])
-    score, net, scale = integer_root(graph, root, weight, HORIZON)
-    require((v[0], v[1] - 3) == (F(score, scale), F(net, scale)),
-            "Independent integer Bellman root disagrees")
+    scaled, unit = integer_root(graph, root, weight, HORIZON)
+    require(v == tuple(F(n, unit) for n in scaled),
+            "Independent integer Bellman score or tied outcome interval disagrees")
     return dict(primary=str(v[0]), net_owner=str(v[1] - 3),
                 early=list(map(str, v[2:4])), live=list(map(str, v[4:6])),
                 paid_addons=list(map(str, v[6:8])))
