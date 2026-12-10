@@ -1,0 +1,35 @@
+{
+  "archives": {
+    "127": [
+      "competition-purpose-cp127-continuing-tender-ledger.zip",
+      "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"
+    ],
+    "146": [
+      "competition-purpose-cp146-incumbent-reentry.zip",
+      "024dffc474fbd76278461befafa654e6c037f913a08f21383ff2b28300aa1562"
+    ],
+    "147": [
+      "competition-purpose-cp147-h3-return-reversal.zip",
+      "2b3e1d2716acc458bf69c00150b23b1180a068b601064a93f83f0db56785b999"
+    ],
+    "148": [
+      "competition-purpose-cp148-h3-founder-response.zip",
+      "30240b5d064769028eb4fde165816d3531fcac0fe1a22b93c0f85f9e772a99e6"
+    ]
+  },
+  "ceilings": {
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "book_calls": 8000,
+    "focused_seconds": 25
+  },
+  "checks": "Exactly reproduce every CP148 f2 capacity, own paid-addon probability, selected primary/cash support and cash range. Compute complete pair payoff and pure support matrix with an import-free exact wallet oracle distinct from pinned CP127 book. Record H3 and L same-ticket own recipient, purpose, money and exit states. Check when f2 cash blocks own add-on whether changing its motive can change support, and symmetrically for f1. Wipe no ties or nulls.",
+  "comparand": "On each observed H2 payment ticket compare all simultaneously chosen feasible pure H3 f1/f2 pairs from CP148, including both feasible prices, add-ons, kit-only, wait and withdraw, plus own selected failure on financially legal bids. Enumerate fair minimum-price tickets exactly; no substitute winner if selected work fails. Both players get identical feasible menus across own weights 0 and 3. Do not select any of the tied actions before solving. No H1/H2 reranking.",
+  "held_history": "Exactly CP148's two original H1 incumbent declarations on paid f1 floor/base path and all three payable H2 identities from the floor/base tie. On H3 f3 holds floor/base and tag holds receipt-conditional return from CP148. At L demand is absent, new entry is declined and other live firms wait.",
+  "parent": "d391e2e874357dbc20c30a724e5375846c411a64",
+  "parent_tree": "5b061e1020a82b74f541ed50f0eec2c7dd1d9792",
+  "payoffs": "For each i, K_i(H3) + 3/4 K_i(L) + w_i times own H3 paid add-on, using each player's primary-optimal L continuations. Only actual owner transfers at H3 plus 3/4 L count for optional symmetric cash refinement. Preserve full L joint outcomes on the same H3 ticket, including distinct wait/withdraw ties, firm-held cash versus own payout, post-charge/expiry capability, and active/withdrew/defaulted status. Compare H3 action pairs by mutual pure best response; primary first, then optional lexicographic primary and owner cash applied to both equally (with highest cash among primary-optimal L continuations). Empty support stays empty. Summarize min/max supported focal capacity score and full primary score separately, not probabilities over pairs. Physical matrix reused for all objective cells.",
+  "registered_utc": "2026-12-10T22:46:04Z",
+  "strongest_objection": "This is a fixed-H3 simultaneous game for f1/f2, not a fully strategic multistage market: f3 and tag are held and H1/H2 are imposed. L closure is short and no credit or new entry response is allowed. Pure support cannot identify observed behavior, relative long-run exit, empirical motivation or a verdict on Land.",
+  "study": "CP149: simultaneous H3 continuation responses of both entrants"
+}

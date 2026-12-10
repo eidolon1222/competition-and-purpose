@@ -1225,3 +1225,15 @@ checks every own-objective metric and support set. Six audited Lean
 arithmetic. No new empirical estimate, H1 comparison or mutual
 strategic response. See the [result](h3-founder-response.md) and
 [next task](../prompts/148-next-research-step.md).
+
+## CP149: conditional mutual responses of two H3 entrants (10 December 2026)
+
+[Result](h3-mutual-response.md) and
+[archive](../studies/archives/competition-purpose-cp149-h3-mutual-response.zip)
+use 4,076 exact chronological book calls over both inherited H1
+declarations. Both players' 226 pair payoffs and primary/cash-refined
+response sets match the independent exact oracle. Six focused tests,
+the full 856-ticket joint-state replay and both L continuations
+where feasible check accounting, ties, withdrawals and refunds.
+Six audited Lean 4.19.0 declarations check arithmetic only. No H1
+repricing or empirical result. [Next task](../prompts/149-next-research-step.md).

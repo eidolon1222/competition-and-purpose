@@ -1303,5 +1303,16 @@
     "sha256": "30240b5d064769028eb4fde165816d3531fcac0fe1a22b93c0f85f9e772a99e6",
     "theorems": 6,
     "title": "h3-second-founder-response"
+  },
+  {
+    "archive": "competition-purpose-cp149-h3-mutual-response.zip",
+    "bytes": 26067,
+    "lean_audit": "H3MutualAudit",
+    "lean_source": "H3Mutual",
+    "prompt_member": "prompts/149-next-research-step.md",
+    "run": "149",
+    "sha256": "55dd9578353dbaaaf8ff216d474d49cec0e9fb114f38ea0f83086c563e4fe644",
+    "theorems": 6,
+    "title": "h3-entrants-mutual-response"
   }
 ]

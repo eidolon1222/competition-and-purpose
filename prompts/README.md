@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Mutual H3 responses once the second founder can bid again](148-next-research-step.md).
+**Latest:** [One more funded date after the kit expires](149-next-research-step.md).
+
+**Completed conditional response solve:** [CP149: both entrants at H3](../docs/h3-mutual-response.md) completes [Prompt 148](148-next-research-step.md); only two entrants respond and H1 is not re-ranked.
 
 **Completed incentive screen:** [CP148: the second founder's H3 response](../docs/h3-founder-response.md) completes [Prompt 147](147-next-research-step.md) against all held focal replies, without re-ranking H1.
 
