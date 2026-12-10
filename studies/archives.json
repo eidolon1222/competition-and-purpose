@@ -1237,5 +1237,16 @@
     "sha256": "c016bb17b837ad577d97e2bc9f170e5b315a755d0ea578bc62857e4ac629a50e",
     "theorems": 7,
     "title": "fixed-floor-relative-exit-timing"
+  },
+  {
+    "archive": "competition-purpose-cp143-premium-phase-timing.zip",
+    "bytes": 29419,
+    "lean_audit": "PremiumPhaseAudit",
+    "lean_source": "PremiumPhase",
+    "prompt_member": "prompts/143-next-research-step.md",
+    "run": "143",
+    "sha256": "1cc99768c4ffda5d2ef25eaa1c7cedaad53d62e77d843843d2e84ee3e07049e0",
+    "theorems": 8,
+    "title": "one-premium-phase-relative-exit-timing"
   }
 ]

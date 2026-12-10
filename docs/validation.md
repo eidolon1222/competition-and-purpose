@@ -1152,3 +1152,15 @@ the unchanged core tests and CLI, and all archived Lean. The four hosted
 jobs must pass on the pushed SHA; no replay substitutes a historic CI
 result or claims an equilibrium. [Exact scope](floor-offer-exit-timing.md)
 and [follow-on protocol](../prompts/142-next-research-step.md).
+
+## CP143: one premium quote, same funded entrants (10 December 2026)
+
+The [archive](../studies/archives/competition-purpose-cp143-premium-phase-timing.zip)
+is the 60th late-shard entry (114 total). Five focused Python tests and
+three byte-exact replays cover 64 root cases, CP142's 32 exact floor
+controls, 10,352 CP127 branch projections and the premium cash loop.
+Eight audited Lean 4.19.0 declarations check exact ticket/budget
+arithmetic. Core checks, early shard, and exact hosted four-job gate
+retain the previous policies. None establishes a market equilibrium or
+an empirical fit. [Result](premium-phase-exit-timing.md) and
+[follow-on](../prompts/143-next-research-step.md).

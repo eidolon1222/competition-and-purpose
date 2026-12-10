@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test one fixed genuine-premium comparison](142-next-research-step.md).
+**Latest:** [Check whether the fresh rival would offer the premium](143-next-research-step.md).
+
+**Completed premium sensitivity:** [CP143: premium-phase relative exit timing](../docs/premium-phase-exit-timing.md) completes the matched fixed-rival question in [Prompt 142](142-next-research-step.md).
 
 **Completed timing comparison:** [CP142: fixed-floor relative exit timing](../docs/floor-offer-exit-timing.md) completes the first nonoverlapping step in the [post-DfE continuation](post-dfe-spot-check.md).
 

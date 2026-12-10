@@ -1,0 +1,14 @@
+{
+  "study": "CP143 matched no-credit floor versus one genuine premium contest",
+  "parent": "ea58252e624673429ab470a27d9dc227e0946d54",
+  "parent_archive_sha256": "c016bb17b837ad577d97e2bc9f170e5b315a755d0ea578bc62857e4ac629a50e",
+  "rival_offers_by_phase": {"floor": [3, 3, 3, null], "premium_H1": [4, 3, 3, null]},
+  "reason_for_H1": "Permit the premium immediately after the no-demand date, before checking results. Do not select among phase masks after inspecting outcomes.",
+  "controls": "Exactly CP142 same starts, 3 seed, caps 4/8, costs 0/1, weights 0/3, phases H1/H2/H3/L, 32 dates and readouts 2/8/32. Fresh rival buys and delivers base, withdraws at next date; no absent rivals in H. Same complete feasible tag actions, lex payoff and no terminal liquidation. Single change is held H1 rival quote.",
+  "selection": "Tag ties at equal funded bids with 1/2 each. A cheaper feasible tag offer surely wins (but fail and no-reoffer are retained). No choice between opponent supply rules after play.",
+  "extrema": "Match all 32 cases per arm, preserve both score ties, report all pointwise survival extrema and paid work. A strict reversal at date 8 or 32 requires lower purpose survival > upper material survival in an exactly matched costly cap/phase/arm. Also report overlap or changes in endpoints, not just reversal.",
+  "hazard": "Check whether a complete HHH,L cycle with both floor-day rival receipts depletes a live tag by >=2 even when the premium day is affordable and certain. Condition before both branches, include earlier exits, and distinguish physical loops from positive-probability infinite survival.",
+  "adverse_example": "Reachable paid premium loop must use a real rival at 4 and tag tie, two honest rival floor contests and actual charges; inspect both tickets and the certain cheap alternative, no empty bidder. No claim policy optimal or positive-frequency survival from a single feasible loop.",
+  "budget": "At most 64 settings, 800000 candidate one-step rows and 20000 CP127 ledger checks. Reproduce in <=120 seconds for new study, local and hosted complete archive gates with existing caps. Stop if exact matched CP142 control or separate oracle fails.",
+  "coordination": "Only independent no-credit numbered lane. No PR6-9 merge, code or report changes and no duplication of credit state audit, pre-award finance or aggregate empirical acquisitions. No altered cadence."
+}

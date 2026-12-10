@@ -1058,3 +1058,11 @@ branch replays, seven Lean audit entries, and all reported ties. See the
 [report](../docs/floor-offer-exit-timing.md) and
 [next prompt](../prompts/142-next-research-step.md). The archive belongs
 to the late Python shard; full mode still replays the full registry.
+
+## CP143: one genuine premium phase
+
+The [CP143 archive](archives/competition-purpose-cp143-premium-phase-timing.zip)
+contains two exact solutions for 64 roots, all 32 CP142 floor controls,
+10,352 literal branch comparisons, eight Lean audits and the worked
+contested premium loop. Scope and [continuation](../prompts/143-next-research-step.md)
+are separate from the Work credit lane. Replay with the existing late shard.
