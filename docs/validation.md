@@ -1164,3 +1164,17 @@ arithmetic. Core checks, early shard, and exact hosted four-job gate
 retain the previous policies. None establishes a market equilibrium or
 an empirical fit. [Result](premium-phase-exit-timing.md) and
 [follow-on](../prompts/143-next-research-step.md).
+
+## CP144: can the losing premium recover? (10 December 2026)
+
+The [archive](../studies/archives/competition-purpose-cp144-h1-offer-screen.zip)
+matches the two exact CP143 costly choices from its pinned report.
+Five exact focal bounds agree with an independent import-free solver,
+and 362 physical dispositions match the separate CP127 book. Six
+focused tests check affordability, expiry, failure, the withdrawal
+deviation and open-date controls. Seven Lean declarations check
+integer cash/capacity and a scaled strict comparison. Neither the
+software nor the Lean audit verifies equilibrium or observed outcomes.
+The existing complete replay and audit commands cover this archive.
+See the [report](h1-premium-offer-screen.md) and
+[continuation](../prompts/144-next-research-step.md).

@@ -1248,5 +1248,16 @@
     "sha256": "1cc99768c4ffda5d2ef25eaa1c7cedaad53d62e77d843843d2e84ee3e07049e0",
     "theorems": 8,
     "title": "one-premium-phase-relative-exit-timing"
+  },
+  {
+    "archive": "competition-purpose-cp144-h1-offer-screen.zip",
+    "bytes": 17200,
+    "lean_audit": "H1OfferAudit",
+    "lean_source": "H1Offer",
+    "prompt_member": "prompts/144-next-research-step.md",
+    "run": "144",
+    "sha256": "2dee46b2a3f883be18a71ff6c97ac37d581d3a30c2f2af7c1e1689b53e5b8079",
+    "theorems": 7,
+    "title": "h1-premium-offer-with-return-bids"
   }
 ]

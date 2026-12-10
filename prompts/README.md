@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Check whether the fresh rival would offer the premium](143-next-research-step.md).
+**Latest:** [Can an opening incentive result survive a longer continuation?](144-next-research-step.md).
+
+**Completed incentive screen:** [CP144: the losing premium with return bids](../docs/h1-premium-offer-screen.md) completes the bounded preflight in [Prompt 143](143-next-research-step.md) without a continuing market solve.
 
 **Completed premium sensitivity:** [CP143: premium-phase relative exit timing](../docs/premium-phase-exit-timing.md) completes the matched fixed-rival question in [Prompt 142](142-next-research-step.md).
 

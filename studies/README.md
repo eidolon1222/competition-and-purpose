@@ -1066,3 +1066,11 @@ contains two exact solutions for 64 roots, all 32 CP142 floor controls,
 10,352 literal branch comparisons, eight Lean audits and the worked
 contested premium loop. Scope and [continuation](../prompts/143-next-research-step.md)
 are separate from the Work credit lane. Replay with the existing late shard.
+
+## CP144: return-bid screen for the losing premium
+
+The [archive](archives/competition-purpose-cp144-h1-offer-screen.zip)
+preserves the matched registration, upper and lower bounds, separate
+oracle, literal ledger comparisons, six tests and seven Lean
+declarations. See the [result](../docs/h1-premium-offer-screen.md)
+and [continuation](../prompts/144-next-research-step.md).
