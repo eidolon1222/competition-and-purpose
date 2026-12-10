@@ -888,3 +888,18 @@ Check the JSON, relative links, intended event ordering, exact hand
 cash/escrow and conditional probabilities independently. There is no
 new code, simulated game, archive, theorem or field inference.
 Existing core, CLI, Lean and archive checks remain unchanged.
+
+## CP127 literal continuing-tender ledger
+
+[CP127](continuing-tender-ledger.md) and its
+[archive](../studies/archives/competition-purpose-cp127-continuing-tender-ledger.zip)
+include 18 frozen fixtures, 58 dated rows and 440 debit-credit postings
+(including opening seeds). Seven focused Python checks include exact
+reproduction, transfer mutation rejection, label symmetry, dry-date
+default and failed-award/fee boundaries. The non-importing oracle
+checks every output field and posting, balances, identity, capacity
+and seed/receipt recency. Five standalone Lean 4.19.0 declarations
+have audited dependencies and cover a receipt-free bound and local
+arithmetic only. No strategic search, empirical replay or new core
+proofs. Reproduce via `python studies/verify.py python` and
+`python studies/verify.py lean`; historical and core gates are unchanged.

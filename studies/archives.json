@@ -1105,5 +1105,16 @@
     "sha256": "6acc25c193c87558e7dcf432526e0b76aa50bf5fdd9488a880227484d38feaf1",
     "theorems": 8,
     "title": "joint-paid-purpose"
+  },
+  {
+    "archive": "competition-purpose-cp127-continuing-tender-ledger.zip",
+    "bytes": 24348,
+    "lean_audit": "ContinuingTenderLedgerAudit",
+    "lean_source": "ContinuingTenderLedger",
+    "prompt_member": "prompts/127-next-research-step.md",
+    "run": "127",
+    "sha256": "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee",
+    "theorems": 5,
+    "title": "continuing-tender-ledger"
   }
 ]

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 126: test the continuing-tender ledger before a solver](126-next-research-step.md).
+**Latest:** [Prompt 127: establish whether funded rivals force a losing block](127-next-research-step.md).
+
+**Completed ledger:** [CP127: continuing-tender cash, kit and exit replay](../docs/continuing-tender-ledger.md). The [previous prompt](126-next-research-step.md) is complete; no strategy search was run.
 
 **Completed prospective design:** [CP126: continuing tenders and demand dry spells](../docs/continuing-tender-design.md). No economic solver was run.
 
