@@ -1259,5 +1259,16 @@
     "sha256": "2dee46b2a3f883be18a71ff6c97ac37d581d3a30c2f2af7c1e1689b53e5b8079",
     "theorems": 7,
     "title": "h1-premium-offer-with-return-bids"
+  },
+  {
+    "archive": "competition-purpose-cp145-continuation-coupling.zip",
+    "bytes": 14384,
+    "lean_audit": "H1CouplingAudit",
+    "lean_source": "H1Coupling",
+    "prompt_member": "prompts/145-next-research-step.md",
+    "run": "145",
+    "sha256": "f925a3cb068df64ef856516c3d0f24e72e42d5a232b592c9a39f2ee6e64565b0",
+    "theorems": 6,
+    "title": "h1-continuation-coupling"
   }
 ]

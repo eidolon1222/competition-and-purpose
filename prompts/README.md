@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Can an opening incentive result survive a longer continuation?](144-next-research-step.md).
+**Latest:** [Can the receipt-conditioned extra bidder be incentive-supported?](145-next-research-step.md).
+
+**Completed coupling and boundary:** [CP145: winning today changes tomorrow's competition](../docs/h1-continuation-coupling.md) completes the registered comparison in [Prompt 144](144-next-research-step.md).
 
 **Completed incentive screen:** [CP144: the losing premium with return bids](../docs/h1-premium-offer-screen.md) completes the bounded preflight in [Prompt 143](143-next-research-step.md) without a continuing market solve.
 

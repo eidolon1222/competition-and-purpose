@@ -1178,3 +1178,14 @@ software nor the Lean audit verifies equilibrium or observed outcomes.
 The existing complete replay and audit commands cover this archive.
 See the [report](h1-premium-offer-screen.md) and
 [continuation](../prompts/144-next-research-step.md).
+
+## CP145: coupling and a paid-winner response boundary (10 December 2026)
+
+The [archive](../studies/archives/competition-purpose-cp145-continuation-coupling.zip)
+reproduces three finite continuation profiles with an independent
+oracle, audits 1,466 same-ticket order checks and 1,046 separate
+literal book dispositions, and includes four focused Python tests and
+six Lean declarations. The general continuation-coupling argument is
+handwritten; the Lean audit covers only its arithmetic ingredients and
+specific scaled gaps. See the [result](h1-continuation-coupling.md)
+and [next task](../prompts/145-next-research-step.md).

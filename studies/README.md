@@ -1074,3 +1074,10 @@ preserves the matched registration, upper and lower bounds, separate
 oracle, literal ledger comparisons, six tests and seven Lean
 declarations. See the [result](../docs/h1-premium-offer-screen.md)
 and [continuation](../prompts/144-next-research-step.md).
+
+## CP145: matched future and responsive competition
+
+The [archive](archives/competition-purpose-cp145-continuation-coupling.zip)
+contains exact comparisons and guards on transferring the H1 incentive
+ordering across different rival reactions. See the [report](../docs/h1-continuation-coupling.md)
+and [continuation](../prompts/145-next-research-step.md).
