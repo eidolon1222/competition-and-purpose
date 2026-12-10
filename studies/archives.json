@@ -1270,5 +1270,16 @@
     "sha256": "f925a3cb068df64ef856516c3d0f24e72e42d5a232b592c9a39f2ee6e64565b0",
     "theorems": 6,
     "title": "h1-continuation-coupling"
+  },
+  {
+    "archive": "competition-purpose-cp146-incumbent-reentry.zip",
+    "bytes": 24143,
+    "lean_audit": "H2ReentryAudit",
+    "lean_source": "H2Reentry",
+    "prompt_member": "prompts/146-next-research-step.md",
+    "run": "146",
+    "sha256": "024dffc474fbd76278461befafa654e6c037f913a08f21383ff2b28300aa1562",
+    "theorems": 7,
+    "title": "incumbent-reentry-incentive"
   }
 ]

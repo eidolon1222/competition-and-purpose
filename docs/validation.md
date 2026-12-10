@@ -1189,3 +1189,15 @@ six Lean declarations. The general continuation-coupling argument is
 handwritten; the Lean audit covers only its arithmetic ingredients and
 specific scaled gaps. See the [result](h1-continuation-coupling.md)
 and [next task](../prompts/145-next-research-step.md).
+
+## CP146: one paid receipt funds another floor offer (10 December 2026)
+
+The [archive](../studies/archives/competition-purpose-cp146-incumbent-reentry.zip)
+registers 18 exact cases (108 opening score and owner-cash triples).
+Six focused Python regressions, byte comparisons against the pinned
+CP127 book and independently produced matrix, and seven standalone
+Lean arithmetic declarations check the registered domain. The common
+no-order negative control preserves all primary ties. These are
+conditional deviations against held rivals, not an equilibrium test
+or calibration. See the [result](incumbent-reentry-incentive.md) and
+[next task](../prompts/146-next-research-step.md).

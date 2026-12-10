@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Can the receipt-conditioned extra bidder be incentive-supported?](145-next-research-step.md).
+**Latest:** [Does the premium reversal survive when the incumbent comes back?](146-next-research-step.md).
+
+**Completed incentive screen:** [CP146: incumbent reentry](../docs/incumbent-reentry-incentive.md) completes [Prompt 145](145-next-research-step.md) against held rivals without re-ranking the entrant's H1 offers.
 
 **Completed coupling and boundary:** [CP145: winning today changes tomorrow's competition](../docs/h1-continuation-coupling.md) completes the registered comparison in [Prompt 144](144-next-research-step.md).
 

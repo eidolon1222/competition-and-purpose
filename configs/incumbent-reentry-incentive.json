@@ -1,0 +1,15 @@
+{
+  "study": "CP146: incumbent H2 receipt and H3 reentry",
+  "registered_utc": "2026-12-10T20:46:54Z",
+  "parent": "474564a8f90de41b421d76a6d09bf1d90af65a2b",
+  "parent_tree": "781c26870d84e0e066c5ac45d095770fe67ac77f",
+  "cp145_zip_sha256": "f925a3cb068df64ef856516c3d0f24e72e42d5a232b592c9a39f2ee6e64565b0",
+  "cp127_zip_sha256": "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee",
+  "question": "Having lost a paid H1 floor tie, will the incumbent voluntarily be the third funded H2 floor bidder rather than wait or retire?",
+  "coverage": "Exact CP145 paid entrant root for both original tag motives; freeze the two other H2 base-delivering floors; optimize the tag through H2,H3,L, not the continuing game. Also cut H3 demand while retaining H2; this is a timing control not a different taste. H3 rival floor masks are all subsets of f1,f2,f3 (f1=H1 entrant; f2=H2 founder; f3=new H3 founder). Absent older rivals retire at H3; absent new founder declines. Dry H3 has no orders or new founder. H3 rivals are held for the exact computation; separately bound the tag's guaranteed score against any feasible simultaneous rivals from this fixed roster, when H3 is funded and paid tag execution is certain.",
+  "objectives": {"weights": [0, 3], "discount": "3/4", "cost": 1, "cap": 4, "primary": "expected discounted sum of close capacity plus weight times own paid add-on", "owner_cash": "discounted actual receipts to tag owner reported as range across all primary ties; no cash tiebreak and no terminal settlement", "timing": "H2 has unit weight; H1 already realized; end at L"},
+  "opportunities": "Complete physical menu for the tag: wait, retire, legal kit-only, funded bids at 3 and 4 with all feasible work commitments, selected execution versus selected failure; no waiting list or same-date fallback. Bid feasibility is on the funded work offer; separately exercise rejected over-budget offers. Expand each current minimum-price ticket, including distinct losing rival tickets, before optimizing. Cash 0 may be active when the date closes; subsequent unpaid charge is default, not voluntary withdrawal.",
+  "adversarial_test": "The original tag might prefer retirement if current capacity is zero and there is no future paid work. A buyer failure, new competitors, changing the H2 focal menus, or jointly optimizing H2-H3 rivals may invalidate the interpretation of the earlier premium reversal. Do not rank H1 offers after changing H3, or infer market equilibrium, long-run comparative survival, motive, owner-wealth dominance or empirical probabilities.",
+  "outcomes": "H2 opening scores, all supported actions and selected recourse with complete next-date states, paid add-ons, actual owner receipts and exit distinctions; audit the prospective known-H3 dry control and an analytical positive-probability bound. Independently reconstruct the complete small matrix without importing CP127 or the production recurrence. Lean for scaled bounds, financing and purpose affordance, not full game.",
+  "ceilings": {"cases": 18, "literal_replays": 3000, "archive_bytes": 100000, "focused_seconds": 25}
+}
