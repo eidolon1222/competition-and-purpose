@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 135: project the held low date](135-next-research-step.md).
+**Latest:** [Prompt 136: register or reject reoptimization under the low-date score](136-next-research-step.md).
+
+**Completed fixed-outcome replay:** [CP136: one further low date](../docs/continuing-tender-post-charge.md). [Prompt 135](135-next-research-step.md) was completed at fixed H3 support; no reoptimization.
 
 **Completed prospective registration:** [CP135: post-tender charge and expiry](../docs/continuing-tender-post-charge-design.md). [Prompt 134](134-next-research-step.md) was completed at design; no new H4 scan or strategy solve.
 

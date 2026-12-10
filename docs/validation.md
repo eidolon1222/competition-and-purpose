@@ -1012,3 +1012,16 @@ focused checks verify raw pins, prior support coverage/budget, same-ticket
 hand example, and frozen charge/expiry and later scoring values. The
 registration adds no economic solver, H4 scan, Lean theorem or empirical
 result. Existing root core/CLI and Python/Lean archive gates remain in force.
+
+## CP136: fixed-outcome post-tender charge replay
+
+The [result](continuing-tender-post-charge.md) and
+[archive](../studies/archives/competition-purpose-cp136-held-post-charge.zip)
+preserve the CP135 lock, CP134 report and exact earlier ledger bridge.
+Seven focused Python tests and the independent non-importing oracle check
+the 4,096 literal projections, split versus unsplit tickets and nine
+separate controls. Eight standalone Lean 4.19.0 declarations verify local
+threshold/accounting arithmetic. Use `python studies/verify.py python`
+and `python studies/verify.py lean` for registry pin, full replay and
+axiom audit. No new strategy solve, parameter calibration or empirical
+claim; core code remains unchanged.

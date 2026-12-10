@@ -1182,5 +1182,16 @@
     "sha256": "ed87ad203af03017d4309115057d0ac2e86d4cc993221042001a3fd507f0b066",
     "theorems": 8,
     "title": "responsive-terminal-continuation-validation"
+  },
+  {
+    "archive": "competition-purpose-cp136-held-post-charge.zip",
+    "bytes": 55230,
+    "lean_audit": "HeldLowFinanceAudit",
+    "lean_source": "HeldLowFinance",
+    "prompt_member": "prompts/136-next-research-step.md",
+    "run": "136",
+    "sha256": "8f53875603b91ff7dd8fcc6e5fa4b01aeb877aaf226f6f790acc7b2a823c7190",
+    "theorems": 8,
+    "title": "held-low-date-charge-projection"
   }
 ]
