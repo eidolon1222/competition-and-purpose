@@ -1,6 +1,16 @@
 # Project status and source snapshots
 
-## Current integration on 9 December 2026
+## Research locations checked on 10 December 2026
+
+| Location | Content and status |
+| --- | --- |
+| [Main at 8e473fb](https://github.com/eidolon1222/competition-and-purpose/commit/8e473fbde7f1bf278914b6ef570ae5e284908674) | PRs 3 and 4 are merged. Both identification studies are present. The original PRs 1 and 2 were still open at their original heads. |
+| [PR 5](https://github.com/eidolon1222/competition-and-purpose/pull/5) | The joint-outcome integration was still open at the checked revision [cc9cba7](https://github.com/eidolon1222/competition-and-purpose/commit/cc9cba7a288241125393b66af8bea496be2ce002). |
+| [Numbered CP140](https://github.com/eidolon1222/competition-and-purpose/commit/7fee5f7ed7478ad6576b1c4858199620c009bdc2) | The registered cash experiment is complete. Its predecessor and full 111-archive registry are pinned. [source CI](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48562949827) |
+| [PR 6](https://github.com/eidolon1222/competition-and-purpose/pull/6) | Main-based review built on PR 5. It adds a curated 15-entry registry, an independent owner-cash audit, and the [continuing-market theorem](continuing-market-receipt-bound.md). [hosted implementation checks](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48567281327) |
+| [supplier pilot](https://github.com/eidolon1222/competition-and-purpose/tree/research/supplier-linked-payment-pilot/studies/supplier_linkage) | Separately registered public acquisition, descriptive invoice timing and an audit of whether finance and subsequent output can be linked. |
+
+## Integration on 9 December 2026
 
 | Location | Verified scope |
 | --- | --- |

@@ -53,5 +53,115 @@
     "sha256": "6acc25c193c87558e7dcf432526e0b76aa50bf5fdd9488a880227484d38feaf1",
     "theorems": 8,
     "title": "joint-paid-purpose"
+  },
+  {
+    "archive": "competition-purpose-cp127-continuing-tender-ledger.zip",
+    "bytes": 24348,
+    "lean_audit": "ContinuingTenderLedgerAudit",
+    "lean_source": "ContinuingTenderLedger",
+    "prompt_member": "prompts/127-next-research-step.md",
+    "run": "127",
+    "sha256": "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee",
+    "theorems": 5,
+    "title": "continuing-tender-ledger"
+  },
+  {
+    "archive": "competition-purpose-cp128-cycle-margin.zip",
+    "bytes": 17992,
+    "lean_audit": "TenderCycleMarginAudit",
+    "lean_source": "TenderCycleMargin",
+    "prompt_member": "prompts/128-next-research-step.md",
+    "run": "128",
+    "sha256": "1c41ecd75895c4a9c2718cea248b1e13970ff9a1cacf0c454a88d3902a199e3f",
+    "theorems": 7,
+    "title": "regular-calendar-cycle-margin"
+  },
+  {
+    "archive": "competition-purpose-cp129-floor-screen.zip",
+    "bytes": 24152,
+    "lean_audit": "FloorBidScreenAudit",
+    "lean_source": "FloorBidScreen",
+    "prompt_member": "prompts/129-next-research-step.md",
+    "run": "129",
+    "sha256": "5d457747dfcf6a1acf3b6f9f4579395f0096431428431daa06714f49458a0813",
+    "theorems": 8,
+    "title": "finite-continuing-tender-floor-screen"
+  },
+  {
+    "archive": "competition-purpose-cp130-terminal-support.zip",
+    "bytes": 29083,
+    "lean_audit": "TerminalFloorSupportAudit",
+    "lean_source": "TerminalFloorSupport",
+    "prompt_member": "prompts/130-next-research-step.md",
+    "run": "130",
+    "sha256": "7d440d491d7fd96e73e18e6b4db3e19923ad309e28dc8b2f07e38ad26e61a71e",
+    "theorems": 8,
+    "title": "terminal-tender-pure-floor-support"
+  },
+  {
+    "archive": "competition-purpose-cp131-matched-liquidity.zip",
+    "bytes": 36489,
+    "lean_audit": "MatchedTenderCashAudit",
+    "lean_source": "MatchedTenderCash",
+    "prompt_member": "prompts/131-next-research-step.md",
+    "run": "131",
+    "sha256": "1d746212cc27b5e79d658b9507a18b5db6665eb2d860a483fccacbb09ead7da6",
+    "theorems": 8,
+    "title": "matched-continuing-tender-liquidity"
+  },
+  {
+    "archive": "competition-purpose-cp132-continuation-value.zip",
+    "bytes": 31632,
+    "lean_audit": "HeldContinuationValueAudit",
+    "lean_source": "HeldContinuationValue",
+    "prompt_member": "prompts/132-next-research-step.md",
+    "run": "132",
+    "sha256": "ccde2fde4a87e1ffc63f85319c6fe819bbed361e81137abee19ad6d8a31f8d64",
+    "theorems": 8,
+    "title": "bounded-own-continuation-value"
+  },
+  {
+    "archive": "competition-purpose-cp134-terminal-response.zip",
+    "bytes": 60665,
+    "lean_audit": "TerminalResponseBoundsAudit",
+    "lean_source": "TerminalResponseBounds",
+    "prompt_member": "prompts/134-next-research-step.md",
+    "run": "134",
+    "sha256": "ed87ad203af03017d4309115057d0ac2e86d4cc993221042001a3fd507f0b066",
+    "theorems": 8,
+    "title": "responsive-terminal-continuation-validation"
+  },
+  {
+    "archive": "competition-purpose-cp136-held-post-charge.zip",
+    "bytes": 55230,
+    "lean_audit": "HeldLowFinanceAudit",
+    "lean_source": "HeldLowFinance",
+    "prompt_member": "prompts/136-next-research-step.md",
+    "run": "136",
+    "sha256": "8f53875603b91ff7dd8fcc6e5fa4b01aeb877aaf226f6f790acc7b2a823c7190",
+    "theorems": 8,
+    "title": "held-low-date-charge-projection"
+  },
+  {
+    "archive": "competition-purpose-cp138-late-response.zip",
+    "bytes": 43510,
+    "lean_audit": "LateResponseArithmeticAudit",
+    "lean_source": "LateResponseArithmetic",
+    "prompt_member": "prompts/138-next-research-step.md",
+    "run": "138",
+    "sha256": "474177f4d0dd2b45af87db0c320c4c817bd67b5a2a95f43ddb85410200a21e7f",
+    "theorems": 8,
+    "title": "late-capacity-terminal-response"
+  },
+  {
+    "archive": "competition-purpose-cp140-owner-cash.zip",
+    "bytes": 52714,
+    "lean_audit": "OwnerCashArithmeticAudit",
+    "lean_source": "OwnerCashArithmetic",
+    "prompt_member": "prompts/140-next-research-step.md",
+    "run": "140",
+    "sha256": "831a0c4ddf024a1433f74fb7b75eae33b4fb19c589a454b233f790d1966bba45",
+    "theorems": 8,
+    "title": "symmetric-final-owner-cash"
   }
 ]

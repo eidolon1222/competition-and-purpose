@@ -4,9 +4,9 @@ This roadmap uses completion criteria rather than promised dates. The project be
 
 ## Current position
 
-Main contains the baseline and both identification studies. The [curated integration](joint-outcome-integration.md) builds on that revision with the numbered joint test and the finite reinvestment and empirical studies. The [current report](current-results.md) follows the argument from copying through same-policy joint feasibility.
+Main contains both identification studies. [PR 5](https://github.com/eidolon1222/competition-and-purpose/pull/5) covers the joint cash/purpose test, two tenders and the first empirical baseline. [PR 6](https://github.com/eidolon1222/competition-and-purpose/pull/6) selects the CP125–140 evidence from its pinned numbered source. The [current report](current-results.md) tracks their exact location and scope.
 
-CP124 settled the registered one-shot question. LR01 used a fixed budget for two tenders. The next milestone is a preregistered funded-entry design with repeated investment, a fully responding rival and an explicit displacement test. A proof that displacement is unavoidable is a successful decision. The [continuation](../prompts/post-joint-outcomes-review.md) specifies how to decide whether to proceed.
+The regular continuing market now has a conditional same-firm extinction result. A new entrant must earn an early receipt. The next theoretical milestone is to test whether independently funded working credit breaks that deadline. The empirical milestone is an auditable join to dated productive investment and subsequent accepted work. [Strategic continuation](../prompts/post-entrant-receipts.md)
 
 ## Milestone 0 — Establish the question and audit trail
 

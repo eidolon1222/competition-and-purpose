@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Current continuation.** [Register the funded-entry decision](post-joint-outcomes-review.md) after reading the [current result](../docs/current-results.md) and [execution record](../docs/execution/joint-outcomes.md). CP123's [locked prompt](123-next-research-step.md) was executed as [CP124](../docs/delivery-finance-joint-paid-purpose.md). The [numbered continuation](124-next-research-step.md) includes a distinct-value test for a next-opportunity threshold.
+**Current continuing-market prompt.** [Audit a funded extension of the first-receipt deadline](post-entrant-receipts.md). The [current report](../docs/current-results.md) and [H2 proof](../docs/continuing-market-receipt-bound.md) distinguish terminal pure support from continuing strategic behavior.
+
+**Earlier CP124 continuation.** [Register the funded-entry decision](post-joint-outcomes-review.md) after reading the [current result](../docs/current-results.md) and [execution record](../docs/execution/joint-outcomes.md). CP123's [locked prompt](123-next-research-step.md) was executed as [CP124](../docs/delivery-finance-joint-paid-purpose.md). The [numbered continuation](124-next-research-step.md) includes a distinct-value test for a next-opportunity threshold.
 
 The table below preserves the historical core prompt sequence. Both identification studies are on main. The curated integration retains the original numbered prompts and links their independent histories.
 
