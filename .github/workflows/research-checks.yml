@@ -10,15 +10,16 @@ permissions:
 
 jobs:
   python:
-    needs: python_archives
+    needs: [python_archives, python_archives_late]
     if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Require successful archived Python replay
         env:
-          ARCHIVE_RESULT: ${{ needs.python_archives.result }}
-        run: test "$ARCHIVE_RESULT" = success
+          EARLY: ${{ needs.python_archives.result }}
+          LATE: ${{ needs.python_archives_late.result }}
+        run: test "$EARLY" = success && test "$LATE" = success
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
@@ -111,9 +112,27 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           python -m competition_purpose.matched_verification --config configs/costly_verification.json --output results/matched-verification
-      - name: Reproduce the complete frozen numbered Python archive registry
-        working-directory: .study-source/numbered
-        run: python studies/verify.py python
+      - name: Replay CP009 through CP062 from the pinned registry
+        run: python studies/replay_pinned_shard.py .study-source/numbered early
+
+  python_archives_late:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Check out the registered numbered source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: 7fee5f7ed7478ad6576b1c4858199620c009bdc2
+          path: .study-source/numbered
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
+      - name: Replay the remainder through CP140 from the pinned registry
+        run: python studies/replay_pinned_shard.py .study-source/numbered late
 
   lean:
     runs-on: ubuntu-latest
