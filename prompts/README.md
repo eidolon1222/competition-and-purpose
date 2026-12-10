@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 130: test what the neutral seller's sacrificed cash can buy](130-next-research-step.md).
+**Latest:** [Prompt 131: price the liquidity option against a held rival policy](131-next-research-step.md).
+
+**Completed matched continuation:** [CP131: the next funded bid](../docs/continuing-tender-matched-liquidity.md). [Prompt 130](130-next-research-step.md) was completed as a held-path feasibility comparison, not a continuation strategy solution.
 
 **Completed terminal pure-response check:** [CP130: floor support in the last tender](../docs/continuing-tender-terminal-support.md). [Prompt 129](129-next-research-step.md) was completed in two held liquidity states, not as a solution of the continuing game.
 

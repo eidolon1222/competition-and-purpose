@@ -1149,5 +1149,16 @@
     "sha256": "7d440d491d7fd96e73e18e6b4db3e19923ad309e28dc8b2f07e38ad26e61a71e",
     "theorems": 8,
     "title": "terminal-tender-pure-floor-support"
+  },
+  {
+    "archive": "competition-purpose-cp131-matched-liquidity.zip",
+    "bytes": 36489,
+    "lean_audit": "MatchedTenderCashAudit",
+    "lean_source": "MatchedTenderCash",
+    "prompt_member": "prompts/131-next-research-step.md",
+    "run": "131",
+    "sha256": "1d746212cc27b5e79d658b9507a18b5db6665eb2d860a483fccacbb09ead7da6",
+    "theorems": 8,
+    "title": "matched-continuing-tender-liquidity"
   }
 ]

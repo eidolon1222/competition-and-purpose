@@ -951,3 +951,17 @@ CP127/129 archive pins, exact CP127 ledger source, and CP126 inputs.
 Reproduce with `python studies/verify.py python` and
 `python studies/verify.py lean`. The core implementation, empirical
 inputs, and complete continuing-game coverage are unchanged.
+
+## CP131: matched later tender liquidity
+
+The [held continuation](continuing-tender-matched-liquidity.md) and
+[archive](../studies/archives/competition-purpose-cp131-matched-liquidity.zip)
+lock the exact CP127 ledger and CP130 H1 report. They retain 512
+floor and 64 premium-control paths, all held tapes including singleton
+mappings, and both guarded and unfunded-investment probes. Eight focused
+Python checks, a separate import-free oracle of all 1,728 reported dated
+records, and eight standalone Lean 4.19.0 arithmetic audits check the
+registered comparison. `python studies/verify.py python` and
+`python studies/verify.py lean` verify the full archive integrity,
+byte-exact replay and theorem coverage. No wider strategy or empirical
+claim was added.
