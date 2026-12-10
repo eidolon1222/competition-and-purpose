@@ -1,6 +1,8 @@
 """Independent SQLite and order-statistic checks on the frozen public cohort."""
 import json
 import sqlite3
+import subprocess
+import sys
 import unittest
 
 from studies.supplier_linkage.analyse import OBSERVED, describe
@@ -57,3 +59,23 @@ class SupplierLinkageTests(unittest.TestCase):
         self.assertIsNone(finance["source_hashes"]["financial_response"])
         self.assertEqual(finance["source_hashes"]["payments"],
                          self.snapshot["payments"]["hashes"]["payments_including_next"])
+
+    def test_published_offline_command_reproduces_the_table(self):
+        completed = subprocess.run(
+            [sys.executable, str(OBSERVED.with_name("analyse.py"))],
+            check=True, capture_output=True, text=True,
+        )
+        output = json.loads(completed.stdout)
+        self.assertEqual(output, self.result)
+        for group, expected in {
+            "timing": (34, 9, -21, -9.5, 1.25),
+            "first_half": (15, 1, -23, -18, -3.5),
+            "second_half": (19, 8, -19, -4, 10.5),
+            "exclude_payment_before_issue": (23, 9, -21, -12, 8),
+            "exclude_due_more_than_year_after_issue": (33, 9, -21, -9, 2),
+        }.items():
+            values = output[group]
+            with self.subTest(group=group):
+                self.assertEqual(tuple(values[k] for k in (
+                    "paired", "after_due", "q1_days", "median_days", "q3_days",
+                )), expected)
