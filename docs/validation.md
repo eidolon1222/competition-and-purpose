@@ -1212,3 +1212,16 @@ cases; the otherwise identical H2 refund does not trigger a return.
 Six audited Lean 4.19.0 declarations check scoped financing and scaled
 score calculations only. See the [result](h3-return-reversal.md) and
 [next task](../prompts/147-next-research-step.md).
+
+## CP148: the H2 founder's return incentive (10 December 2026)
+
+The [archive](../studies/archives/competition-purpose-cp148-h3-founder-response.zip)
+audits 33 history/reply cells (226 action pairs for each held H1
+incumbent declaration). Six focused Python tests and byte-exact
+main/independent replays retain 856 literal ticket dispositions, 160
+refunds and both L controls when applicable. The import-free oracle
+checks every own-objective metric and support set. Six audited Lean
+4.19.0 declarations verify local financing, expiry and ordering
+arithmetic. No new empirical estimate, H1 comparison or mutual
+strategic response. See the [result](h3-founder-response.md) and
+[next task](../prompts/148-next-research-step.md).

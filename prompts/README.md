@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Is the H2 founder willing to retire after it wins?](147-next-research-step.md).
+**Latest:** [Mutual H3 responses once the second founder can bid again](148-next-research-step.md).
+
+**Completed incentive screen:** [CP148: the second founder's H3 response](../docs/h3-founder-response.md) completes [Prompt 147](147-next-research-step.md) against all held focal replies, without re-ranking H1.
 
 **Completed opening sensitivity:** [CP147: funded H3 incumbent return](../docs/h3-return-reversal.md) completes [Prompt 146](146-next-research-step.md) against held founders and all retained focal actions.
 

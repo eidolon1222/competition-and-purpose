@@ -1,0 +1,31 @@
+{
+  "archives": {
+    "127": [
+      "competition-purpose-cp127-continuing-tender-ledger.zip",
+      "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"
+    ],
+    "146": [
+      "competition-purpose-cp146-incumbent-reentry.zip",
+      "024dffc474fbd76278461befafa654e6c037f913a08f21383ff2b28300aa1562"
+    ],
+    "147": [
+      "competition-purpose-cp147-h3-return-reversal.zip",
+      "2b3e1d2716acc458bf69c00150b23b1180a068b601064a93f83f0db56785b999"
+    ]
+  },
+  "ceilings": {
+    "archive_uncompressed_bytes": 1200000,
+    "book_calls": 8000,
+    "focused_seconds": 25
+  },
+  "comparand": "For each matched history and f1 action, evaluate every distinct feasible H3 pure action for f2: wait, withdraw, price 3 or 4, explicit work choice and selected failure conditional on funded bid. An already usable kit cannot be bought again. No second award after selected failure. Retain all uniform minimum-price tickets with exact weights, even when f1 fails.",
+  "held_h3": "f3 enters, buys a kit, offers 3 and completes base if selected. Tag buys a kit and does the same only on actual tag H2 payment, otherwise formally withdraws. Do not retain CP147's held retirement of f2 except as the explicit comparison action. All distinct feasible simultaneous focal f1 menus including wait, exit, kit-only and affordable bids and selected work/failure are held in turn, not selected by their payoff.",
+  "held_history": "H1 three-price tie tracks the entrant f1 paid at 3 for base; incumbent tag H1 declaration is base or costly add-on reflecting CP147's two held profiles. H2 f1, f2 and tag all pay base if selected at 3; retain each of three paid H2 identities and validate inherited CP147 f1/tag physical state. No H1 or H2 reoptimization.",
+  "outcomes": "H3 close capacity + 3/4 times L close capacity plus w for own H3 PAID add-on (w=0 or 3). L not ordered, no new founder enters, all other survivors wait, f2 takes wait/withdraw if active. Optimize primary first, then report entire tied cash range and cash-max subset separately (H3 owner transfer plus 3/4 times L owner transfer, excluding retained firm cash and prior cash). Record physical tickets, paid seller, f2 cash/kit/capacity at H3 and both L controls, private payout not reinvested. History-local advice only; no base or paid add-on attribution from other agents and no inference about their goals.",
+  "parent": "228ce5e7fd1020b804fb17bd0d12031d09f737ca",
+  "parent_tree": "f40499db2409add7be76656d97ff62af70f6158e",
+  "registered_utc": "2026-12-10T22:18:58Z",
+  "retained_controls": "Both incumbent H1 declarations; all three H2 paid tickets; all simultaneous focal failures, price-4 offers, withdrawals, and primary ties including zero-capacity funded ties. Report the lowest and highest strict retirement gap where it exists. No extra H2 refund arm, H1 repricing, simultaneous solution, stochastic entry, or new evidence.",
+  "strongest_objection": "The audited firm is changing one date against every fixed focal reply but held new founder and incumbent, not solving their mutual responses across dates. F3 floor is a standing reason premium cannot win. The small horizon and specific payoff definitions determine the opportunity cost. A negative result for compulsory retirement does not identify a long-run exit hazard, empirical motivation, or Land's thesis.",
+  "study": "CP148: own-objective H3 response of the second founder"
+}
