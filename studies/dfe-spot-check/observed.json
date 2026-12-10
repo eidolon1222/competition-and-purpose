@@ -1,0 +1,238 @@
+{
+  "header": [
+    "Date of payment spot check",
+    "Supplier company name",
+    "Supplier company number",
+    "Contract name",
+    "Procurement Identifier (OCID)",
+    "Confirmation that 30-day payment terms have been included in all subcontracts for this contract",
+    "Confirmation that the supplier has procedures in place for resolving disputed invoices promptly and effectively",
+    "Confirmation that the procedures for resolving disputed invoices have been shared with all subcontractors for this contract",
+    "Number of invoice spot checks carried out",
+    "Percentage (%) of invoices paid within agreed terms",
+    "Was any further action taken following the spot check?",
+    "Actions taken",
+    "Further information"
+  ],
+  "invoice_rows_published": 0,
+  "rows": [
+    {
+      "cells": [
+        {
+          "display": "08/09/2026",
+          "raw": "2026-09-08T00:00:00",
+          "type": "date"
+        },
+        {
+          "display": "WPP 650 Media",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "PNLX-2611-YQVT",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "con_31274 - Media Buying Call off 2026",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "ocds-h6vhtk-068905",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "No",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "No",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "No",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "0",
+          "raw": "0",
+          "type": "float"
+        },
+        {
+          "display": "Nil",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "No",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "Nil",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "Supplier has not made payment to any sub contractors as they have not received any invoices from them.",
+          "raw": null,
+          "type": "string"
+        }
+      ],
+      "excel_row": 2,
+      "implied_within_agreed_terms": null,
+      "reviewed": 0
+    },
+    {
+      "cells": [
+        {
+          "display": "08/09/2026",
+          "raw": "2026-09-08T00:00:00",
+          "type": "date"
+        },
+        {
+          "display": "Best Practice Network",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "PBBJ-2931-JDJZ",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "con_30749 - Early Years Delivery Partner - SENCO",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "ocds-h6vhtk-05a5f5",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "No",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "Yes",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "Yes",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "32",
+          "raw": "32",
+          "type": "float"
+        },
+        {
+          "display": "44%",
+          "raw": "0.4375",
+          "type": "percentage"
+        },
+        {
+          "display": "Yes",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "DfE will discuss the performance of prompt payments with the supplier to ensure the supplied data is accurate and to ensure compliance of the prompt payment guidance in the future.",
+          "raw": null,
+          "type": "string"
+        },
+        null
+      ],
+      "excel_row": 3,
+      "implied_within_agreed_terms": 14,
+      "reviewed": 32
+    },
+    {
+      "cells": [
+        {
+          "display": "08/09/2026",
+          "raw": "2026-09-08T00:00:00",
+          "type": "date"
+        },
+        {
+          "display": "Teach First",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "PHDX-7117-CWWM",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "con_31574 - Teach.Lead.Change.",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "ocds-h6vhtk-04f6ee",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "Yes",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "Yes",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "Yes",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "4",
+          "raw": "4",
+          "type": "float"
+        },
+        {
+          "display": "100%",
+          "raw": "1",
+          "type": "percentage"
+        },
+        {
+          "display": "No",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "Nil",
+          "raw": null,
+          "type": "string"
+        },
+        {
+          "display": "All invoices paid within 30 days",
+          "raw": null,
+          "type": "string"
+        }
+      ],
+      "excel_row": 4,
+      "implied_within_agreed_terms": 4,
+      "reviewed": 4
+    }
+  ],
+  "sample_only": {
+    "implied_within_agreed_terms": 18,
+    "reviewed": 36
+  },
+  "sheet": "Outcomes",
+  "workbook_sha256": "d5ec910f754496261b840e09e46dd13aadfb5062938d7a665bbdc17cdba1bf14"
+}

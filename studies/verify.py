@@ -774,6 +774,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
+    if mode == "python":
+        print(run([PY, "verify.py"], HERE / "dfe-spot-check", os.environ).decode().strip(), flush=True)
     require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141"],
             "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, and CP141 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},

@@ -1079,6 +1079,15 @@ check local accounting and ordering only. Reproduce with
 The core model, feasible physical histories, and empirical evidence
 are unchanged. [Next prompt](../prompts/140-next-research-step.md).
 
+## DfE contract payment spot-check source replay
+
+- `python3 studies/dfe-spot-check/verify.py` pins the original workbook,
+  rejects changed bytes and reproduces all three rows and exact rate
+  reconciliation byte for byte. It runs in the archived Python lane.
+- Independent XML transcription checks the source unit and denominators.
+  This is public schema evidence, not a new game or Lean theorem. See
+  the [source decision](dfe-payment-spot-check.md).
+
 ## CP141: observed payment and spendable cash are distinct
 
 [Source decision](progress-finance-observation.md) and

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 141: check one contract-specific public receipt schema or stop](141-next-research-step.md).
+**Latest:** [Continue after the DfE public-data stop](post-dfe-spot-check.md).
+
+**Completed source check:** [DfE contract payment spot checks](../docs/dfe-payment-spot-check.md). [Prompt 141](141-next-research-step.md) found the prime-contract key but no invoice-to-receipt or later-output link.
 
 **Completed source decision:** [CP141: reported payment and usable cash](../docs/progress-finance-observation.md). [Prompt 140](140-next-research-step.md) closed without an Appendix J calibration or a new game.
 
