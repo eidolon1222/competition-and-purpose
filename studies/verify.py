@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "138": [],  # replay commands and byte comparisons are kept together below
     "136": [["project136.py", "--out", "post-charge-replayed.json"], ["oracle136.py"]],
     "134": [["solve134.py"], ["oracle134.py"]],
     "132": [["solve132.py"], ["oracle132.py"]],
@@ -186,7 +187,7 @@ def unpack(item, dst):
                     "CP100 registered archive budget exceeded")
         if item["run"] == "102":
             require(len(infos) <= 38, "CP102 registered member budget exceeded")
-        if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136"}:
+        if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136", "138"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
         if item["run"] == "104":
@@ -227,6 +228,21 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
+    if n == "138":
+        name = "docs/continuing-tender-late-response.md"
+        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP138 result document drift")
+        require((dst/"CP137-LOCK.json").read_bytes() ==
+                (ROOT/"configs/continuing-tender-late-response.json").read_bytes(),
+                "CP138 registration drift")
+        run([PY, "response138.py", "--root", str(ROOT), "--out-dir", "primary-replay"], dst, env)
+        oracle = run([PY, "oracle138.py", "--root", str(ROOT), "--out-dir", "oracle-replay"], dst, env)
+        require(oracle == (dst/"ORACLE.txt").read_bytes(), "CP138 arithmetic oracle receipt differs")
+        for member in ("REPORT.json", "CELLS.bin", "RAW-RANKS.bin"):
+            require((dst/"primary-replay"/member).read_bytes() == (dst/member).read_bytes(),
+                    "CP138 literal replay differs: " + member)
+        for actual, expected in (("ORACLE-CELLS.bin", "CELLS.bin"), ("ORACLE-RANKS.bin", "RAW-RANKS.bin")):
+            require((dst/"oracle-replay"/actual).read_bytes() == (dst/expected).read_bytes(),
+                    "CP138 independent table differs: " + expected)
     if n == "136":
         name = "docs/continuing-tender-post-charge.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP136 result document drift")
@@ -733,8 +749,8 @@ def main():
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
     mode = parser.parse_args().mode
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, and CP136 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, and CP138 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     # Extracted studies run outside formal/, so Elan cannot discover its

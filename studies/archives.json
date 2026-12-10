@@ -1193,5 +1193,16 @@
     "sha256": "8f53875603b91ff7dd8fcc6e5fa4b01aeb877aaf226f6f790acc7b2a823c7190",
     "theorems": 8,
     "title": "held-low-date-charge-projection"
+  },
+  {
+    "archive": "competition-purpose-cp138-late-response.zip",
+    "bytes": 43510,
+    "lean_audit": "LateResponseArithmeticAudit",
+    "lean_source": "LateResponseArithmetic",
+    "prompt_member": "prompts/138-next-research-step.md",
+    "run": "138",
+    "sha256": "474177f4d0dd2b45af87db0c320c4c817bd67b5a2a95f43ddb85410200a21e7f",
+    "theorems": 8,
+    "title": "late-capacity-terminal-response"
   }
 ]

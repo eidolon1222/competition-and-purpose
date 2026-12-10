@@ -1038,3 +1038,17 @@ and Lean 4.19.0 audits are unchanged. No new solver, economic
 result, empirical data or Lean declaration is added by registration.
 Existing full core/CLI and all archive replay/audit gates apply.
 [Execution prompt](../prompts/137-next-research-step.md).
+
+## CP138: exact H3 response after one held low date
+
+The [result](continuing-tender-late-response.md) and
+[archive](../studies/archives/competition-purpose-cp138-late-response.zip)
+preserve the CP137 lock and all earlier source pins. Seven focused
+Python checks, deterministic byte replay of the report and both
+binary tables, and an independent arithmetic oracle validate all
+4,320 canonical cells and 16,640 literal ranks. CP130, CP134 and
+CP136 regress exactly, including CP136's literal posting digest.
+Eight standalone Lean 4.19.0 arithmetic declarations are audited.
+Run `python studies/verify.py python` and `python studies/verify.py lean`.
+The core simulator, earlier strategies and empirical evidence are
+unchanged.

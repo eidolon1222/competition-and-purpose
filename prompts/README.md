@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 137: execute the locked H3 response comparison](137-next-research-step.md).
+**Latest:** [Prompt 138: register or reject a tie-classification sensitivity](138-next-research-step.md).
+
+**Completed strategic comparison:** [CP138: later-score selection sensitivity](../docs/continuing-tender-late-response.md). [Prompt 137](137-next-research-step.md) was completed at H3 only.
 
 **Completed prospective registration:** [CP137: response to the low-date score](../docs/continuing-tender-late-response-design.md). [Prompt 136](136-next-research-step.md) was completed at design; no new response was solved.
 
