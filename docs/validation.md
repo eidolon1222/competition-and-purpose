@@ -1249,3 +1249,15 @@ independent wallet replay and byte-exact chronological replay verify
 financing, extensive-state projections, all support ties and the owner
 cash and exit distinctions. Six audited Lean 4.19.0 declarations check
 local arithmetic only. [Next task](../prompts/150-next-research-step.md).
+
+## CP151: uncertain demand and actual-owner-payout weight (11 December 2026)
+
+[Result](uncertain-tender-payout.md) and
+[archive](../studies/archives/competition-purpose-cp151-uncertain-tender-payout.zip)
+pin the exact CP150 report and 184 underlying chronological books.
+The exact H5 envelope retains all 116 action lines and 288
+line-pair comparisons. Six focused tests, independent agreement
+on the 12 threshold loci and 572 exact regression cells, and six
+audited Lean 4.19.0 declarations verify the stated arithmetic
+and coverage; no empirical parameter or earlier policy solve.
+[Next task](../prompts/151-next-research-step.md).

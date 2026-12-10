@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Uncertain demand versus retirement cash](150-next-research-step.md).
+**Latest:** [Do later cash incentives change the earlier work choice?](151-next-research-step.md).
+
+**Completed conditional boundary:** [CP151: uncertain demand and immediate payout](../docs/uncertain-tender-payout.md) completes [Prompt 150](150-next-research-step.md). The earlier H3 policies stay fixed.
 
 **Completed conditional reopening test:** [CP150: first funded date after the low spell](../docs/next-funded-tender.md) completes [Prompt 149](149-next-research-step.md); H3 strategies stay fixed.
 

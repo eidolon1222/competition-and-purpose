@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "151": [],  # replay commands and byte comparison are kept together below
     "150": [],  # replay commands and byte comparison are kept together below
     "149": [],  # replay commands and byte comparison are kept together below
     "148": [],  # replay commands and byte comparison are kept together below
@@ -201,9 +202,9 @@ def unpack(item, dst):
         if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
-        if item["run"] in {"148", "149", "150"}:
+        if item["run"] in {"148", "149", "150", "151"}:
             require(sum(i.file_size for i in infos) <= 1_200_000, f"CP{item['run']} archive size budget exceeded")
-        if item["run"] in {"146", "147", "148", "149", "150"}:
+        if item["run"] in {"146", "147", "148", "149", "150", "151"}:
             require(path.stat().st_size <= 100_000, f"CP{item['run']} compressed archive budget exceeded")
         if item["run"] == "104":
             require(sum(i.file_size for i in infos) <= 1_600_000,
@@ -243,6 +244,16 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
+    if n == "151":
+        name = "docs/uncertain-tender-payout.md"
+        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP151 result document drift")
+        require((dst/"REGISTRATION-151.json").read_bytes() ==
+                (ROOT/"configs/uncertain-tender-payout.json").read_bytes(), "CP151 registration drift")
+        env = env | {"CP151_CHECKOUT": str(ROOT)}
+        for args, frozen in ((["uncertainty151.py", str(ROOT)], "REPORT-151.json"),
+                             (["oracle151.py"], "ORACLE-151.json")):
+            require(run([PY, *args], dst, env) == (dst/frozen).read_bytes(),
+                    f"CP151 {frozen} replay drift")
     if n == "150":
         name = "docs/next-funded-tender.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP150 result document drift")
@@ -905,8 +916,8 @@ def main():
     if args.archive_shard and mode != "python":
         parser.error("--archive-shard requires python mode")
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, CP142, CP143, CP144, CP145, CP146, CP147, CP148, CP149, and CP150 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, CP142, CP143, CP144, CP145, CP146, CP147, CP148, CP149, CP150, and CP151 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     selected = archive_shards(registry)[args.archive_shard] if args.archive_shard else registry

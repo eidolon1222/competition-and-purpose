@@ -1325,5 +1325,16 @@
     "sha256": "e83e769699c8004207c463c8f46c58c9f31438939015d16436553fb85d706f62",
     "theorems": 6,
     "title": "one-funded-date-after-low"
+  },
+  {
+    "archive": "competition-purpose-cp151-uncertain-tender-payout.zip",
+    "bytes": 24240,
+    "lean_audit": "UncertainPayoutAudit",
+    "lean_source": "UncertainPayout",
+    "prompt_member": "prompts/151-next-research-step.md",
+    "run": "151",
+    "sha256": "59f7ccebc255e57b99311de013ce5a83223b0ee12bb582f3c183b236a5be7786",
+    "theorems": 6,
+    "title": "uncertain-demand-actual-owner-payout"
   }
 ]
