@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 127: establish whether funded rivals force a losing block](127-next-research-step.md).
+**Latest:** [Prompt 128: screen rival floor bids before a continuing-market solver](128-next-research-step.md).
+
+**Completed analytical bound:** [CP128: cycle cash, floor pricing and costly add-ons](../docs/continuing-tender-cycle-margin.md). [Prompt 127](127-next-research-step.md) was completed at the conditional accounting and no-go stage; no equilibrium search was run.
 
 **Completed ledger:** [CP127: continuing-tender cash, kit and exit replay](../docs/continuing-tender-ledger.md). The [previous prompt](126-next-research-step.md) is complete; no strategy search was run.
 

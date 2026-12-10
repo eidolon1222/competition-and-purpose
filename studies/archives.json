@@ -1116,5 +1116,16 @@
     "sha256": "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee",
     "theorems": 5,
     "title": "continuing-tender-ledger"
+  },
+  {
+    "archive": "competition-purpose-cp128-cycle-margin.zip",
+    "bytes": 17992,
+    "lean_audit": "TenderCycleMarginAudit",
+    "lean_source": "TenderCycleMargin",
+    "prompt_member": "prompts/128-next-research-step.md",
+    "run": "128",
+    "sha256": "1c41ecd75895c4a9c2718cea248b1e13970ff9a1cacf0c454a88d3902a199e3f",
+    "theorems": 7,
+    "title": "regular-calendar-cycle-margin"
   }
 ]

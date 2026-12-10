@@ -903,3 +903,17 @@ have audited dependencies and cover a receipt-free bound and local
 arithmetic only. No strategic search, empirical replay or new core
 proofs. Reproduce via `python studies/verify.py python` and
 `python studies/verify.py lean`; historical and core gates are unchanged.
+
+## CP128 regular-calendar cash margin
+
+[CP128](continuing-tender-cycle-margin.md) and its
+[archive](../studies/archives/competition-purpose-cp128-cycle-margin.zip)
+check all eight completed-sale masks against eight purchase masks, keeping
+24 infeasible kit schedules and all minimizing masks. Six focused
+tests and a no-import oracle reproduce the exact mask tables and seven
+held paths (ten complete blocks, 41 rows). Seven standalone Lean 4.19.0
+declarations audit the conditional cash bound and telescope with no
+strategic assumption. Reproduce via `python studies/verify.py python`
+and `python studies/verify.py lean`. The archive verifier also checks the
+frozen registration, parent CP127 archive pin and both exact readouts.
+No core model or empirical data changed; no equilibrium search ran.
