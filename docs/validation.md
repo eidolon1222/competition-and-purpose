@@ -1025,3 +1025,16 @@ threshold/accounting arithmetic. Use `python studies/verify.py python`
 and `python studies/verify.py lean` for registry pin, full replay and
 axiom audit. No new strategy solve, parameter calibration or empirical
 claim; core code remains unchanged.
+
+## CP137: prospective response under the low-date score
+
+The [design](continuing-tender-late-response-design.md) and
+[machine lock](../configs/continuing-tender-late-response.json) pin
+CP127/130/131/132/134/136 sources and the earlier CP135 raw config.
+Focused static registration checks compare those raw pins, prior
+topology, exact budgets, unchanged actions and scores, and hand
+boundary cases. Exact CP134 and CP136 baseline Python/oracle replays
+and Lean 4.19.0 audits are unchanged. No new solver, economic
+result, empirical data or Lean declaration is added by registration.
+Existing full core/CLI and all archive replay/audit gates apply.
+[Execution prompt](../prompts/137-next-research-step.md).
