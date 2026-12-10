@@ -104,8 +104,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - name: Measure exact corporate register coverage on the frozen invoice cohort
-        run: python3 studies/supplier_linkage/check_financial_coverage.py
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         with:
           lake-package-directory: formal

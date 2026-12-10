@@ -55,14 +55,11 @@ def pilot():
     fields = schema[PAY]["fields"]
     print("PAY_SCHEMA", json.dumps(fields, ensure_ascii=True), flush=True)
     print("DELIVERY_SCHEMA", json.dumps(schema[DELIVERY]["fields"], ensure_ascii=True), flush=True)
-    payment_date = next((f for f in ("fecha_real_de_pago","fecha_de_pago","fecha_pago","fecha_real_pago") if f in fields), None)
-    if payment_date is None:
-        candidates = [f for f,v in fields.items() if "fecha" in f and "pago" in f and "date" in v[1]]
-        if len(candidates) == 1:
-            payment_date = candidates[0]
+    payment_date = "fecha_real_de_pago"
+    if fields.get(payment_date, [None])[0] != "Fecha real de pago":
+        raise ValueError("The documented actual-payment field has changed")
     pfields = ["fecha_de_emision","id_del_contrato","id_de_pago","numero_de_factura","fecha_de_recepcion","fecha_de_vencimiento","estado"]
-    if payment_date:
-        pfields.append(payment_date)
+    pfields.append(payment_date)
     rows, pay_hash = query(PAY, select=",".join(pfields), where=WHERE, order=ORDER, limit=61)
     key = lambda a: tuple(a.get(f) for f in ORDER.split(","))
     tied = len(rows)>60 and key(rows[59])==key(rows[60])
