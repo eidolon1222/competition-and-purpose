@@ -1,0 +1,281 @@
+{
+  "archives": {
+    "competition-purpose-cp127-continuing-tender-ledger.zip": {
+      "members": {
+        "ledger127.py": "873368f999f4ce2804437c8f924ade043f21b816463abb82ef92937d08985f4d",
+        "registration.json": "e6a79d5ae0035af65446df8b42ffbd211846d428309738eb2752a5db8290219a"
+      },
+      "sha256": "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"
+    },
+    "competition-purpose-cp130-terminal-support.zip": {
+      "members": {
+        "TERMINAL.json": "0929ab36aa644b33359c0a5bfbcb441bce52f545d0dcd485eaacd5916587fdec",
+        "terminal130.py": "6a17a886312d257749468750bd2385d447352363680c668812884e593fd2c52d"
+      },
+      "sha256": "7d440d491d7fd96e73e18e6b4db3e19923ad309e28dc8b2f07e38ad26e61a71e"
+    },
+    "competition-purpose-cp131-matched-liquidity.zip": {
+      "members": {
+        "MATCHED.json": "7deb71bbed6c86fefdcbb2cef9f42a0b47bd088bad63e7e7eada2216ca924658"
+      },
+      "sha256": "1d746212cc27b5e79d658b9507a18b5db6665eb2d860a483fccacbb09ead7da6"
+    },
+    "competition-purpose-cp132-continuation-value.zip": {
+      "members": {
+        "LOCK.json": "49caee01f0c77a4fce52ca9caffa663b792fa2ba82fa9cff8b7de8c97f397f0c",
+        "VALUE.json": "dd2f831493be396500b0fc01d0938649978605fadd63e195822dd1799aff6a96",
+        "solve132.py": "ffcc48cec19c9aed5230ea8d9fdeedc1a3ca68a6e7af924f646e7e79f89f3843"
+      },
+      "sha256": "ccde2fde4a87e1ffc63f85319c6fe819bbed361e81137abee19ad6d8a31f8d64"
+    },
+    "competition-purpose-cp134-terminal-response.zip": {
+      "members": {
+        "CP133-LOCK.json": "accca5111d1b03c48662d42ca7f527cd140651940c878be87db3f03ec21eef1b",
+        "REPORT.json": "82d513983a4618634cfc0957130c99ae448e4b2b47a7b9da5b50a577a03d3943",
+        "oracle134.py": "932676741ad118070bcb86f3eddd3810802e68da2e9e6fa0658f047e2fc1cc8b",
+        "solve134.py": "1f2cc794ccef74e1122fed26facda02374f7eb9824fef2bb5a14b3a8c04183f4"
+      },
+      "sha256": "ed87ad203af03017d4309115057d0ac2e86d4cc993221042001a3fd507f0b066"
+    },
+    "competition-purpose-cp136-held-post-charge.zip": {
+      "members": {
+        "CP135-LOCK.json": "a9b2ce0b88ad294ff1cbd9b6aa1f46fe82d33afb3e7a850fea3d3d5b2ad36c9d",
+        "REPORT.json": "4949d36bb3a7927a5479b9c1b5cf73e8d6c4cbc5fc11920385b0a7bca14fbf01",
+        "oracle136.py": "b7ad6119d0f4208b9be1fc2948531884d49545534a6ccb80b9551482e5a59692",
+        "project136.py": "533d032d2f26bebbbc9e6cb960372ebee4c6e9ba5e425e08781bd1e407abacae"
+      },
+      "sha256": "8f53875603b91ff7dd8fcc6e5fa4b01aeb877aaf226f6f790acc7b2a823c7190"
+    }
+  },
+  "axes": {
+    "absent_B_actions": [
+      "absent"
+    ],
+    "caps": [
+      4,
+      8
+    ],
+    "costs": [
+      0,
+      1
+    ],
+    "entrant_extra": "outside",
+    "key": [
+      "cap",
+      "origin",
+      "cost",
+      "B_status",
+      "B_cash",
+      "B_kit"
+    ],
+    "operating_menu": [
+      "wait",
+      "withdraw",
+      "kit_wait",
+      "p3_base",
+      "p3_add",
+      "p4_base",
+      "p4_add",
+      "kit_p3_base",
+      "kit_p3_add",
+      "kit_p4_base",
+      "kit_p4_add"
+    ],
+    "origins": [
+      "fresh",
+      "original"
+    ],
+    "prices": [
+      3,
+      4
+    ],
+    "weights": [
+      0,
+      3
+    ]
+  },
+  "calendar": [
+    "H3-prev",
+    "L-prev",
+    "H1",
+    "H2",
+    "H3",
+    "L"
+  ],
+  "controls": {
+    "no_award": {
+      "B_H3_start": [
+        4,
+        0
+      ],
+      "D_seed": 3,
+      "H3_cash": [
+        3,
+        2
+      ],
+      "H4_capacity": [
+        0,
+        0
+      ],
+      "H4_cash": [
+        2,
+        1
+      ],
+      "H4_status": [
+        "active",
+        "active"
+      ],
+      "actions": [
+        "wait",
+        "wait"
+      ],
+      "joined": true
+    },
+    "stable_retention": [
+      "prior_withdrawals",
+      "rejected_actions",
+      "no_awards",
+      "ties",
+      "empty_support",
+      "all_off_old_support_deviations",
+      "raw_ticket_ranks"
+    ],
+    "worked": {
+      "actions": [
+        "kit_p3_base",
+        "kit_p3_base"
+      ],
+      "disposition_ids": [
+        0,
+        1
+      ],
+      "h3_cash": [
+        4,
+        2
+      ],
+      "h3_own_capacity": [
+        2,
+        2
+      ],
+      "h3_usable_kit": [
+        1,
+        1
+      ],
+      "key": [
+        4,
+        "fresh",
+        1,
+        "active",
+        4,
+        0
+      ],
+      "matrix_sha256": "233e89661104a7ca490716bdd3f77a47c612eb365f4bb3c461ef48bc75f4a541",
+      "post_l_hand_capacity": [
+        1,
+        0
+      ],
+      "post_l_hand_cash": [
+        3,
+        1
+      ],
+      "post_l_hand_status": [
+        "active",
+        "active"
+      ],
+      "weight": 0,
+      "winning_ticket_role": "B"
+    }
+  },
+  "coverage": {
+    "canonical_attempts": 4320,
+    "canonical_keys": 40,
+    "h2_roots": 32,
+    "h3_histories": 288,
+    "legacy_cp130_controls": 16,
+    "legacy_cp136_controls": 9,
+    "literal_attempts": 34176,
+    "literal_dispositions": 30432,
+    "literal_legal": 14496,
+    "literal_no_awards": 2848,
+    "literal_rejected": 19680,
+    "literal_tickets": 16640,
+    "repeat_histories": 248
+  },
+  "cp135_root_config_sha256": "a9b2ce0b88ad294ff1cbd9b6aa1f46fe82d33afb3e7a850fea3d3d5b2ad36c9d",
+  "held_l": {
+    "allow_recapitalization": false,
+    "d": "L",
+    "demand_order": false,
+    "join": false,
+    "kit_age_after_charge": true,
+    "no_reoffer": true,
+    "ordinary_base_input": 3,
+    "ordinary_capacity_cap": 1,
+    "plans": {},
+    "seller_action": "wait",
+    "seller_charge": 1
+  },
+  "limits": {
+    "bytes_per_canonical_attempt": 32,
+    "bytes_per_history": 512,
+    "bytes_per_key": 2048,
+    "bytes_per_literal_ticket": 1,
+    "dispositions_per_ticket": 2,
+    "expected_score_scale": 32,
+    "long_dates": 6,
+    "max_other_archive_bytes": 1100000,
+    "max_paired_calls": 95040,
+    "max_paired_rows": 505632,
+    "max_planned_archive_bytes": 1484256,
+    "max_seconds_per_cold_lane": 810,
+    "max_uncompressed_archive_bytes": 1600000,
+    "max_workers": 4,
+    "scaled_score_max": 118,
+    "short_dates": 5,
+    "tickets_per_pair": 2
+  },
+  "no_run": [
+    "new H3/H4 response solve",
+    "H1 or H2 propagation",
+    "mixed equilibrium",
+    "continuing viability",
+    "empirical estimate",
+    "new Lean theorem"
+  ],
+  "numbered_parent": "96fd0e809daf64994cf44fce22a960e5116c0656",
+  "numbered_parent_tree": "2e2e3660a44386f9553907186fdc9e5e3ddc0658",
+  "objectives": {
+    "held_D": {
+      "action": "kit_p3_base",
+      "work": "execute"
+    },
+    "late": {
+      "B": "K4+(9/16)*w*newly_paid_B_H3_addon",
+      "D": "K4"
+    },
+    "opening_rule": "pure mutual best responses over all independently legal deviations after uniform raw tickets",
+    "owner_payout_tiebreak": false,
+    "paid_L_points": 0,
+    "paid_point_coefficient": "9/16",
+    "probability_over_support": false,
+    "reference": {
+      "B": "K3+(9/16)*w*newly_paid_B_H3_addon",
+      "D": "K3"
+    },
+    "winner_rule": "retain every local maximizing disposition; stop if other objective changes"
+  },
+  "parent_hosted_push_run": 48520155955,
+  "status": "registered_design_only_no_new_response_solve",
+  "stop": [
+    "source drift",
+    "literal topology drift",
+    "normalized complete matrix difference across repeated keys",
+    "rival-dependent pre-award funding gate",
+    "selected-work toggle changes losing firm state or score",
+    "legacy replay disagreement",
+    "unresolved complete coverage or budget overflow",
+    "overlapping Work"
+  ],
+  "study": "CP137",
+  "work_handoff": "cc9cba7a288241125393b66af8bea496be2ce002"
+}

@@ -1,0 +1,183 @@
+{
+  "archives": {
+    "competition-purpose-cp127-continuing-tender-ledger.zip": {
+      "members": {
+        "ledger127.py": "873368f999f4ce2804437c8f924ade043f21b816463abb82ef92937d08985f4d",
+        "registration.json": "e6a79d5ae0035af65446df8b42ffbd211846d428309738eb2752a5db8290219a"
+      },
+      "sha256": "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"
+    },
+    "competition-purpose-cp128-cycle-margin.zip": {
+      "members": {
+        "LOCK.json": "7b152432ab9d91e420101ce3c597defda7d11d80d15b5eab95743eeac80d9dce",
+        "MARGIN.json": "2cbdbcb1f265b5804c29f75ba559a5f751685fd74fc843bc72f10095ecdcdc52"
+      },
+      "sha256": "1c41ecd75895c4a9c2718cea248b1e13970ff9a1cacf0c454a88d3902a199e3f"
+    },
+    "competition-purpose-cp131-matched-liquidity.zip": {
+      "members": {
+        "MATCHED.json": "7deb71bbed6c86fefdcbb2cef9f42a0b47bd088bad63e7e7eada2216ca924658"
+      },
+      "sha256": "1d746212cc27b5e79d658b9507a18b5db6665eb2d860a483fccacbb09ead7da6"
+    },
+    "competition-purpose-cp134-terminal-response.zip": {
+      "members": {
+        "CP130-TERMINAL.json": "0929ab36aa644b33359c0a5bfbcb441bce52f545d0dcd485eaacd5916587fdec",
+        "CP131-MATCHED.json": "7deb71bbed6c86fefdcbb2cef9f42a0b47bd088bad63e7e7eada2216ca924658",
+        "CP133-LOCK.json": "accca5111d1b03c48662d42ca7f527cd140651940c878be87db3f03ec21eef1b",
+        "LOCK.json": "49caee01f0c77a4fce52ca9caffa663b792fa2ba82fa9cff8b7de8c97f397f0c",
+        "REPORT.json": "82d513983a4618634cfc0957130c99ae448e4b2b47a7b9da5b50a577a03d3943",
+        "VALUE.json": "dd2f831493be396500b0fc01d0938649978605fadd63e195822dd1799aff6a96",
+        "ledger127.py": "873368f999f4ce2804437c8f924ade043f21b816463abb82ef92937d08985f4d",
+        "oracle134.py": "932676741ad118070bcb86f3eddd3810802e68da2e9e6fa0658f047e2fc1cc8b",
+        "registration.json": "e6a79d5ae0035af65446df8b42ffbd211846d428309738eb2752a5db8290219a",
+        "solve132.py": "ffcc48cec19c9aed5230ea8d9fdeedc1a3ca68a6e7af924f646e7e79f89f3843",
+        "solve134.py": "1f2cc794ccef74e1122fed26facda02374f7eb9824fef2bb5a14b3a8c04183f4"
+      },
+      "sha256": "ed87ad203af03017d4309115057d0ac2e86d4cc993221042001a3fd507f0b066"
+    }
+  },
+  "calendar": [
+    "H3-prev",
+    "L-prev",
+    "H1",
+    "H2",
+    "H3",
+    "L"
+  ],
+  "controls": {
+    "add_on_costs": [
+      0,
+      1
+    ],
+    "caps": [
+      4,
+      8
+    ],
+    "isolated_boundary_cases": [
+      "active_cash_zero",
+      "active_cash_one",
+      "active_cash_three",
+      "active_cash_four",
+      "prior_default",
+      "prior_withdrawal",
+      "founder_outside",
+      "no_kit",
+      "live_kit_expires"
+    ],
+    "origins": [
+      "fresh",
+      "original"
+    ],
+    "purpose_weights": [
+      0,
+      3
+    ]
+  },
+  "held_l": {
+    "allow_recapitalization": false,
+    "d": "L",
+    "demand_order": false,
+    "join": false,
+    "kit_age_after_charge": true,
+    "no_reoffer": true,
+    "ordinary_base_input": 3,
+    "ordinary_capacity_cap": 1,
+    "plans": {},
+    "seller_action": "wait",
+    "seller_charge": 1
+  },
+  "limits": {
+    "expected_canonical_keys": 40,
+    "expected_h3_histories": 288,
+    "max_canonical_projected_dispositions": 1856,
+    "max_dispositions_per_ticket": 2,
+    "max_literal_projected_dispositions": 13024,
+    "max_seconds_per_cold_lane": 810,
+    "max_separate_control_branches": 32,
+    "max_tickets_per_pair": 2,
+    "max_total_literal_date_rows": 143616,
+    "max_total_literal_prefix_replays": 26112,
+    "max_uncompressed_archive_bytes": 1600000,
+    "max_workers": 4
+  },
+  "numbered_parent": "53a88471c056fa4e3132d12d846699c229aa9db0",
+  "numbered_parent_tree": "a3ecafde0f413de374bf10420da9fd12871508f2",
+  "optional_future_objectives": {
+    "B": "K4 + (9/16)*w*newly_paid_B_add_on_at_H3",
+    "D": "K4",
+    "discount_convention": "undiscounted terminal capacity replaces K3; paid points keep their original calendar discounts",
+    "execute_now": false,
+    "owner_payout_tiebreak": false,
+    "paid_H3_coefficient": "9/16",
+    "paid_L_coefficient": "27/64",
+    "paid_L_units": 0
+  },
+  "primary": {
+    "history_identity": "full CP134 history ID and six-field key",
+    "no_resolve": true,
+    "relaxed_controls_separate": true,
+    "statuses": [
+      "active",
+      "defaulted",
+      "withdrew",
+      "declined"
+    ],
+    "weighted_support_memberships_by_key": {
+      "0": 280,
+      "3": 184
+    },
+    "weighted_support_memberships_lifted_to_histories": {
+      "0": 1808,
+      "3": 1448
+    }
+  },
+  "status": "registered_design_only_no_post_l_scan_or_strategy_solve",
+  "study": "CP135",
+  "work_handoff": "cc9cba7a288241125393b66af8bea496be2ce002",
+  "worked": {
+    "actions": [
+      "kit_p3_base",
+      "kit_p3_base"
+    ],
+    "disposition_ids": [
+      0,
+      1
+    ],
+    "h3_cash": [
+      4,
+      2
+    ],
+    "h3_own_capacity": [
+      2,
+      2
+    ],
+    "h3_usable_kit": [
+      1,
+      1
+    ],
+    "key": [
+      4,
+      "fresh",
+      1,
+      "active",
+      4,
+      0
+    ],
+    "matrix_sha256": "233e89661104a7ca490716bdd3f77a47c612eb365f4bb3c461ef48bc75f4a541",
+    "post_l_hand_capacity": [
+      1,
+      0
+    ],
+    "post_l_hand_cash": [
+      3,
+      1
+    ],
+    "post_l_hand_status": [
+      "active",
+      "active"
+    ],
+    "weight": 0,
+    "winning_ticket_role": "B"
+  }
+}

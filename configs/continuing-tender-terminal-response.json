@@ -1,0 +1,132 @@
+{
+  "absent_incumbent_actions": [
+    "absent"
+  ],
+  "absent_incumbent_statuses": [
+    "defaulted",
+    "withdrew"
+  ],
+  "add_on_costs": [
+    0,
+    1
+  ],
+  "archives": {
+    "competition-purpose-cp127-continuing-tender-ledger.zip": {
+      "members": {
+        "ledger127.py": "873368f999f4ce2804437c8f924ade043f21b816463abb82ef92937d08985f4d",
+        "registration.json": "e6a79d5ae0035af65446df8b42ffbd211846d428309738eb2752a5db8290219a"
+      },
+      "sha256": "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"
+    },
+    "competition-purpose-cp130-terminal-support.zip": {
+      "members": {
+        "TERMINAL.json": "0929ab36aa644b33359c0a5bfbcb441bce52f545d0dcd485eaacd5916587fdec",
+        "terminal130.py": "6a17a886312d257749468750bd2385d447352363680c668812884e593fd2c52d"
+      },
+      "sha256": "7d440d491d7fd96e73e18e6b4db3e19923ad309e28dc8b2f07e38ad26e61a71e"
+    },
+    "competition-purpose-cp131-matched-liquidity.zip": {
+      "members": {
+        "MATCHED.json": "7deb71bbed6c86fefdcbb2cef9f42a0b47bd088bad63e7e7eada2216ca924658"
+      },
+      "sha256": "1d746212cc27b5e79d658b9507a18b5db6665eb2d860a483fccacbb09ead7da6"
+    },
+    "competition-purpose-cp132-continuation-value.zip": {
+      "members": {
+        "LOCK.json": "49caee01f0c77a4fce52ca9caffa663b792fa2ba82fa9cff8b7de8c97f397f0c",
+        "VALUE.json": "dd2f831493be396500b0fc01d0938649978605fadd63e195822dd1799aff6a96",
+        "solve132.py": "ffcc48cec19c9aed5230ea8d9fdeedc1a3ca68a6e7af924f646e7e79f89f3843"
+      },
+      "sha256": "ccde2fde4a87e1ffc63f85319c6fe819bbed361e81137abee19ad6d8a31f8d64"
+    }
+  },
+  "dates": [
+    "H3-prev",
+    "L-prev",
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "empty_support": "retain explicitly; do not zero-fill, drop paths or infer complete H1 bounds from it",
+  "entrant_extra_action": "outside",
+  "evidence": "design only; no new H3 matrices, equilibrium results, empirical inputs or Lean theorem claims",
+  "fresh_entrant_seed": 3,
+  "h1_commitments": [
+    "base",
+    "add"
+  ],
+  "limits": {
+    "expected_h2_roots": 32,
+    "expected_h3_opening_histories": 288,
+    "max_absent_keys": 16,
+    "max_active_keys": 112,
+    "max_canonical_pairs_before_gates": 14976,
+    "max_literal_duplicate_check_pairs": 38016,
+    "max_seconds_per_cold_path": 810,
+    "max_total_h3_branches": 224000,
+    "max_total_physical_pair_attempts": 56000,
+    "max_uncompressed_archive_bytes": 1600000,
+    "max_workers": 4
+  },
+  "numbered_parent": "38c5d47eb2a778b5a0d9788fc7865fd0071ded40",
+  "numbered_parent_tree": "763723bcfda689db9098958ad0db697de401ecad",
+  "operating_menu": [
+    "wait",
+    "withdraw",
+    "kit_wait",
+    "p3_base",
+    "p3_add",
+    "p4_base",
+    "p4_add",
+    "kit_p3_base",
+    "kit_p3_add",
+    "kit_p4_base",
+    "kit_p4_add"
+  ],
+  "origins": [
+    "fresh",
+    "original"
+  ],
+  "prices": [
+    3,
+    4
+  ],
+  "rival_protocol": {
+    "H1": "A and B precommit kit floor; A base, B base or add; two uniform tickets, winner executes, B gets its sole seed of 3 once here",
+    "H2": "C joins with own seed, kit floor base, executes; every legal B action, ticket and disposition retained",
+    "H3": "B and D simultaneous after public opening history, older firms wait"
+  },
+  "scoring": {
+    "B_input_weights": [
+      "0",
+      "3"
+    ],
+    "B_terminal": "K3 + (9/16)*w*newly_paid_B_add_on",
+    "CP130_overlap_reference_only": [
+      "capacity",
+      "lex"
+    ],
+    "D_terminal": "K3",
+    "owner_payout_tiebreak": false,
+    "paid_point_weights": [
+      "1",
+      "3/4",
+      "9/16"
+    ]
+  },
+  "seller_caps": [
+    4,
+    8
+  ],
+  "status": "registered_design_only_no_terminal_solve",
+  "study": "CP133",
+  "terminal_key": [
+    "cap",
+    "add_on_cost",
+    "origin",
+    "B_status",
+    "B_cash_if_active",
+    "B_usable_kit_if_active"
+  ],
+  "work_handoff": "cc9cba7a288241125393b66af8bea496be2ce002"
+}

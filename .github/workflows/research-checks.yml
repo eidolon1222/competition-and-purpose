@@ -70,6 +70,11 @@ jobs:
       - name: Verify the new joint cash and paid-purpose results
         run: python studies/verify_joint_outcomes.py python
 
+      - name: Reprice and replay the integrated CP140 owner-cash study
+        run: python studies/verify_owner_cash_review.py --native
+      - name: Check the continuing-market receipt proof against the physical ledger
+        run: python studies/check_continuing_receipts.py
+
   python_archives:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -80,12 +85,25 @@ jobs:
       - name: Check out the registered numbered source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: 1ce2890edf45948e3dbe45d94fa104c274b92864
+          ref: 7fee5f7ed7478ad6576b1c4858199620c009bdc2
           path: .study-source/numbered
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.11'
+      - name: Read the original 101-entry registry from the CP124 source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 1ce2890edf45948e3dbe45d94fa104c274b92864
+          path: .study-source/at-cp124
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: studies/archives.json
+      - name: Verify the new intake and unchanged historical registry
+        run: python studies/verify_owner_cash_review.py --sources .study-source/numbered .study-source/at-cp124
+      - name: Run the CP139 registration tests in the pinned numbered checkout
+        working-directory: .study-source/numbered
+        run: python -m unittest discover -s tests -p test_owner_cash_registration.py -v
       - name: Compare integrated predecessor pins with the numbered registry
         run: python studies/verify_joint_sources.py --numbered .study-source/numbered
       - name: Run the numbered core and matched verification
@@ -118,7 +136,7 @@ jobs:
       - name: Check out the registered numbered source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: 1ce2890edf45948e3dbe45d94fa104c274b92864
+          ref: 7fee5f7ed7478ad6576b1c4858199620c009bdc2
           path: .study-source/numbered
           persist-credentials: false
       - name: Audit the pinned numbered core and all archived study theorems
@@ -128,3 +146,6 @@ jobs:
           python studies/verify.py lean
       - name: Audit the new joint cash and paid-purpose theorems
         run: python studies/verify_joint_outcomes.py lean
+      - name: Compile the continuing-market integer budget lemmas and list their axioms
+        working-directory: formal
+        run: lake env lean continuing_review/ReceiptBudget.lean
