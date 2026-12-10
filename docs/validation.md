@@ -1237,3 +1237,15 @@ the full 856-ticket joint-state replay and both L continuations
 where feasible check accounting, ties, withdrawals and refunds.
 Six audited Lean 4.19.0 declarations check arithmetic only. No H1
 repricing or empirical result. [Next task](../prompts/149-next-research-step.md).
+
+## CP150: one funded opportunity after the low date (11 December 2026)
+
+[Result](next-funded-tender.md) and
+[archive](../studies/archives/competition-purpose-cp150-next-funded-tender.zip)
+preserve both CP149 H3 pairs and three payment tickets, with both low-date
+dispositions and funded/dry next-date controls. The 184 literal book
+calls retain 132 H5 tickets and eight refunds. Six focused tests,
+independent wallet replay and byte-exact chronological replay verify
+financing, extensive-state projections, all support ties and the owner
+cash and exit distinctions. Six audited Lean 4.19.0 declarations check
+local arithmetic only. [Next task](../prompts/150-next-research-step.md).

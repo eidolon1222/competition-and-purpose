@@ -1,0 +1,39 @@
+{
+  "archives": {
+    "127": [
+      "competition-purpose-cp127-continuing-tender-ledger.zip",
+      "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"
+    ],
+    "146": [
+      "competition-purpose-cp146-incumbent-reentry.zip",
+      "024dffc474fbd76278461befafa654e6c037f913a08f21383ff2b28300aa1562"
+    ],
+    "147": [
+      "competition-purpose-cp147-h3-return-reversal.zip",
+      "2b3e1d2716acc458bf69c00150b23b1180a068b601064a93f83f0db56785b999"
+    ],
+    "148": [
+      "competition-purpose-cp148-h3-founder-response.zip",
+      "30240b5d064769028eb4fde165816d3531fcac0fe1a22b93c0f85f9e772a99e6"
+    ],
+    "149": [
+      "competition-purpose-cp149-h3-mutual-response.zip",
+      "55dd9578353dbaaaf8ff216d474d49cec0e9fb114f38ea0f83086c563e4fe644"
+    ]
+  },
+  "ceilings": {
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "book_calls": 4000,
+    "focused_seconds": 25
+  },
+  "checks": "Replicate CP149's H3 paid identity, own work and f2 close plus both literal L projections before interpreting H5. Independent import-free wallet exact comparison for all values and support; test cash2 kit/base but not add-on, cash3 kit/add-on available, all H3 losing controls and no-order H5 placebo on same L opening. Report exogenous L controls and change if L reoptimizes with known order; not a claim about forecasting H5.",
+  "held_H1_H3": "Exactly CP149's two original H1 incumbent declarations along actual H1 paid f1 base/floor and H2 paid f2 base/floor. Keep CP149's mutual pairs at H3: f1 new kit/base/floor; f2 own last-date kit/floor with either base (aligned w=0) or costly add-on (aligned w=3); f3 fresh kit/floor/base; tag withdraws. Hold these pairs even after introducing H5. All three owned H3 payment tickets are successful and kept. No prior reoptimization.",
+  "held_L_H5": "At L (date 4) all other live sellers wait and f4 declines. Replay f2 wait and formal retire separately, even if not optimal. H5 funded and dry arms have the same roster/funding: f5 enters from the fixed founder account in both, buys kit and posts floor/base only if H5 ordered; in dry arm f5 waits. All old non-f2 survivors wait on H5. On each H5 menu replay f2 wait, retire, any affordable kit setup, prices 3/4, all affordable work and selected failure if an order occurs. No new credit. An inactive f2 has exactly one administrative inactive control, never a bid, no re-entry. No runner-up on refund.",
+  "parent": "96a21410b670bf550b3482dce23658b7faaecf10",
+  "parent_tree": "a8582a7284aa50018574c92de1103e3e48fc06af",
+  "payoffs": "For each H3 pair and actual H3 paid recipient, report fixed-L H5 outcomes separately from reoptimized L. H5 action scores are expected [close capacity, own paid add-on, current own cash distribution, paid receipt probability, active probability]; keep selected/paid identity, cash, kit, capacity, withdrawal/default and shortfall in trace. At H5 optimize primary K5+w*ADD5 and report all ties then optional cash-max subset. From L maximize K4 + (3/4) times H5 primary; report ranges of actual owner payout L plus discounted H5 among primary-optimal continuations, highest-cash subset separately. H3 sunk reward never returned. Cross-score both w=0,3 on same menus for both historical paths, distinguish aligned historical outcomes. One date only.",
+  "registered_utc": "2026-12-10T23:17:53Z",
+  "strongest_objection": "No endogenous H5 tender availability or rival response; one fixed next funded order, fixed prior policies and narrow terminal H5 objective. A zero capacity observation is not an exit, waiting as best response to known H5 does not imply the same for uncertain/repeated markets, and nothing here identifies observed purpose or evaluates Land historically.",
+  "study": "CP150: funded H5 recourse after two exact H3 supported pairs"
+}

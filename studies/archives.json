@@ -1314,5 +1314,16 @@
     "sha256": "55dd9578353dbaaaf8ff216d474d49cec0e9fb114f38ea0f83086c563e4fe644",
     "theorems": 6,
     "title": "h3-entrants-mutual-response"
+  },
+  {
+    "archive": "competition-purpose-cp150-next-funded-tender.zip",
+    "bytes": 18514,
+    "lean_audit": "NextFundedAudit",
+    "lean_source": "NextFunded",
+    "prompt_member": "prompts/150-next-research-step.md",
+    "run": "150",
+    "sha256": "e83e769699c8004207c463c8f46c58c9f31438939015d16436553fb85d706f62",
+    "theorems": 6,
+    "title": "one-funded-date-after-low"
   }
 ]

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [One more funded date after the kit expires](149-next-research-step.md).
+**Latest:** [Uncertain demand versus retirement cash](150-next-research-step.md).
+
+**Completed conditional reopening test:** [CP150: first funded date after the low spell](../docs/next-funded-tender.md) completes [Prompt 149](149-next-research-step.md); H3 strategies stay fixed.
 
 **Completed conditional response solve:** [CP149: both entrants at H3](../docs/h3-mutual-response.md) completes [Prompt 148](148-next-research-step.md); only two entrants respond and H1 is not re-ranked.
 
