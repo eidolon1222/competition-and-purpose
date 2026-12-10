@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 138: register or reject a tie-classification sensitivity](138-next-research-step.md).
+**Latest:** [Prompt 139: execute the locked final-tender cash tiebreak](139-next-research-step.md).
+
+**Completed prospective registration:** [CP139: symmetric owner-cash tiebreak](../docs/continuing-tender-owner-cash-design.md). [Prompt 138](138-next-research-step.md) was completed at design; no new H4 correspondence was solved.
 
 **Completed strategic comparison:** [CP138: later-score selection sensitivity](../docs/continuing-tender-late-response.md). [Prompt 137](137-next-research-step.md) was completed at H3 only.
 

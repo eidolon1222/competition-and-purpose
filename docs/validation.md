@@ -1052,3 +1052,15 @@ Eight standalone Lean 4.19.0 arithmetic declarations are audited.
 Run `python studies/verify.py python` and `python studies/verify.py lean`.
 The core simulator, earlier strategies and empirical evidence are
 unchanged.
+
+## CP139: final-tender owner-cash tiebreak registration
+
+The [design](continuing-tender-owner-cash-design.md) and
+[machine lock](../configs/continuing-tender-owner-cash.json) pin
+CP127/134/136/138 and the raw CP137 lock. Static focused checks
+validate source bytes, complete inherited coverage, exact arithmetic
+and archive bounds, and worked ledger boundary examples. Exact
+CP138 legacy replay and its standalone Lean audits are unchanged.
+There is no new response solve, support count, Lean statement or
+empirical result. Existing full core/CLI and archive replay/audit
+gates remain in force. [Execution prompt](../prompts/139-next-research-step.md).
