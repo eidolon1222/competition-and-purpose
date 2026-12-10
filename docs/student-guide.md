@@ -1,6 +1,6 @@
 # Start here: a student's guide
 
-Read the [research synthesis](research-synthesis.md) for the project’s argument and [project status](project-status.md) for which studies are on each branch. This guide introduces the original models.
+If a vendor earns the same average cash as its rival, can it still fall behind every time it delivers the extra service it cares about? Yes. It can make the money back on the orders where it delivers only the base service. The [two-row worked example](current-results.md#one-seller-one-policy-two-credit-states) follows the money and shows why a one-order average tells us little about staying in business. This guide introduces the original models. [Research synthesis](research-synthesis.md) · [Project status](project-status.md)
 
 ## What are we trying to find out?
 

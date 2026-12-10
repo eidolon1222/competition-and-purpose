@@ -1,6 +1,6 @@
 # Research agenda: from a baseline to a defensible contribution
 
-**Owner:** eidolon1222. **Advisor workflow:** [working agreement](advisory-protocol.md). **Current recommendation:** [review whether funded entry can support a limiting test](../prompts/post-consolidation-review.md). The [current claim map](current-results.md#claim-and-evidence-map) records the finite results and empirical boundary.
+The [current claim map](current-results.md#claim-and-evidence-map) records the positive average and adverse pathwise results from CP124. The next decision is whether a small funded market with replacement can distinguish recurring, contested purpose from the survival of a protected incumbent. Register the mechanism and its exclusion test before solving. [Funded-entry decision](funded-entry-decision.md) · [Continuation](../prompts/post-joint-outcomes-review.md) · [Advisor agreement](advisory-protocol.md)
 
 The aim is to discover conditions under which competitive pressures make alternative purposes costly, irrelevant, compatible with growth, or sustainable through interaction. It is an open investigation. Neither defending nor refuting Land is an acceptance criterion.
 

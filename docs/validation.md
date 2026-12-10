@@ -5,6 +5,21 @@ earlier model verification. [Project status](project-status.md) fixes the
 source revisions. It is not a claim that the assembled models are
 empirically valid.
 
+## Joint-outcome integration
+
+The [CP123 registration](delivery-finance-joint-paid-purpose-design.md) preceded the [numbered CP124 result](delivery-finance-joint-paid-purpose.md). The [integration review](joint-outcome-integration.md) fixes the sources. The Markdown and artifact checks in this section concern this review. [PR 5](https://github.com/eidolon1222/competition-and-purpose/pull/5) records the exact reviewed head, its hosted jobs and the separate inspection of the rendered pages.
+
+| Gate | Verified scope |
+| --- | --- |
+| Predecessors | Regenerated CP122 rows, scalar supports and summary byte-for-byte, all 960 CP118 packets, 1,480 pure CP120 receipts with 1,426 strict flags, all 15 windows and 21 projection fields. All 2,176 held cue strata satisfy the closure test. Of these, 32 have one free coordinate and zero have two. |
+| Canonical CP124 | The original ZIP is 62,953 bytes, 1,076,128 uncompressed. SHA-256 is `6acc25c193c87558e7dcf432526e0b76aa50bf5fdd9488a880227484d38feaf1`. Its ten tests, solver with independent oracle, JSONL, report and worked-trace receipts replay. The JSONL SHA-256 is `3f993ae4d7f0afd91029cd9a6e24275de39c843e201904ff171419335184183d`. |
+| Independent integration check | Reconstructed the ledger, complete filing correspondence and conditional products from pinned inputs. Separate exact feasibility code matched 1,080 rows, 16,200 window entries including 5,040 inactive slots, 8,640 physical ranges and 2,784 stored policy certificates and counterexamples. All six registered hand controls and six additional regression tests passed. The independent projection SHA-256 is `e9faf798a1b32f75fcd3d3b2003e4549508fd437434d1174fcf800d5f3c82913`. |
+| Historical source | On the CP124 source, 102 core Python tests, 12 CLI checks and 75 core Lean declarations passed. The 101-entry registry passed its complete Python and Lean gates locally in 466.4 s and 146.9 s respectively. Windows used the published POSIX line endings and path spelling for historical receipts. The exact Linux [source CI](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48404083911) independently passed all three jobs. |
+| Integrated behavior | The candidate starts with main's 143 tests and adds the LR01 and E01 regression tests for 145. It retains all 13 main CLI checks and 90 core Lean declarations. The CP122 source comparison and integrated solver, canonical CP124 and independent CP124 review are separate gates. The 90 core declarations and the eight standalone CP124 declarations refer to different modules. |
+| Formal scope | Lean 4.19.0 audited all eight CP124 declarations. They cover the strict paid boundary, same-path event, constructed qualification counterexamples, positive credit partition and the rational bilinear counterexample. The frozen Python test reads the exact incompatible-slice probabilities from the lock. Lean illustrates that quantifier with a simpler losing-slice payment. Economic grid completeness, equilibrium correspondence and packet reconstruction were independently checked computationally. |
+
+Use the [candidate reproduction commands](joint-outcome-integration.md#integrated-verification). To inspect an individual policy, extract the canonical ZIP, set `CP124_CHECKOUT` to the absolute repository path and run `python solve124.py "$CP124_CHECKOUT" --detail 0,2,1,1,0,6,2,0` from its extracted directory. The higher-fee adverse case has key `0,2,1,1,0,12,2,1`. Printed probabilities are exact rationals. A certificate with maximum paid probability zero records a boundary optimum and fails the strictly positive qualification test.
+
 ## Synthesis and formatting review
 
 **8 December 2026; documentation only.** The source cutoff, branch

@@ -10,9 +10,15 @@ permissions:
 
 jobs:
   python:
+    needs: python_archives
+    if: ${{ always() }}
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
+      - name: Require successful archived Python replay
+        env:
+          ARCHIVE_RESULT: ${{ needs.python_archives.result }}
+        run: test "$ARCHIVE_RESULT" = success
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
@@ -49,6 +55,48 @@ jobs:
       - name: Evaluate the exact costly verification choice
         run: python -m competition_purpose verification --config configs/costly_verification.json --output results/verification
 
+      - name: Reproduce canonical mixed filing against the integrated inputs
+        run: python studies/verify_joint_sources.py --replay-mixed
+      - name: Read the independently published CP122 ZIP
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 485e2d033c06a5fe6d71cada4b5a7e4e4a3b2e44
+          path: .study-source/replication
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: studies/archives/competition-purpose-cp122-mixed-filing.zip
+      - name: Compare both original CP122 payloads
+        run: python studies/compare_mixed_replays.py .study-source/replication/studies/archives/competition-purpose-cp122-mixed-filing.zip
+      - name: Verify the new joint cash and paid-purpose results
+        run: python studies/verify_joint_outcomes.py python
+
+  python_archives:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Check out the registered numbered source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 1ce2890edf45948e3dbe45d94fa104c274b92864
+          path: .study-source/numbered
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
+      - name: Compare integrated predecessor pins with the numbered registry
+        run: python studies/verify_joint_sources.py --numbered .study-source/numbered
+      - name: Run the numbered core and matched verification
+        working-directory: .study-source/numbered
+        run: |
+          python -m unittest discover -s tests -v
+          python -m competition_purpose.matched_verification --config configs/costly_verification.json --output results/matched-verification
+      - name: Reproduce the complete frozen numbered Python archive registry
+        working-directory: .study-source/numbered
+        run: python studies/verify.py python
+
   lean:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -67,4 +115,16 @@ jobs:
           use-github-cache: 'false'
       - name: Audit every theorem and its axiom dependencies
         run: python formal/verify.py
-
+      - name: Check out the registered numbered source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 1ce2890edf45948e3dbe45d94fa104c274b92864
+          path: .study-source/numbered
+          persist-credentials: false
+      - name: Audit the pinned numbered core and all archived study theorems
+        working-directory: .study-source/numbered
+        run: |
+          python formal/verify.py
+          python studies/verify.py lean
+      - name: Audit the new joint cash and paid-purpose theorems
+        run: python studies/verify_joint_outcomes.py lean

@@ -4,12 +4,9 @@ This roadmap uses completion criteria rather than promised dates. The project be
 
 ## Current position
 
-Main contains a reproducible baseline, shared investment and storage choices,
-commitment and renewal games, noisy and mixed evidence, and costly verification.
-The separate research and identification tracks are listed in
-[project status](project-status.md); they are not merged into main.
+Main contains the baseline and both identification studies. The [curated integration](joint-outcome-integration.md) builds on that revision with the numbered joint test and the finite reinvestment and empirical studies. The [current report](current-results.md) follows the argument from copying through same-policy joint feasibility.
 
-The [current results](current-results.md) cover dynamic renewal, mixed filing, the finite reinvestment comparison, and the empirical timing description. The next decision is whether replenished demand and entry can support a limiting comparison with a competent rival. Review the [continuation](../prompts/post-consolidation-review.md) before extending the model. The milestones below list criteria for the broader program.
+CP124 settled the registered one-shot question. LR01 used a fixed budget for two tenders. The next milestone is a preregistered funded-entry design with repeated investment, a fully responding rival and an explicit displacement test. A proof that displacement is unavoidable is a successful decision. The [continuation](../prompts/post-joint-outcomes-review.md) specifies how to decide whether to proceed.
 
 ## Milestone 0 — Establish the question and audit trail
 

@@ -1,0 +1,264 @@
+{
+  "acceptance": {
+    "do_not_infer": [
+      "empirical take-up",
+      "equilibrium selection",
+      "cash parity of mixtures",
+      "welfare or survival",
+      "novelty",
+      "Land verdict"
+    ],
+    "max_added_archive_uncompressed_bytes": 1600000,
+    "max_local_cold_seconds": 810,
+    "max_workers": 4,
+    "pure_projection": "every CP120 primary and endpoint pure corner exactly; strict flags preserved"
+  },
+  "axes": {
+    "arm_rows": 1080,
+    "arms": [
+      "true",
+      "placebo",
+      "neither"
+    ],
+    "credit_probability": [
+      "0",
+      "1/2",
+      "1"
+    ],
+    "endpoint_settings": 240,
+    "filing_fee_quarters": [
+      2,
+      6,
+      9,
+      12
+    ],
+    "finance_fee_quarters": [
+      0,
+      2,
+      4
+    ],
+    "physical_total": 360,
+    "placebo_probability": "1/2",
+    "primary_settings": 120,
+    "priority": "hidden fair independent ticket",
+    "tape_keys": [
+      "credit",
+      "placebo",
+      "priority"
+    ],
+    "weights": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "work_cash": [
+      2,
+      3
+    ]
+  },
+  "design_only": true,
+  "hands": {
+    "degenerate_all_abstain": {
+      "all_arms": [
+        "0",
+        "0"
+      ],
+      "award_mass": [
+        "0",
+        "0",
+        "1"
+      ],
+      "count_mass": [
+        "1",
+        "0",
+        "0"
+      ],
+      "filing_fee": "3",
+      "finance_fee": "1/2",
+      "k": 3,
+      "weights": [
+        0,
+        0
+      ]
+    },
+    "flat_entry_boundary": {
+      "blind_or_each_placebo_cue": "[0,1] x {0}",
+      "cash_only_award_gain": "2",
+      "credit_probability": "1/2",
+      "filing_fee": "3",
+      "finance_fee": "0",
+      "k": 2,
+      "purpose_award_gain": [
+        "2",
+        "4"
+      ],
+      "true_credit_0": [
+        "0",
+        "0"
+      ],
+      "true_credit_1": [
+        "1",
+        "0"
+      ],
+      "weights": [
+        3,
+        0
+      ]
+    },
+    "rotation_and_private_mix": {
+      "award_mass_independent_mix": [
+        "3/8",
+        "3/8",
+        "1/4"
+      ],
+      "award_mass_rotation": [
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "award_order": [
+        "A",
+        "B",
+        "none"
+      ],
+      "conditional_winner_split_when_awarded": [
+        "1/2",
+        "1/2"
+      ],
+      "count_mass_independent_mix": [
+        "1/4",
+        "1/2",
+        "1/4"
+      ],
+      "count_mass_rotation": [
+        "0",
+        "1",
+        "0"
+      ],
+      "filing_fee": "3/2",
+      "finance_fee": "1/2",
+      "gap": "1/2-rival_probability",
+      "k": 3,
+      "one_cue_equilibria": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "operation_order": [
+        "zero",
+        "one",
+        "two"
+      ],
+      "weights": [
+        0,
+        0
+      ]
+    }
+  },
+  "method": {
+    "cell_geometry": "exact rational intersect each coordinate with rival condition, preserve open flags, points, empty and flat gaps; Cartesian product over active cues",
+    "endpoint_control": "true and neither normalize single active cue label; compare actual positive-mass support and physical moments",
+    "own_strata": [
+      {
+        "choice": "0",
+        "required_gap": "nonpositive"
+      },
+      {
+        "choice": "(0,1)",
+        "required_gap": "zero"
+      },
+      {
+        "choice": "1",
+        "required_gap": "nonnegative"
+      }
+    ],
+    "payoff_inputs": "direct terminal objective 2x2 at each cue, including losing fees; affine one-person gap in rival filing probability",
+    "pre_filing": "per-positive-mass-cue pair of private independent filing probabilities; probabilities and draws do not condition on hidden tape components",
+    "readout": {
+      "exact": [
+        "filing-count expectation",
+        "no-filing probability",
+        "one-filing probability",
+        "two-filing probability",
+        "no-award probability"
+      ],
+      "joint": "preserve coherent probability policy and matched per-tape joint filing/award recipe; marginal scalar intervals are not an attainable joint rectangle",
+      "windows": [
+        "unconditional",
+        "each active prefiling cue"
+      ]
+    },
+    "selection": "none; feasible supported behaviors are not likelihoods or forecasts",
+    "work": "maximize unchanged objective first, then cash; common decline/base/add-on priority; both bits visible, priority and rival filing hidden"
+  },
+  "parent": {
+    "baseline_prompt": {
+      "bytes": 4843,
+      "path": "prompts/120-next-research-step.md",
+      "sha256": "73101b34819ca75fff581b68adcc0bbf73f59c92ac0b37fdeefd5f0d2b998912"
+    },
+    "commit": "1796c37bce035e58ac51ae0b9fb201134c3fdb87",
+    "cp120_archive": {
+      "bytes": 53521,
+      "members": {
+        "INDEPENDENT.json": {
+          "bytes": 318,
+          "sha256": "7558d85d6164861ac0821d12b2aec87771b22483275b9041bbfb326933ae8317"
+        },
+        "LOCK.json": {
+          "bytes": 5111,
+          "sha256": "02d32f5fe1327743d8f1caae7533abf1bb24f7bb5db98795a0b07c96502e47ee"
+        },
+        "REPORT.json": {
+          "bytes": 158184,
+          "sha256": "670718d878a85663572c90475c4d30424bc3bed41979fe02265da8f4520b34f3"
+        },
+        "SENSITIVITY.jsonl": {
+          "bytes": 499894,
+          "sha256": "fbfa2d8727295488ca57785269d5ec086c2aa4a495b89bd9f8da5628ae6d09e3"
+        }
+      },
+      "path": "studies/archives/competition-purpose-cp120-tie-sensitivity.zip",
+      "sha256": "7bee8fda15db1bc52b302bc77bd223b1b61513947cc0fc8c9b8f30a4f2fcc0b8"
+    },
+    "successful_actions": 48368247123,
+    "tree": "4f078222efa574de2e96533545e45cbd79b674bf",
+    "upstream_archives": {
+      "studies/archives/competition-purpose-cp118-public-signal-ledger.zip": {
+        "bytes": 24013,
+        "sha256": "561b405ce4600c8857c039a74c910b76d522a649559f7e32a5a18279efa0dcfb"
+      },
+      "studies/archives/competition-purpose-cp119-public-signal-support.zip": {
+        "bytes": 66580,
+        "sha256": "c79aece28c226bbbbf7d6a32eb3f8a69e051c228886c9ca115c7ec3f471e30cb"
+      }
+    }
+  },
+  "schema": "cp121-independent-filing-design-v1"
+}
