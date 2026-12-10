@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 134: register one post-tender charge](134-next-research-step.md).
+**Latest:** [Prompt 135: project the held low date](135-next-research-step.md).
+
+**Completed prospective registration:** [CP135: post-tender charge and expiry](../docs/continuing-tender-post-charge-design.md). [Prompt 134](134-next-research-step.md) was completed at design; no new H4 scan or strategy solve.
 
 **Completed final-tender response:** [CP134: unchanged supported value](../docs/continuing-tender-terminal-response.md). [Prompt 133](133-next-research-step.md) was completed at the registered H3 endpoint; the same-endpoint expansion stopped.
 

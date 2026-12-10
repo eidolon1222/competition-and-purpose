@@ -1001,3 +1001,14 @@ intervals. Eight standalone Lean 4.19.0 declarations verify local
 arithmetic and monotonicity only. Run `python studies/verify.py python`
 and `python studies/verify.py lean`. No new core implementation, data,
 endogenous earlier rivalry or recurring survival estimate.
+
+## CP135: held post-tender charge registration
+
+The [design](continuing-tender-post-charge-design.md) and
+[machine lock](../configs/continuing-tender-post-charge.json) pin the
+CP127 clearing rule, CP128 accounting comparator, CP131 matched history
+and CP134 source/report, including the exact worked matrix key. Static
+focused checks verify raw pins, prior support coverage/budget, same-ticket
+hand example, and frozen charge/expiry and later scoring values. The
+registration adds no economic solver, H4 scan, Lean theorem or empirical
+result. Existing root core/CLI and Python/Lean archive gates remain in force.
