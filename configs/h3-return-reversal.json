@@ -1,0 +1,17 @@
+{
+  "study": "CP147: matched H1 opening after a paid H2 incumbent returns",
+  "registered_utc": "2026-12-10T21:47:09Z",
+  "parent": "febf95f444d8c359fe8b206e3198e274fae74818",
+  "parent_tree": "6c2d9abafe274928b415396f5c6c2b61775dc2d9",
+  "cp127": "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee",
+  "cp145": "f925a3cb068df64ef856516c3d0f24e72e42d5a232b592c9a39f2ee6e64565b0",
+  "cp146": "024dffc474fbd76278461befafa654e6c037f913a08f21383ff2b28300aa1562",
+  "technology": {"cap": 4, "addon_cost": 1, "discount": "3/4", "willing": "HHHL", "no_credit": true},
+  "opens": "Focal entrant buys a kit, offers 3 or 4 and delivers base if selected on H1. Original tag buys a kit and bids 3, delivering base under w0 and costly add-on under w3 when selected. Both H1 entrants have the same seed. Wait until actual payment. Do not rank all H1 offers.",
+  "profiles": "If H1 paid the old tag, it retires at H2 and the H2/H3 potential founders abstain. If H1 paid f1, tag and f2 both offer 3 and deliver base on H2; the H3 founder f3 offers 3 and delivers. f2 retires at H3 after every H2 ticket. In the control the original tag also retires at H3; in return case it buys a kit and offers 3 with execution only if it was selected AND paid on H2. Otherwise tag still retires (or defaults if charge unpaid). No rival reoptimizes outside the explicit H3 tag support screen.",
+  "focal": "Score is expected discounted close capacity on H1,H2,H3,L. Reopen all funded focal choices (wait/exit, affordable kit setup, prices 3/4, all affordable work and selected failure) after H1 in both profiles; show the complete H2 table and require prediction of the same paid-entrant H2 floor-and-base-deliver benchmark or report disagreement. Include every literal uniform ticket. Branch data H2 latest paid identity, not only the focal's cash and kit. No reaward after failure.",
+  "tag_screen": "After the associated paid tag H2 path in the return arm, test every feasible H3 tag action with joint simultaneous pure focal replies (all feasible menus, not only optimum) and held fresh f3 floor. Tag maximizes own discounted capacity plus weight 0 or 3 for paid add-ons over H3,L, no cash tiebreak. Check a selected-but-failed tag H2 on the same minimum-price ticket does not trigger a return or pay a runner-up. That failure control is not a forecast or a third H1 policy.",
+  "outcomes": "H1 conditional winner/loss values, expected floor and premium, matched gap, no-return reproduction against CP145, H2 paid-seller-conditioned best H3 values and action ties, H3 incumbent support across all focal replies, negative selected-but-refunded control. Independent import-free exact replay covers all reported opening values, H2 paid seller witness and H3 incumbent support.",
+  "strongest_objection": "The behavior of the H2 and H3 founders and the incumbent's willingness to leave other histories are imposed, and the original tag and entrant change the set of tied bidders. A stronger negative gap within the paired offers would not imply a market equilibrium, a full H1 ranking, a comparative exit result, empirically identified motives, or a verdict on Land.",
+  "ceilings": {"book_calls": 4000, "archive_bytes": 100000, "focused_seconds": 25}
+}

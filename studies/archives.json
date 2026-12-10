@@ -1281,5 +1281,16 @@
     "sha256": "024dffc474fbd76278461befafa654e6c037f913a08f21383ff2b28300aa1562",
     "theorems": 7,
     "title": "incumbent-reentry-incentive"
+  },
+  {
+    "archive": "competition-purpose-cp147-h3-return-reversal.zip",
+    "bytes": 17793,
+    "lean_audit": "H3ReturnAudit",
+    "lean_source": "H3Return",
+    "prompt_member": "prompts/147-next-research-step.md",
+    "run": "147",
+    "sha256": "2b3e1d2716acc458bf69c00150b23b1180a068b601064a93f83f0db56785b999",
+    "theorems": 6,
+    "title": "h3-return-opening-reversal"
   }
 ]

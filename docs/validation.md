@@ -1201,3 +1201,14 @@ no-order negative control preserves all primary ties. These are
 conditional deviations against held rivals, not an equilibrium test
 or calibration. See the [result](incumbent-reentry-incentive.md) and
 [next task](../prompts/146-next-research-step.md).
+
+## CP147: paid incumbent reentry and the opening price reversal (10 December 2026)
+
+The [archive](../studies/archives/competition-purpose-cp147-h3-return-reversal.zip)
+reproduces CP145's control and changes one named H2 recipient's H3
+response. Six focused Python tests and two byte-exact replays retain
+1,890 pinned CP127 book calls and all seven simultaneous focal H3 reply
+cases; the otherwise identical H2 refund does not trigger a return.
+Six audited Lean 4.19.0 declarations check scoped financing and scaled
+score calculations only. See the [result](h3-return-reversal.md) and
+[next task](../prompts/147-next-research-step.md).

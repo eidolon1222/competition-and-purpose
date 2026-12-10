@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Does the premium reversal survive when the incumbent comes back?](146-next-research-step.md).
+**Latest:** [Is the H2 founder willing to retire after it wins?](147-next-research-step.md).
+
+**Completed opening sensitivity:** [CP147: funded H3 incumbent return](../docs/h3-return-reversal.md) completes [Prompt 146](146-next-research-step.md) against held founders and all retained focal actions.
 
 **Completed incentive screen:** [CP146: incumbent reentry](../docs/incumbent-reentry-incentive.md) completes [Prompt 145](145-next-research-step.md) against held rivals without re-ranking the entrant's H1 offers.
 
