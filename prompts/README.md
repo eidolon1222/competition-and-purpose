@@ -2,7 +2,7 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Current continuing-market prompt.** [Audit a funded extension of the first-receipt deadline](post-entrant-receipts.md). The [current report](../docs/current-results.md) and [H2 proof](../docs/continuing-market-receipt-bound.md) distinguish terminal pure support from continuing strategic behavior.
+**Current continuing-market prompt.** [Fund one kit before the tender award](post-funded-input-credit.md). The [funded input-credit study](../docs/funded-input-credit.md) executed the [earlier receipt-deadline prompt](post-entrant-receipts.md). A third-date sale became feasible, and its limited value preserved the same-firm exclusion for material founders.
 
 **Earlier CP124 continuation.** [Register the funded-entry decision](post-joint-outcomes-review.md) after reading the [current result](../docs/current-results.md) and [execution record](../docs/execution/joint-outcomes.md). CP123's [locked prompt](123-next-research-step.md) was executed as [CP124](../docs/delivery-finance-joint-paid-purpose.md). The [numbered continuation](124-next-research-step.md) includes a distinct-value test for a next-opportunity threshold.
 

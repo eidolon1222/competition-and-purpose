@@ -4,11 +4,12 @@
 
 | Location | Content and status |
 | --- | --- |
-| [Main at 8e473fb](https://github.com/eidolon1222/competition-and-purpose/commit/8e473fbde7f1bf278914b6ef570ae5e284908674) | PRs 3 and 4 are merged. Both identification studies are present. The original PRs 1 and 2 were still open at their original heads. |
-| [PR 5](https://github.com/eidolon1222/competition-and-purpose/pull/5) | The joint-outcome integration was still open at the checked revision [cc9cba7](https://github.com/eidolon1222/competition-and-purpose/commit/cc9cba7a288241125393b66af8bea496be2ce002). |
+| [Main at 93586b6](https://github.com/eidolon1222/competition-and-purpose/commit/93586b6e5474801bfb7ae10b06cf9af0b3d10244) | PRs 3, 4 and 5 are merged. Both identification studies are present. PR 5’s two parents are the preceding main and its approved head. [Main CI](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48583873907) passed 145 Python tests, 13 CLI checks, the 90-declaration core Lean audit and the 101-archive replay. |
+| [PR 5](https://github.com/eidolon1222/competition-and-purpose/pull/5) | Joint-outcome integration merged from [cc9cba7](https://github.com/eidolon1222/competition-and-purpose/commit/cc9cba7a288241125393b66af8bea496be2ce002). Its source branch continues to support PR 6. |
 | [Numbered CP140](https://github.com/eidolon1222/competition-and-purpose/commit/7fee5f7ed7478ad6576b1c4858199620c009bdc2) | The registered cash experiment is complete. Its predecessor and full 111-archive registry are pinned. [source CI](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48562949827) |
 | [PR 6](https://github.com/eidolon1222/competition-and-purpose/pull/6) | Main-based review built on PR 5. It adds a curated 15-entry registry, an independent owner-cash audit, and the [continuing-market theorem](continuing-market-receipt-bound.md). [hosted implementation checks](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48567281327) |
-| [supplier pilot](https://github.com/eidolon1222/competition-and-purpose/tree/research/supplier-linked-payment-pilot/studies/supplier_linkage) | Separately registered public acquisition, descriptive invoice timing and an audit of whether finance and subsequent output can be linked. |
+| [PR 7, supplier pilot](https://github.com/eidolon1222/competition-and-purpose/pull/7) | Separately registered public acquisition, descriptive invoice timing and an audit of whether finance and subsequent output can be linked. |
+| [Working-credit review](https://github.com/eidolon1222/competition-and-purpose/tree/research/funded-tender-input-credit) | New study based on [PR 6 at e612ae5](https://github.com/eidolon1222/competition-and-purpose/commit/e612ae5282075210595eba236938a4ce771aa225). [Result and controls](funded-input-credit.md) · [hosted results](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48589017278/job/149303407553) |
 
 ## Integration on 9 December 2026
 

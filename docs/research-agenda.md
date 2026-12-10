@@ -1,6 +1,6 @@
 # Research agenda: from a baseline to a defensible contribution
 
-The [current claim map](current-results.md#claim-and-evidence-map) follows average cash parity in CP124, final-tender choices through CP140, and the same-firm exclusion under regularly funded competition. Test the strategic premise by relaxing the first-receipt deadline with one budgeted form of finance. Record effects on both material and purpose tags before interpreting differential selection. [Conditional proof](continuing-market-receipt-bound.md) · [Next test](../prompts/post-entrant-receipts.md) · [Advisor agreement](advisory-protocol.md)
+The [current claim map](current-results.md#claim-and-evidence-map) follows average cash parity in CP124, final-tender choices through CP140, and the same-firm exclusion under regularly funded competition. One specific funded input contract preserved the exclusion for material founders even though late sales became feasible. Move the next funding decision before the tender award and account for competing kit purchases. [Funded-credit result](funded-input-credit.md) · [Next test](../prompts/post-funded-input-credit.md) · [Advisor agreement](advisory-protocol.md)
 
 The aim is to discover conditions under which competitive pressures make alternative purposes costly, irrelevant, compatible with growth, or sustainable through interaction. It is an open investigation. Neither defending nor refuting Land is an acceptance criterion.
 

@@ -1,9 +1,11 @@
 """Regression tests for the owner, lender and dated first-receipt comparison."""
 from fractions import Fraction
+import json
+from pathlib import Path
 import unittest
 
 from studies.funded_input_credit import Firm, Plan, clear_tender, legal_plans
-from studies.verify_funded_input_credit import founder_envelope
+from studies.verify_funded_input_credit import founder_envelope, verify
 
 
 class FundedInputCreditTests(unittest.TestCase):
@@ -75,3 +77,8 @@ class FundedInputCreditTests(unittest.TestCase):
                     self.assertNotIn(3, old)
                     self.assertIn(3, new)
                     self.assertEqual((material, costly, free), (1, 1, Fraction(27, 16)))
+
+    def test_exact_replay_matches_the_hosted_frozen_result(self):
+        path = Path(__file__).resolve().parents[1] / "studies" / "funded-input-credit-results.json"
+        expected = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual(verify(), expected)
