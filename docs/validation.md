@@ -988,3 +988,16 @@ The mandatory CP130 replay and the new final-tender support are reserved
 for the [execution prompt](../prompts/133-next-research-step.md). No new
 game search, empirical replay, Lean results or root simulator changes.
 The full existing core/CLI and Python/Lean archive gates remain in force.
+
+## CP134: responding terminal rival and value invariance
+
+The [analysis](continuing-tender-terminal-response.md) and
+[archive](../studies/archives/competition-purpose-cp134-terminal-response.zip)
+retain all 288 literal H3 histories, 40 exact matrix signatures and
+16 complete CP130 willingness controls. Eight focused Python checks,
+byte-exact literal replay and an independent arithmetic oracle check
+the dated source bridge, support, score continuity and H1 outer
+intervals. Eight standalone Lean 4.19.0 declarations verify local
+arithmetic and monotonicity only. Run `python studies/verify.py python`
+and `python studies/verify.py lean`. No new core implementation, data,
+endogenous earlier rivalry or recurring survival estimate.

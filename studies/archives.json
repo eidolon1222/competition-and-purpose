@@ -1171,5 +1171,16 @@
     "sha256": "ccde2fde4a87e1ffc63f85319c6fe819bbed361e81137abee19ad6d8a31f8d64",
     "theorems": 8,
     "title": "bounded-own-continuation-value"
+  },
+  {
+    "archive": "competition-purpose-cp134-terminal-response.zip",
+    "bytes": 60665,
+    "lean_audit": "TerminalResponseBoundsAudit",
+    "lean_source": "TerminalResponseBounds",
+    "prompt_member": "prompts/134-next-research-step.md",
+    "run": "134",
+    "sha256": "ed87ad203af03017d4309115057d0ac2e86d4cc993221042001a3fd507f0b066",
+    "theorems": 8,
+    "title": "responsive-terminal-continuation-validation"
   }
 ]

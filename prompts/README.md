@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 133: execute the registered final-tender response validation](133-next-research-step.md).
+**Latest:** [Prompt 134: register one post-tender charge](134-next-research-step.md).
+
+**Completed final-tender response:** [CP134: unchanged supported value](../docs/continuing-tender-terminal-response.md). [Prompt 133](133-next-research-step.md) was completed at the registered H3 endpoint; the same-endpoint expansion stopped.
 
 **Completed prospective registration:** [CP133: terminal rival response](../docs/continuing-tender-terminal-response-design.md). [Prompt 132](132-next-research-step.md) was completed at the design stage, before any new response matrix.
 
