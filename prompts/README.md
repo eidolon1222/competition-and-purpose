@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 131: price the liquidity option against a held rival policy](131-next-research-step.md).
+**Latest:** [Prompt 132: let the final rival respond without assuming equilibrium selection](132-next-research-step.md).
+
+**Completed bounded best response:** [CP132: continuation value](../docs/continuing-tender-continuation-value.md). [Prompt 131](131-next-research-step.md) was completed against held rivals, not as a mutually strategic market.
 
 **Completed matched continuation:** [CP131: the next funded bid](../docs/continuing-tender-matched-liquidity.md). [Prompt 130](130-next-research-step.md) was completed as a held-path feasibility comparison, not a continuation strategy solution.
 

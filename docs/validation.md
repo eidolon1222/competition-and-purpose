@@ -965,3 +965,15 @@ registered comparison. `python studies/verify.py python` and
 `python studies/verify.py lean` verify the full archive integrity,
 byte-exact replay and theorem coverage. No wider strategy or empirical
 claim was added.
+
+## CP132: bounded own continuation value
+
+The [own-best-response comparison](continuing-tender-continuation-value.md)
+and [archive](../studies/archives/competition-purpose-cp132-continuation-value.zip)
+lock the exact CP127 ledger and CP131 H1 starting rows. Seven focused
+Python checks, a separate arithmetic oracle of the 48 comparisons and
+complete finite menu counts, and eight standalone Lean 4.19.0
+arithmetic audits verify the registered score envelopes and cutoffs.
+`python studies/verify.py python` and `python studies/verify.py lean`
+check the archive and repeat the registered tests. No responding-rival
+strategy, recurrent hazard or empirical estimate was supplied.

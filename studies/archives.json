@@ -1160,5 +1160,16 @@
     "sha256": "1d746212cc27b5e79d658b9507a18b5db6665eb2d860a483fccacbb09ead7da6",
     "theorems": 8,
     "title": "matched-continuing-tender-liquidity"
+  },
+  {
+    "archive": "competition-purpose-cp132-continuation-value.zip",
+    "bytes": 31632,
+    "lean_audit": "HeldContinuationValueAudit",
+    "lean_source": "HeldContinuationValue",
+    "prompt_member": "prompts/132-next-research-step.md",
+    "run": "132",
+    "sha256": "ccde2fde4a87e1ffc63f85319c6fe819bbed361e81137abee19ad6d8a31f8d64",
+    "theorems": 8,
+    "title": "bounded-own-continuation-value"
   }
 ]
