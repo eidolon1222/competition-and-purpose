@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 129: check whether the final rival's floor is self-supporting](129-next-research-step.md).
+**Latest:** [Prompt 130: test what the neutral seller's sacrificed cash can buy](130-next-research-step.md).
+
+**Completed terminal pure-response check:** [CP130: floor support in the last tender](../docs/continuing-tender-terminal-support.md). [Prompt 129](129-next-research-step.md) was completed in two held liquidity states, not as a solution of the continuing game.
 
 **Completed finite response screen:** [CP129: when a funded challenger prefers the floor](../docs/continuing-tender-floor-screen.md). [Prompt 128](128-next-research-step.md) was completed with a conditional price reversal, not a market equilibrium.
 

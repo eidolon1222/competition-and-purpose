@@ -1138,5 +1138,16 @@
     "sha256": "5d457747dfcf6a1acf3b6f9f4579395f0096431428431daa06714f49458a0813",
     "theorems": 8,
     "title": "finite-continuing-tender-floor-screen"
+  },
+  {
+    "archive": "competition-purpose-cp130-terminal-support.zip",
+    "bytes": 29083,
+    "lean_audit": "TerminalFloorSupportAudit",
+    "lean_source": "TerminalFloorSupport",
+    "prompt_member": "prompts/130-next-research-step.md",
+    "run": "130",
+    "sha256": "7d440d491d7fd96e73e18e6b4db3e19923ad309e28dc8b2f07e38ad26e61a71e",
+    "theorems": 8,
+    "title": "terminal-tender-pure-floor-support"
   }
 ]

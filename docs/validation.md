@@ -934,3 +934,20 @@ report, oracle, and proof results are pinned. Run
 `python studies/verify.py python` and `python studies/verify.py lean`.
 No new core model, strategic rival solve, infinite-horizon coverage,
 live data, or empirical inference.
+
+## CP130 terminal two-bidder pure supports
+
+[CP130](continuing-tender-terminal-support.md) and its
+[archive](../studies/archives/competition-purpose-cp130-terminal-support.zip)
+retain all 16 willing arms and four terminal no-order controls,
+2,136 attempted pairs, 1,448 legal pairs, 1,736 tickets, 3,256 work
+dispositions and 56 willing pure openings under each scoring rule.
+Seven focused Python checks and an independent checker verify
+the execution choices, exact expected score matrices, all pure
+mutual best responses and the cash-versus-payout distinctions.
+Eight standalone Lean 4.19.0 declarations audit selected cash,
+capacity and continuation-score arithmetic. The replay verifies
+CP127/129 archive pins, exact CP127 ledger source, and CP126 inputs.
+Reproduce with `python studies/verify.py python` and
+`python studies/verify.py lean`. The core implementation, empirical
+inputs, and complete continuing-game coverage are unchanged.
