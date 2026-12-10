@@ -1127,5 +1127,16 @@
     "sha256": "1c41ecd75895c4a9c2718cea248b1e13970ff9a1cacf0c454a88d3902a199e3f",
     "theorems": 7,
     "title": "regular-calendar-cycle-margin"
+  },
+  {
+    "archive": "competition-purpose-cp129-floor-screen.zip",
+    "bytes": 24152,
+    "lean_audit": "FloorBidScreenAudit",
+    "lean_source": "FloorBidScreen",
+    "prompt_member": "prompts/129-next-research-step.md",
+    "run": "129",
+    "sha256": "5d457747dfcf6a1acf3b6f9f4579395f0096431428431daa06714f49458a0813",
+    "theorems": 8,
+    "title": "finite-continuing-tender-floor-screen"
   }
 ]

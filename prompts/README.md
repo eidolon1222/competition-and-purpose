@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 128: screen rival floor bids before a continuing-market solver](128-next-research-step.md).
+**Latest:** [Prompt 129: check whether the final rival's floor is self-supporting](129-next-research-step.md).
+
+**Completed finite response screen:** [CP129: when a funded challenger prefers the floor](../docs/continuing-tender-floor-screen.md). [Prompt 128](128-next-research-step.md) was completed with a conditional price reversal, not a market equilibrium.
 
 **Completed analytical bound:** [CP128: cycle cash, floor pricing and costly add-ons](../docs/continuing-tender-cycle-margin.md). [Prompt 127](127-next-research-step.md) was completed at the conditional accounting and no-go stage; no equilibrium search was run.
 

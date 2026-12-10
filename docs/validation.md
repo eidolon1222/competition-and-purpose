@@ -917,3 +917,20 @@ strategic assumption. Reproduce via `python studies/verify.py python`
 and `python studies/verify.py lean`. The archive verifier also checks the
 frozen registration, parent CP127 archive pin and both exact readouts.
 No core model or empirical data changed; no equilibrium search ran.
+
+## CP129 finite rival-floor screen
+
+[CP129](continuing-tender-floor-screen.md) and its
+[archive](../studies/archives/competition-purpose-cp129-floor-screen.zip)
+retain all 16 arms and two no-order controls, with 190 opening plans,
+174 legal openings, 202 opening tickets, 314 execution/nonexecution
+branches, 600 low-date choices and 1,602 terminal ticket rows.
+Six focused Python checks and an independent checker verify the exact
+finite recourse; eight Lean 4.19.0 declarations audit the held
+cash/capacity arithmetic and the strict/equal floor threshold.
+The archive replays the CP127 physical ledger at its original source
+pin under the CP126 registration. Both prior archives and the new
+report, oracle, and proof results are pinned. Run
+`python studies/verify.py python` and `python studies/verify.py lean`.
+No new core model, strategic rival solve, infinite-horizon coverage,
+live data, or empirical inference.
