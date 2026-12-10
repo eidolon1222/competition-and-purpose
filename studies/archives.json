@@ -1215,5 +1215,16 @@
     "sha256": "831a0c4ddf024a1433f74fb7b75eae33b4fb19c589a454b233f790d1966bba45",
     "theorems": 8,
     "title": "symmetric-final-owner-cash"
+  },
+  {
+    "archive": "competition-purpose-cp141-reported-cash.zip",
+    "bytes": 9095,
+    "lean_audit": "ReportingCashSeparationAudit",
+    "lean_source": "ReportingCashSeparation",
+    "prompt_member": "prompts/141-next-research-step.md",
+    "run": "141",
+    "sha256": "dc918040622c9a81ee3baccf1dd085cd5f76a920478a2958181ae5607d8ac10c",
+    "theorems": 4,
+    "title": "reporting-versus-usable-cash"
   }
 ]

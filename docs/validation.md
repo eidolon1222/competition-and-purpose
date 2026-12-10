@@ -1078,3 +1078,16 @@ check local accounting and ordering only. Reproduce with
 `python studies/verify.py python` and `python studies/verify.py lean`.
 The core model, feasible physical histories, and empirical evidence
 are unchanged. [Next prompt](../prompts/140-next-research-step.md).
+
+## CP141: observed payment and spendable cash are distinct
+
+[Source decision](progress-finance-observation.md) and
+[archive](../studies/archives/competition-purpose-cp141-reported-cash.zip)
+separate the indexed DoD review, unavailable original byte pin, and
+the separately verified UK reporting comparator. Five focused Python
+checks, exact synthetic byte replay, and four standalone Lean 4.19.0
+declarations audit only the specified measurement projection. The
+archive contains no contractor microdata and no reconstructed DoD
+totals. Reproduce with `python studies/verify.py python` and
+`python studies/verify.py lean`. No core model, strategic or new
+empirical outcome estimate. [Next prompt](../prompts/141-next-research-step.md).

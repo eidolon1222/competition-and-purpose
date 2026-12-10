@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 140: audit the finance-to-receipt observation boundary](140-next-research-step.md).
+**Latest:** [Prompt 141: check one contract-specific public receipt schema or stop](141-next-research-step.md).
+
+**Completed source decision:** [CP141: reported payment and usable cash](../docs/progress-finance-observation.md). [Prompt 140](140-next-research-step.md) closed without an Appendix J calibration or a new game.
 
 **Completed strategic comparison:** [CP140: symmetric owner-cash tiebreak](../docs/continuing-tender-owner-cash.md). [Prompt 139](139-next-research-step.md) was completed at the fixed H4 endpoint.
 
