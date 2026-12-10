@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 139: execute the locked final-tender cash tiebreak](139-next-research-step.md).
+**Latest:** [Prompt 140: audit the finance-to-receipt observation boundary](140-next-research-step.md).
+
+**Completed strategic comparison:** [CP140: symmetric owner-cash tiebreak](../docs/continuing-tender-owner-cash.md). [Prompt 139](139-next-research-step.md) was completed at the fixed H4 endpoint.
 
 **Completed prospective registration:** [CP139: symmetric owner-cash tiebreak](../docs/continuing-tender-owner-cash-design.md). [Prompt 138](138-next-research-step.md) was completed at design; no new H4 correspondence was solved.
 

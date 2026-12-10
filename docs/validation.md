@@ -1064,3 +1064,17 @@ CP138 legacy replay and its standalone Lean audits are unchanged.
 There is no new response solve, support count, Lean statement or
 empirical result. Existing full core/CLI and archive replay/audit
 gates remain in force. [Execution prompt](../prompts/139-next-research-step.md).
+
+## CP140: exact final-tender cash tiebreak
+
+[Result](continuing-tender-owner-cash.md) and
+[archive](../studies/archives/competition-purpose-cp140-owner-cash.zip)
+preserve CP139's lock. Seven focused Python checks, a source-paired
+production replay and a non-importing full arithmetic oracle check
+the 42-byte cells, raw ranks, both cash-component digests, exact
+joint payoffs and held D ties. Both CP138 placebo outcomes and
+all prior control digests are retained. Eight Lean 4.19.0 declarations
+check local accounting and ordering only. Reproduce with
+`python studies/verify.py python` and `python studies/verify.py lean`.
+The core model, feasible physical histories, and empirical evidence
+are unchanged. [Next prompt](../prompts/140-next-research-step.md).

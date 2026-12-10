@@ -1204,5 +1204,16 @@
     "sha256": "474177f4d0dd2b45af87db0c320c4c817bd67b5a2a95f43ddb85410200a21e7f",
     "theorems": 8,
     "title": "late-capacity-terminal-response"
+  },
+  {
+    "archive": "competition-purpose-cp140-owner-cash.zip",
+    "bytes": 52714,
+    "lean_audit": "OwnerCashArithmeticAudit",
+    "lean_source": "OwnerCashArithmetic",
+    "prompt_member": "prompts/140-next-research-step.md",
+    "run": "140",
+    "sha256": "831a0c4ddf024a1433f74fb7b75eae33b4fb19c589a454b233f790d1966bba45",
+    "theorems": 8,
+    "title": "symmetric-final-owner-cash"
   }
 ]
