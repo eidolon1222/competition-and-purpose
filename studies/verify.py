@@ -769,17 +769,36 @@ def lean_checks(item, dst, env):
     print(f"CP{item['run']}: {len(expected)} standalone Lean declarations audited", flush=True)
 
 
+def archive_shards(registry):
+    """Split the ordered registry at CP062 without an independent coverage list."""
+    ids = [row["run"] for row in registry]
+    require(ids.count("062") == 1, "Expected exactly one CP062 shard boundary")
+    i = ids.index("062") + 1
+    require(1 < i < len(ids), "Empty or invalid archive shard")
+    return {"early": registry[:i], "late": registry[i:]}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
-    mode = parser.parse_args().mode
+    parser.add_argument("--archive-shard", choices=("early", "late"),
+                        help="run one exhaustive partition in Python mode only")
+    args = parser.parse_args()
+    mode = args.mode
+    if args.archive_shard and mode != "python":
+        parser.error("--archive-shard requires python mode")
     registry = json.loads((HERE / "archives.json").read_bytes())
-    if mode == "python":
-        print(run([PY, "verify.py"], HERE / "dfe-spot-check", os.environ).decode().strip(), flush=True)
     require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141"],
             "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, and CP141 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
+    selected = archive_shards(registry)[args.archive_shard] if args.archive_shard else registry
+    if mode == "python" and args.archive_shard != "late":
+        print(run([PY, "verify.py"], HERE / "dfe-spot-check", os.environ).decode().strip(), flush=True)
+    if args.archive_shard:
+        print(f"Python archive shard {args.archive_shard}: "
+              f"{len(selected)} entries, CP{selected[0]['run']} through CP{selected[-1]['run']}.",
+              flush=True)
     # Extracted studies run outside formal/, so Elan cannot discover its
     # lean-toolchain by walking parent directories. Pin that same version
     # explicitly for every subprocess without modifying any user default.
@@ -787,7 +806,7 @@ def main():
         lean_env = os.environ | {"ELAN_TOOLCHAIN": LEAN_TOOLCHAIN.read_text().strip()}
         require(b"version 4.19.0," in run(["lean", "--version"], ROOT, lean_env), "Lean 4.19.0 required")
     with tempfile.TemporaryDirectory() as work:
-        for item in registry:
+        for item in selected:
             n = item["run"]
             dst = Path(work) / n
             dst.mkdir()
@@ -799,7 +818,7 @@ def main():
                 python_checks(n, dst)
             elif mode == "lean":
                 lean_checks(item, dst, lean_env)
-    print(f"All {len(registry)} exact archive pins and registered {mode} checks passed.")
+    print(f"All {len(selected)} exact archive pins and registered {mode} checks passed.")
 
 
 if __name__ == "__main__":

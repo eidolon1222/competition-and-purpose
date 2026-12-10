@@ -5,6 +5,44 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## Hosted archive partitions (10 December 2026)
+
+The [DfE push](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48586904761)
+and its retry reached the 15-minute archive limit despite printing the
+replay completion marker. The retry printed that all 112 archive checks
+passed and then recorded cancellation in the same second. The dependent
+core Python job correctly refused to run after cancellation. That commit
+is published, but its original hosted workflow did not pass.
+
+On the numbered branch the existing workflow now runs two independently
+bounded archive jobs. `python_archives` checks CP009 through CP062 (54
+entries), including the CP009 reverse-patch witness and the separate DfE
+source replay. `python_archives_late` checks the other 58 entries starting
+at CP063, with the same per-archive validation. Both check the full registry
+identity before selecting their disjoint portion; the partition uses one
+ordered registry, not two independently maintained lists. The core Python
+job requires an explicit success from **both**. A missing, failed, skipped,
+or cancelled job is not a pass. Neither job has a longer timeout or
+ignores an error. The workflow retains its existing triggers and access.
+
+```sh
+python3 studies/verify.py manifest
+python3 studies/verify.py python --archive-shard early
+python3 studies/verify.py python --archive-shard late
+python3 studies/verify.py python  # original complete command remains available
+python3 formal/verify.py
+python3 studies/verify.py lean
+```
+
+The local regression checks the real nonoverlapping registry partition and
+rejects invalid shards or partial manifest/Lean audits. The change is only
+about preserving verification under the runner limit. No archived result,
+source pin, proof, model setting, schedule, or integration branch changes.
+For the exact successor push, check both hosted archive job conclusions,
+the prerequisite step and unchanged core Python checks, and the unchanged
+Lean job. Local elapsed times do not guarantee future runner times.
+The [post-DfE continuation](../prompts/post-dfe-spot-check.md) stays in place.
+
 ## Hosted check scheduling (9 December 2026)
 
 In the first attempts for [CP117](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48314471436)

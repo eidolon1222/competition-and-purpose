@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   python:
-    needs: python_archives
+    needs: [python_archives, python_archives_late]
     # A failed or skipped archive replay must not become a skipped combined check.
     if: ${{ always() }}
     runs-on: ubuntu-latest
@@ -18,10 +18,12 @@ jobs:
     steps:
       - name: Require successful archived Python replay
         env:
-          ARCHIVE_RESULT: ${{ needs.python_archives.result }}
+          ARCHIVE_EARLY_RESULT: ${{ needs.python_archives.result }}
+          ARCHIVE_LATE_RESULT: ${{ needs.python_archives_late.result }}
         run: |
-          if [ "$ARCHIVE_RESULT" != success ]; then
-            printf 'Archived Python replay must succeed (got: %s).\n' "$ARCHIVE_RESULT" >&2
+          if [ "$ARCHIVE_EARLY_RESULT" != success ] || [ "$ARCHIVE_LATE_RESULT" != success ]; then
+            printf 'Both archived Python replays must succeed (early: %s; late: %s).\n' \
+              "$ARCHIVE_EARLY_RESULT" "$ARCHIVE_LATE_RESULT" >&2
             exit 1
           fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -61,7 +63,7 @@ jobs:
 
   python_archives:
     runs-on: ubuntu-latest
-    # The complete archive replay gets its own bounded runtime.
+    # CP009–CP062 and the independent DfE replay.
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -71,7 +73,21 @@ jobs:
         with:
           python-version: '3.11'
       - name: Check published study archive integrity and reproduce exact Python results
-        run: python studies/verify.py python
+        run: python studies/verify.py python --archive-shard early
+
+  python_archives_late:
+    runs-on: ubuntu-latest
+    # The complete remainder of the same registry.
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
+      - name: Check published study archive integrity and reproduce exact Python results
+        run: python studies/verify.py python --archive-shard late
 
   lean:
     runs-on: ubuntu-latest
