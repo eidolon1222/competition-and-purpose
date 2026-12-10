@@ -977,3 +977,14 @@ arithmetic audits verify the registered score envelopes and cutoffs.
 `python studies/verify.py python` and `python studies/verify.py lean`
 check the archive and repeat the registered tests. No responding-rival
 strategy, recurrent hazard or empirical estimate was supplied.
+
+## CP133: final-tender rival response registration
+
+The [design](continuing-tender-terminal-response-design.md) and
+[machine lock](../configs/continuing-tender-terminal-response.json) pin
+CP127/130/131/132 before new outcomes. Four focused registration checks
+cover exact bytes, structural bounds and inherited menu/scoring semantics.
+The mandatory CP130 replay and the new final-tender support are reserved
+for the [execution prompt](../prompts/133-next-research-step.md). No new
+game search, empirical replay, Lean results or root simulator changes.
+The full existing core/CLI and Python/Lean archive gates remain in force.

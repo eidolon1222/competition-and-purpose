@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prompt 132: let the final rival respond without assuming equilibrium selection](132-next-research-step.md).
+**Latest:** [Prompt 133: execute the registered final-tender response validation](133-next-research-step.md).
+
+**Completed prospective registration:** [CP133: terminal rival response](../docs/continuing-tender-terminal-response-design.md). [Prompt 132](132-next-research-step.md) was completed at the design stage, before any new response matrix.
 
 **Completed bounded best response:** [CP132: continuation value](../docs/continuing-tender-continuation-value.md). [Prompt 131](131-next-research-step.md) was completed against held rivals, not as a mutually strategic market.
 
