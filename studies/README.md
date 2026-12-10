@@ -1049,3 +1049,12 @@ or equilibrium selection.
 
 Separates strict pure filing from two fixed work tie rules; preserves
 all null comparisons and same-path parity checks.
+
+## CP142: fixed-floor exit timing
+
+The [CP142 archive](archives/competition-purpose-cp142-floor-exit-timing.zip)
+contains two independent exact solutions for 32 cells, 2,480 pinned ledger
+branch replays, seven Lean audit entries, and all reported ties. See the
+[report](../docs/floor-offer-exit-timing.md) and
+[next prompt](../prompts/142-next-research-step.md). The archive belongs
+to the late Python shard; full mode still replays the full registry.

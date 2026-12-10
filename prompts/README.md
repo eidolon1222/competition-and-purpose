@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Continue after the DfE public-data stop](post-dfe-spot-check.md).
+**Latest:** [Test one fixed genuine-premium comparison](142-next-research-step.md).
+
+**Completed timing comparison:** [CP142: fixed-floor relative exit timing](../docs/floor-offer-exit-timing.md) completes the first nonoverlapping step in the [post-DfE continuation](post-dfe-spot-check.md).
 
 **Completed source check:** [DfE contract payment spot checks](../docs/dfe-payment-spot-check.md). [Prompt 141](141-next-research-step.md) found the prime-contract key but no invoice-to-receipt or later-output link.
 

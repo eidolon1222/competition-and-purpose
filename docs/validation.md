@@ -1138,3 +1138,17 @@ archive contains no contractor microdata and no reconstructed DoD
 totals. Reproduce with `python studies/verify.py python` and
 `python studies/verify.py lean`. No core model, strategic or new
 empirical outcome estimate. [Next prompt](../prompts/141-next-research-step.md).
+
+## CP142: exit timing under fixed floor offers (10 December 2026)
+
+The [new archive](../studies/archives/competition-purpose-cp142-floor-exit-timing.zip)
+adds a 59th entry to the late shard (113 total, early boundary unchanged).
+Five focused Python tests and exact main/independent/CP127 projection
+replays check all values, supports, intervals and 2,480 ledger branches.
+Seven standalone Lean 4.19.0 declarations compile with warnings as errors
+and allowed axioms. The prospective parameters and report are checked
+against the repository copies. Full local replay uses both Python shards,
+the unchanged core tests and CLI, and all archived Lean. The four hosted
+jobs must pass on the pushed SHA; no replay substitutes a historic CI
+result or claims an equilibrium. [Exact scope](floor-offer-exit-timing.md)
+and [follow-on protocol](../prompts/142-next-research-step.md).

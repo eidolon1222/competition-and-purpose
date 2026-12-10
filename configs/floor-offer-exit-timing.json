@@ -1,0 +1,22 @@
+{
+  "study": "CP142; comparative exit timing in a fixed floor-offer stress test",
+  "predecessor": "5349a45923d656b01c8b920ac011615b8b40f952",
+  "work_exclusion": "e612ae5282075210595eba236938a4ce771aa225",
+  "work_funded_credit": "7e3a128ece585357686272426d273f55c9a06117",
+  "calendar": ["H1", "H2", "H3", "L"],
+  "initial_phases": [0, 1, 2, 3],
+  "tag_seed": 3,
+  "horizon": 32,
+  "readout_dates": [2, 8, 32],
+  "caps": [4, 8],
+  "addon_costs": [0, 1],
+  "weights": [0, 3],
+  "discount": "3/4",
+  "entrant": "One fresh founder arrives each date as in CP126. At L remains outside. At H buys a kit, offers base at 3 and completes if selected. All previously active untagged founders withdraw (and pay that period's common charge) before offers on their second date. They cannot return. No claim that this is a best response.",
+  "tag_actions": "Full CP126 own menu. Withdraw, idle with/without financeable kit; at H financeable combinations of kit/no kit, 3/4 bid, base/add-on and complete or fail if selected. No credit, no salvage. A funded 4 loses to the floor; failure at 3 does not cause reoffer. All tag choices identical for both motives.",
+  "objective": "Lexicographic (discounted financed capacity + weight times own paid add-ons, discounted actual owner withdrawals/sweeps). Common seed is a sunk constant. No terminal liquidation or hidden cash at date 32.",
+  "readouts": "Among all objective-optimal pure contingent policies (pointwise bounds also contain randomized ties), separately attain minimum and maximum P(tag alive at close 2, 8, 32) and discounted paid add-ons. Store optimal root actions, top score and owner score. No cross-policy joint or pathwise ranking. Retain all 32 cells, tie endpoints and unfavorable readings.",
+  "strongest_objection": "The stipulated fresh floor and voluntary later withdrawal are restrictive; this is a tag best response, not entrant equilibrium or a derived market-wide hazard. The continuation horizon truncates payoffs. Free add-ons are a diagnostic, not costly evidence.",
+  "budgets": "At most 16 environments before motives, 32 dates times at most 18 live cash/kit states plus dead, 19 local choices per state and two outcomes; fewer than 400000 one-step rows. Local focused <=120 s; bounded 810 s archive gate and <=1.6 MB zip. Stop rather than filling missing support if same-menu transition proof or independent replay fails.",
+  "coordination": "Numbered Dot branch only. Leave Work PR6/7/8, main, consolidation and pre-award kit finance alone. No additional public aggregate search or empirical fit."
+}

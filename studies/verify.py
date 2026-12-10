@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "142": [],  # replay commands and byte comparison are kept together below
     "141": [],  # replay commands and byte comparison are kept together below
     "140": [],  # replay commands and byte comparisons are kept together below
     "138": [],  # replay commands and byte comparisons are kept together below
@@ -189,7 +190,7 @@ def unpack(item, dst):
                     "CP100 registered archive budget exceeded")
         if item["run"] == "102":
             require(len(infos) <= 38, "CP102 registered member budget exceeded")
-        if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141"}:
+        if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
         if item["run"] == "104":
@@ -230,6 +231,19 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
+    if n == "142":
+        name = "docs/floor-offer-exit-timing.md"
+        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP142 result document drift")
+        require((dst/"REGISTRATION.json").read_bytes() ==
+                (ROOT/"configs/floor-offer-exit-timing.json").read_bytes(), "CP142 registration drift")
+        run([PY, "-m", "unittest", "-v", "test_timing142.py"], dst, env)
+        actual = run([PY, "timing142.py"], dst, env)
+        oracle = run([PY, "oracle142.py", "--lock", "REGISTRATION.json"], dst, env)
+        ledger = run([PY, "check_ledger142.py", str(ROOT)], dst, env)
+        require(actual == (dst/"REPORT.json").read_bytes(), "CP142 timing report drift")
+        require(oracle == (dst/"ORACLE.json").read_bytes(), "CP142 independent oracle drift")
+        require(ledger == (dst/"LEDGER-CHECK.json").read_bytes(), "CP142 ledger projection drift")
+        run([PY, "compare142.py"], dst, env)
     if n == "141":
         name = "docs/progress-finance-observation.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP141 result document drift")
@@ -788,8 +802,8 @@ def main():
     if args.archive_shard and mode != "python":
         parser.error("--archive-shard requires python mode")
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, and CP141 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, and CP142 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     selected = archive_shards(registry)[args.archive_shard] if args.archive_shard else registry

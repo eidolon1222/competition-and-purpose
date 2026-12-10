@@ -1226,5 +1226,16 @@
     "sha256": "dc918040622c9a81ee3baccf1dd085cd5f76a920478a2958181ae5607d8ac10c",
     "theorems": 4,
     "title": "reporting-versus-usable-cash"
+  },
+  {
+    "archive": "competition-purpose-cp142-floor-exit-timing.zip",
+    "bytes": 21155,
+    "lean_audit": "FloorTimingAudit",
+    "lean_source": "FloorTiming",
+    "prompt_member": "prompts/142-next-research-step.md",
+    "run": "142",
+    "sha256": "c016bb17b837ad577d97e2bc9f170e5b315a755d0ea578bc62857e4ac629a50e",
+    "theorems": 7,
+    "title": "fixed-floor-relative-exit-timing"
   }
 ]
