@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Start with the [current research report](docs/current-results.md).** It follows the competition argument through the two identification studies, private filing, the one-policy cash and paid-purpose test, and the two-tender and payment evidence. The worked example shows how the seller ties cash on average yet falls behind on every paid add-on. [Historical synthesis through CP084](docs/research-synthesis.md) · [Source and integration status](docs/project-status.md)
+**Start with the [current research report](docs/current-results.md).** It follows the original argument from the identification studies to a regularly funded market with new entrants. A worked four-date budget explains why even a solvent seller with a premium order eventually exits under the specified rules. The report also separates this result from the final-tender cash sensitivity and the public invoice evidence. [Historical synthesis through CP084](docs/research-synthesis.md) · [Source and integration status](docs/project-status.md)
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Browse the [studies](studies/README.md) and [research agenda](docs/research-agenda.md), then read the [current research decision](prompts/post-joint-outcomes-review.md).
+5. Browse the [studies](studies/README.md) and [research agenda](docs/research-agenda.md), then read the [current research decision](prompts/post-entrant-receipts.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 
@@ -152,6 +152,6 @@ This foundation was developed with AI assistance. The owner should understand an
 
 The primary reading is Land's *Against Orthogonality* (2013), considered alongside the orthogonality and instrumental-convergence literature. See the [annotated bibliography](bibliography/README.md) for source links and limitations.
 
-The [current claim map](docs/current-results.md#claim-and-evidence-map) explains the remaining question about sustained competition and funded entry. The [prompt index](prompts/README.md) identifies the next decision.
+The [current claim map](docs/current-results.md#claim-and-evidence-map) records the model-specific exclusion and the remaining questions about financing, relative survival and real supplier outcomes. The [prompt index](prompts/README.md) tracks the next experiments.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. No publication license has been selected for this initial research draft.
