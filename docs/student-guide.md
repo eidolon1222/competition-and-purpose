@@ -2,6 +2,8 @@
 
 If a vendor earns the same average cash as its rival, can it still fall behind every time it delivers the extra service it cares about? Yes. It can make the money back on the orders where it delivers only the base service. The [two-row worked example](current-results.md#one-seller-one-policy-two-credit-states) follows the money and shows why a one-order average tells us little about staying in business. This guide introduces the original models. [Research synthesis](research-synthesis.md) · [Project status](project-status.md)
 
+A second question follows the same seller for as long as it stays open. Suppose it has 3 in the till and owes 1 on each of four dates. Two newcomers each complete one of three funded orders. Even if the seller gets the remaining premium order and nets 2 from production, it ends with at most 3 + 2 − 4 = 1. The proof explains why strategic newcomers have a chance of forcing this outcome repeatedly. It also applies to a seller that never buys the extra service. [Worked market example](current-results.md#continuing-competition-through-cp140) · [Full proof](continuing-market-receipt-bound.md)
+
 ## What are we trying to find out?
 
 Imagine two organizations with the same initial resources. Both can invest in becoming more capable.
