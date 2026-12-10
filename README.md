@@ -4,7 +4,7 @@
 
 A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
 
-**Start with the [current research report](docs/current-results.md).** It follows the original argument from the identification studies to a regularly funded market with new entrants. A worked four-date budget explains why even a solvent seller with a premium order eventually exits under the specified rules. The report also separates this result from the final-tender cash sensitivity and the public invoice evidence. [Historical synthesis through CP084](docs/research-synthesis.md) · [Source and integration status](docs/project-status.md)
+**Start with the [current research report](docs/current-results.md).** A firm that waits twice can use a lender-funded kit to make a later sale and keep 3 cash. The same sale under input-only financing leaves zero. The choice of financing contract changes what competition can establish about eventual exit. [Worked example](docs/pre-award-equipment-credit.md) · [Historical synthesis through CP084](docs/research-synthesis.md) · [Source and integration status](docs/project-status.md)
 
 ## Start here
 
@@ -12,7 +12,7 @@ A student research project owned by [eidolon1222](https://github.com/eidolon1222
 2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
 3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
 4. Run the experiments below and compare their output with the equations.
-5. Browse the [studies](studies/README.md) and [research agenda](docs/research-agenda.md), then read the [current research decision](prompts/post-funded-input-credit.md).
+5. Browse the [studies](studies/README.md) and [research agenda](docs/research-agenda.md), then read the [current research decision](prompts/post-pre-award-equipment.md).
 
 The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
 

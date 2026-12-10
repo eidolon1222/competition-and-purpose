@@ -1,9 +1,10 @@
 from collections import Counter
+from fractions import Fraction
 import unittest
 
 from studies.equipment_credit_witnesses import witnesses
 from studies.funded_input_credit import Plan
-from studies.pre_award_equipment import EquipmentBank, Seller, allocations, menu, settle
+from studies.pre_award_equipment import EquipmentBank, Seller, allocations, capacity, menu, settle
 from studies.verify_pre_award_equipment import build, solve, verify_resolution
 
 
@@ -62,3 +63,26 @@ class EquipmentCreditTests(unittest.TestCase):
             result = solve(graph, root, weight)
             self.assertEqual(len(result["live"]), 2)
         self.assertEqual(counts["ledger"], counts["formula"])
+
+    def test_receipt_free_founder_can_exceed_both_input_only_payoff_bounds(self):
+        for second_demand in ("H", "L"):
+            for cost, weight, addon, discounted in ((1, 0, False, Fraction(9, 8)),
+                                                    (0, 3, True, Fraction(45, 16))):
+                with self.subTest(second_demand=second_demand, cost=cost):
+                    market = dict(cap=4, cost=cost, enabled=True)
+                    first = settle({"T": Seller(3), "R0": Seller(3)}, EquipmentBank(1),
+                                   {"T": Plan(), "R0": Plan(withdraw=True)}, demand="H",
+                                   founder=("T", True), **market)
+                    second = settle(first.firms, first.bank, {"T": Plan()}, demand=second_demand,
+                                    founder=("R1", False), **market)
+                    self.assertIsNone(first.sold)
+                    self.assertIsNone(second.sold)
+                    self.assertEqual(second.firms["T"], Seller(1))
+                    third = settle(dict(second.firms, R2=Seller(3)), second.bank,
+                                   {"T": Plan(bid=4, addon=addon), "R2": Plan(bid=4)},
+                                   demand="H", applicants=("T", "R2"), grant="T", selected="T",
+                                   founder=("R2", True), **market)
+                    self.assertEqual(third.firms["T"], Seller(3, 1, True))
+                    self.assertEqual(third.sold, "T")
+                    third_score = capacity(third.firms["T"]) + weight * third.addon
+                    self.assertEqual(Fraction(3, 4) ** 2 * third_score, discounted)

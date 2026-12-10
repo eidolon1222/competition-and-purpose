@@ -409,3 +409,7 @@ motivation comes from Land's
 and should be compared with Bostrom's separate claims about possible goals and
 instrumental convergence in
 [*The Superintelligent Will*](https://nickbostrom.com/superintelligentwill.pdf).
+
+## Financed equipment and missed payments
+
+A one-unit equipment loan breaks the input-only upper bound on the discounted value of two receipt-free opening dates. Under an infinite sequence of prescribed funded floor bids, the probability of exit over any five dates is at least 1/16 at cap 4 and over any nine dates at least 1/128 at cap 8. The proof uses the tag’s cash drain and fair tickets. Establishing analogous probabilities under optimizing rivals is open. [Argument and assumptions](pre-award-equipment-credit.md#what-happens-to-the-exit-argument) · [Local Lean lemmas](../formal/continuing_review/PreAwardEquipment.lean)
