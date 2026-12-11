@@ -1534,5 +1534,16 @@
     "sha256": "b85f023bd516df9c9fd461c2c0672df402c6daa08770617862c8dc166bdff5a0",
     "theorems": 8,
     "title": "endogenous-final-rival-local-waiting"
+  },
+  {
+    "archive": "competition-purpose-cp170-terminal-retained-cash.zip",
+    "bytes": 41067,
+    "lean_audit": "TerminalCashSensitivityAudit",
+    "lean_source": "TerminalCashSensitivity",
+    "prompt_member": "prompts/170-next-research-step.md",
+    "run": "170",
+    "sha256": "668a3900c0d035f1cbca62081a41bae2f1364a53c724ef426087ccad6d7d9bec",
+    "theorems": 8,
+    "title": "symmetric-terminal-retained-cash-sensitivity"
   }
 ]

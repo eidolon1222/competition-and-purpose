@@ -1535,3 +1535,19 @@ market solver. Run the study via `python3 studies/verify.py python
 --archive-shard recent` (CP161–169) and `python3 studies/verify.py lean`;
 the historical early/DfE and late Python lanes are unchanged. See
 [worked result and limitations](response-aware-waiting.md).
+
+## CP170: Symmetric terminal value of retained cash
+
+The [frozen registration](../configs/terminal-retained-cash.json)
+pins CP169, the CP168 literal bank and the earlier direct/affine sources.
+The native lane reproduces the full zero-weight CP169 local reports,
+variants and shared grids; it then scores all three seats from the
+same dated tickets at two nonzero weights and tests all off-path
+pure choices. Independent direct-wallet verification checks terminal
+support, the complete L masks and weighted ties, directions and dated
+outcomes. Seven focused tests include the material and purpose worked
+cases, the charged cash gate, and missing-H5 vs empty-L distinction.
+Eight Lean 4.19.0 declarations check local arithmetic, not the solver.
+Reproduce via `python3 studies/verify.py python --archive-shard recent`
+(CP161–170) and `python3 studies/verify.py lean`. The two historical
+Python lanes and DfE projection are unchanged. See [the worked result](terminal-retained-cash.md).

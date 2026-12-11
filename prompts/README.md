@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Stress-test the value of cash retained after the final tender](169-next-research-step.md).
+**Latest:** [Let the final seller choose in the dry arm](170-next-research-step.md).
+
+**Completed terminal cash sensitivity:** [CP170: what changes when retained cash counts?](../docs/terminal-retained-cash.md) executes [the CP169 continuation](169-next-research-step.md) on the same ledger.
 
 **Completed response-aware waiting:** [CP169: waiting before demand with a responding final rival](../docs/response-aware-waiting.md) executes [the CP168 continuation](168-next-research-step.md) on the same paid histories.
 

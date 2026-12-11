@@ -1,0 +1,117 @@
+{
+  "early_quote": 3,
+  "actual_recipient": "f2",
+  "early_profiles": [
+    "BB",
+    "BA"
+  ],
+  "charges": [
+    0,
+    1
+  ],
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "owner_weight": "4/5",
+  "low_profiles": [
+    [
+      "wait",
+      "wait"
+    ],
+    [
+      "wait",
+      "retire"
+    ],
+    [
+      "retire",
+      "wait"
+    ],
+    [
+      "retire",
+      "retire"
+    ]
+  ],
+  "final_quotes": [
+    3,
+    4
+  ],
+  "anchor_probabilities": [
+    "1/4",
+    "1/2",
+    "3/4"
+  ],
+  "discount": "3/4",
+  "domain": "0 < p < 1",
+  "laws": [
+    "held3",
+    "held4",
+    "responds"
+  ],
+  "study": "CP170: symmetric terminal value of retained cash",
+  "parent": "234968006b2ca0988fdac590841549faca4cfbdb",
+  "parent_tree": "8953486ac0f9fcc996c7696e2887fd8f4d0e41c8",
+  "pins": {
+    "165": {
+      "archive": "competition-purpose-cp165-h5-funding-probability.zip",
+      "sha256": "66d204f16bd46f347fe0a37f3c6e0f4e9a327ddcd597e1d10a19cbe64870ac3b",
+      "native": {
+        "oracle165.py": "44a9ac94eb2d782376c0f05f2ef37cb1aafb318d46aa43466bf11710bcbee4a2"
+      }
+    },
+    "166": {
+      "archive": "competition-purpose-cp166-local-funding-cutoffs.zip",
+      "sha256": "1f83d712bd5a9e66e685300d3ab93bc01edc9398f1be1f33d3282f2ea4c3a832",
+      "native": {
+        "oracle166.py": "91300fcf027a8e1c62bdbb73ba54343e0c311839080de01f03efe604f58805e0",
+        "cutoffs166.py": "31c13f29e082ac9803ea35439deb504d84375e358626becd41ed1fd4830ceab4",
+        "REGISTRATION-166.json": "bf659f6a9b2d1407f57ddf86e523c31a893125c579a8d18d7f5656ea0d824601"
+      }
+    },
+    "168": {
+      "archive": "competition-purpose-cp168-final-fresh-bid-response.zip",
+      "sha256": "645262b8ee6cde3d86a5e4351634814458e292d6bb08ce5476cf7dc21ce3939e",
+      "native": {
+        "oracle168.py": "91a2bda27a1660323127a8e75c0f7acb7566be61a99453acfef4883184fdbc5e",
+        "REPORT-168.json": "057662d62f60ada80e39bf289a1b8701f77c8a154b4e56ddef4064502aa24229",
+        "TRACE-168.jsonl": "bb6015af810310fc732afc6ab042302f50bb04516b4ca58600bcdc5b389825ca",
+        "TICKETS-168.jsonl": "41a201bd1b404d5af853fa33dda77a50808a6a0797ed9e0e1ed0f2d44e0fb3bc",
+        "ORACLE-168.json": "f5d25f69ea93338c1daad66572f842f4e8eb33a8403e9a0f18be64bd05e7b4a1"
+      }
+    },
+    "169": {
+      "archive": "competition-purpose-cp169-response-aware-waiting.zip",
+      "sha256": "b85f023bd516df9c9fd461c2c0672df402c6daa08770617862c8dc166bdff5a0",
+      "native": {
+        "oracle169.py": "c3adac9002dc1a74dd9b9c2f5ea297b2c78d1be6a5ede3876f990ef9b9b663ed",
+        "ORACLE-169.json": "d0b324a6a8bb33483e492e1593c2c31c0edb72bd0fde9ae14f54d92c4e139c9d",
+        "wait169.py": "0da88de34a601c62b19024837f26c5a5c5eadadd0188f04e8c1bf92ee09eefb2",
+        "REGISTRATION-169.json": "9d7ecd7e2bc8441df99bb0808cc246db4eb6b95c5bd795ac5c5e8b7701c457aa",
+        "REPORT-169.json": "502155d325242ad21184ce2d7efaa3f0f6ef9d902b29de61d9a21ec73dfda958",
+        "TRACE-169.jsonl": "ad2d3e60b966a71a68b5f11030197a905b2a3a380504a6a1e60ba8c68653940b",
+        "PROJECTION-169.json": "23b9c8a07021d4970afab702e06daacd1d3a0d436bfd2ebdfe672fbd3e2086a1"
+      }
+    }
+  },
+  "terminal_cash_weights": [
+    "0",
+    "1/4",
+    "4/5"
+  ],
+  "chronology": "Hold CP169's exact L and H5 histories, all three rival laws and physical menus. At H5 add eta times closing cash to every seller's objective, not to the physical bank, including the dry focal scores. Any cash recorded after withholding/retirement/default follows the literal bank; no new balances/payments. Keep L cash excluded from score (same payout and capacity as CP169). Dry fresh player remains held at wait. No other behavior added at H3 or H5.",
+  "procedure": "Reproduce CP169 at eta 0, including terminal support, all dated child variants, exact own and common roots and profile masks. Reoptimize all terminal seats as allowed by each funded law at all eta; check all pure dry/funded/L response sets and complete off-path selectors. Keep local roots/ties, all adjacent mids and three anchors; compare all laws and eta on one exact common grid per scenario. When a child has no pure support distinguish undefined L from an empty pure L response; preserve remaining child arms. Report every supported paid-work/cash/owner/receipt distinction, including worked changed and unchanged/null controls, without assigning frequency to selector counts.",
+  "strongest_objection": "The terminal cash coefficient is a stipulated linear utility weight, not a liquidation price or future competitive advantage. No lending, funding-odds identification, causal evidence, upstream H3 re-solve, mixed strategy or claim about Land.",
+  "ceilings": {
+    "new_native_bookings": 0,
+    "new_explicit_operations": 2000000,
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "seconds_per_validation_lane": 810
+  }
+}
