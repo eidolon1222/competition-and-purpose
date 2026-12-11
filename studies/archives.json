@@ -1336,5 +1336,16 @@
     "sha256": "59f7ccebc255e57b99311de013ce5a83223b0ee12bb582f3c183b236a5be7786",
     "theorems": 6,
     "title": "uncertain-demand-actual-owner-payout"
+  },
+  {
+    "archive": "competition-purpose-cp152-early-purpose-reoptimization.zip",
+    "bytes": 25426,
+    "lean_audit": "EarlierPurposeAudit",
+    "lean_source": "EarlierPurpose",
+    "prompt_member": "prompts/152-next-research-step.md",
+    "run": "152",
+    "sha256": "896374ce4c3b32f610a2617674987a305bdf14af48554ace7d3742f5f79a7be0",
+    "theorems": 6,
+    "title": "early-purpose-versus-later-liquidation"
   }
 ]

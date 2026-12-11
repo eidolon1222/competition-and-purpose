@@ -1,0 +1,71 @@
+{
+  "anchors": {
+    "extra": "Add to each case own H3 equality from predeclared candidate threshold, and exactly \u00b11/100 if nonnegative; all rational, preserve equality cases.",
+    "lambda": [
+      "0",
+      "1/4",
+      "3/8",
+      "1/2",
+      "2/3",
+      "3/4",
+      "1",
+      "4/3",
+      "3/2",
+      "2"
+    ],
+    "p": [
+      "0",
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+    ]
+  },
+  "archives": {
+    "127": [
+      "competition-purpose-cp127-continuing-tender-ledger.zip",
+      "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"
+    ],
+    "146": [
+      "competition-purpose-cp146-incumbent-reentry.zip",
+      "024dffc474fbd76278461befafa654e6c037f913a08f21383ff2b28300aa1562"
+    ],
+    "147": [
+      "competition-purpose-cp147-h3-return-reversal.zip",
+      "2b3e1d2716acc458bf69c00150b23b1180a068b601064a93f83f0db56785b999"
+    ],
+    "148": [
+      "competition-purpose-cp148-h3-founder-response.zip",
+      "30240b5d064769028eb4fde165816d3531fcac0fe1a22b93c0f85f9e772a99e6"
+    ],
+    "149": [
+      "competition-purpose-cp149-h3-mutual-response.zip",
+      "55dd9578353dbaaaf8ff216d474d49cec0e9fb114f38ea0f83086c563e4fe644"
+    ],
+    "150": [
+      "competition-purpose-cp150-next-funded-tender.zip",
+      "e83e769699c8004207c463c8f46c58c9f31438939015d16436553fb85d706f62"
+    ],
+    "151": [
+      "competition-purpose-cp151-uncertain-tender-payout.zip",
+      "59f7ccebc255e57b99311de013ce5a83223b0ee12bb582f3c183b236a5be7786"
+    ]
+  },
+  "candidate_boundary": "Preregistered arithmetic candidates, not assumed results: material H3 floor/base vs immediate exit threshold (56+27p)/(108+36p), costly-purpose H3 floor/add vs exit threshold 4/3. Test full menus and actual ledger first. Publish full-domain formulas only if exact fixed-action continuation and slope/envelope dominance prove no missed crossing for both weights; otherwise report only verified finite anchors. Test \u03bb0 p0/p1 CP151 continuation parity and both receipt and no-receipt outcomes.",
+  "ceilings": {
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "focused_seconds": 25,
+    "max_book_calls": 2500,
+    "max_h3_pairs": 50
+  },
+  "future_information": "At L, choose wait or retire if f2 still active, otherwise only administrative inactive. F4 declines and other survivors wait. Common p for H5 funded tender known at H3 and L, realization not seen on either; H5 reveal then optimize full common CP150/151 menu where legal. Fixed new f5 seed/floor/base when funded or waits if dry, other survivors wait. Inactive original f2 cannot bid. Cash values exclude retained cash and use actual owner distributions.",
+  "h3_deviation": "At H3 f1 and f3 hold kit/floor/base, incumbent out. Open full f2 matched menu: all affordable H3 floor3/premium4, base/add-on and selected failure, wait and withdraw; no second kit while first is usable. Equal tickets, actual paid recipient, selected f2 failure refunds without reaward. Keep each literal path, including rival payments and f2 selected but unpaid. Record H3 close and actual owner payout. No mutual re-solve.",
+  "held_H1_H2": "Exactly two CP151 held H1 incumbent declarations along actual H1 paid f1 base/floor and H2 paid f2 base/floor, equal H2 physical opening. F2 starts H3 with 3 cash and last kit date. No reoptimization earlier, credit, or Work-owned experiment.",
+  "objectives": "Use K + w times own paid add-on + \u03bb times own cash distribution each date, w=0 or3, \u03bb\u22650. Discount L and H5 recursively 3/4. Use exactly the same physical H3 menus and demand distributions across weights. Rank all primary supports, ties retained. Report the CP151 inherited L boundaries on the fixed H3 base/add actions before reoptimizing. No private tiebreak implied at \u03bb=0.",
+  "parent": "d8af65c954a8dfff35bdcddd957ec4445afc4631",
+  "parent_tree": "734464fd8e0c3d49686801ea834e1b8d12e7009a",
+  "registered_utc": "2026-12-11T00:15:29Z",
+  "strongest_objection": "This expands one named entrant only. Prior play, rival policies and p/\u03bb are held. Price 4 cannot win when competitors underbid it. Re-shaping the cash objective is an assumption, and bidding for a paid add-on followed by retirement is not sustained purpose, an equilibrium or a real-world exit forecast.",
+  "study": "CP152: does an earlier costly add-on survive anticipating the cash tradeoff?"
+}

@@ -1261,3 +1261,15 @@ on the 12 threshold loci and 572 exact regression cells, and six
 audited Lean 4.19.0 declarations verify the stated arithmetic
 and coverage; no empirical parameter or earlier policy solve.
 [Next task](../prompts/151-next-research-step.md).
+
+## CP152: earlier costly work and subsequent retirement (11 December 2026)
+
+[Result](early-purpose-reoptimization.md) and
+[archive](../studies/archives/competition-purpose-cp152-early-purpose-reoptimization.zip)
+reopen the complete H3 second-founder menu. The 520 fresh book calls
+preserve 48 H3 and 364 H5 tickets, selected failures without reaward,
+and actual withdrawal versus no receipt. Exact replay recovers all
+572 inherited CP151 checks. Six focused tests, independent agreement
+on the ten H3 values in 125 exact cells and six audited Lean 4.19.0
+declarations establish scoped arithmetic/evidence; no empirical
+or earlier policy solve. [Next task](../prompts/152-next-research-step.md).

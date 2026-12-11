@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Do later cash incentives change the earlier work choice?](151-next-research-step.md).
+**Latest:** [Do both H3 entrants jointly sustain the costly add-on?](152-next-research-step.md).
+
+**Completed H3 response test:** [CP152: early purpose and later retirement](../docs/early-purpose-reoptimization.md) completes [Prompt 151](151-next-research-step.md) against held rivals.
 
 **Completed conditional boundary:** [CP151: uncertain demand and immediate payout](../docs/uncertain-tender-payout.md) completes [Prompt 150](150-next-research-step.md). The earlier H3 policies stay fixed.
 
