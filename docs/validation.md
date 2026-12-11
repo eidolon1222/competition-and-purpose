@@ -5,6 +5,17 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP179: exact joint fee and funding boundaries (11 December 2026)
+
+- Eight focused Python checks and eight audited Lean 4.19.0 arithmetic
+  declarations cover exact caps, boundary ties and stage separation.
+- [CP179](joint-fee-funding-boundaries.md) matches all five sets of 96
+  dry anchor cases, the shared funded cases and prefixes, and exact
+  symbolic response strata over all 24 laws with a separate direct replay.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP178: exact quarter-unit dry exit costs (11 December 2026)
 
 - Eight focused Python checks and eight audited Lean 4.19.0 arithmetic

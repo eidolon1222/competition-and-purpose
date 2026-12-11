@@ -1,0 +1,77 @@
+{
+  "actors": [
+    "f1",
+    "f2",
+    "f3",
+    "f5"
+  ],
+  "anchors": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "cash": "1/4",
+  "charges": [
+    0,
+    1
+  ],
+  "closure": "First derive all exact dry terminal score lines and interior best-response crossings, global dry-cut endpoints and midpoint representatives. Verify separability from other dry roles. Compare all funded pure action labels and first three score vectors; only merge exact coefficient-vector duplicates while preserving label multiplicity. For each law and open dry stratum express each of 12 undirected one-bit margins as A(x)(1-p)+B p, with A affine and constant B. Check B constant with construction, retain all exact p ties. Candidate fee cut events: A=0 (root at p=0), A=B (slope vanishes), evaluation at p anchors 0,1/4,1/2,3/4,1 equals zero, and cross-product A_i B_j-A_j B_i=0. Include all interior nonidentically-zero roots before pruning by p range (safe overpartition) and all fee anchors and dry boundaries; recompute at boundary independently. If multiple affine coefficient vectors within a fixed pure bank invalidate coverage under budget, emit complete census without unsupported closure.",
+  "discount": "3/4",
+  "fee_grid": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "limitations": "Conditional finite pure continuation with exact continuous parameters in this specified model only. Historical H3, coefficients, institutions and policy menus stipulated; not mixed/full-game solver proof, observed market behavior, survival or causal calibration.",
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "owner": "4/5",
+  "parent": "dc1b7073d0f4f8cef511b9ef3e411446e41bd7f9",
+  "parent_tree": "bd67b8412536aa4ca811ab5f5094e65da1728e51",
+  "payees": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "physical": "Before scores replay all CP178 native five-anchor cases and independently regenerate CP178 direct. Verify complete funded, low and all 480 dry-case ordered ticket and fee-vector digests, exact native calls 5866. For success between anchors use symbolic interpolation ONLY when native cash-capped rule guarantees zero remainder => zero fee, positive remainder integer >=1 => fee exactly x. Check every slot and every remaining state value/charge, default and no payout separately. If cash has an interior clipping point or another endogenous move, fail closed. No atom other than net owner/actual fee can move.",
+  "pinned": {
+    "178": {
+      "archive": "competition-purpose-cp178-quarter-unit-exit-cost.zip",
+      "members": {
+        "DIRECT-PHYSICAL-178.json": "b7723b68cfbd5e8d57d8c087f3697d4a050a7e13f016617eb0be9f508d0fe664",
+        "DIRECT-STRATEGY-178.json": "4260f0b45ef63974835197c0e995b63635aaf75abec948c1888192247705e0e5",
+        "REGISTRATION-178.json": "b833232331eff347b8de905b91d7d5b39fd591bff255120329f29ebced4b7a3f",
+        "REPORT-178.json": "4e663a12111dfd08260d5366d1150a74f297f314ed3d422e013a64082606b36b",
+        "oracle178.py": "36141ae3b5c51300dca4de7d5966c1528e407d67256cbc0f03bcb2a4bca320d5",
+        "quarter178.py": "4375c4eb4682fa4537381c7ae67aa07118f41ff9aaa710a77896b952e45c222a"
+      },
+      "sha256": "356a6813d107ad67a8c35400427ae4a3a78cd8a618a5b825f1488168bd9109c8"
+    }
+  },
+  "profiles": [
+    "BB",
+    "BA"
+  ],
+  "receipt": "Canonical JSON compact plus trailing LF. Per law id [profile,payee,c,index], cuts ordered rational strings inclusive; slices at each fee cut and consecutive midpoint, fields x,roots (in 0<p<1 increasingly),assignments,points [[p,[[mask,count],...]]] at p roots, anchors and consecutive root-interval midpoints. Active identical-payout action labels counted, not probabilities. Match all five CP178 fee anchor masks via exact interval membership and matched counts.",
+  "scope": {
+    "H5_cases_per_fee": 192,
+    "L_profiles": 96,
+    "objective_laws": 24
+  },
+  "study": 179,
+  "treatment": "Only close the CP178 domain: common dry voluntary exit fee x in closed [0,1], funding p in closed [0,1]. Same cash service priority, cap, L prefixes, terminal action sets, H3 held payees, quantities and funded orders.",
+  "w": [
+    0,
+    3
+  ],
+  "worked": "Preselect BA/payee f3/C0 RR p=.75 exact 1/6 and charged dry f3 branch, all five f2 focal cuts, compare to prior quarter anchors and note any nonzero-width choice region invisible on grid. Report no claims of observed behavior or extra cash."
+}

@@ -1633,5 +1633,16 @@
     "sha256": "356a6813d107ad67a8c35400427ae4a3a78cd8a618a5b825f1488168bd9109c8",
     "theorems": 8,
     "title": "quarter-unit-dry-exit-cost"
+  },
+  {
+    "archive": "competition-purpose-cp179-joint-fee-funding-boundaries.zip",
+    "bytes": 25667,
+    "lean_audit": "JointFeeFundingAudit",
+    "lean_source": "JointFeeFunding",
+    "prompt_member": "prompts/179-next-research-step.md",
+    "run": "179",
+    "sha256": "7b06dfdd7e062202c28651074503f11203591e1a32ff77abda2589744c5858ee",
+    "theorems": 8,
+    "title": "joint-fee-funding-boundaries"
   }
 ]

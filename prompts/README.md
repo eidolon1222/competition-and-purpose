@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find exact fee-and-funding boundaries](178-next-research-step.md).
+**Latest:** [Reopen f2's same-price H3 purpose choice](179-next-research-step.md).
+
+**Completed joint fee and funding boundaries:** [CP179: the exact continuous response diagram](../docs/joint-fee-funding-boundaries.md) executes [the CP178 follow-up](178-next-research-step.md) against all 24 laws.
 
 **Completed quarter-unit exit costs:** [CP178: a smaller fee already reverses waiting](../docs/quarter-unit-dry-exit-cost.md) executes [the CP177 follow-up](177-next-research-step.md) against all five exact fee points.
 
