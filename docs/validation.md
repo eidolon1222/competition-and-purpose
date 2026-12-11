@@ -1360,3 +1360,15 @@ declarations audit local roster, score and gap arithmetic; these do not
 prove the market solver or an equilibrium that permits all H3 changes.
 The [scope and worked case](h3-bid-or-wait.md) give the outcome and stop
 boundary.
+
+## CP159 an upfront H3 kit purchase
+
+The [registered test](../configs/h3-kit-at-risk.json) preserves the
+exact CP158 report and 48 CP157 base/three-bid cells, then books the
+first seller's actual kit/floor/base versus a no-purchase wait.
+A separate direct-wallet oracle checks the entire normalized bank and
+96 exact support rows. Native replay compares the report and trace
+bytes and runs seven focused tests. Nine Lean 4.19.0 declarations
+check local cash arithmetic, kit affordability, weighted probability
+mass, and high-payout margins, not the solver or field behavior.
+See [the worked reversal](h3-kit-at-risk.md#worked-case-and-high-payout-boundary).

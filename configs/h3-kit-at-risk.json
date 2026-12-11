@@ -1,0 +1,20 @@
+{
+  "study": "CP159: a first entrant's costly kit/floor/base bid versus wait at H3",
+  "numbered_parent": "e16f0903227e522ac7c179b10b2a72f7e15497bc",
+  "numbered_parent_tree": "f481cc083e443ae1215051012d71e0443e0499c9",
+  "main_reference": "fd000f10b339e79b94d66cefba17141dede51067",
+  "cp158_archive": ["competition-purpose-cp158-h3-bid-or-wait.zip", "5ef826bece0e22f86af65c3fa228248be6a4249923e4af6147b65989a2281a71"],
+  "prior_history": "CP158 inherited base incumbent declaration only. Actual H1 payment to f1, actual H2 payment to f2. Hold older incumbent withdrawal, f2's same floor/base with existing kit and f3 kit/floor/base at H3. Focal f1 opens with 2 cash/no kit; compare paying for kit before submitting floor/base against wait (no order, no kit purchase, no withdrawal). Pay kit even on losing the award. Equal physical menu under both f1 objective weights; f2's paid-extra weight stays zero.",
+  "award_and_ledger": "Rebook each actual roster from original physical ledger: f1/f2/f3 if f1 bids, f2/f3 if f1 waits. Use actual uniform eligible-ticket probabilities. Rebuild every observed receipt, L pair and funded/dry H5 legal menus, rewards, status, aging, charges, actual owner distributions and selected refunds, with the original no-credit technology and f5's held funded kit/floor/base. The shared paid f2/f3 histories need not give f1 same cash or kit; do not infer equality from CP158. Compare identical H3 active profiles across focal objectives.",
+  "continuations": "Both focal entrants choose wait or attempt retirement at L before funding is revealed. All pure simultaneous joint H5 best responses at each public L/demand state, including off path and draws with zero probability. Score L deviations against the same full joint selector and preserve all ties. Distinct H3 action profiles are publicly observable; cross all compatible profile score supports only after weighting named receipts by true probabilities. Keep strategy counts apart from chance. Report sharp extensions min/max and every distinct f1 bid-minus-wait score; if necessary flag missing pure support, not mixed output.",
+  "objectives": "At each date K+w own paid extra+lambda actual owner payouts, H3-origin K_H3 plus 3/4 discount to L and 9/16 to H5. Record capacity, actual owner payouts, paid extra and named orders separately. No assumed owner payout from retained cash.",
+  "charges": [0, 1],
+  "demand": ["0", "1/2", "1"],
+  "payout_weights": ["0", "2/13", "1/5", "3/13", "4/5", "2", "8/3", "3"],
+  "weights": [[0, 0], [3, 0]],
+  "worked": {"charge": 0, "p": "1/2", "lambda": ["4/5", "8/3", "3"]},
+  "controls": "Reproduce entire exact CP158 report, unchanged paid CP157 base floor roster, and full CP158 material grid for the old focal f2 as source parity. Keep same CP158 charge/demand/weight probes and add three high-payout anchors to deliberately search for a rank reversal rather than assume the CP158 result copies. Prospectively check focal f1's H5 add-on affordability in every reached bank before interpreting objective sensitivity. If high-valuation early retirement can be bounded and objective neutrality proven from cash, show the algebra and limit it to the modeled profiles.",
+  "objection": "Kit outlay can change payout even if the award goes to the same rival; favorable selected branches cannot stand for a randomized offer. This compares one f1 action pair with f2/f3 held, not a simultaneous H3 bid equilibrium, real motive or survival.",
+  "ceilings": {"new_book_calls": 5000, "complete_assignments": 2000000, "archive_compressed_bytes": 100000, "archive_uncompressed_bytes": 1200000, "seconds_per_validation_lane": 810},
+  "stop": "Stop on CP158 drift, unregistered state, missing required pure support or exceeded ceilings. Do not trade away a negative result, extrapolate from probes or infer mixed play."
+}

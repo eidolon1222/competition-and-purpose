@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test the first seller's H3 bid when it must buy a kit](158-next-research-step.md).
+**Latest:** [Put both focal H3 deviations in the same game](159-next-research-step.md).
+
+**Completed kit-at-risk comparison:** [CP159: buying the kit can reverse the bid decision](../docs/h3-kit-at-risk.md) executes [the CP158 follow-up](158-next-research-step.md) against held bids.
 
 **Completed controlled H3 deviation:** [CP158: one seller's bid versus waiting](../docs/h3-bid-or-wait.md) executes the [CP157 continuation](157-next-research-step.md), after the separate CP154–157 main intake.
 

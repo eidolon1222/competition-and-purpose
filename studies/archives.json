@@ -1413,5 +1413,16 @@
     "sha256": "5ef826bece0e22f86af65c3fa228248be6a4249923e4af6147b65989a2281a71",
     "theorems": 8,
     "title": "one-controlled-h3-floor-versus-wait"
+  },
+  {
+    "archive": "competition-purpose-cp159-h3-kit-at-risk.zip",
+    "bytes": 32719,
+    "lean_audit": "KitAtRiskAudit",
+    "lean_source": "KitAtRisk",
+    "prompt_member": "prompts/159-next-research-step.md",
+    "run": "159",
+    "sha256": "e8861bf6932eb619667bc9f0c3c99559bc2e51723cd8642ca9d2d354e38b2032",
+    "theorems": 9,
+    "title": "pre-award-kit-outlay-and-h3-waiting"
   }
 ]
