@@ -1556,5 +1556,16 @@
     "sha256": "b34f95c465d8d3fc6cdc78b127459e3d0e3a978a7cdfd022a3a9f72d58e851e0",
     "theorems": 8,
     "title": "voluntary-fresh-dry-retirement"
+  },
+  {
+    "archive": "competition-purpose-cp172-named-payee-wallets.zip",
+    "bytes": 35981,
+    "lean_audit": "PaidRecipientWalletAudit",
+    "lean_source": "PaidRecipientWallet",
+    "prompt_member": "prompts/172-next-research-step.md",
+    "run": "172",
+    "sha256": "201eea6193ccaf532433770836e8b0d73870bede213dbc244a9372c939202ae1",
+    "theorems": 8,
+    "title": "named-paid-recipient-wallets"
   }
 ]

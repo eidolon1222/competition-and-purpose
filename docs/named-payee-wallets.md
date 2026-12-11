@@ -1,0 +1,100 @@
+# CP172: Same bids, different paid seller
+
+**Exact finite result.** Changing which seller actually receives the same
+price-3 order changes who waits for the next order. The effect is not
+about changing a bid. The award changes the sellers' available cash, and
+that changes what they can afford to do later. This run also tracks the
+third early seller's wallet through both later dates instead of inferring
+it from that seller's absence from the offer list.
+
+## The comparison
+
+The [prospective registration](../configs/named-payee-wallets.json) holds
+the H1 and H2 receipts fixed. At H3 there are three equal funded offers.
+Under BB all promise base work. Under BA only f2 offers to do the extra
+work if it is paid; all three still quote 3. Within each profile the
+offered plans, information and prices remain the same for all three
+actual paid receipts. Only the awarded seller receives wholesale
+payment; only a paid extra is charged as extra work.
+
+At the low-demand date L, f1 and f2 simultaneously choose wait or
+retire, before learning whether H5 is funded. The low-date charge is
+0 or 1. In funded H5 the two eligible focal sellers and fresh f5 share
+the same physical menu; in dry H5, eligible sellers can wait or retire.
+Fresh f5 is a separately funded arrival, not a relabeling of f3.
+The material and purpose arms change f2's weight on paid extra work
+from 0 to 3, not its feasible actions. For all three responsive H5
+seats, the score adds terminal capability, paid extra times that
+seller's weight, 4/5 per unit actually paid to its owner, and 1/4 per
+unit retained in the firm. L counts own date capacity and owner payout
+and discounts the H5 score by 3/4. The odds are stipulated.
+
+**f3 is physically present, but not a strategic fourth player.** Its
+empty plan at L and H5 is the same in every receipt arm, as in CP157
+and CP168. The paid f3 has cash 3 and a live kit just after H3. Its kit
+expires at L. With zero L charge it enters H5 with cash 3 and can afford
+a base offer; its registered passive plan does not make one. It pays
+the final charge, retains 2, and makes no owner payout. If f3 lost H3
+and was charged 1 at L, its remaining cash is zero; it defaults at H5
+with shortfall 1. No branch drops this seller or lends from its wallet.
+
+## Worked case and an unchanged comparison
+
+Take BA, zero L charge, the material objective and a 3/4 funded-H5
+probability. The named outcomes of the identical offers are:
+
+| Actual H3 payee | f2 cash after H3 | Supported L pairs (f1, f2) | f2 wait minus retire if f1 retires |
+| --- | ---: | --- | ---: |
+| f1 | 2 | (retire, retire) | −239/320 |
+| f2 | 3 | (wait, wait), (retire, wait) | +1/40 |
+| f3 | 2 | (wait, retire), (retire, retire) | −239/320 |
+
+If f2 was paid, waiting gives L capacity 1. At H5 its best supported
+score is 8/5 if dry (withdraw and pay the owner 2) or 2 if funded
+(one of two floor bids). Thus the L wait score is
+`1 + (3/4)((1/4)(8/5) + (3/4)2) = 97/40`.
+L retirement yields `3(4/5) = 12/5`. H5 capability 2 on a
+particular paid ticket is not cash; the score 2 is the weighted
+average across both funded tickets. When f2 lost, it has no L capacity
+with 2 cash, scores 4/5 if dry or 5/4 if funded, and can secure 8/5
+by retiring immediately. At the f2-paid cutoff, 2/3, both f2 actions
+tie and all four L pairs are retained for this case.
+
+The null comparison is useful: when f1 or f3 is paid, changing BB to
+BA changes an unpaid promise and **none** of the later ticket banks.
+All five interior funding crossings (three distinct fractions) occur
+on f2-paid histories; f1-paid always has just the mutual retirement
+pair, whereas f3-paid always allows either f1 action paired with f2
+retirement. This holds only in the registered fixed-f3 comparison.
+The complete-selector counts are not choice probabilities.
+
+## Reproduction and limits
+
+The archive has 96 terminal cells, 5,892 joint actions, and 7,500
+named settlement tickets including 3,438 refunds. Those refund counts
+are menu occurrences, not forecast rates. The native+amended ledger
+uses 15,106 calls including 106 setup calls. The CP157 held-fresh
+replay matches 252 BB focal action pairs across all three payees, and
+the CP171 f2-paid funded and dry ticket banks and earlier support
+are recovered exactly. The independent direct wallet matches all six
+H3 rows, 48 L rows, and every H5 ticket-set digest and response. The
+24 laws retain 5,464 complete labeled selections, 135 own-law probes
+and 55 shared points across eight case families, including both
+endpoints, five registered anchors, roots and open-interval probes.
+Neither missing H5 nor empty pure L support occurred.
+
+Seven focused checks reconcile the native and independent outputs.
+Eight Lean 4.19.0 declarations check local cash arithmetic, a cutoff
+and example margins, **not** the Python game, the correctness of any
+score in the real world, or field behavior. The full named ledger can
+be regenerated by running the archived `payee172.py` with
+`--trace TRACE.jsonl --tickets TICKETS.jsonl`; no ticket is dropped
+from that export. See [validation](validation.md#cp172-the-named-paid-recipient)
+and the [next executable comparison](../prompts/172-next-research-step.md).
+
+**Strongest objection.** A seller with enough cash to bid is held to
+no offer. Letting f3 compete could eliminate the contrast, or change
+which seller is constrained. This tests a conditional payment-and-cash
+mechanism in a small stipulated game. It does not estimate the causal
+effect of a real payment, infer motives, re-solve H3, select mixed
+equilibria, support a survival claim, or settle Land's argument.

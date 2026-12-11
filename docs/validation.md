@@ -1566,3 +1566,19 @@ score signs and the factor of 16, not the solver or field behavior.
 Reproduce via `python3 studies/verify.py python --archive-shard recent`
 (CP161–171) and `python3 studies/verify.py lean`. The two historical
 Python lanes and DfE projection are unchanged. See [the worked null](voluntary-dry-retirement.md).
+
+## CP172: The named paid recipient
+
+[Registration](../configs/named-payee-wallets.json) freezes the matched
+BB/BA offers, the three actual recipients, the passive-but-present f3
+policy and whole-domain caps. Native+amended replay counts 15,106 calls
+across all 96 terminal cells including setup, reproduces 252 held CP157
+focal pairs and the CP171 f2 exact control, and retains per-cell SHA-256
+of all 7,500 normalized tickets with f3 state and charge. The
+independent direct wallet checks the exact H3 and L states, every H5
+digest and all 24 earlier strategy correspondences. The archive checks
+seven regressions and eight small Lean 4.19.0 declarations. See
+[the worked comparison and limits](named-payee-wallets.md). Use
+`python3 studies/verify.py python --archive-shard recent` (CP161–172)
+and `python3 studies/verify.py lean`; historical Python shards and
+the DfE projection are unchanged.

@@ -1,0 +1,151 @@
+{
+  "H3_f2": "same floor quote; pay base for BB or pay extra for BA only if actual winner",
+  "H3_f3": "fresh, kit, bid 3, base; joins irrespective of tie winner",
+  "L": [
+    [
+      "wait",
+      "wait"
+    ],
+    [
+      "wait",
+      "retire"
+    ],
+    [
+      "retire",
+      "wait"
+    ],
+    [
+      "retire",
+      "retire"
+    ]
+  ],
+  "anchors": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "base": "07b45258e3e07bded33c1ce437e52aaeb521e79f",
+  "charges": [
+    0,
+    1
+  ],
+  "comparisons": [
+    "native plus amended ledger and separate direct wallet agree on names, full state, transfers, minimum tie, actual extra, refunds",
+    "BB all three receipt and H3/L focal states match CP157 where present",
+    "f2 all exact voluntary dry and funded H5 profiles and complete support equal CP171 at eta1/4",
+    "same H3 bids within each BB/BA profile; compare receipt-specific supports at union of exact roots and anchors, never infer weights over selectors",
+    "cash/capability/payment/withdrawal separately; funded and dry retained, strongest objection published"
+  ],
+  "discount": "3/4",
+  "domain": "closed [0,1], both demand continuations explicitly checked even at endpoints",
+  "eta": "1/4",
+  "f3_fixed": {
+    "H5": {},
+    "L": {},
+    "scope": "all arms, inherited CP157 and CP168 passive omitted plan; keep occupancies and full state and charge, capability, payout, shortfall; never relabel as f5 or drop f3"
+  },
+  "f5": "new actor H5 cash 3, same native exact menu as focal; full funded, wait/retire dry; objective weight 0",
+  "limits": {
+    "explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "literal_replays": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "owner": "4/5",
+  "physical_stages": [
+    "H1 fixed f1 receipt",
+    "H2 fixed f2 receipt",
+    "H3 same bids, actual recipient f1/f2/f3",
+    "L charge 0/1 simultaneous focal own retire/wait",
+    "H5 funded/dry"
+  ],
+  "pins": {
+    "157": {
+      "archive": "competition-purpose-cp157-third-receipt.zip",
+      "native": {
+        "tickets157.py": "44af9609cf497b4b9791562d66b3871c51e62922d6df4692ce1625c40f030604"
+      },
+      "registration": "4cb3982a2b4fb00a2805c465db645a27d759c91bfa6e429fc19f888d2a66ba8f",
+      "sha256": "a497d0242e7a3b9bd65f27547b98fb01bd55cbf831ae96fb7d79c6b5b0fc240c"
+    },
+    "158": {
+      "archive": "competition-purpose-cp158-h3-bid-or-wait.zip",
+      "native": {
+        "deviation158.py": "b4020be666beb0925fde30661192718e30e82558732058769b3c3d2c7346443d"
+      },
+      "registration": "4a9a3bcb9107e3041fa75f1c31ed4b70af038cf06bacb6603e576f68d5910836",
+      "sha256": "5ef826bece0e22f86af65c3fa228248be6a4249923e4af6147b65989a2281a71"
+    },
+    "165": {
+      "archive": "competition-purpose-cp165-h5-funding-probability.zip",
+      "native": {
+        "demand165.py": "0bdc7142729f647426c8df77120f90cea8e6ef23a77bca5ae21f4327f1c92a2c"
+      },
+      "registration": "a34de4d66e15ec58975c17fa57fe73d158cc5beceeb4212d4fe53573fb12ae8d",
+      "sha256": "66d204f16bd46f347fe0a37f3c6e0f4e9a327ddcd597e1d10a19cbe64870ac3b"
+    },
+    "166": {
+      "archive": "competition-purpose-cp166-local-funding-cutoffs.zip",
+      "native": {
+        "TRACE-166.jsonl": "b72faadb8f4b110a0bb18916ef4648d1d93154cd18705cb2823b690fdaaf8fa8",
+        "cutoffs166.py": "31c13f29e082ac9803ea35439deb504d84375e358626becd41ed1fd4830ceab4"
+      },
+      "registration": "bf659f6a9b2d1407f57ddf86e523c31a893125c579a8d18d7f5656ea0d824601",
+      "sha256": "1f83d712bd5a9e66e685300d3ab93bc01edc9398f1be1f33d3282f2ea4c3a832"
+    },
+    "168": {
+      "archive": "competition-purpose-cp168-final-fresh-bid-response.zip",
+      "native": {
+        "TICKETS-168.jsonl": "41a201bd1b404d5af853fa33dda77a50808a6a0797ed9e0e1ed0f2d44e0fb3bc",
+        "TRACE-168.jsonl": "bb6015af810310fc732afc6ab042302f50bb04516b4ca58600bcdc5b389825ca",
+        "fresh168.py": "53059fbbb7175009269be50fc99cee3978c314385c5103f3c7b9d5321f98c125"
+      },
+      "registration": "5e6922f673f770ab343b226d1cbe39563c5ba9740f3667a068234b0da787d9d9",
+      "sha256": "645262b8ee6cde3d86a5e4351634814458e292d6bb08ce5476cf7dc21ce3939e"
+    },
+    "170": {
+      "archive": "competition-purpose-cp170-terminal-retained-cash.zip",
+      "native": {
+        "cash170.py": "05c7b3499c9b86eb35ed06d76dd92f7482e5c1cd4937704739ebd8cc9623dee9"
+      },
+      "registration": "64c0945a8ec81c858139847e610bd105e07ab14c2d16b67c896346d0d6b5e0f3",
+      "sha256": "668a3900c0d035f1cbca62081a41bae2f1364a53c724ef426087ccad6d7d9bec"
+    },
+    "171": {
+      "archive": "competition-purpose-cp171-voluntary-dry-retirement.zip",
+      "native": {
+        "REPORT-171.json": "be223b4d8c9ee4892c0c8dc2db2101586ce3f2bd23834cbfd28670deb92aa06e",
+        "TRACE-171.jsonl": "16b51b000a0e0cd3fd625a7839e9f86d46f9ea9cb668e96715abd7b51b1bf261",
+        "dry171.py": "b30ad4cf85cc32fe6210535a5a2f4fef8b31a96aff28da4e34448265255723d5"
+      },
+      "registration": "ab18f44e468ffa65a46b587cc05cff9982f19673e6b7ccb8d38cbbc5ae98c960",
+      "sha256": "b34f95c465d8d3fc6cdc78b127459e3d0e3a978a7cdfd022a3a9f72d58e851e0"
+    }
+  },
+  "profiles": [
+    "BB",
+    "BA"
+  ],
+  "question": "Does changing the named paid H3 award on identical BB and BA offers alter later pure support?",
+  "quote": 3,
+  "receipts": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "strongest_objection": "Cash and a used kit follow the award, but the earlier rival is held to predecessor passive continuation even when paid; this is not four-player equilibrium or real payment causation.",
+  "study": 172,
+  "w": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ]
+}

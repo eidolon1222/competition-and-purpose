@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Vary the actual H3 payee while keeping bids fixed](171-next-research-step.md).
+**Latest:** [Let the third paid seller compete on the funded final date](172-next-research-step.md).
+
+**Completed named payee comparison:** [CP172: Same bids, different paid seller](../docs/named-payee-wallets.md) executes [the CP171 continuation](171-next-research-step.md) and retains the third early wallet without assigning it a bid.
 
 **Completed voluntary dry retirement:** [CP171: retirement without a final order](../docs/voluntary-dry-retirement.md) executes [the CP170 continuation](170-next-research-step.md) against the full matched histories.
 
