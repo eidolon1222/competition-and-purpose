@@ -2,9 +2,11 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Current continuing-market prompt.** [Can optimizing rivals force a long enough run of missed payments?](post-pre-award-equipment.md) The [completed equipment-credit study](../docs/pre-award-equipment-credit.md) executes the [pre-award kit registration](../docs/pre-award-equipment-credit-registration.md). It supersedes the [earlier task](post-funded-input-credit.md).
+**Publication continuation.** [Complete the version 0.2.0 rights, release and archive record](publication-continuation.md). Work owns this editorial handoff. Dot owns the [numbered continuation at CP169](https://github.com/eidolon1222/competition-and-purpose/blob/234968006b2ca0988fdac590841549faca4cfbdb/prompts/169-next-research-step.md).
 
-**Current no-credit prompt, separate from equipment.** [Test the fresh H3 seller's higher quote](post-h3-strategy-intake.md). Start from the [CP158–161 bid and paid-extra intake](../docs/h3-strategy-intake.md), which executes the [earlier bid/wait task](post-waiting-receipt-intake.md).
+**Open equipment-credit research question.** [Can optimizing rivals force a long enough run of missed payments?](post-pre-award-equipment.md) The [completed equipment-credit study](../docs/pre-award-equipment-credit.md) executes the [pre-award kit registration](../docs/pre-award-equipment-credit-registration.md). It supersedes the [earlier task](post-funded-input-credit.md).
+
+**Historical no-credit handoff after the CP161 intake.** [Test the fresh H3 seller's higher quote](post-h3-strategy-intake.md). Dot subsequently investigated that question. The handoff starts from the [CP158–161 bid and paid-extra intake](../docs/h3-strategy-intake.md), which executes the [earlier bid/wait task](post-waiting-receipt-intake.md).
 
 **Earlier CP124 continuation.** [Register the funded-entry decision](post-joint-outcomes-review.md) after reading the [current result](../docs/current-results.md) and [execution record](../docs/execution/joint-outcomes.md). CP123's [locked prompt](123-next-research-step.md) was executed as [CP124](../docs/delivery-finance-joint-paid-purpose.md). The [numbered continuation](124-next-research-step.md) includes a distinct-value test for a next-opportunity threshold.
 

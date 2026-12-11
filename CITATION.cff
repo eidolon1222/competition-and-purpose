@@ -1,16 +1,21 @@
 cff-version: 1.2.0
-message: "If you use this project, cite the source revision and the primary literature separately."
-title: "Competition and Purpose: Conditional Models of Competitive Selection"
+message: "Cite this software with its inspected commit or published release and cite the primary literature separately."
+title: "Competition and Purpose: Financing Rules and the Limits of Competitive-Selection Arguments"
 type: software
-version: 0.2.0
+version: "0.2.0"
 repository-code: "https://github.com/eidolon1222/competition-and-purpose"
+url: "https://github.com/eidolon1222/competition-and-purpose/blob/main/docs/research-brief.md"
 authors:
   - family-names: "eidolon1222"
-abstract: "A student research baseline separating competitive selection, instrumental self-improvement, and meaningful goal persistence. Includes conditional models, formal proof sources, and reproducible simulations; no empirical validation is claimed."
+abstract: >-
+  A reproducible tender-market comparison of input credit and pre-award equipment credit.
+  One reachable settlement breaks a payoff ceiling used in an earlier same-firm exit argument.
+  Exact finite best responses, conditional survival bounds, local Lean checks and separate
+  descriptive supplier records document the limits of the result.
 keywords:
-  - evolutionary game theory
-  - philosophy of artificial intelligence
-  - instrumental convergence
+  - competitive selection
+  - procurement finance
+  - dynamic games
+  - reproducible research
   - formal verification
-  - Nick Land
-
+  - philosophy of artificial intelligence
