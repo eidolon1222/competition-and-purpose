@@ -1611,5 +1611,16 @@
     "sha256": "2e2603b16690809d235317ef1b2c95e9ed199f12187413540610eed0f2d1fa4f",
     "theorems": 8,
     "title": "dry-third-seller-retirement"
+  },
+  {
+    "archive": "competition-purpose-cp177-common-dry-exit-cost.zip",
+    "bytes": 50037,
+    "lean_audit": "CommonDryExitCostAudit",
+    "lean_source": "CommonDryExitCost",
+    "prompt_member": "prompts/177-next-research-step.md",
+    "run": "177",
+    "sha256": "249a818fa5120228c6a52b9e062c093f64e10a2d6cf8875da379bab6079a0943",
+    "theorems": 8,
+    "title": "common-dry-exit-cost"
   }
 ]

@@ -1,0 +1,70 @@
+{
+  "actors": [
+    "f1",
+    "f2",
+    "f3",
+    "f5"
+  ],
+  "anchors": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "cash": "1/4",
+  "charges": [
+    0,
+    1
+  ],
+  "discount": "3/4",
+  "hash_schema": "Exactly CP176 normalized 12-field ticket and digest, plus separate per-case fees_sha256 over canonical 4-integer actor-ordered charge arrays, ordered with identical rows. Funded digest unchanged and all fees zero. Dry winner/award/price/quantity still none. Include explicit physical operation counts and literal treatment control parity.",
+  "limitations": "Conditional finite pure continuation with fixed H3 and fixed valuation parameters. Cost is a stipulated cash-capped H5 dry charge, not observed market liquidation or measured provider expenses. No full-game, survival, field or Python-formalization claim.",
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "owner": "4/5",
+  "parent": "b0f63e62c563da0ec62bd0743c9b5c16fe54a298",
+  "parent_tree": "bccd449343860ed1d033fc951d6ab790bbdd33a5",
+  "payees": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "physical": "Recover CP176 ordered normalized ticket bank with pinned direct source and independent exact prior receipt. Freeze 192 cases and 96 prefixes. Census every dry profile before scores. Book fee=0 and fee=1 across every dry action combination in native source and L-charge-amended source, using a uniquely source-pinned local patch. Charge1 native full parity, charge0 original compares shared H3 prefix only; fee=0 must match CP176 normalized digest. Independently compute budget and fee+actual payout vectors directly from cash and actions. All 96 funded cases unchanged, all 96 L states unchanged, no known favorable/negative case removed.",
+  "pinned": {
+    "176": {
+      "archive": "competition-purpose-cp176-dry-third-seller-retirement.zip",
+      "members": {
+        "DIRECT-PHYSICAL-176.json": "faadccfe37c615430876a870f01d985f722f6644a0ce42ca252690a97225929c",
+        "DIRECT-STRATEGY-176.json": "1253ddcd29fb4e7b78051a21a1c96823010077ed2bc73b84234d22f6f83c741a",
+        "REGISTRATION-176.json": "b4749e4ea7f287e80caaee6ecdd410272ddbc3c31a5cb6f0e7ea7e6d8a71be9f",
+        "REPORT-176.json": "925778930127fc5cc5a59b015eb05479f518cdeaf16f485b62ce9f8ce8ae754a",
+        "dry176.py": "fd5c19307496d68000b0224ea5022626fa0046308e6813857d0a4d57b51826c7",
+        "oracle176.py": "6c6201917a5dfc7fd85c1bfc34f34317c72990d918ebbf77f157e4d397f334c7"
+      },
+      "sha256": "2e2603b16690809d235317ef1b2c95e9ed199f12187413540610eed0f2d1fa4f"
+    }
+  },
+  "profiles": [
+    "BB",
+    "BA"
+  ],
+  "scope": {
+    "H5_cases": 192,
+    "L_profiles": 96,
+    "objective_laws": 24
+  },
+  "strategy": "For both objectives recompute all dry simultaneous pure responses across full feasible menus of every seller; imported CP176 funded pure controls may be reused after exact physical and independent prior receipt verification. Then use all eight L profiles and off-path dry/funded continuations, grouping exact affine score vectors with retained label multiplicity. For all 24 paired arms retain exact roots/anchors/endpoints and representative across every interval of union of old and new roots. Distinguish empty H5 vs empty L. Keep all ties, compare full and projected focal masks separately; counts are not probabilities.",
+  "study": 177,
+  "treatment": "At date 5 with no order only, each active seller attempting retirement after paying the full current service charge pays the lesser of 1 and remaining cash to outside:liquidation before owner payout. Control fee=0. No fee after service default, debt, negative cash, new financing or change to date L/other dates. Fee treatment applies to every eligible named seller including fresh f5, never inactive firms. A cash cap is not an unpaid liability.",
+  "w": [
+    0,
+    3
+  ],
+  "worked": "Before scoring BA actual f3 paid, charge0, focal RR, p=3/4 under both f2 weights. Compare net dry owner payouts, another available final dry best response, exact L margin and cutoff, and conditional funded award/price/buyer dividend. Also charge1 and paid-f1/f2 negative cases. Test whether any focal support changes under the common cost."
+}
