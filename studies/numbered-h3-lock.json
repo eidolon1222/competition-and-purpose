@@ -1,0 +1,56 @@
+{
+  "archive_rows": [
+    {
+      "archive": "competition-purpose-cp158-h3-bid-or-wait.zip",
+      "bytes": 32003,
+      "lean_audit": "BidOrWaitAudit",
+      "lean_source": "BidOrWait",
+      "prompt_member": "prompts/158-next-research-step.md",
+      "run": "158",
+      "sha256": "5ef826bece0e22f86af65c3fa228248be6a4249923e4af6147b65989a2281a71",
+      "theorems": 8,
+      "title": "one-controlled-h3-floor-versus-wait"
+    },
+    {
+      "archive": "competition-purpose-cp159-h3-kit-at-risk.zip",
+      "bytes": 32719,
+      "lean_audit": "KitAtRiskAudit",
+      "lean_source": "KitAtRisk",
+      "prompt_member": "prompts/159-next-research-step.md",
+      "run": "159",
+      "sha256": "e8861bf6932eb619667bc9f0c3c99559bc2e51723cd8642ca9d2d354e38b2032",
+      "theorems": 9,
+      "title": "pre-award-kit-outlay-and-h3-waiting"
+    },
+    {
+      "archive": "competition-purpose-cp160-joint-h3-bid-or-wait.zip",
+      "bytes": 32349,
+      "lean_audit": "CoupledH3Audit",
+      "lean_source": "CoupledH3",
+      "prompt_member": "prompts/160-next-research-step.md",
+      "run": "160",
+      "sha256": "0138404dd39d5fe96ca746f3ea25c9e827833a5b4fed14736a265baaa7b3a26b",
+      "theorems": 8,
+      "title": "simultaneous-two-by-two-h3-bid-or-wait"
+    },
+    {
+      "archive": "competition-purpose-cp161-h3-paid-extra.zip",
+      "bytes": 39795,
+      "lean_audit": "PaidExtraH3Audit",
+      "lean_source": "PaidExtraH3",
+      "prompt_member": "prompts/161-next-research-step.md",
+      "run": "161",
+      "sha256": "d1e2354ba9aafdd5f5824415891227ab1c46b010e4bc3fae68ed1562e9026799",
+      "theorems": 9,
+      "title": "same-price-h3-paid-extra-and-continuation"
+    }
+  ],
+  "predecessor_commit": "c69b7995f5ce55e3ea540d17b5d8561dea905a57",
+  "predecessor_prefix_count": 128,
+  "schema": 1,
+  "source_commit": "325198b817cfe7a2f37a91ef3925a89e806a98de",
+  "source_registry_count": 132,
+  "source_registry_sha256": "dd611991093dcdabd4638996961ba0b77dea0960f52e20897503c97e283998d2",
+  "source_tree": "63623359006b69f17ac407900b15bdf00cdf4f9e",
+  "source_verifier_sha256": "1286e1a03c9a185d380074a6aa0164673111ebcf2b01f89fa8cc8a32abf2318a"
+}

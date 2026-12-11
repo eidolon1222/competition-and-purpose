@@ -471,3 +471,23 @@ tests; audits CP154/155/156/157's 8/9/9/9 Lean declarations. It does not
 replace the earlier six workflow jobs or alter the curated archive,
 core proofs or working/equipment-credit checks. See
 [the claim boundaries](waiting-receipt-intake.md#source-and-validation-boundaries).
+
+## H3 strategy intake
+
+The [CP158–161 lock](../studies/numbered-h3-lock.json) requires
+a clean [CP161 checkout](https://github.com/eidolon1222/competition-and-purpose/tree/325198b817cfe7a2f37a91ef3925a89e806a98de)
+and its exact tree, registry and verifier. It also re-encodes the
+128 inherited archive rows in the original CP157 format and checks
+the digest from the unchanged [waiting lock](../studies/numbered-waiting-lock.json).
+Seven focused tests guard wrong revisions, rewritten history, extra or
+reordered rows and archive metadata mismatch. The native source already
+passed all five [numbered checks](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48737076583);
+the new main-based job independently runs its 132-entry manifest, replays
+the four added packages and audits 34 local Lean declarations in their
+original checkout. Previous workflow jobs and locks remain intact. See
+[what this test establishes](h3-strategy-intake.md#validation-boundary).
+
+```sh
+python -m unittest discover -s tests -p test_numbered_h3_intake.py -v
+timeout 810s python -B -m studies.verify_numbered_h3 "$NUMBERED"
+```
