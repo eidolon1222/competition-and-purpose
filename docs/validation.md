@@ -1331,3 +1331,19 @@ charge-one/dry controls and the correct piece for the worked example.
 Nine Lean 4.19.0 declarations audit scaled local margins. No earlier
 bid-strategy, mixed or empirical conclusion.
 [Next task](../prompts/156-next-research-step.md).
+
+
+## CP157: third paid receipt and a compatible pre-award distribution (11 December 2026)
+
+[Result](three-paid-tickets.md), [registration](../configs/three-paid-tickets.json)
+and [archive](../studies/archives/competition-purpose-cp157-third-receipt.zip).
+The original CP156 report and both earlier recipient banks replay
+exactly. All 96 named continuation cells, 652 H5 tickets and
+1,728 conditional solves agree with an independent wallet/strategy
+oracle, covering 508,072 complete pure H5 assignments. The pooled
+worked comparison explicitly keeps all 2,048 compatible fixed-profile
+strategies per declaration/weight and checks the named outcome and
+score projections. Seven focused tests and nine audited Lean 4.19.0
+declarations check local status, cutoffs and rational arithmetic.
+No optimal H3 bid, actual motivations or real survival claims.
+[Next task](../prompts/157-next-research-step.md).

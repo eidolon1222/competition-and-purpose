@@ -1,0 +1,18 @@
+{
+  "study": "CP157: close the third receipt branch and summarize one fixed H3 profile",
+  "numbered_parent": "6eca06ebf3e0d5db790270fc9ec9cae5a1a0bd7f",
+  "main_reference": "4280048a88b93af10ff04e475d261df76ce6f8d1",
+  "cp156_archive": ["competition-purpose-cp156-paid-recipient-waiting.zip", "8ab7a92a0a12934324cfc5089953100757466a1e8d96690bb47c224c754ce293"],
+  "cp156_report_sha256": "9aee9e83bbaad3c7debd2c17aae757f2ed0e0185ccdaea65e94af3b8cec3aca5",
+  "prefix": "Both CP156 H1 declarations, original H1 f1 paid / H2 f2 paid. Identical H3 floor/base offers from f1/f2/f3, three equal named paid tickets. Add f3 paid, keep f1 and f2 controls exactly. All H3 plans fixed; not a new H3 best-response solve. Expected f3-paid balance f1 cash0+last kit, f2 cash2/no kit; distinguish f1 active, default and withdrawal.",
+  "game": "Both entrants choose L wait or attempt retirement before common p draw; no credit, aging and ordinary H5 charge one. L common charge0/1, H5 funded/dry observed, held f5 kit/floor/base only funded, older firms wait, complete lawful menus and actual net owner payouts even for default/retirement. Single minimum-price uniform award; selected failure fully refunded with no reaward. Score each date K+w own paid extra+lambda actual owner payouts, discounted 3/4 per date.",
+  "selection": "Pure joint H5 actions assigned at every L-profile/demand state, including off path and zero-probability arms. Early L equilibria tested against deviations receiving proper joint contingent continuation, with raw action multiplicities and support histogram. f3-paid candidate f1 indifferent; f2 waits iff lambda <= a=3p/(5+3p) at charge0, retires iff lambda >= a, weak ties; charge1 f2 retires at positive lambda and indifferent at zero. Verify all terminal components and analytic branches before claiming continuum.",
+  "charges": [1, 0],
+  "weights": [0, 3],
+  "p": ["0", "1/2", "1"],
+  "lambda_probes": ["0", "1/5", "2/3", "4/5", "1", "6/5"],
+  "lambda_extra": "Common grid adds CP155 b=2p/(5+3p) and a=3p/(5+3p), a±1/100 nonnegative, and four exact CP156 (c,w) cutoffs at each p (no neighbors for those).",
+  "pre_award": {"charge":0, "p":"1/2", "lambda":"4/5", "weights":[[0,0],[0,3]], "basis":"For each lawful pure assignment of all post-H3 public states and one supported L pair at each recipient branch, record the joint law of L and H5 after weighting the three actual H3 tickets 1/3 and the named H5 award/demand tickets by their actual probabilities. Separate both H1 declaration controls. Retain loan-free named H3/H5 payments, L/H5 owner distributions and status, own actual paid extras and H3-origin paired score. No separately maximized players or probability over strategy selections. Report every distinct realized joint law and multiplicities with a full witness, along with independently matched projections. Conjectured H5 own-paid-extra chance f2 1/12 if w2=3, zero at w2=0."},
+  "ceilings": {"new_book_calls":5000,"complete_assignments":2000000,"archive_compressed_bytes":100000,"archive_uncompressed_bytes":1200000,"seconds_per_validation_lane":810},
+  "stop": "Stop on CP156 drift, missing pure support, incompatible state, or exceeded bounds. Preserve conditional results if pooled support incomplete. No H3 re-rank, optimizing f5, debt, mixed, survival, population or empirical conclusion."
+}

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Close the third receipt branch before reranking H3](156-next-research-step.md).
+**Latest:** [Review the completed receipt block for main, then open one controlled H3 choice](157-next-research-step.md).
+
+**Completed fixed-profile receipt block:** [CP157: all three receipts of the same bid profile](../docs/three-paid-tickets.md) executes [the CP156 continuation](156-next-research-step.md) and keeps complete compatible selectors when pooling the actual tickets.
 
 **Completed matched-recipient waiting test:** [CP156: same bids, a different paid recipient](../docs/paid-recipient-waiting.md) executes [the CP155 continuation](155-next-research-step.md) for two actual H3 tickets without changing H3 plans.
 

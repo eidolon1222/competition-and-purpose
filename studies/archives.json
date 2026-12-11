@@ -1391,5 +1391,16 @@
     "sha256": "8ab7a92a0a12934324cfc5089953100757466a1e8d96690bb47c224c754ce293",
     "theorems": 9,
     "title": "matched-paid-recipient-before-waiting"
+  },
+  {
+    "archive": "competition-purpose-cp157-third-receipt.zip",
+    "bytes": 46641,
+    "lean_audit": "ThirdTicketAudit",
+    "lean_source": "ThirdTicket",
+    "prompt_member": "prompts/157-next-research-step.md",
+    "run": "157",
+    "sha256": "a497d0242e7a3b9bd65f27547b98fb01bd55cbf831ae96fb7d79c6b5b0fc240c",
+    "theorems": 9,
+    "title": "three-paid-h3-receipts-with-compatible-aggregation"
   }
 ]
