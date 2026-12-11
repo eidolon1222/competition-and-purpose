@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Does early support change between sampled odds?](166-next-research-step.md).
+**Latest:** [Let the final fresh seller choose whether and how to bid](167-next-research-step.md).
+
+**Completed early funding intervals:** [CP167: exact early bid support between sampled odds](../docs/early-support-funding-intervals.md) executes [the CP166 continuation](166-next-research-step.md) with all held H3 profiles and actual payees.
 
 **Completed local funding thresholds:** [CP166: exact wait-or-retire cutoffs](../docs/local-funding-cutoffs.md) executes [the CP165 continuation](165-next-research-step.md) after the same named paid histories.
 

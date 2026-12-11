@@ -1,0 +1,130 @@
+{
+  "study": "CP167: exact early bid support between final funding probes",
+  "parent": "10c6630ff6ab972732601d4efde46e2cbde12b34",
+  "parent_tree": "08e7aad2e8f8842bf595260740b16d8fd16e6edc",
+  "cp166": {
+    "archive": "competition-purpose-cp166-local-funding-cutoffs.zip",
+    "sha256": "1f83d712bd5a9e66e685300d3ab93bc01edc9398f1be1f33d3282f2ea4c3a832",
+    "native": {
+      "cutoffs166.py": "31c13f29e082ac9803ea35439deb504d84375e358626becd41ed1fd4830ceab4",
+      "REGISTRATION-166.json": "bf659f6a9b2d1407f57ddf86e523c31a893125c579a8d18d7f5656ea0d824601",
+      "REPORT-166.json": "183eeefdca14106a6e1a6dab4192b65cc1c54a0aa9ff9a829e96e12aaae09813",
+      "TRACE-166.jsonl": "b72faadb8f4b110a0bb18916ef4648d1d93154cd18705cb2823b690fdaaf8fa8",
+      "ORACLE-166.json": "1392a2ef58dc79fa5ba4d0c06ea01ef08ce0b2696836a97536af0f52e9c12243"
+    }
+  },
+  "cp165": {
+    "archive": "competition-purpose-cp165-h5-funding-probability.zip",
+    "sha256": "66d204f16bd46f347fe0a37f3c6e0f4e9a327ddcd597e1d10a19cbe64870ac3b",
+    "native": {
+      "REPORT-165.json": "5270b683818ed5945b4e8df65ac89ee423a9e295b74e4f7b13939221f3fed4c3",
+      "TRACE-165.jsonl": "5c37fc5e41440fcdd19ca79e5035c8ddef95cfac7be484a7c2c98eec3315c87e",
+      "ORACLE-165.json": "22cf6c1f713caa86d56a46d5166b4e76f328b50921cf8d3e3710d65066507dae",
+      "REGISTRATION-165.json": "a34de4d66e15ec58975c17fa57fe73d158cc5beceeb4212d4fe53573fb12ae8d",
+      "demand165.py": "0bdc7142729f647426c8df77120f90cea8e6ef23a77bca5ae21f4327f1c92a2c",
+      "oracle165.py": "44a9ac94eb2d782376c0f05f2ef37cb1aafb318d46aa43466bf11710bcbee4a2"
+    }
+  },
+  "transitive_pins": {
+    "161": {
+      "archive": "competition-purpose-cp161-h3-paid-extra.zip",
+      "sha256": "d1e2354ba9aafdd5f5824415891227ab1c46b010e4bc3fae68ed1562e9026799",
+      "native": {
+        "ORACLE-161.json": "e1f2ca00e8daa25fef8d7f68b1cfd45eea300ca72a7baa30520e337d06de9a62",
+        "REPORT-161.json": "77a0a829bc3bb862f55555dd2fed95ab4ff5ec7c23836ca3c6bfba245eff00a0",
+        "TICKETS-161.jsonl": "b29d521d85790e7e2835f3c30d9e36058476e4e5c696eb38b6ffb5ca97858841"
+      }
+    },
+    "162": {
+      "archive": "competition-purpose-cp162-h3-held-fresh-quote.zip",
+      "sha256": "ef65d1a4fc16558064b342a248ae127953f82effafa824df580c451635bb982e",
+      "native": {
+        "ORACLE-162.json": "6de0f3e876b913252ffbd7b834fd7a4d2eb32a8a42952a6b2bb4b235c4526124",
+        "REPORT-162.json": "cc36af52527f90f5b81ccc244f237f6e5a55ab917a59e971464bf0fefdfa71b1",
+        "TICKETS-162.jsonl": "eb28118412d5866f471e9129c10e76336dfd3268fd8eebd3f427bb8e14751372"
+      }
+    },
+    "163": {
+      "archive": "competition-purpose-cp163-h5-held-fresh-quote.zip",
+      "sha256": "ffe201fe2096d7f6a475d5b7832d63d37eff8f7dab2dd50f6a055ae4ef02eeda",
+      "native": {
+        "ORACLE-163.json": "c78b7fc215946fea357bec56f5f04092eb75f1be9c57f85c9e4fc0083dd1ea74",
+        "REPORT-163.json": "bfbfe8aa12921e1a1fbc16a1c691baa9139acdd4c848e069b7d25950416c2385",
+        "TICKETS-163.jsonl": "b0b7a682075bcaa41bb097a15e26d6426766917eb2fb3d99ff9a6721ef695759"
+      }
+    },
+    "164": {
+      "archive": "competition-purpose-cp164-early-late-quote-interaction.zip",
+      "sha256": "aca584526de83248ec6912bafcefc57a0cee5228efe3e6bb16d9f4db3667deca",
+      "native": {
+        "ORACLE-164.json": "b93a9227a1a5c9dda71f8ca756942afdab2468f08825ccaaf8fdf1247c3ea952",
+        "REPORT-164.json": "a64577db3d76c7114df6926ac5e5be147f3a29de37369615dbab7cd238170f46",
+        "TICKETS-164.jsonl": "8d61a9b2efed7f0a03cd1d5c7e1fb73ff16682eaa4af937341e14c9360650422"
+      }
+    }
+  },
+  "early_quote": 3,
+  "final_quotes": [
+    3,
+    4
+  ],
+  "charges": [
+    0,
+    1
+  ],
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "owner_weight": "4/5",
+  "discount": "3/4",
+  "probability_domain": "0 < p < 1 only",
+  "anchor_probabilities": [
+    "1/4",
+    "1/2",
+    "3/4"
+  ],
+  "early_profiles": [
+    "BB",
+    "BW",
+    "WB",
+    "WW",
+    "BA",
+    "WA"
+  ],
+  "low_profiles": [
+    [
+      "wait",
+      "wait"
+    ],
+    [
+      "wait",
+      "retire"
+    ],
+    [
+      "retire",
+      "wait"
+    ],
+    [
+      "retire",
+      "retire"
+    ]
+  ],
+  "scope": "Eight complete arms. Every one of 13 named H3 award histories per arm, fixed CP165 physical ledger and actions with no new booking or hidden information. Compare all unilateral H3 responses with one complete strategy over every price-feasible early profile and actual payee. Both L actions are chosen before the final funding state is learned.",
+  "design": "Enumerate literal conditional pure H5 choices on all four L profiles including off-path children. Group exact two-coordinate affine payoff lines with multiplicities and dated selection references. Before expanding any product reserve the exact count against the registered work budget. Keep all interior local equalities and exact singleton slices. In each open local slice pool each early profile's attained paired score lines with actual per-payee award weights and complete selector multiplicities. Split at every compatible unilateral H3 equality inside that slice, including off-path roots. Check exact equality singleton and one rational representative of each open cell, plus all 24 original case-probability anchors. Cross-check native and independent direct-wallet results including per-profile paired scores, multiplicities and all pure-support masks; distinguish missing conditional H5, rejected L selector, and empty full-game support. Keep both unchanged and changed examples if any and trace whether score-equivalent actions delivered different extra or cash. If a budget fails, do not silently narrow.",
+  "ceilings": {
+    "new_book_calls": 0,
+    "new_explicit_products": 2000000,
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "seconds_per_validation_lane": 810
+  },
+  "ceiling_scope": "Count actual chain pairs, grouped local assignments/deviations/evaluations, profile pooling and complete H3 expansion/deviation/root/evaluation operations. Separate independent replica and pinned baseline execution. Do not select among cases based on results.",
+  "strongest_objection": "Stable pure support may conceal changes in paid work, cash or the margin within a narrow interval, and fixed fresh bids and the choice of finite objectives may favor this game. This compares the specified pure continuation law, not observed demand, mixed/long-run behavior, field prevalence or the philosophical claim."
+}

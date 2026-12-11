@@ -1485,3 +1485,20 @@ and integer signs, not full-game correctness or empirical funding.
 The recent shard now covers CP161–166; the early/DfE and historical
 late replays remain unchanged, and Lean audits the complete archive set.
 See [the worked results and limits](local-funding-cutoffs.md).
+
+## CP167 early bid support between sampled funding odds
+
+The [prospective registration](../configs/early-support-funding-intervals.json)
+pins CP161–166. Both CP165 and CP166 still reproduce in the recent
+shard before CP167. The CP167 native run reuses all 104 conditional
+history instances, checks all 24 full CP165 anchor rows, and matches
+the CP166 conditional root/census checks. A separate direct wallet
+and strategy solver matches all 46 points, the paired payoff
+distributions, multiplicities and exact support, including local tie
+slices. Seven focused tests cover a synthetic upper-game crossing,
+missing and empty pure support and actual paid work under equal
+score. Eight Lean 4.19.0 declarations verify local rational arithmetic
+and integer sign bounds; no claim of Lean verification of the full
+model. The [result](early-support-funding-intervals.md) distinguishes
+strict early support and varying late actions. Recent replay now
+covers CP161–167, with all earlier Python and Lean coverage retained.
