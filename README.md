@@ -12,7 +12,7 @@ Can competitive pressure force a firm that pursues a costly goal out of business
 python -m studies.verify_pre_award_equipment --check studies/pre-award-equipment-results.json
 ```
 
-A successful run prints `EQUIPMENT_RESULT` with 64 exact cases, 736 decision states and 29,359 counted calls. The command solves the experiment again and compares every cell and worked witness with the saved result. [Verification record](docs/validation.md#publication-verification) · [Citation](CITATION.cff) · [Version and release notes](docs/publication/release.md)
+A successful run prints `EQUIPMENT_RESULT` with 64 exact cases, 736 decision states and 29,359 counted calls. The command solves the experiment again and compares every cell and worked witness with the saved result. [Verification record](docs/validation.md#publication-verification) · [Citation](CITATION.cff) · [Version and release notes](docs/publication/release.md) · [Reuse terms](LICENSE)
 
 ## Reading the wider project
 
@@ -160,4 +160,4 @@ The primary reading is Land's *Against Orthogonality* (2013), considered alongsi
 
 The [current claim map](docs/current-results.md#claim-and-evidence-map) records the model-specific exclusion and the remaining questions about financing, relative survival and real supplier outcomes. The [prompt index](prompts/README.md) tracks the next experiments.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. The owner has not yet selected a publication license. The [proposed terms and third-party notices](docs/publication/licensing-proposal.md) are ready for review.
+See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. The owner's original Python and Lean code, including proofs and tests, uses the [MIT License](LICENSES/MIT.txt). Original research prose and explanatory figures use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Datasets, frozen outputs, historical archives, quotations and external material have separate terms. [License scope](LICENSE) · [Source notices](THIRD_PARTY_NOTICES.md)
