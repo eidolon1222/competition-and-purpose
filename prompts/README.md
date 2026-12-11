@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Preserve the milestone, then test shared later bidding](153-next-research-step.md).
+**Latest:** [Reopen low-date waiting before the shared later order](154-next-research-step.md).
+
+**Completed same-ticket charge comparison:** [CP154: two funded bidders cannot both take the same order](../docs/shared-h5-award.md) completes the bounded [CP153 continuation](153-next-research-step.md) after the CP145–153 intake.
 
 **Completed conditional mutual-response solve:** [CP153: which entrant replaces the other?](../docs/joint-entry-cash-response.md) completes [Prompt 152](152-next-research-step.md) with full H3 menus and a checked H5 affordability guard.
 

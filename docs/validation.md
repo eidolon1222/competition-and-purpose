@@ -1284,3 +1284,18 @@ and named account status in the literal replay digest. Six focused
 tests and the independent 70-payoff oracle agree at 300 exact parameter
 cells. Six audited Lean 4.19.0 declarations check local arithmetic;
 no earlier-play, full-market or empirical solve. [Next task](../prompts/153-next-research-step.md).
+
+
+## CP154: shared H5 award after a one-date charge reduction (11 December 2026)
+
+[Result](shared-h5-award.md), [registration](../configs/shared-h5-award.json)
+and [archive](../studies/archives/competition-purpose-cp154-shared-h5-award.zip).
+The original CP153 report matches byte for byte. The new comparison
+keeps 236 named H3 tickets and 472 matched low-date continuations before
+testing the one paid H3 anchor. The independent wallet arithmetic matches
+all 132 complete H5 action pairs, 188 named tickets and 320 support rows;
+28 selected H5 tickets refund without reassignment. Seven focused tests
+match the saved trace and ordered outcomes. Eight standalone Lean 4.19.0
+declarations check local cash, single-award capacity and scaled support
+inequalities. This does not re-solve waiting at L or establish survival
+or empirical effects. [Next task](../prompts/154-next-research-step.md).

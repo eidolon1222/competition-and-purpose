@@ -1358,5 +1358,16 @@
     "sha256": "e0d25909f2982ccf9f00002765add55605534e700829d5b978210579f9680002",
     "theorems": 6,
     "title": "joint-entry-under-uncertain-demand"
+  },
+  {
+    "archive": "competition-purpose-cp154-shared-h5-award.zip",
+    "bytes": 32078,
+    "lean_audit": "SharedAwardAudit",
+    "lean_source": "SharedAward",
+    "prompt_member": "prompts/154-next-research-step.md",
+    "run": "154",
+    "sha256": "4ba045e3e4333cc556fbee3833c2e21735efa2af0bbf5923f6efbffcb20d9b51",
+    "theorems": 8,
+    "title": "shared-H5-award-after-one-low-date-charge-change"
   }
 ]

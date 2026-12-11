@@ -1,0 +1,21 @@
+{
+  "study": "CP154, prospectively fixed shared H5 award",
+  "numbered_parent": "c10ddc78d6ee5355238b22d145c559b7c1f73f43",
+  "integrated_reference": "4280048a88b93af10ff04e475d261df76ce6f8d1",
+  "archives": {
+    "127": ["competition-purpose-cp127-continuing-tender-ledger.zip", "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"],
+    "153": ["competition-purpose-cp153-joint-entry-cash-response.zip", "e0d25909f2982ccf9f00002765add55605534e700829d5b978210579f9680002"]
+  },
+  "ledger_source_sha256": "873368f999f4ce2804437c8f924ade043f21b816463abb82ef92937d08985f4d",
+  "parent_report_sha256": "a629e810c31403a2f0dd44d5d0674894831c0094d5c05188a7e94dd2a1aaf900",
+  "H1_H2": "Keep CP153, actual H1 paid to f1 and actual H2 paid to f2 under both base/add H1 incumbent declarations. Keep common no-credit technology and cap 4.",
+  "H3": "Replay all inherited 7x10 action pairs and literal selected, paid, refund and ordered identity information. Anchor one H5 subgame on the same kit-3-deliver, 3-deliver H3 ticket actually paid to f1; f2 and prescribed f3 lose. Old tag withdraws. Do not mix own wins from different H3 tickets or optimize H3 again.",
+  "L": "Change only seller upkeep on date 4 from one unit to zero for all active sellers; keep aging, settlements, fees and all other dates unchanged. Both surviving focal entrants and other old sellers wait; fresh f4 declines. Replay both arms for every H3 ticket, including selected failure refunds. Verify original CP153 wait/inactive charge-one state projections.",
+  "H5": "Observe funded versus dry before terminal simultaneous plans. Both arms admit the same fresh f5; it holds kit/floor/base only in the funded arm, waits otherwise. Hold any other survivors at waiting. Use complete inherited lawful menus, same regardless of objectives, minimum-price uniform ties, a selected failure refunds without reassignment. No credit; H5 upkeep remains one including dry H5 and retirement; payout is remaining actual posted owner distribution after charge, not the opening wallet. Date score is closing K plus w times own paid add-on plus lambda times actual owner distribution. H5 is conditional on prefix policies and revealed demand; no pre-reveal optimization and no fit of p.",
+  "charges": [1, 0],
+  "weights": [0, 3],
+  "lambda_probes": ["0", "1/4", "1/3", "2/5", "1/2", "3/5", "2/3", "4/5", "1", "6/5"],
+  "candidate_law": "Conjecture: both entrants reach H5 with two cash and no kit at L charge zero, one cash at charge one. Two cash finances kit+base but not kit plus base plus extra. Test for conditional floor score two-thirds versus a rival floor, one otherwise, and retirement score lambda after the unchanged H5 charge. Test exact support and endpoint ties; only claim continuous statements if every literal payoff tuple matches the derived law. Compare separate solo maxima and feasible simultaneous award. Dry and charge-one controls are explicit.",
+  "stop": "If the H3 anchor is not matched, if old charge-one replay differs or if another rule is needed, report the exact coverage boundary without extending the model. At most one history (mirrored H1 declarations are validations), no adaptive H3/L choice, full-market equilibrium, indefinite survival, realized motive, empirical data or institutional policy claim.",
+  "ceilings": {"new_book_calls": 5000, "archive_compressed_bytes": 100000, "archive_uncompressed_bytes": 1200000, "seconds_per_validation_lane": 810}
+}
