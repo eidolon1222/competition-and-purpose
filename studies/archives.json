@@ -1545,5 +1545,16 @@
     "sha256": "668a3900c0d035f1cbca62081a41bae2f1364a53c724ef426087ccad6d7d9bec",
     "theorems": 8,
     "title": "symmetric-terminal-retained-cash-sensitivity"
+  },
+  {
+    "archive": "competition-purpose-cp171-voluntary-dry-retirement.zip",
+    "bytes": 39596,
+    "lean_audit": "VoluntaryDryRetirementAudit",
+    "lean_source": "VoluntaryDryRetirement",
+    "prompt_member": "prompts/171-next-research-step.md",
+    "run": "171",
+    "sha256": "b34f95c465d8d3fc6cdc78b127459e3d0e3a978a7cdfd022a3a9f72d58e851e0",
+    "theorems": 8,
+    "title": "voluntary-fresh-dry-retirement"
   }
 ]

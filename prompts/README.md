@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Let the final seller choose in the dry arm](170-next-research-step.md).
+**Latest:** [Vary the actual H3 payee while keeping bids fixed](171-next-research-step.md).
+
+**Completed voluntary dry retirement:** [CP171: retirement without a final order](../docs/voluntary-dry-retirement.md) executes [the CP170 continuation](170-next-research-step.md) against the full matched histories.
 
 **Completed terminal cash sensitivity:** [CP170: what changes when retained cash counts?](../docs/terminal-retained-cash.md) executes [the CP169 continuation](169-next-research-step.md) on the same ledger.
 

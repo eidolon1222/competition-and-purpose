@@ -1551,3 +1551,18 @@ Eight Lean 4.19.0 declarations check local arithmetic, not the solver.
 Reproduce via `python3 studies/verify.py python --archive-shard recent`
 (CP161–170) and `python3 studies/verify.py lean`. The two historical
 Python lanes and DfE projection are unchanged. See [the worked result](terminal-retained-cash.md).
+
+## CP171: Voluntary retirement without a final order
+
+The [frozen registration](../configs/voluntary-dry-retirement.json)
+uses the exact CP170 paid and funded histories. Native dual-engine
+replay rebooks 30 additional dry tickets, with 98 inclusive calls
+and exact comparisons of all focal states and flows, including
+the default/withdraw distinction. A separate direct wallet verifies
+the same new tickets and strategy and dated-output correspondence.
+Seven focused tests compare complete roots, masks, ties and action
+multiplicities; eight Lean 4.19.0 checks cover local conservation,
+score signs and the factor of 16, not the solver or field behavior.
+Reproduce via `python3 studies/verify.py python --archive-shard recent`
+(CP161–171) and `python3 studies/verify.py lean`. The two historical
+Python lanes and DfE projection are unchanged. See [the worked null](voluntary-dry-retirement.md).

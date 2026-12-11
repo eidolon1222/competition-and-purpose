@@ -1,0 +1,138 @@
+{
+  "early_quote": 3,
+  "actual_recipient": "f2",
+  "early_profiles": [
+    "BB",
+    "BA"
+  ],
+  "charges": [
+    0,
+    1
+  ],
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "owner_weight": "4/5",
+  "low_profiles": [
+    [
+      "wait",
+      "wait"
+    ],
+    [
+      "wait",
+      "retire"
+    ],
+    [
+      "retire",
+      "wait"
+    ],
+    [
+      "retire",
+      "retire"
+    ]
+  ],
+  "final_quotes": [
+    3,
+    4
+  ],
+  "anchor_probabilities": [
+    "1/4",
+    "1/2",
+    "3/4"
+  ],
+  "discount": "3/4",
+  "domain": "0 < p < 1",
+  "laws": [
+    "held3",
+    "held4",
+    "responds"
+  ],
+  "terminal_cash_weights": [
+    "0",
+    "1/4",
+    "4/5"
+  ],
+  "study": "CP171: voluntary fresh seller exit at the no-order final date",
+  "parent": "5507f380f68776a4a007d57780b07021987e4fa1",
+  "parent_tree": "bd1d755f77968e8edc049b17789aa4627c5a6ad1",
+  "pins": {
+    "165": {
+      "archive": "competition-purpose-cp165-h5-funding-probability.zip",
+      "sha256": "66d204f16bd46f347fe0a37f3c6e0f4e9a327ddcd597e1d10a19cbe64870ac3b",
+      "native": {
+        "oracle165.py": "44a9ac94eb2d782376c0f05f2ef37cb1aafb318d46aa43466bf11710bcbee4a2",
+        "demand165.py": "0bdc7142729f647426c8df77120f90cea8e6ef23a77bca5ae21f4327f1c92a2c",
+        "REGISTRATION-165.json": "a34de4d66e15ec58975c17fa57fe73d158cc5beceeb4212d4fe53573fb12ae8d"
+      }
+    },
+    "166": {
+      "archive": "competition-purpose-cp166-local-funding-cutoffs.zip",
+      "sha256": "1f83d712bd5a9e66e685300d3ab93bc01edc9398f1be1f33d3282f2ea4c3a832",
+      "native": {
+        "oracle166.py": "91300fcf027a8e1c62bdbb73ba54343e0c311839080de01f03efe604f58805e0",
+        "cutoffs166.py": "31c13f29e082ac9803ea35439deb504d84375e358626becd41ed1fd4830ceab4",
+        "REGISTRATION-166.json": "bf659f6a9b2d1407f57ddf86e523c31a893125c579a8d18d7f5656ea0d824601",
+        "TRACE-166.jsonl": "b72faadb8f4b110a0bb18916ef4648d1d93154cd18705cb2823b690fdaaf8fa8"
+      }
+    },
+    "168": {
+      "archive": "competition-purpose-cp168-final-fresh-bid-response.zip",
+      "sha256": "645262b8ee6cde3d86a5e4351634814458e292d6bb08ce5476cf7dc21ce3939e",
+      "native": {
+        "fresh168.py": "53059fbbb7175009269be50fc99cee3978c314385c5103f3c7b9d5321f98c125",
+        "oracle168.py": "91a2bda27a1660323127a8e75c0f7acb7566be61a99453acfef4883184fdbc5e",
+        "REGISTRATION-168.json": "5e6922f673f770ab343b226d1cbe39563c5ba9740f3667a068234b0da787d9d9",
+        "REPORT-168.json": "057662d62f60ada80e39bf289a1b8701f77c8a154b4e56ddef4064502aa24229",
+        "TRACE-168.jsonl": "bb6015af810310fc732afc6ab042302f50bb04516b4ca58600bcdc5b389825ca",
+        "TICKETS-168.jsonl": "41a201bd1b404d5af853fa33dda77a50808a6a0797ed9e0e1ed0f2d44e0fb3bc",
+        "ORACLE-168.json": "f5d25f69ea93338c1daad66572f842f4e8eb33a8403e9a0f18be64bd05e7b4a1"
+      }
+    },
+    "169": {
+      "archive": "competition-purpose-cp169-response-aware-waiting.zip",
+      "sha256": "b85f023bd516df9c9fd461c2c0672df402c6daa08770617862c8dc166bdff5a0",
+      "native": {
+        "oracle169.py": "c3adac9002dc1a74dd9b9c2f5ea297b2c78d1be6a5ede3876f990ef9b9b663ed",
+        "wait169.py": "0da88de34a601c62b19024837f26c5a5c5eadadd0188f04e8c1bf92ee09eefb2",
+        "REGISTRATION-169.json": "9d7ecd7e2bc8441df99bb0808cc246db4eb6b95c5bd795ac5c5e8b7701c457aa"
+      }
+    },
+    "170": {
+      "archive": "competition-purpose-cp170-terminal-retained-cash.zip",
+      "sha256": "668a3900c0d035f1cbca62081a41bae2f1364a53c724ef426087ccad6d7d9bec",
+      "native": {
+        "cash170.py": "05c7b3499c9b86eb35ed06d76dd92f7482e5c1cd4937704739ebd8cc9623dee9",
+        "oracle170.py": "9356a64284a5503a97beb97df1978efd881ddd518b46ffc299a7dd57c150bd23",
+        "REGISTRATION-170.json": "64c0945a8ec81c858139847e610bd105e07ab14c2d16b67c896346d0d6b5e0f3",
+        "REPORT-170.json": "370f01ec4e8305926d3e3a376a28cffc29e1603bf13f85b9f6ca9598f2ff5fbc",
+        "TRACE-170.jsonl": "1431e924831ac1a829a5198fdc5655f766b494f4e9be2d34f2217b9f056acf54",
+        "ORACLE-170.json": "09dd6e084ee325783bda47310eb0711b1f5c7dd3f0424ce463df3dd6794bac1a"
+      }
+    }
+  },
+  "dry_regimes": [
+    "held_wait",
+    "responds"
+  ],
+  "dry_fresh_menu": [
+    "retire",
+    "wait"
+  ],
+  "chronology": "Hold CP170's exact BB/BA actual f2 H3 receipt and L histories, same ledgers and all funded H5 action and response laws. In the control the fresh H5 seller with cash 3 and no kit waits in dry. In the treatment it may wait or retire under the incumbent no-order menu and the same final charge; check the pinned menu and reject any new offer or speculative kit. No extra entry, bid change, costs/cash formula change or money creation. CP170 scoring on H5 dates only and L simultaneous two focal seats unchanged.",
+  "procedure": "Preflight all 16 dry histories from the registered physical bank before spending ledger calls. Book only new dry f5-retire triples and preserve dry wait, funded receipts and full funded pure responses exactly; charge both literal engines for each call and all shared prefix setup calls under the cap. Test the separability null without imposing it: compare all focal balances, payouts, actions and capabilities across matched moves; reoptimize every dry H5 under both regimes and form complete off-path L continuation selectors at every eta/funded law and all roots, adjacent mids and anchors. Report any changed/null focal cases and separately retain dry/funded disaggregated cash, actual payout and capabilities. Distinguish missing pure H5 from empty L. Keep exact multiplicities as policy counts, never probabilities.",
+  "strongest_objection": "Independent final accounts without a dry contract can produce a null by construction; changing dry retirement does not test cross-seller credit, later entry, mixed play, observed hazard or survival. No H3 rescore or verdict on Land.",
+  "ceilings": {
+    "new_native_bookings": 128,
+    "new_explicit_operations": 2000000,
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "seconds_per_validation_lane": 810
+  }
+}
