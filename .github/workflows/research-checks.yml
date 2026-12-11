@@ -173,3 +173,21 @@ jobs:
       - name: Compile the funded-credit local cash lemmas
         working-directory: formal
         run: lake env lean continuing_review/FundedInputCredit.lean
+      - name: Check pre-award equipment and maturity arithmetic
+        working-directory: formal
+        run: lake env lean continuing_review/PreAwardEquipment.lean
+
+  equipment_credit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.11'
+      - name: Check the equipment-credit regressions
+        run: python -m unittest discover -s tests -p test_pre_award_equipment.py -v
+      - name: Solve the registered equipment comparison and verify its balances
+        run: timeout 810s python -m studies.verify_pre_award_equipment --check studies/pre-award-equipment-results.json

@@ -1,6 +1,6 @@
 # Research agenda: from a baseline to a defensible contribution
 
-The [current claim map](current-results.md#claim-and-evidence-map) follows average cash parity in CP124, final-tender choices through CP140, and the same-firm exclusion under regularly funded competition. One specific funded input contract preserved the exclusion for material founders even though late sales became feasible. Move the next funding decision before the tender award and account for competing kit purchases. [Funded-credit result](funded-input-credit.md) · [Next test](../prompts/post-funded-input-credit.md) · [Advisor agreement](advisory-protocol.md)
+The [claim map](current-results.md#claim-and-evidence-map) now distinguishes input-only finance from pre-award equipment finance. The kit loan permits positive late capacity after two receipt-free waits. The next test asks which optimizing rivals would interrupt the original seller’s payments often enough for eventual exit. [Equipment result](pre-award-equipment-credit.md) · [Next test](../prompts/post-pre-award-equipment.md) · [Advisor agreement](advisory-protocol.md)
 
 The aim is to discover conditions under which competitive pressures make alternative purposes costly, irrelevant, compatible with growth, or sustainable through interaction. It is an open investigation. Neither defending nor refuting Land is an acceptance criterion.
 

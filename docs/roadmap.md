@@ -6,7 +6,7 @@ This roadmap uses completion criteria rather than promised dates. The project be
 
 Main contains both identification studies. [PR 5](https://github.com/eidolon1222/competition-and-purpose/pull/5) covers the joint cash/purpose test, two tenders and the first empirical baseline. [PR 6](https://github.com/eidolon1222/competition-and-purpose/pull/6) selects the CP125–140 evidence from its pinned numbered source. The [current report](current-results.md) tracks their exact location and scope.
 
-The funded input-credit study establishes that an entrant can earn a third-date receipt while material competitors must still have a positive chance of collecting earlier. The next theoretical milestone is a lender-funded kit purchased before the award, with explicit rationing, loss and recovery. The empirical milestone remains a link to dated productive investment and subsequent accepted work. [Funded-credit result](funded-input-credit.md) · [Strategic continuation](../prompts/post-funded-input-credit.md)
+The input-credit study preserves the original exclusion for material entrants. With pre-award kit finance a late sale can instead leave 3 cash and productive capacity. The next strategic milestone is a receipt bound with an optimizing rival and named debt. The empirical milestone remains a link to dated productive investment and subsequent accepted work. [Equipment result](pre-award-equipment-credit.md) · [Strategic continuation](../prompts/post-pre-award-equipment.md)
 
 ## Milestone 0 — Establish the question and audit trail
 

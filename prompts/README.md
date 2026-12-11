@@ -2,7 +2,7 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Current continuing-market prompt.** [Fund one kit before the tender award](post-funded-input-credit.md). The [funded input-credit study](../docs/funded-input-credit.md) executed the [earlier receipt-deadline prompt](post-entrant-receipts.md). A third-date sale became feasible, and its limited value preserved the same-firm exclusion for material founders.
+**Current continuing-market prompt.** [Can optimizing rivals force a long enough run of missed payments?](post-pre-award-equipment.md) The [completed equipment-credit study](../docs/pre-award-equipment-credit.md) executes the [pre-award kit registration](../docs/pre-award-equipment-credit-registration.md). It supersedes the [earlier task](post-funded-input-credit.md).
 
 **Earlier CP124 continuation.** [Register the funded-entry decision](post-joint-outcomes-review.md) after reading the [current result](../docs/current-results.md) and [execution record](../docs/execution/joint-outcomes.md). CP123's [locked prompt](123-next-research-step.md) was executed as [CP124](../docs/delivery-finance-joint-paid-purpose.md). The [numbered continuation](124-next-research-step.md) includes a distinct-value test for a next-opportunity threshold.
 
@@ -42,4 +42,4 @@ The [registered supplier pilot](../docs/supplier-linked-payment-pilot.md) found 
 
 ## Independent credit-state review
 
-[Check the registered equipment-credit state after Work publishes its result](review-equipment-credit-state.md). This review follows the separate [state projection audit](../docs/reviews/credit-state-projection.md). Work’s current experiment is described in the [equipment-credit prompt](post-funded-input-credit.md).
+[Check the registered equipment-credit state after Work publishes its result](review-equipment-credit-state.md). This review follows the separate [state projection audit](../docs/reviews/credit-state-projection.md). The [registered equipment experiment](../docs/pre-award-equipment-credit.md#which-information-matters) now realizes both named-debt histories.

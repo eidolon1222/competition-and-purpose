@@ -1,0 +1,1503 @@
+{
+  "cells": [
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "139/128"
+      ],
+      "phase": "H1",
+      "primary": "9/4",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "139/128",
+        "139/128"
+      ],
+      "phase": "H1",
+      "primary": "705/128",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-1527/512",
+      "paid_addons": [
+        "0",
+        "139/128"
+      ],
+      "phase": "H1",
+      "primary": "649/256",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-1527/512",
+      "paid_addons": [
+        "139/128",
+        "139/128"
+      ],
+      "phase": "H1",
+      "primary": "1483/256",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "9/128"
+      ],
+      "phase": "H1",
+      "primary": "9/4",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "1/8",
+        "3/8"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "121/128",
+        "121/128"
+      ],
+      "phase": "H1",
+      "primary": "555/128",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-1527/512",
+      "paid_addons": [
+        "0",
+        "45/512"
+      ],
+      "phase": "H1",
+      "primary": "649/256",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "3/16",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "493/512",
+        "493/512"
+      ],
+      "phase": "H1",
+      "primary": "1201/256",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "139/128"
+      ],
+      "phase": "H1",
+      "primary": "9/4",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "139/128",
+        "139/128"
+      ],
+      "phase": "H1",
+      "primary": "705/128",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "139/128"
+      ],
+      "phase": "H1",
+      "primary": "649/256",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "139/128",
+        "139/128"
+      ],
+      "phase": "H1",
+      "primary": "1483/256",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "9/128"
+      ],
+      "phase": "H1",
+      "primary": "9/4",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "1/8",
+        "3/8"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "121/128",
+        "121/128"
+      ],
+      "phase": "H1",
+      "primary": "555/128",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "3/4",
+        "3/4"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "27/256"
+      ],
+      "phase": "H1",
+      "primary": "649/256",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "3/16",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "493/512",
+        "493/512"
+      ],
+      "phase": "H1",
+      "primary": "1201/256",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "0",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "117/64",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "7/8",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "285/64",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "0",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "133/64",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "7/8",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "301/64",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "0",
+        "0"
+      ],
+      "phase": "H2",
+      "primary": "117/64",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "0",
+        "1/4"
+      ],
+      "net_owner": "-183/64",
+      "paid_addons": [
+        "7/8",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "33/8",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "0",
+        "0"
+      ],
+      "phase": "H2",
+      "primary": "133/64",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "0",
+        "3/8"
+      ],
+      "net_owner": "-183/64",
+      "paid_addons": [
+        "7/8",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "35/8",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "0",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "117/64",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "7/8",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "285/64",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "0",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "133/64",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "7/8",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "301/64",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "0",
+        "0"
+      ],
+      "phase": "H2",
+      "primary": "117/64",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": false,
+      "live": [
+        "0",
+        "1/4"
+      ],
+      "net_owner": "-183/64",
+      "paid_addons": [
+        "7/8",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "33/8",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "1/4",
+        "1/4"
+      ],
+      "net_owner": "-87/32",
+      "paid_addons": [
+        "0",
+        "0"
+      ],
+      "phase": "H2",
+      "primary": "133/64",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "3/4",
+        "3/4"
+      ],
+      "equipment": true,
+      "live": [
+        "0",
+        "3/8"
+      ],
+      "net_owner": "-183/64",
+      "paid_addons": [
+        "7/8",
+        "7/8"
+      ],
+      "phase": "H2",
+      "primary": "35/8",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "41/64"
+      ],
+      "phase": "H3",
+      "primary": "57/32",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "41/64",
+        "41/64"
+      ],
+      "phase": "H3",
+      "primary": "237/64",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "41/64"
+      ],
+      "phase": "H3",
+      "primary": "529/256",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "41/64",
+        "41/64"
+      ],
+      "phase": "H3",
+      "primary": "1021/256",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "0"
+      ],
+      "phase": "H3",
+      "primary": "57/32",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "0",
+        "0"
+      ],
+      "net_owner": "-21/8",
+      "paid_addons": [
+        "1/2",
+        "1/2"
+      ],
+      "phase": "H3",
+      "primary": "3",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "9/256"
+      ],
+      "phase": "H3",
+      "primary": "529/256",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/16",
+        "3/16"
+      ],
+      "net_owner": "-45/16",
+      "paid_addons": [
+        "137/256",
+        "137/256"
+      ],
+      "phase": "H3",
+      "primary": "859/256",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "41/64"
+      ],
+      "phase": "H3",
+      "primary": "57/32",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "41/64",
+        "41/64"
+      ],
+      "phase": "H3",
+      "primary": "237/64",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "41/64"
+      ],
+      "phase": "H3",
+      "primary": "529/256",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "41/64",
+        "41/64"
+      ],
+      "phase": "H3",
+      "primary": "1021/256",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "0"
+      ],
+      "phase": "H3",
+      "primary": "57/32",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "0",
+        "0"
+      ],
+      "net_owner": "-21/8",
+      "paid_addons": [
+        "1/2",
+        "1/2"
+      ],
+      "phase": "H3",
+      "primary": "3",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "9/256"
+      ],
+      "phase": "H3",
+      "primary": "529/256",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/16",
+        "3/16"
+      ],
+      "net_owner": "-45/16",
+      "paid_addons": [
+        "137/256",
+        "137/256"
+      ],
+      "phase": "H3",
+      "primary": "859/256",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "33/64"
+      ],
+      "phase": "L",
+      "primary": "57/64",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "33/64",
+        "33/64"
+      ],
+      "phase": "L",
+      "primary": "39/16",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/2",
+        "5/8"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "75/128"
+      ],
+      "phase": "L",
+      "primary": "69/64",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "5/8",
+        "5/8"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "75/128",
+        "75/128"
+      ],
+      "phase": "L",
+      "primary": "363/128",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "0"
+      ],
+      "phase": "L",
+      "primary": "57/64",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "9/64",
+        "9/64"
+      ],
+      "phase": "L",
+      "primary": "75/64",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/2",
+        "5/8"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "9/128"
+      ],
+      "phase": "L",
+      "primary": "69/64",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "3/8",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "51/128",
+        "51/128"
+      ],
+      "phase": "L",
+      "primary": "273/128",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "33/64"
+      ],
+      "phase": "L",
+      "primary": "57/64",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "33/64",
+        "33/64"
+      ],
+      "phase": "L",
+      "primary": "39/16",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/2",
+        "5/8"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "75/128"
+      ],
+      "phase": "L",
+      "primary": "69/64",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 0,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "5/8",
+        "5/8"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "75/128",
+        "75/128"
+      ],
+      "phase": "L",
+      "primary": "363/128",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "0"
+      ],
+      "phase": "L",
+      "primary": "57/64",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": false,
+      "live": [
+        "1/2",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "9/64",
+        "9/64"
+      ],
+      "phase": "L",
+      "primary": "75/64",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "1/2",
+        "5/8"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "0",
+        "9/128"
+      ],
+      "phase": "L",
+      "primary": "69/64",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "cost": 1,
+      "early": [
+        "1/2",
+        "1/2"
+      ],
+      "equipment": true,
+      "live": [
+        "3/8",
+        "1/2"
+      ],
+      "net_owner": "-3",
+      "paid_addons": [
+        "51/128",
+        "51/128"
+      ],
+      "phase": "L",
+      "primary": "273/128",
+      "weight": 3
+    }
+  ],
+  "states": 736,
+  "total": 29359,
+  "transitions": {
+    "baseline": 3745,
+    "formula": 12807,
+    "ledger": 12807
+  },
+  "witnesses": {
+    "input_only_late": {
+      "capacity": 0,
+      "cash": 0,
+      "input_draw": 3
+    },
+    "late": {
+      "H1": {
+        "fail": {
+          "exit": "equipment default",
+          "grant_spend": 1,
+          "lender_at_maturity": 0,
+          "loss_to": "T",
+          "third_capacity": 0,
+          "third_cash": 0,
+          "third_receipt": false
+        },
+        "lose": {
+          "exit": "equipment default",
+          "grant_spend": 1,
+          "lender_at_maturity": 0,
+          "loss_to": "T",
+          "third_capacity": 0,
+          "third_cash": 0,
+          "third_receipt": false
+        },
+        "no bid": {
+          "exit": "equipment default",
+          "grant_spend": 1,
+          "lender_at_maturity": 0,
+          "loss_to": "T",
+          "third_capacity": 0,
+          "third_cash": 0,
+          "third_receipt": false
+        },
+        "win": {
+          "exit": null,
+          "grant_spend": 1,
+          "lender_at_maturity": 1,
+          "loss_to": null,
+          "third_capacity": 2,
+          "third_cash": 3,
+          "third_receipt": true
+        },
+        "withdraw": {
+          "exit": "upkeep default",
+          "grant_spend": 1,
+          "lender_at_maturity": 1,
+          "loss_to": null,
+          "third_capacity": 0,
+          "third_cash": null,
+          "third_receipt": false
+        }
+      },
+      "H3": {
+        "fail": {
+          "exit": "equipment default",
+          "grant_spend": 1,
+          "lender_at_maturity": 0,
+          "loss_to": "T",
+          "third_capacity": 0,
+          "third_cash": 0,
+          "third_receipt": false
+        },
+        "lose": {
+          "exit": "equipment default",
+          "grant_spend": 1,
+          "lender_at_maturity": 0,
+          "loss_to": "T",
+          "third_capacity": 0,
+          "third_cash": 0,
+          "third_receipt": false
+        },
+        "no bid": {
+          "exit": "equipment default",
+          "grant_spend": 1,
+          "lender_at_maturity": 0,
+          "loss_to": "T",
+          "third_capacity": 0,
+          "third_cash": 0,
+          "third_receipt": false
+        },
+        "win": {
+          "exit": null,
+          "grant_spend": 1,
+          "lender_at_maturity": 1,
+          "loss_to": null,
+          "third_capacity": 2,
+          "third_cash": 3,
+          "third_receipt": true
+        },
+        "withdraw": {
+          "exit": "upkeep default",
+          "grant_spend": 1,
+          "lender_at_maturity": 1,
+          "loss_to": null,
+          "third_capacity": 0,
+          "third_cash": null,
+          "third_receipt": false
+        }
+      }
+    },
+    "named_debtor": {
+      "R0": {
+        "bank": 1,
+        "rival_status": "upkeep default",
+        "tag_capacity": 1,
+        "tag_cash": 3
+      },
+      "T": {
+        "bank": 1,
+        "rival_status": "live",
+        "tag_capacity": 0,
+        "tag_cash": 2
+      }
+    },
+    "no_early": {
+      "H1": {
+        "first_capacities": [
+          2,
+          1
+        ],
+        "guaranteed_first_score": "3/2"
+      },
+      "H2": {
+        "first_capacities": [
+          2,
+          1
+        ],
+        "guaranteed_first_score": "3/2"
+      },
+      "H3": {
+        "first_capacities": [
+          2,
+          1
+        ],
+        "guaranteed_first_score": "3/2"
+      },
+      "L": {
+        "close_two": [
+          1,
+          1
+        ],
+        "fourth_capacity": 2,
+        "third_cash": 2
+      }
+    }
+  }
+}
