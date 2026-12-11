@@ -1,0 +1,129 @@
+{
+  "L": [
+    [
+      "wait",
+      "wait"
+    ],
+    [
+      "wait",
+      "retire"
+    ],
+    [
+      "retire",
+      "wait"
+    ],
+    [
+      "retire",
+      "retire"
+    ]
+  ],
+  "actors": [
+    "f1",
+    "f2",
+    "f3",
+    "f5"
+  ],
+  "anchors": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "audit": "for each nonaliased cell, exact CP173 class tuple [f3 kit buys,f3 withdraws,other selected name or None,f3 tied,selected failure]; book lexicographically first actions/selected named occurrence after checking full scope",
+  "charges": [
+    0,
+    1
+  ],
+  "design": "same CP173 full funded H5 f3 menu, no new cash; f3 stays passive at L/dry, material at H5; focal f2 weight 0 or 3",
+  "discount": "3/4",
+  "domain": "closed [0,1], both demand continuations explicitly checked even at endpoints",
+  "eta": "1/4",
+  "limits": {
+    "explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "literal_replays": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "normalized": "CP168 ticket extension: same 12 fields ordered, but all four action/financial arrays ordered f1/f2/f3/f5; canonical JSON sorted keys compact with trailing newline; order by canonical case, menu product, alphabetic tie",
+  "owner": "4/5",
+  "parent": "3fe55e40603c7d18305e420a01f332dbe83f0e31",
+  "phases": [
+    "Recover all 7500 exact pinned held ticket rows from CP172 direct ledger and hash every 96-case old native digest. Compare prior held supports.",
+    "Check fully planned all-regime CP173 menu and physical scope before any scoring. Use CP173 exact verified aliases only, never on a paid extra.",
+    "Book all 3516 unique selected f3 and 248 truth witnesses with dual ledgers. Reconstruct only new unselected f3 via unchanged named other/no award, same price/refund/extra/buyer flows, own f3 cash/kit/charge/exit/status/shortfall and current exact award mass. Do not copy predecessor chance.",
+    "Separate independent direct wallet reconstructs all tickets by settlement from opening states, not by reuse. Audit 96 exact hashes and counts; only then evaluate rolling backward pure strategies.",
+    "Pure strategies across all named actions, exact roots, complete charge and odds cuts, all off-path children including missing H5 and empty earlier support counted separately. No conditional terminal focus substituted for full design, no profit/no score until physical gate.",
+    "Count combined direct+native explicit work including cap preflight and all active selector orders. Archive hashes instead of full tickets if unpack exceeds cap. No broad empirical or novelty claims."
+  ],
+  "pinned": {
+    "165": {
+      "archive": "competition-purpose-cp165-h5-funding-probability.zip",
+      "members": {
+        "oracle165.py": "44a9ac94eb2d782376c0f05f2ef37cb1aafb318d46aa43466bf11710bcbee4a2"
+      },
+      "sha256": "66d204f16bd46f347fe0a37f3c6e0f4e9a327ddcd597e1d10a19cbe64870ac3b"
+    },
+    "168": {
+      "archive": "competition-purpose-cp168-final-fresh-bid-response.zip",
+      "members": {
+        "oracle168.py": "91a2bda27a1660323127a8e75c0f7acb7566be61a99453acfef4883184fdbc5e"
+      },
+      "sha256": "645262b8ee6cde3d86a5e4351634814458e292d6bb08ce5476cf7dc21ce3939e"
+    },
+    "172": {
+      "archive": "competition-purpose-cp172-named-payee-wallets.zip",
+      "members": {
+        "REGISTRATION-172.json": "2809b451f5b7d82f12be6253842423dc2c8e5eca5a11188575f6704bcc4b1765",
+        "REPORT-172.json": "1d7929584e8c02692ed83deaf97704bb919ee984e549285c14e2f43676f1d15f",
+        "oracle172.py": "b67e406c8c048d54f94de270e5ec2374701d71a56a011348957e4aeda9b4d759",
+        "payee172.py": "2496b024913ba1a6f6fe44e9392f9c1f4bb37db5cdf0b12a82e6fb9cdd6b5920"
+      },
+      "sha256": "201eea6193ccaf532433770836e8b0d73870bede213dbc244a9372c939202ae1"
+    },
+    "173": {
+      "archive": "competition-purpose-cp173-fourth-funded-offer-census.zip",
+      "members": {
+        "CENSUS-173.json": "944ee418b9560d12e1ef942292fb3a961678f6ecd96d15d113da3f6f4a1cff1a",
+        "REGISTRATION-173.json": "6f79845cc1427464482c81df4ee796836291247dd478023ec48055c85f6fa88f",
+        "census173.py": "86a5cad221583ec7c39d36db363ef21f0a08badf4fd9811847938e9b2137c500"
+      },
+      "sha256": "8f85708ac40a6f1daa9c89818be5979f3f45bb4b60fb3b594742521bd4d91600"
+    }
+  },
+  "prereg_counts": {
+    "audits": 248,
+    "baseline": 7500,
+    "cases": 96,
+    "dual_total": 7634,
+    "profiles": 25692,
+    "reweights_unique": 2568,
+    "setup": 106,
+    "tickets": 35892,
+    "unique_f3_selected": 3516,
+    "unique_f3_unselected": 13260
+  },
+  "profiles": [
+    "BB",
+    "BA"
+  ],
+  "quote": 3,
+  "receipts": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "strongest_objection": "f3 responds only at funded H5. L and dry policy and early bidding held, conventional latent objectives and closed per-date accounting. An exact finite contrast is not a field effect, survival result, or full four-stage equilibrium.",
+  "study": 174,
+  "w": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ]
+}

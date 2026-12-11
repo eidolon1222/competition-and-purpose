@@ -1598,3 +1598,18 @@ verify the enumeration guards and local arithmetic. See the
 [next design](../prompts/173-next-research-step.md). Run
 `python3 studies/verify.py python --archive-shard recent` (CP161–173)
 and `python3 studies/verify.py lean`. Other shards are unchanged.
+
+## CP174: Verified fourth seller settlement
+
+[Registration](../configs/fourth-funded-settlement.json) fixes all 96
+terminal cases and both modes. Normalized per-case digests agree over
+35,892 tickets before scoring, including exact recovery of 7,500 held
+tickets against CP172. Dual literal calls count 106 setup plus twice
+the 3,516 selected new and 248 audited reconstruction tickets (7,634).
+Separate direct calculation never reuses a settlement and matches
+48 exact earlier laws, all roots, terminal pure sets and shared
+odds probes. Seven Python checks and eight local Lean proofs verify
+the [worked comparison and the limits](fourth-funded-settlement.md).
+Use `python3 studies/verify.py python --archive-shard recent`
+(CP161–174) and `python3 studies/verify.py lean`. Historical Python
+shards and the DfE projection are unchanged.

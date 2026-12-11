@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Reconstruct only tickets on which the third seller is not selected](173-next-research-step.md).
+**Latest:** [Let the third seller choose to wait or retire at the low-demand date](174-next-research-step.md).
+
+**Completed fourth-offer settlement:** [CP174: new final awards, same focal waiting support](../docs/fourth-funded-settlement.md) executes [the CP173 reconstruction plan](173-next-research-step.md) against all registered cases.
 
 **Completed fourth-offer census:** [CP173: the replay budget stops the raw comparison](../docs/fourth-funded-offer-census.md) preflights [the CP172 plan](172-next-research-step.md) without computing a payoff.
 

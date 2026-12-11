@@ -1578,5 +1578,16 @@
     "sha256": "8f85708ac40a6f1daa9c89818be5979f3f45bb4b60fb3b594742521bd4d91600",
     "theorems": 8,
     "title": "fourth-funded-offer-preflight"
+  },
+  {
+    "archive": "competition-purpose-cp174-fourth-funded-settlement.zip",
+    "bytes": 48366,
+    "lean_audit": "SettledFourthOfferAudit",
+    "lean_source": "SettledFourthOffer",
+    "prompt_member": "prompts/174-next-research-step.md",
+    "run": "174",
+    "sha256": "7e817035c6b24b1c99ad8378315865fe118f8544c10a438b83b927de5f753370",
+    "theorems": 8,
+    "title": "verified-fourth-seller-final-response"
   }
 ]
