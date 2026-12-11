@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Revisit the earlier wait decision against a responding fresh seller](168-next-research-step.md).
+**Latest:** [Stress-test the value of cash retained after the final tender](169-next-research-step.md).
+
+**Completed response-aware waiting:** [CP169: waiting before demand with a responding final rival](../docs/response-aware-waiting.md) executes [the CP168 continuation](168-next-research-step.md) on the same paid histories.
 
 **Completed final fresh seller response:** [CP168: when a fixed final bid does not survive](../docs/final-fresh-bid-response.md) executes [the CP167 continuation](167-next-research-step.md) on the same paid histories.
 

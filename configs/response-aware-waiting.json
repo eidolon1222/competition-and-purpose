@@ -1,0 +1,101 @@
+{
+  "early_quote": 3,
+  "actual_recipient": "f2",
+  "early_profiles": [
+    "BB",
+    "BA"
+  ],
+  "charges": [
+    0,
+    1
+  ],
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "owner_weight": "4/5",
+  "low_profiles": [
+    [
+      "wait",
+      "wait"
+    ],
+    [
+      "wait",
+      "retire"
+    ],
+    [
+      "retire",
+      "wait"
+    ],
+    [
+      "retire",
+      "retire"
+    ]
+  ],
+  "final_quotes": [
+    3,
+    4
+  ],
+  "anchor_probabilities": [
+    "1/4",
+    "1/2",
+    "3/4"
+  ],
+  "discount": "3/4",
+  "study": "CP169: low-date wait or retire under an optimizing final rival",
+  "parent": "4c82f7ad3f0a908bc0d94e47315f93c7d8a4bdd2",
+  "parent_tree": "b44c407cfeaef2baf61806c1da6e6cf1ca51d7e4",
+  "pins": {
+    "165": {
+      "archive": "competition-purpose-cp165-h5-funding-probability.zip",
+      "sha256": "66d204f16bd46f347fe0a37f3c6e0f4e9a327ddcd597e1d10a19cbe64870ac3b",
+      "native": {
+        "oracle165.py": "44a9ac94eb2d782376c0f05f2ef37cb1aafb318d46aa43466bf11710bcbee4a2"
+      }
+    },
+    "166": {
+      "archive": "competition-purpose-cp166-local-funding-cutoffs.zip",
+      "sha256": "1f83d712bd5a9e66e685300d3ab93bc01edc9398f1be1f33d3282f2ea4c3a832",
+      "native": {
+        "cutoffs166.py": "31c13f29e082ac9803ea35439deb504d84375e358626becd41ed1fd4830ceab4",
+        "REGISTRATION-166.json": "bf659f6a9b2d1407f57ddf86e523c31a893125c579a8d18d7f5656ea0d824601",
+        "REPORT-166.json": "183eeefdca14106a6e1a6dab4192b65cc1c54a0aa9ff9a829e96e12aaae09813",
+        "TRACE-166.jsonl": "b72faadb8f4b110a0bb18916ef4648d1d93154cd18705cb2823b690fdaaf8fa8",
+        "ORACLE-166.json": "1392a2ef58dc79fa5ba4d0c06ea01ef08ce0b2696836a97536af0f52e9c12243"
+      }
+    },
+    "168": {
+      "archive": "competition-purpose-cp168-final-fresh-bid-response.zip",
+      "sha256": "645262b8ee6cde3d86a5e4351634814458e292d6bb08ce5476cf7dc21ce3939e",
+      "native": {
+        "oracle168.py": "91a2bda27a1660323127a8e75c0f7acb7566be61a99453acfef4883184fdbc5e",
+        "REPORT-168.json": "057662d62f60ada80e39bf289a1b8701f77c8a154b4e56ddef4064502aa24229",
+        "TRACE-168.jsonl": "bb6015af810310fc732afc6ab042302f50bb04516b4ca58600bcdc5b389825ca",
+        "TICKETS-168.jsonl": "41a201bd1b404d5af853fa33dda77a50808a6a0797ed9e0e1ed0f2d44e0fb3bc",
+        "ORACLE-168.json": "f5d25f69ea93338c1daad66572f842f4e8eb33a8403e9a0f18be64bd05e7b4a1"
+      }
+    }
+  },
+  "laws": [
+    "held3",
+    "held4",
+    "responds"
+  ],
+  "domain": "0 < p < 1",
+  "chronology": "Hold H3 quote 3 and the two exact, actually f2-paid BB/BA histories. At L only focal f1 and f2 simultaneously choose wait/retire before demand; H5 then observes dry/funded and fresh f5 arrives exogenously with three cash and no kit. Dry f5 uses inherited wait. Funded f5 is held at CP166 kit base quote 3/4 or uses all compatible three-player pure responses from CP168. Unchanged cash, costs, weight and allocation; no H3 rescore or credit.",
+  "procedure": "Replay every exact terminal ticket and support on the full case grid. Match held CP166 dated focal outcomes and all exact response reports. Group ordered affine focal payoffs while preserving every dry/funded strategy and literal named ticket vector via pinned references. Evaluate every complete selector across all four L profiles, deriving all interior directional roots including off-path. Include exact roots, each adjacent interval midpoint and anchors, also using a common probability grid across all three laws. Report support and complete-strategy multiplicity without weighting selectors. Distinguish missing H5 support from empty pure L. Show a changed case, unaffected control and distinct dated outcomes at equal score if they exist; retain nulls.",
+  "strongest_objection": "A fixed payout scalar, exogenous fresh arrival and pure continuation correspondence do not identify entry, mixed play, observed funding odds, survival, or a test of Land. Do not select among compatible responses or infer probabilities from selector counts.",
+  "ceilings": {
+    "new_native_bookings": 0,
+    "new_explicit_operations": 2000000,
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "seconds_per_validation_lane": 810
+  }
+}

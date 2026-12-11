@@ -1518,3 +1518,20 @@ checks are local cash and arithmetic statements, not calibration.
 The [worked result](final-fresh-bid-response.md) does not re-solve L or
 H3. Recent replay now covers CP161–168; all historical Python, DfE and
 whole-registry Lean checks remain.
+
+## CP169: Responding final rival before funding
+
+The [frozen registration](../configs/response-aware-waiting.json)
+pins the exact CP168 ticket bank and the CP166 held-law controls.
+New native replay independently reduces all 3,066 literal CP168
+tickets, reproduces terminal pure support and held projections, and
+byte-compares the exact local report, normalized projection and all
+dated variant references. A direct-wallet independent oracle rebuilds
+the terminal banks and enumerates complete L strategies without score
+grouping. Packaged tests reconcile roots, whole-profile masks, weak
+ties, directional margins and same-score but different dated outcomes.
+Eight Lean 4.19.0 declarations are local arithmetic, not proofs of the
+market solver. Run the study via `python3 studies/verify.py python
+--archive-shard recent` (CP161–169) and `python3 studies/verify.py lean`;
+the historical early/DfE and late Python lanes are unchanged. See
+[worked result and limitations](response-aware-waiting.md).

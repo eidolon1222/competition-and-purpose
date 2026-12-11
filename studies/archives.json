@@ -1523,5 +1523,16 @@
     "sha256": "645262b8ee6cde3d86a5e4351634814458e292d6bb08ce5476cf7dc21ce3939e",
     "theorems": 8,
     "title": "endogenous-final-fresh-terminal-bid"
+  },
+  {
+    "archive": "competition-purpose-cp169-response-aware-waiting.zip",
+    "bytes": 31734,
+    "lean_audit": "ResponseAwareWaitAudit",
+    "lean_source": "ResponseAwareWait",
+    "prompt_member": "prompts/169-next-research-step.md",
+    "run": "169",
+    "sha256": "b85f023bd516df9c9fd461c2c0672df402c6daa08770617862c8dc166bdff5a0",
+    "theorems": 8,
+    "title": "endogenous-final-rival-local-waiting"
   }
 ]
