@@ -1,0 +1,75 @@
+{
+  "H3": "Allow both f1 and f2 matched complete simultaneous pure menus at their physical states. Keep uniform minimum-price tickets, named award and payment, premium loses to the held f3 floor, selected failure has full refund/no reassignment. Wait/kit-only/retire and all financially feasible delivery/failure retained. Compare both own weights 0/3 under common opportunity sets.",
+  "H4_H5": "At L both entrants may wait or retire if live and everyone else waits; f4 declines. H3 and L know p\u2208[0,1] and \u03bb\u22650, not H5 order realization. H5 funded/dry observed before actions, all old non-entrants wait, fresh f5 seeded in both arms and funded floor/base only in H. Both focal entrants get all lawful H5 actions. **Separation guard**: on each reachable L disposition, f1 has no feasible funded H5 offer; check its named cash/kit state and full menu. Given that guard, own fees, charge, exit and owner payout are independent at L/H5 and the H5 optimums can coexist. Replay a joint charge/no-award control and verify owner/account invariance under the other's activity. If f1 can bid or states cannot be supported jointly, stop on a precise coverage boundary rather than combine separately maximal scores.",
+  "anchors": {
+    "extra": "add each CP152 material cutoff (56+27p)/(108+36p) and two points \u00b11/100 around every unique candidate threshold of either player's binary response; retain nonnegative values",
+    "lambda": [
+      "0",
+      "1/2",
+      "3/4",
+      "8/9",
+      "19/20",
+      "1",
+      "4/3",
+      "3/2",
+      "8/5",
+      "2",
+      "16/7",
+      "5/2"
+    ],
+    "p": [
+      "0",
+      "1/2",
+      "1"
+    ]
+  },
+  "archives": {
+    "127": [
+      "competition-purpose-cp127-continuing-tender-ledger.zip",
+      "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"
+    ],
+    "146": [
+      "competition-purpose-cp146-incumbent-reentry.zip",
+      "024dffc474fbd76278461befafa654e6c037f913a08f21383ff2b28300aa1562"
+    ],
+    "147": [
+      "competition-purpose-cp147-h3-return-reversal.zip",
+      "2b3e1d2716acc458bf69c00150b23b1180a068b601064a93f83f0db56785b999"
+    ],
+    "148": [
+      "competition-purpose-cp148-h3-founder-response.zip",
+      "30240b5d064769028eb4fde165816d3531fcac0fe1a22b93c0f85f9e772a99e6"
+    ],
+    "149": [
+      "competition-purpose-cp149-h3-mutual-response.zip",
+      "55dd9578353dbaaaf8ff216d474d49cec0e9fb114f38ea0f83086c563e4fe644"
+    ],
+    "150": [
+      "competition-purpose-cp150-next-funded-tender.zip",
+      "e83e769699c8004207c463c8f46c58c9f31438939015d16436553fb85d706f62"
+    ],
+    "151": [
+      "competition-purpose-cp151-uncertain-tender-payout.zip",
+      "59f7ccebc255e57b99311de013ce5a83223b0ee12bb582f3c183b236a5be7786"
+    ],
+    "152": [
+      "competition-purpose-cp152-early-purpose-reoptimization.zip",
+      "896374ce4c3b32f610a2617674987a305bdf14af48554ace7d3742f5f79a7be0"
+    ]
+  },
+  "candidate_summary": "Preregistered arithmetic candidates, not assumed results: first entrant floor/retirement boundary 8/9 against an f2 floor or 8/5 otherwise. f2 material cutoff (56+27p)/(108+36p) against f1 floor and 1 otherwise; purpose cutoff 4/3 against f1 floor and 16/7 otherwise. Derive and check using all literal paths and actions, preserve ties. If exact dominance and separability hold, give continuous H3 support conditions on the four candidate bid/retire pairs and a worked regime with multiple supported pairs. Otherwise publish anchored support only and bounds of validity.",
+  "ceilings": {
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "focused_seconds": 25,
+    "max_book_calls": 16000,
+    "max_h3_pairs": 160
+  },
+  "held_H1_H2": "Keep CP152's actual H1 paid f1, H2 paid f2 base/floor and both original H1 declarations. H3 f1 cash2/no kit, f2 cash3/last kit. f3 buys kit/posts floor3/completes base; old tag withdraws. All other incumbency and receipt histories are outside this solve. No credit, prior reoptimization or shared Work report change.",
+  "objective": "K+w times own paid purpose+\u03bb times actually paid owner distributions (not retained cash), w=0 or3 independently for each, discount 3/4. Both know the same p,\u03bb, award probabilities inside named histories; no probability law over supported pairs, and no tie rule beyond primary optimality. Keep complete pure supports and empty cases if any.",
+  "parent": "1261cdf775fbec857159481c33caf5541348ad22",
+  "parent_tree": "02fe095efa6651d5f6c0a17f5c49f858df26841a",
+  "registered_utc": "2026-12-11T00:46:26Z",
+  "study": "CP153: mutual H3 entry and costly work under uncertain demand",
+  "validation": "Pin CP152 literal funded/dry metrics and match complete f2 scores on the held f1 floor row at its own exact CP152 anchors. Enumerate exact full payoff matrices and crosscheck every score and pure support with independent reconstruction. Preserve names, charge, cash, withdrawal/default and refund flags in exact replay audit. Produce scoped Lean arithmetic on cash boundary and supported regimes; no inferred empirical p/\u03bb, earlier equilibrium, later H5 strategic interaction beyond the guard, or long-run survival forecast."
+}

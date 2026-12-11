@@ -1273,3 +1273,14 @@ and actual withdrawal versus no receipt. Exact replay recovers all
 on the ten H3 values in 125 exact cells and six audited Lean 4.19.0
 declarations establish scoped arithmetic/evidence; no empirical
 or earlier policy solve. [Next task](../prompts/152-next-research-step.md).
+
+## CP153: conditional mutual entry under uncertain later demand (11 December 2026)
+
+[Result](joint-entry-cash-response.md) and
+[archive](../studies/archives/competition-purpose-cp153-joint-entry-cash-response.zip)
+restore the exact CP152 run before using 5,250 fresh pinned book calls.
+All 236 H3 and 4,000 H5 ticket outcomes preserve actual paid identity
+and named account status in the literal replay digest. Six focused
+tests and the independent 70-payoff oracle agree at 300 exact parameter
+cells. Six audited Lean 4.19.0 declarations check local arithmetic;
+no earlier-play, full-market or empirical solve. [Next task](../prompts/153-next-research-step.md).

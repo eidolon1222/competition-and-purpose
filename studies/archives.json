@@ -1347,5 +1347,16 @@
     "sha256": "896374ce4c3b32f610a2617674987a305bdf14af48554ace7d3742f5f79a7be0",
     "theorems": 6,
     "title": "early-purpose-versus-later-liquidation"
+  },
+  {
+    "archive": "competition-purpose-cp153-joint-entry-cash-response.zip",
+    "bytes": 34353,
+    "lean_audit": "JointEntryAudit",
+    "lean_source": "JointEntry",
+    "prompt_member": "prompts/153-next-research-step.md",
+    "run": "153",
+    "sha256": "e0d25909f2982ccf9f00002765add55605534e700829d5b978210579f9680002",
+    "theorems": 6,
+    "title": "joint-entry-under-uncertain-demand"
   }
 ]

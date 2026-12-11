@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Do both H3 entrants jointly sustain the costly add-on?](152-next-research-step.md).
+**Latest:** [Preserve the milestone, then test shared later bidding](153-next-research-step.md).
+
+**Completed conditional mutual-response solve:** [CP153: which entrant replaces the other?](../docs/joint-entry-cash-response.md) completes [Prompt 152](152-next-research-step.md) with full H3 menus and a checked H5 affordability guard.
 
 **Completed H3 response test:** [CP152: early purpose and later retirement](../docs/early-purpose-reoptimization.md) completes [Prompt 151](151-next-research-step.md) against held rivals.
 
