@@ -1,0 +1,14 @@
+Competition and Purpose — scope of publication licenses
+
+For material whose rights are held by eidolon1222:
+* Original Python and Lean source, including proof scripts and tests, is
+  licensed under the MIT License in LICENSES/MIT.txt.
+* Original research prose and original explanatory figures are licensed
+  under Creative Commons Attribution 4.0 International as identified in
+  LICENSES/CC-BY-4.0.txt.
+
+The grants cover only the owner's original contributions in those
+categories. Datasets, machine-generated result files, historical study
+archives and pinned external sources are outside these grants. Material
+credited to other people or publishers retains its existing terms.
+Consult THIRD_PARTY_NOTICES.md and any more specific file-level notice.

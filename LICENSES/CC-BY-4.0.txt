@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Original research prose and original explanatory figures within the scope
+of the root LICENSE are licensed by eidolon1222 under CC BY 4.0.
+The governing terms are at https://creativecommons.org/licenses/by/4.0/legalcode.en
+License link: https://creativecommons.org/licenses/by/4.0/
+Attribution: eidolon1222, Competition and Purpose, with the source
+revision or release link from https://github.com/eidolon1222/competition-and-purpose
+Retain applicable notices, link to the license and identify changes.
