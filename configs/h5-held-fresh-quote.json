@@ -1,0 +1,60 @@
+{
+  "study": "CP163: held fresh quote in the final tender",
+  "numbered_parent": "33feb0e220f5e8b8870b95bad2851dcf2d98a2de",
+  "numbered_parent_tree": "fdb1caec2e9c353b07882d3a3fadc2b5258fc276",
+  "main_reference": "952b55f30ac9212f9e33769efe9cfbbb7d37c387",
+  "cp162_archive": [
+    "competition-purpose-cp162-h3-held-fresh-quote.zip",
+    "ef65d1a4fc16558064b342a248ae127953f82effafa824df580c451635bb982e"
+  ],
+  "cp162_native": {
+    "REPORT-162.json": "cc36af52527f90f5b81ccc244f237f6e5a55ab917a59e971464bf0fefdfa71b1",
+    "TICKETS-162.jsonl": "eb28118412d5866f471e9129c10e76336dfd3268fd8eebd3f427bb8e14751372",
+    "ORACLE-162.json": "6de0f3e876b913252ffbd7b834fd7a4d2eb32a8a42952a6b2bb4b235c4526124"
+  },
+  "H3_fresh_quote": 4,
+  "H5_fresh_quotes": [
+    3,
+    4
+  ],
+  "charges": [
+    0,
+    1
+  ],
+  "p": "1/2",
+  "payout_weights": [
+    "4/5",
+    "3"
+  ],
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "profile_order": [
+    "BB",
+    "BW",
+    "WB",
+    "WW",
+    "BA",
+    "WA"
+  ],
+  "hold": "Pinned CP162 premium-H3 history only: same H1 f1 and H2 f2 base receipts, H3 incumbent withdrawal, focal six profiles and 8 actual receipts, f3 equipped quote 4, L charges and observe funded/dry only after L. At H5 vary funded f5 equipped base quote 3 versus 4 only; same opening cash, kits, entrant, willingness and rules. No offered payment is booked without actual settlement.",
+  "ledger": "Full CP162 replay before replacing H5 quote. Enumerate all actual H5 focal menus jointly including kit, wait, retire, deliver/fail and eligible paid extra. Keep funded quote-4 ties and focal floor exclusions; retain each selected recipient, minimum price, actual wholesale or full refund, buyer and fresh cash/payout and independent normalized focal physical bank. Preserve all prior fixed postings and dry H5 parity. Check both buyer and f5 financing from actual funds, matched awards and cash separately from capacities. No H5 f1 extra only if actual physical guard still holds.",
+  "strategy": "All joint pure mutual H5 responses at every on/off-path node, compatible pure L, all H3 deviations with paired payoffs and complete choices. Record if no H5 pure or no compatible L selection at a history (then no complete pure H3 object in that row), and count rejected L selections without deleting feasible physical cells. Do not select among admissible continuations; retain quotient multiplicities as combinatoric counts, not probability. Compare possible and universal profiles, strict response margins and actual dated metrics; λ=4/5 and 3 controls, both charges/weights.",
+  "score": "Same CP162 capacity K + own effort weight times actual paid extra + λ times actual owner distributions (not retained cash), H3, L×3/4, H5×9/16. Same feasible opportunities in both objective arms. Stipulated chance half. Separate cash, capacity, refund, selected-vs-paid, retail/wholesale and f5/buyer backing.",
+  "bounds": "Held quotes not optimal, no credit, only six early choices, one stipulated funding chance, bounded pure selections. No empirical inference, motive, welfare, survival, full equilibrium or result about optimizing f3/f5.",
+  "ceilings": {
+    "new_book_calls": 5000,
+    "new_explicit_products": 2000000,
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "seconds_per_validation_lane": 810
+  },
+  "ceiling_scope": "New quote4 lane includes common-prefix and dry checks. Prior full CP162 and pinned dependencies are revalidated separately, with actual baseline CP161/CP162 work reported. Separate explicitly visited products from combinatoric complete assignment counts. On failure of valid coverage, stop at independently checked physical or strategic boundary, not a narrower post hoc fit."
+}

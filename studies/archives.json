@@ -1457,5 +1457,16 @@
     "sha256": "ef65d1a4fc16558064b342a248ae127953f82effafa824df580c451635bb982e",
     "theorems": 9,
     "title": "held-fresh-h3-floor-versus-premium"
+  },
+  {
+    "archive": "competition-purpose-cp163-h5-held-fresh-quote.zip",
+    "bytes": 42876,
+    "lean_audit": "HeldH5QuoteAudit",
+    "lean_source": "HeldH5Quote",
+    "prompt_member": "prompts/163-next-research-step.md",
+    "run": "163",
+    "sha256": "ffe201fe2096d7f6a475d5b7832d63d37eff8f7dab2dd50f6a055ae4ef02eeda",
+    "theorems": 7,
+    "title": "held-fresh-final-h5-floor-versus-premium"
   }
 ]

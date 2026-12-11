@@ -1420,3 +1420,19 @@ minimum-price logic and stipulated wallet/score arithmetic, not
 full-game or empirical validity. See [the scope and results](h3-held-fresh-quote.md).
 The recent shard contains CP161 and CP162; early (54 plus DfE) and
 historical late (77) stay unchanged, with all shards required.
+
+## CP163 held H5 fresh quote
+
+The [prospective registration](../configs/h5-held-fresh-quote.json)
+pairs eight settings per funded final quote and pins exact CP162.
+Native replay matches CP162's full report and trace, 128 physical
+menus, 64 dry H5 cells, actual price-4 cash, the full report and
+chronological trace. An independent wallet/strategy solver matches
+all 16 rows, both normalized physical banks, dated score/receipt
+metrics, and the 1,024 new-arm settlement vectors. Seven focused
+tests cover the refund and no-reassignment control, worked score
+change, unchanged H3 support, and distinct missing-H5 vs empty-L
+synthetic cases. Seven Lean 4.19.0 declarations check local minimum
+price, escrow and score arithmetic, not the full model or field
+validity. See [the scope and results](h5-held-fresh-quote.md).
+Recent Python now includes CP161–163; early and late stay unchanged.

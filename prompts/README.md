@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test the held fresh seller's price at H5](162-next-research-step.md).
+**Latest:** [Complete the early-by-late quote interaction](163-next-research-step.md).
+
+**Completed final-tender quote sensitivity:** [CP163: a higher H5 quote changes receipts, not early support](../docs/h5-held-fresh-quote.md) executes [the CP162 follow-up](162-next-research-step.md), retaining actual premium ties, settlements and refunds.
 
 **Completed H3 quote sensitivity:** [CP162: a higher fresh quote changes who bids](../docs/h3-held-fresh-quote.md) executes [the CP161 follow-up](161-next-research-step.md), preserving actual receipt weights and the buyer ledger.
 
