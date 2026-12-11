@@ -191,3 +191,31 @@ jobs:
         run: python -m unittest discover -s tests -p test_pre_award_equipment.py -v
       - name: Solve the registered equipment comparison and verify its balances
         run: timeout 810s python -m studies.verify_pre_award_equipment --check studies/pre-award-equipment-results.json
+
+  numbered_no_credit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check out the exact no-credit source (not its moving branch)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: c10ddc78d6ee5355238b22d145c559b7c1f73f43
+          path: .study-source/no-credit
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.11'
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: formal
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Replay CP142–153 with original Python, oracles and Lean audits
+        run: timeout 810s python studies/verify_numbered_no_credit.py .study-source/no-credit

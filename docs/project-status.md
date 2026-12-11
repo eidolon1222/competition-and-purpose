@@ -13,6 +13,10 @@ PRs 6–9 reached main in order through merge commits. For each PR, the checked 
 
 [#10](https://github.com/eidolon1222/competition-and-purpose/pull/10) publishes the [equipment study](pre-award-equipment-credit.md) on top of [67b0098](https://github.com/eidolon1222/competition-and-purpose/commit/67b0098c2cc19b5e275bd35d322d5dfb9b288b20). Its [registration](https://github.com/eidolon1222/competition-and-purpose/commit/ac835a9db979c6f9b2ef28a43f79b5cf24bfbcb1), [frozen output](https://github.com/eidolon1222/competition-and-purpose/commit/8701e1bfcd77d6c2dd7f66cc2557e6cc59daadbc) and [report](https://github.com/eidolon1222/competition-and-purpose/commit/4233d6ad593d8fd9d962b6ab5bab4f8d3ba53a18) are separately pinned. The PR records its final merge and checks. The curated archive on main covers selected studies through CP140 and CI also replays the full pinned 111-archive source. Dot's numbered branch had reached [d8af65c](https://github.com/eidolon1222/competition-and-purpose/commit/d8af65c954a8dfff35bdcddd957ec4445afc4631) (CP151) at 01:19 Europe/Amsterdam. Its post-CP140 studies are linked in the [readable report](current-results.md#separate-numbered-work-through-cp151).
 
+## No-credit response intake through CP153
+
+The [separate intake](no-credit-response-intake.md) curates the CP145–153 claims and verifies their original source, including CP142–144 predecessors. It pins the [CP153 numbered checkout](https://github.com/eidolon1222/competition-and-purpose/tree/c10ddc78d6ee5355238b22d145c559b7c1f73f43) and retains the distinct curated CP140 registry, historical checks and equipment-credit lane. It does not import the numbered branch history. The integration record above is the earlier PR 6–10 snapshot.
+
 ## Research locations checked on 10 December 2026
 
 | Location | Content and status |

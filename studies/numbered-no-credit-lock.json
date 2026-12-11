@@ -1,0 +1,145 @@
+{
+  "archive_rows": [
+    {
+      "archive": "competition-purpose-cp142-floor-exit-timing.zip",
+      "bytes": 21155,
+      "lean_audit": "FloorTimingAudit",
+      "lean_source": "FloorTiming",
+      "prompt_member": "prompts/142-next-research-step.md",
+      "run": "142",
+      "sha256": "c016bb17b837ad577d97e2bc9f170e5b315a755d0ea578bc62857e4ac629a50e",
+      "theorems": 7,
+      "title": "fixed-floor-relative-exit-timing"
+    },
+    {
+      "archive": "competition-purpose-cp143-premium-phase-timing.zip",
+      "bytes": 29419,
+      "lean_audit": "PremiumPhaseAudit",
+      "lean_source": "PremiumPhase",
+      "prompt_member": "prompts/143-next-research-step.md",
+      "run": "143",
+      "sha256": "1cc99768c4ffda5d2ef25eaa1c7cedaad53d62e77d843843d2e84ee3e07049e0",
+      "theorems": 8,
+      "title": "one-premium-phase-relative-exit-timing"
+    },
+    {
+      "archive": "competition-purpose-cp144-h1-offer-screen.zip",
+      "bytes": 17200,
+      "lean_audit": "H1OfferAudit",
+      "lean_source": "H1Offer",
+      "prompt_member": "prompts/144-next-research-step.md",
+      "run": "144",
+      "sha256": "2dee46b2a3f883be18a71ff6c97ac37d581d3a30c2f2af7c1e1689b53e5b8079",
+      "theorems": 7,
+      "title": "h1-premium-offer-with-return-bids"
+    },
+    {
+      "archive": "competition-purpose-cp145-continuation-coupling.zip",
+      "bytes": 14384,
+      "lean_audit": "H1CouplingAudit",
+      "lean_source": "H1Coupling",
+      "prompt_member": "prompts/145-next-research-step.md",
+      "run": "145",
+      "sha256": "f925a3cb068df64ef856516c3d0f24e72e42d5a232b592c9a39f2ee6e64565b0",
+      "theorems": 6,
+      "title": "h1-continuation-coupling"
+    },
+    {
+      "archive": "competition-purpose-cp146-incumbent-reentry.zip",
+      "bytes": 24143,
+      "lean_audit": "H2ReentryAudit",
+      "lean_source": "H2Reentry",
+      "prompt_member": "prompts/146-next-research-step.md",
+      "run": "146",
+      "sha256": "024dffc474fbd76278461befafa654e6c037f913a08f21383ff2b28300aa1562",
+      "theorems": 7,
+      "title": "incumbent-reentry-incentive"
+    },
+    {
+      "archive": "competition-purpose-cp147-h3-return-reversal.zip",
+      "bytes": 17793,
+      "lean_audit": "H3ReturnAudit",
+      "lean_source": "H3Return",
+      "prompt_member": "prompts/147-next-research-step.md",
+      "run": "147",
+      "sha256": "2b3e1d2716acc458bf69c00150b23b1180a068b601064a93f83f0db56785b999",
+      "theorems": 6,
+      "title": "h3-return-opening-reversal"
+    },
+    {
+      "archive": "competition-purpose-cp148-h3-founder-response.zip",
+      "bytes": 21445,
+      "lean_audit": "H3FounderAudit",
+      "lean_source": "H3Founder",
+      "prompt_member": "prompts/148-next-research-step.md",
+      "run": "148",
+      "sha256": "30240b5d064769028eb4fde165816d3531fcac0fe1a22b93c0f85f9e772a99e6",
+      "theorems": 6,
+      "title": "h3-second-founder-response"
+    },
+    {
+      "archive": "competition-purpose-cp149-h3-mutual-response.zip",
+      "bytes": 26067,
+      "lean_audit": "H3MutualAudit",
+      "lean_source": "H3Mutual",
+      "prompt_member": "prompts/149-next-research-step.md",
+      "run": "149",
+      "sha256": "55dd9578353dbaaaf8ff216d474d49cec0e9fb114f38ea0f83086c563e4fe644",
+      "theorems": 6,
+      "title": "h3-entrants-mutual-response"
+    },
+    {
+      "archive": "competition-purpose-cp150-next-funded-tender.zip",
+      "bytes": 18514,
+      "lean_audit": "NextFundedAudit",
+      "lean_source": "NextFunded",
+      "prompt_member": "prompts/150-next-research-step.md",
+      "run": "150",
+      "sha256": "e83e769699c8004207c463c8f46c58c9f31438939015d16436553fb85d706f62",
+      "theorems": 6,
+      "title": "one-funded-date-after-low"
+    },
+    {
+      "archive": "competition-purpose-cp151-uncertain-tender-payout.zip",
+      "bytes": 24240,
+      "lean_audit": "UncertainPayoutAudit",
+      "lean_source": "UncertainPayout",
+      "prompt_member": "prompts/151-next-research-step.md",
+      "run": "151",
+      "sha256": "59f7ccebc255e57b99311de013ce5a83223b0ee12bb582f3c183b236a5be7786",
+      "theorems": 6,
+      "title": "uncertain-demand-actual-owner-payout"
+    },
+    {
+      "archive": "competition-purpose-cp152-early-purpose-reoptimization.zip",
+      "bytes": 25426,
+      "lean_audit": "EarlierPurposeAudit",
+      "lean_source": "EarlierPurpose",
+      "prompt_member": "prompts/152-next-research-step.md",
+      "run": "152",
+      "sha256": "896374ce4c3b32f610a2617674987a305bdf14af48554ace7d3742f5f79a7be0",
+      "theorems": 6,
+      "title": "early-purpose-versus-later-liquidation"
+    },
+    {
+      "archive": "competition-purpose-cp153-joint-entry-cash-response.zip",
+      "bytes": 34353,
+      "lean_audit": "JointEntryAudit",
+      "lean_source": "JointEntry",
+      "prompt_member": "prompts/153-next-research-step.md",
+      "run": "153",
+      "sha256": "e0d25909f2982ccf9f00002765add55605534e700829d5b978210579f9680002",
+      "theorems": 6,
+      "title": "joint-entry-under-uncertain-demand"
+    }
+  ],
+  "historical_commit": "7fee5f7ed7478ad6576b1c4858199620c009bdc2",
+  "historical_prefix_count": 111,
+  "historical_prefix_sha256": "573e0f7de1a05a06ed6a0e5e2224f13a4453814430dfc99fcd9ec9b5ed5a7e7b",
+  "schema": 1,
+  "source_commit": "c10ddc78d6ee5355238b22d145c559b7c1f73f43",
+  "source_registry_count": 124,
+  "source_registry_sha256": "fe62b6e68b67b18e65764fd6be171e66ba02d0d7d71f6a260b40c34ea51009a3",
+  "source_tree": "bea40d1d277637f27291868ea6ecefba32e9b289",
+  "source_verifier_sha256": "039e2a3b31277190cc3a5b4a338ef968f4112a59b3a1d4be49c73c547047a612"
+}
