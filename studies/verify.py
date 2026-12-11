@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "168": [],  # replay commands and byte comparison are kept together below
     "167": [],  # replay commands and byte comparison are kept together below
     "166": [],  # replay commands and byte comparison are kept together below
     "165": [],  # replay commands and byte comparison are kept together below
@@ -218,9 +219,9 @@ def unpack(item, dst):
         if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
-        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167"}:
+        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168"}:
             require(sum(i.file_size for i in infos) <= 1_200_000, f"CP{item['run']} archive size budget exceeded")
-        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167"}:
+        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168"}:
             require(path.stat().st_size <= 100_000, f"CP{item['run']} compressed archive budget exceeded")
         if item["run"] == "104":
             require(sum(i.file_size for i in infos) <= 1_600_000,
@@ -260,6 +261,33 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
+    if n == "168":
+        name = "docs/final-fresh-bid-response.md"
+        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP168 result document drift")
+        registration = (dst/"REGISTRATION-168.json").read_bytes()
+        require(registration == (ROOT/"configs/final-fresh-bid-response.json").read_bytes(),
+                "CP168 registration drift")
+        pins = json.loads(registration)
+        for prior, files in (("165", ("demand165.py", "oracle165.py", "REGISTRATION-165.json")),
+                             ("166", ("cutoffs166.py", "REGISTRATION-166.json"))):
+            item = pins["cp"+prior]
+            parent = item["archive"]
+            require(parent == Path(parent).name and parent.endswith(".zip"), "CP168 invalid parent")
+            parent_path = HERE/"archives"/parent
+            require(sha(parent_path.read_bytes()) == item["sha256"], "CP168 parent drift")
+            with ZipFile(parent_path) as z:
+                for name in files:
+                    payload = z.read(name)
+                    require(sha(payload) == item["native"][name], f"CP168 {name} drift")
+                    (dst/name).write_bytes(payload)
+        for args, frozen in ((["fresh168.py", str(ROOT), "demand165.py", "cutoffs166.py",
+                               "--trace", "replayed-168.jsonl", "--tickets", "replayed-tickets-168.jsonl"],
+                              "REPORT-168.json"), (["oracle168.py", "oracle165.py"], "ORACLE-168.json")):
+            require(run([PY, *args], dst, env) == (dst/frozen).read_bytes(), f"CP168 {frozen} replay drift")
+        for actual, expected in (("replayed-168.jsonl", "TRACE-168.jsonl"),
+                                 ("replayed-tickets-168.jsonl", "TICKETS-168.jsonl")):
+            require((dst/actual).read_bytes() == (dst/expected).read_bytes(),
+                    f"CP168 {expected} replay drift")
     if n == "167":
         name = "docs/early-support-funding-intervals.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP167 result document drift")
@@ -1224,8 +1252,8 @@ def main():
     if args.archive_shard and mode != "python":
         parser.error("--archive-shard requires python mode")
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, CP142, CP143, CP144, CP145, CP146, CP147, CP148, CP149, CP150, CP151, CP152, CP153, CP154, CP155, CP156, CP157, CP158, CP159, CP160, CP161, CP162, CP163, CP164, CP165, CP166, and CP167 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, CP142, CP143, CP144, CP145, CP146, CP147, CP148, CP149, CP150, CP151, CP152, CP153, CP154, CP155, CP156, CP157, CP158, CP159, CP160, CP161, CP162, CP163, CP164, CP165, CP166, CP167, and CP168 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     selected = archive_shards(registry)[args.archive_shard] if args.archive_shard else registry

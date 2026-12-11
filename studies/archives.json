@@ -1512,5 +1512,16 @@
     "sha256": "1db1df897f186368e2830a1304fc785aca67f34df4a2d48ab3afab2328ace7ea",
     "theorems": 8,
     "title": "exact-early-support-between-final-funding-probes"
+  },
+  {
+    "archive": "competition-purpose-cp168-final-fresh-bid-response.zip",
+    "bytes": 43824,
+    "lean_audit": "FreshTerminalResponseAudit",
+    "lean_source": "FreshTerminalResponse",
+    "prompt_member": "prompts/168-next-research-step.md",
+    "run": "168",
+    "sha256": "645262b8ee6cde3d86a5e4351634814458e292d6bb08ce5476cf7dc21ce3939e",
+    "theorems": 8,
+    "title": "endogenous-final-fresh-terminal-bid"
   }
 ]

@@ -1502,3 +1502,19 @@ and integer sign bounds; no claim of Lean verification of the full
 model. The [result](early-support-funding-intervals.md) distinguishes
 strict early support and varying late actions. Recent replay now
 covers CP161–167, with all earlier Python and Lean coverage retained.
+
+## CP168 the funded fresh seller's own terminal response
+
+The [prospective registration](../configs/final-fresh-bid-response.json)
+pins CP161–167, two actual H3 paid histories and all funded/dry terminal
+menus. Native replay preflights and records 6,170 ledger replays,
+validates 372 held focal matrix entries and checks the corresponding
+CP166/167 conditional outcomes. The separate direct wallet matches
+every 32-case normalized digest over 3,066 tickets, all complete H5
+pure profiles and the fresh gains for 88 held responses. Seven focused
+tests validate exact byte digests, no-order controls, losing upfront
+costs, actual refunds and strategic comparisons. Eight Lean 4.19.0
+checks are local cash and arithmetic statements, not calibration.
+The [worked result](final-fresh-bid-response.md) does not re-solve L or
+H3. Recent replay now covers CP161–168; all historical Python, DfE and
+whole-registry Lean checks remain.

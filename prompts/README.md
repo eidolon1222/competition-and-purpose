@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Let the final fresh seller choose whether and how to bid](167-next-research-step.md).
+**Latest:** [Revisit the earlier wait decision against a responding fresh seller](168-next-research-step.md).
+
+**Completed final fresh seller response:** [CP168: when a fixed final bid does not survive](../docs/final-fresh-bid-response.md) executes [the CP167 continuation](167-next-research-step.md) on the same paid histories.
 
 **Completed early funding intervals:** [CP167: exact early bid support between sampled odds](../docs/early-support-funding-intervals.md) executes [the CP166 continuation](166-next-research-step.md) with all held H3 profiles and actual payees.
 
