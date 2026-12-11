@@ -1,0 +1,77 @@
+{
+  "actors": [
+    "f1",
+    "f2",
+    "f3",
+    "f5"
+  ],
+  "anchors": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "cash": "1/4",
+  "charges": [
+    0,
+    1
+  ],
+  "discount": "3/4",
+  "fee_grid": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "hash_schema": "CP177 ordered 12-field ticket and per-case fees_sha256; a money field with denominator 1 remains integer and nonintegral is a reduced fraction string. Case order same CP177. Store common funded case receipts and low prefixes once; per fee all 96 dry cases in order. All rows reproducible from pinned inputs.",
+  "limitations": "Conditional finite pure continuation, fixed H3 and cash-value parameters. Discrete fee grid not data, full-game, survival, machine-checked solver, or inferred fee dimension continuity.",
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "owner": "4/5",
+  "parent": "d96240562b839c35cd7ca8f74babadbce8e9ba3d",
+  "parent_tree": "aa3311c847aeabb3e201b2892b1e8ed6f43a94bf",
+  "payees": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "physical": "Census all 576 dry rows and 96 dry cases, native book both CP127 source variants for each of five fees with setup106, exact 5866 calls. Compare all integer endpoints 0 and 1 and every dry profile, recover carried funded row digests independently once and reuse identically all fees. Validate after-charge deposit and owner payout with explicit posted events, digest exact Fraction rather than float. Native vs direct physical gate entire coverage before new scores.",
+  "pinned": {
+    "177": {
+      "archive": "competition-purpose-cp177-common-dry-exit-cost.zip",
+      "members": {
+        "DIRECT-PHYSICAL-177.json": "287f24d16238881472d1ed86f1f85465d3a8f04173fb79ad3c497766c867721e",
+        "DIRECT-STRATEGY-177.json": "94f1e367def80e080e02ecbb0c8c8f858c7bd99f88ffd1041f7ff680e18997cd",
+        "REGISTRATION-177.json": "0db5be28bd515c93b766890daf01918a8340dd33c3d1011175d9f824041c031f",
+        "REPORT-177.json": "eef01b5a6521e14aa46600f614407019f34fc63932b3378319813ad9474f82b9",
+        "fee177.py": "3565d6c825797cc08c31b7b99a48a19b18f3706bb1c0d92bb82e10f83ac67b94",
+        "oracle177.py": "20bee8e22e8835d8dbd299b550a63ebd5983ff0cc1026cace3744ffff18000d1"
+      },
+      "sha256": "249a818fa5120228c6a52b9e062c093f64e10a2d6cf8875da379bab6079a0943"
+    }
+  },
+  "profiles": [
+    "BB",
+    "BA"
+  ],
+  "scope": {
+    "H5_cases_per_fee": 192,
+    "L_profiles": 96,
+    "objective_laws_per_fee": 24
+  },
+  "strategy": "For each fee solve both dry objectives for all full dry menus, use pinned native+direct CP177 funded pure receipts paired with verified unchanged funded transactions. Compare complete 24 laws and all eight L strategies with complete off-path pure continuation assignment. Group equal three-seat affine vectors, retaining labels. For each fee use own roots plus CP176 zero-fee roots and anchors, full endpoints and interval representatives; compare exact masks against zero-fee control. Verify fee1 endpoint masks and terminal at CP177. Keep full laws, compact terminal by canonical SHA and membership plus reproduced output. No selective case trimming or interpolating across fee grid.",
+  "study": 178,
+  "treatment": "Only dry H5 cash-capped qualifying voluntary exit fee varies. Exact Fraction for the only changed money, receiving outside:liquidation after full service charge and before cash payout. No debt, fee for default, funded rule/L changes, or unit rescaling. All roles, menus and quantities held.",
+  "w": [
+    0,
+    3
+  ],
+  "worked": "Before scores: BA paid f3/C0 RR p=3/4 for both objectives; test sign, conditional funded ticket and price, separate final dry choice. Also all five paid-f2 focal cutoffs, C1 and unpaid controls; select only among registered outcomes to report; no thresholds across fee dimension asserted without analytic local derivation."
+}

@@ -5,6 +5,17 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP178: exact quarter-unit dry exit costs (11 December 2026)
+
+- Eight focused Python checks and eight audited Lean 4.19.0 arithmetic
+  declarations cover amounts, state and exact local cutoffs.
+- [CP178](quarter-unit-dry-exit-cost.md) matches all five sets of 96 dry
+  cases, the common 96 funded cases and 96 prefixes, plus 120 fee-law
+  comparisons and all 837 funding probes with an independent wallet.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP177: common dry-exit cost (11 December 2026)
 
 - Eight focused Python checks and eight audited Lean 4.19.0 arithmetic

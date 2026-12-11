@@ -1622,5 +1622,16 @@
     "sha256": "249a818fa5120228c6a52b9e062c093f64e10a2d6cf8875da379bab6079a0943",
     "theorems": 8,
     "title": "common-dry-exit-cost"
+  },
+  {
+    "archive": "competition-purpose-cp178-quarter-unit-exit-cost.zip",
+    "bytes": 42764,
+    "lean_audit": "QuarterDryExitAudit",
+    "lean_source": "QuarterDryExit",
+    "prompt_member": "prompts/178-next-research-step.md",
+    "run": "178",
+    "sha256": "356a6813d107ad67a8c35400427ae4a3a78cd8a618a5b825f1488168bd9109c8",
+    "theorems": 8,
+    "title": "quarter-unit-dry-exit-cost"
   }
 ]

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test smaller common dry-exit costs](177-next-research-step.md).
+**Latest:** [Find exact fee-and-funding boundaries](178-next-research-step.md).
+
+**Completed quarter-unit exit costs:** [CP178: a smaller fee already reverses waiting](../docs/quarter-unit-dry-exit-cost.md) executes [the CP177 follow-up](177-next-research-step.md) against all five exact fee points.
 
 **Completed common dry-exit cost:** [CP177: the bar for waiting rises](../docs/common-dry-exit-cost.md) executes [the CP176 follow-up](176-next-research-step.md) against all dry actions and off-path continuations.
 
