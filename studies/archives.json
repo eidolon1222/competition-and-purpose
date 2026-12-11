@@ -1424,5 +1424,16 @@
     "sha256": "e8861bf6932eb619667bc9f0c3c99559bc2e51723cd8642ca9d2d354e38b2032",
     "theorems": 9,
     "title": "pre-award-kit-outlay-and-h3-waiting"
+  },
+  {
+    "archive": "competition-purpose-cp160-joint-h3-bid-or-wait.zip",
+    "bytes": 32349,
+    "lean_audit": "CoupledH3Audit",
+    "lean_source": "CoupledH3",
+    "prompt_member": "prompts/160-next-research-step.md",
+    "run": "160",
+    "sha256": "0138404dd39d5fe96ca746f3ea25c9e827833a5b4fed14736a265baaa7b3a26b",
+    "theorems": 8,
+    "title": "simultaneous-two-by-two-h3-bid-or-wait"
   }
 ]

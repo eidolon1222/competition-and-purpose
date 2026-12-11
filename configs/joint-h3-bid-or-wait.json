@@ -1,0 +1,76 @@
+{
+  "study": "CP160: one coupled two-by-two H3 bid or wait game, with genuine named rosters",
+  "numbered_parent": "1c9ccada4f7bac60769519de382149cfe0597ee5",
+  "numbered_parent_tree": "c042e71b10e7cfd5163d4cba015e704c95f6be01",
+  "main_reference": "fd000f10b339e79b94d66cefba17141dede51067",
+  "cp159_archive": [
+    "competition-purpose-cp159-h3-kit-at-risk.zip",
+    "e8861bf6932eb619667bc9f0c3c99559bc2e51723cd8642ca9d2d354e38b2032"
+  ],
+  "prefix": "Keep CP159/CP158 base incumbent declaration only, actual H1 recipient f1 and actual H2 recipient f2, old incumbent withdrawing at H3, and fresh f3 holding kit/floor/base. H3 open f1 cash2/no kit, f2 cash3/last kit. f1 B buys kit before offering and pays that cost even if losing, f2 B offers with its owned kit, W waits without kit purchase or withdrawal. Both offer base only, use the same physical menus in each objective arm. A joint H3 profile and its actual selected/paid history are public to L/H5 continuation.",
+  "rosters": {
+    "BB": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "BW": [
+      "f1",
+      "f3"
+    ],
+    "WB": [
+      "f2",
+      "f3"
+    ],
+    "WW": [
+      "f3"
+    ]
+  },
+  "settlement": "Rebook the actual H3 roster and named recipients in each of four profiles, including the sole f3 paid when both wait. Do not copy 1/3 weights after changing actions. Reuse no credit, aging, charges, named transfers, cap, outside owner and legal action rules, f5 funded kit/floor/base. Funded H5 uses one minimum-price award; selected failure fully refunds without reassignment. Verify genuine cash/kit for all eight H3 receipts and after both low upkeep charges. H5 demand is revealed after both L choices.",
+  "solution": "At any H3 receipt, choose a joint pure mutual best response at every observable L/demand state, including off-path and any zero-probability draws; solve both L deviations against that same complete H5 selection. Use each supported L pair, all ties. At H3 one full contingent selection covers all four H3 profiles and all actual receipts, with expectation over named awards only. Compare the two deviations at each H3 pair using that same joint selection. Preserve exact H3 pair sets, any empty support, what holds for some and all selections, and a complete named witness for each distinct support set. Group continuation payoff pairs only after proving the whole H3 comparison depends on those two values; retain exact counts of raw joint selections with one witness, never use counts as chance.",
+  "objectives": "Each date K plus own weight times actual paid extra plus lambda times actual owner payout. Discount at H3 L by 3/4 and H5 by 9/16. Record actual owner payouts, paid service and objective scores separately. No assumed payout of a retained firm wallet.",
+  "charges": [
+    0,
+    1
+  ],
+  "p": "1/2",
+  "payout_weights": [
+    "1/5",
+    "4/5",
+    "8/3",
+    "3"
+  ],
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "worked": {
+    "charge": 0,
+    "p": "1/2",
+    "lambda": [
+      "4/5",
+      "8/3",
+      "3"
+    ]
+  },
+  "controls": "Reproduce CP159 full report and CP158 transitively, and match the original BB, BW and WB H3/L/H5 banks byte for byte as normalized cells. Preserve both charge arms and both sides of the kit-risk high-weight threshold. Retain all exact matching/failing action profiles and do not assume the previous two unilateral comparisons imply a mutual solution without the both-wait comparison.",
+  "limits": "The model fixes f3, restricts the two focal H3 menus to two actions, uses one actual prefix and one common funding probability. Empty pure H3 support is not no mixed equilibrium. No real motive, profit, preference, survival or empirical assertion.",
+  "ceilings": {
+    "new_book_calls": 5000,
+    "complete_assignments": 2000000,
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "seconds_per_validation_lane": 810
+  },
+  "stop": "Stop on predecessor or normalized bank drift, missing required downstream pure support, unreachable ticket or exceeded registered budget. Count explicitly visited conditional H5 selections and compressed H3 payoff products against cap; report implied full strategy counts separately. In a covered game preserve legitimate empty pure H3 support as a result."
+}

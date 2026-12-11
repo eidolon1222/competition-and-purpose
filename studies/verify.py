@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "160": [],  # replay commands and byte comparison are kept together below
     "159": [],  # replay commands and byte comparison are kept together below
     "158": [],  # replay commands and byte comparison are kept together below
     "157": [],  # replay commands and byte comparison are kept together below
@@ -210,9 +211,9 @@ def unpack(item, dst):
         if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
-        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159"}:
+        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160"}:
             require(sum(i.file_size for i in infos) <= 1_200_000, f"CP{item['run']} archive size budget exceeded")
-        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159"}:
+        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160"}:
             require(path.stat().st_size <= 100_000, f"CP{item['run']} compressed archive budget exceeded")
         if item["run"] == "104":
             require(sum(i.file_size for i in infos) <= 1_600_000,
@@ -252,6 +253,32 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
+    if n == "160":
+        name = "docs/joint-h3-bid-or-wait.md"
+        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP160 result document drift")
+        registration = (dst/"REGISTRATION-160.json").read_bytes()
+        require(registration == (ROOT/"configs/joint-h3-bid-or-wait.json").read_bytes(),
+                "CP160 registration drift")
+        parent, digest = json.loads(registration)["cp159_archive"]
+        require(parent == Path(parent).name and parent.endswith(".zip"), "CP160 invalid parent")
+        parent_path = HERE/"archives"/parent
+        require(sha(parent_path.read_bytes()) == digest, "CP160 parent drift")
+        with ZipFile(parent_path) as z:
+            anchor, anchor_digest = json.loads(z.read("REGISTRATION-159.json"))["cp158_archive"]
+            (dst/"prior-oracle-159.json").write_bytes(z.read("ORACLE-159.json"))
+        require(anchor == Path(anchor).name and anchor.endswith(".zip"), "CP160 invalid anchor")
+        anchor_path = HERE/"archives"/anchor
+        require(sha(anchor_path.read_bytes()) == anchor_digest, "CP160 independent anchor drift")
+        with ZipFile(anchor_path) as z:
+            (dst/"prior-oracle-158.json").write_bytes(z.read("ORACLE-158.json"))
+        for args, frozen in ((["joint160.py", str(ROOT), "--trace", "replayed-tickets.jsonl"],
+                              "REPORT-160.json"),
+                             (["oracle160.py", "--prior158", "prior-oracle-158.json",
+                               "--prior159", "prior-oracle-159.json"], "ORACLE-160.json")):
+            require(run([PY, *args], dst, env) == (dst/frozen).read_bytes(),
+                    f"CP160 {frozen} replay drift")
+        require((dst/"replayed-tickets.jsonl").read_bytes() == (dst/"TICKETS-160.jsonl").read_bytes(),
+                "CP160 literal ticket trace drift")
     if n == "159":
         name = "docs/h3-kit-at-risk.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP159 result document drift")
@@ -1036,8 +1063,8 @@ def main():
     if args.archive_shard and mode != "python":
         parser.error("--archive-shard requires python mode")
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, CP142, CP143, CP144, CP145, CP146, CP147, CP148, CP149, CP150, CP151, CP152, CP153, CP154, CP155, CP156, CP157, CP158, and CP159 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, CP142, CP143, CP144, CP145, CP146, CP147, CP148, CP149, CP150, CP151, CP152, CP153, CP154, CP155, CP156, CP157, CP158, CP159, and CP160 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     selected = archive_shards(registry)[args.archive_shard] if args.archive_shard else registry

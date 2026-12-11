@@ -1372,3 +1372,17 @@ bytes and runs seven focused tests. Nine Lean 4.19.0 declarations
 check local cash arithmetic, kit affordability, weighted probability
 mass, and high-payout margins, not the solver or field behavior.
 See [the worked reversal](h3-kit-at-risk.md#worked-case-and-high-payout-boundary).
+
+## CP160 simultaneous H3 bid or wait
+
+The [prospective grid](../configs/joint-h3-bid-or-wait.json) holds
+the original actual prefix, current fresh bid and payout/capacity
+definitions. The new native replay compares the report and trace,
+reproduces CP159 and CP158 transitively, and compares 112 prior
+base-bank cells before registering the new both-wait state.
+The independent wallet has its own continuation and H3 solver.
+Seven focused checks reconcile exact histograms, witness choices,
+finite dominance margins and an empty-pure-support control. Eight
+Lean 4.19.0 declarations check the local choice logic and worked
+fractions, not the empirical validity or correctness of the whole
+simulator. See [the complete scope](joint-h3-bid-or-wait.md).

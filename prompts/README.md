@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Put both focal H3 deviations in the same game](159-next-research-step.md).
+**Latest:** [Let the second seller offer a paid extra at H3](160-next-research-step.md).
+
+**Completed joint entry comparison:** [CP160: which sellers bid when both can choose?](../docs/joint-h3-bid-or-wait.md) executes [the CP159 follow-up](159-next-research-step.md) and adds the actual sole-f3 receipt when both wait.
 
 **Completed kit-at-risk comparison:** [CP159: buying the kit can reverse the bid decision](../docs/h3-kit-at-risk.md) executes [the CP158 follow-up](158-next-research-step.md) against held bids.
 
