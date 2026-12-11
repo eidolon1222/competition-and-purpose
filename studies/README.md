@@ -1,8 +1,24 @@
 # Research studies
 
-Start with the [current report](../docs/current-results.md) and its worked four-date budget. The [curated registry](archives.json) retains five earlier archives and ten further entries through CP140. The full pinned source has 111. The [independent cash review](verify_owner_cash_review.py) and [physical receipt checker](check_continuing_receipts.py) verify different claims. The earlier joint-outcome checks are in the
-[integration review](../docs/joint-outcome-integration.md). The [core examples](../examples/README.md)
-and both identification studies are on main. The following links preserve the earlier CP084 cutoff.
+## Integrated research
+
+| Read or reproduce | What the integrated tree contains |
+| --- | --- |
+| [Equipment credit and the matched control](../docs/research-brief.md#reproduce-the-result) | Self-contained Python optimizer, independent balance checks, worked histories, frozen 64-cell result and local Lean arithmetic. [Technical report](../docs/pre-award-equipment-credit.md) |
+| [CP158–161, H3 bid and paid-extra choices](../docs/h3-strategy-intake.md) | Intake report, [exact source lock](numbered-h3-lock.json) and a native replay against the pinned source. |
+| [CP154–157, waiting and the named earlier receipt](../docs/waiting-receipt-intake.md) | Intake report, [source lock](numbered-waiting-lock.json) and native replay. |
+| [CP145–153, no-credit bidder responses](../docs/no-credit-response-intake.md) | Intake, [source lock](numbered-no-credit-lock.json) and replay of CP142–144 prerequisites and CP145–153. |
+| [Earlier financing and continuing-market results](../docs/current-results.md#continuing-competition-through-cp140) | The no-credit and input-credit exit arguments, CP140 cash review and original archive sources. [Payment observations](../docs/supplier-linked-payment-pilot.md) form a separate empirical study. |
+
+The three numbered intakes keep source hashes and verifier instructions here. Their original reports and ZIPs remain available at the commits recorded in each lock. The [comparison table](../docs/model-comparison.md) gives the objective, horizon, opponents and evidence for each family.
+
+## Completed on the numbered research branch
+
+The verified [CP169 snapshot](https://github.com/eidolon1222/competition-and-purpose/blob/234968006b2ca0988fdac590841549faca4cfbdb/docs/response-aware-waiting.md) extends the sequence after CP161 through a final rival's response and pre-demand waiting. Its [numbered checks](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48826044713) and [continuation](https://github.com/eidolon1222/competition-and-purpose/blob/234968006b2ca0988fdac590841549faca4cfbdb/prompts/169-next-research-step.md) belong to that source. This publication cites it by commit. The curated intakes on main end at CP161 at the editorial base. Dot owns further numbered work. [Source and integration record](../docs/project-status.md)
+
+## Historical archive snapshots
+
+The [local registry](archives.json) has 15 original packages through CP140. The [independent cash review](verify_owner_cash_review.py) and [physical receipt checker](check_continuing_receipts.py) verify different claims. The earlier joint-outcome checks are in the [integration review](../docs/joint-outcome-integration.md). The [core examples](../examples/README.md) and both identification studies are on main. The following links preserve the CP084 cutoff.
 
 - [Pinned numbered-study index](https://github.com/eidolon1222/competition-and-purpose/blob/7d66ce0d13dfdfd1b43040aeaf24d2f8cad40726/studies/README.md):
   browse the study notes and exact archive links as of the consolidation cutoff.

@@ -1,20 +1,26 @@
 # Competition and Purpose
 
-**Can agents keep pursuing meaningful goals other than self-improvement and remain competitive?**
+## Financing Rules and the Limits of Competitive-Selection Arguments
 
-A student research project owned by [eidolon1222](https://github.com/eidolon1222). It investigates a precise competitive-selection claim in Nick Land's *Against Orthogonality* through conceptual analysis, elementary mathematics, Lean proofs, and reproducible experiments.
+Can competitive pressure force a firm that pursues a costly goal out of business? In this tender model, a seller starts with 3 cash and waits twice. If a lender buys its kit before the next award, one feasible sale leaves it with 3 cash and a debt of 1. Repayment and upkeep leave 1. Financing only the winning order's ordinary inputs leaves zero on the matched sale. This breaks a bound used to prove eventual exit under the earlier contract. Whether optimizing rivals can force exit under the equipment contract remains open.
 
-**Start with the [current research report](docs/current-results.md).** A firm that waits twice can use a lender-funded kit to make a later sale and keep 3 cash. The same sale under input-only financing leaves zero. The choice of financing contract changes what competition can establish about eventual exit. [Worked example](docs/pre-award-equipment-credit.md) · [Historical synthesis through CP084](docs/research-synthesis.md) · [Source and integration status](docs/project-status.md)
+[Read the research brief](docs/research-brief.md) · [See the dated transfers and argument](docs/pre-award-equipment-credit.md) · [Compare the models](docs/model-comparison.md) · [Detailed research record](docs/current-results.md)
 
-## Start here
+**Reproduce the headline calculation** from the repository root with Python 3.11 or newer. It runs offline using the standard library.
 
-1. Read the [student guide](docs/student-guide.md) for a plain-language introduction or go straight to the [synthesis](docs/research-synthesis.md).
-2. Read the [research protocol](docs/research-protocol.md) for the claim, definitions, hypotheses, and limitations.
-3. Inspect the [mathematical results](docs/mathematical-results.md) and [Lean proof package](formal/README.md).
-4. Run the experiments below and compare their output with the equations.
-5. Browse the [studies](studies/README.md) and [research agenda](docs/research-agenda.md), then read the [current research decision](prompts/post-pre-award-equipment.md).
+```sh
+python -m studies.verify_pre_award_equipment --check studies/pre-award-equipment-results.json
+```
 
-The [verification record](docs/validation.md) distinguishes checks actually completed from future work. The [advisory workflow](docs/advisory-protocol.md) explains how each substantial addition receives an explanation, adversarial review, and continuation prompt.
+A successful run prints `EQUIPMENT_RESULT` with 64 exact cases, 736 decision states and 29,359 counted calls. The command solves the experiment again and compares every cell and worked witness with the saved result. [Verification record](docs/validation.md#publication-verification) · [Citation](CITATION.cff) · [Version and release notes](docs/publication/release.md)
+
+## Reading the wider project
+
+This student research project by [eidolon1222](https://github.com/eidolon1222) translates Nick Land's claim about competitive self-improvement into questions with specified competitors, financing rules and outcomes. The [student guide](docs/student-guide.md) introduces the terms. The [research protocol](docs/research-protocol.md) specifies how philosophical claims become testable propositions.
+
+- [Studies and exact source revisions](studies/README.md) distinguish integrated results, later numbered work and the [historical synthesis through CP084](docs/research-synthesis.md).
+- [Mathematical results](docs/mathematical-results.md), [Lean sources](formal/README.md) and the [literature comparison](docs/payment-linkage-and-literature.md#competition-financing-and-the-survival-question) document the arguments and their scope.
+- The [research agenda](docs/research-agenda.md), [prompts](prompts/README.md) and [advisory workflow](docs/advisory-protocol.md) record open questions and ownership.
 
 ## What this project tests
 
@@ -154,4 +160,4 @@ The primary reading is Land's *Against Orthogonality* (2013), considered alongsi
 
 The [current claim map](docs/current-results.md#claim-and-evidence-map) records the model-specific exclusion and the remaining questions about financing, relative survival and real supplier outcomes. The [prompt index](prompts/README.md) tracks the next experiments.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. No publication license has been selected for this initial research draft.
+See [CONTRIBUTING.md](CONTRIBUTING.md) before adding a claim or changing a model. The owner has not yet selected a publication license. The [proposed terms and third-party notices](docs/publication/licensing-proposal.md) are ready for review.

@@ -1,6 +1,8 @@
 # What changes when the lender buys the kit before the tender?
 
-A firm can receive no payment on its first two dates and still complete a later order with **3 cash and equipment worth two units of financed capacity**. Under the input-only credit line, the comparable late sale leaves zero cash and zero capacity. Paying for the kit before the award changes who bears a losing bid's cost. It also breaks the payoff bound that forced competitors to seek early receipts in the input-only model. With the lender following its posted contract, indefinite survival against optimizing competitors remains open. [Prospective registration](pre-award-equipment-credit-registration.md) · [Frozen exact results](../studies/pre-award-equipment-results.json)
+A firm can receive no payment on its first two dates and still complete a later order with **3 cash, an installed kit and 1 of debt**. Repayment and upkeep on the next dry date leave 1. For a live seller, cash-financed capacity counts the base work its remaining kit and closing cash can fund before new borrowing or a new kit purchase. With a kit date left it is the smaller of 2 and closing cash. Otherwise it is 1 if cash is at least 3 and zero below that threshold. Exit scores zero. The late sale scores 2 on this measure. Under the input-only credit line, the comparable late sale leaves zero cash and zero capacity. Paying for the kit before the award changes who bears a losing bid's cost. It also breaks the payoff bound that forced competitors to seek early receipts in the input-only model. With the lender following its posted contract, indefinite survival against optimizing competitors remains open. [Prospective registration](pre-award-equipment-credit-registration.md) · [Frozen exact results](../studies/pre-award-equipment-results.json)
+
+[Start with the research brief](research-brief.md) · [Compare the objective with the no-credit studies](model-comparison.md)
 
 ## Follow the single loan
 

@@ -1,6 +1,7 @@
 # Bibliography
 
 - [Annotated primary sources and reading order](../docs/sources.md)
+- [Five primary works on competitive selection, financing and procurement](../docs/payment-linkage-and-literature.md#competition-financing-and-the-survival-question)
 - [Machine-readable BibTeX references](references.bib)
 
 This is the project's initial reading list. It does not claim to be an exhaustive literature review. The [research protocol](../docs/research-protocol.md) explains how source claims are distinguished from this project's definitions, hypotheses, and results.

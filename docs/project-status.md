@@ -1,5 +1,9 @@
 # Project status and source snapshots
 
+## Public research package on 11 December 2026
+
+The [brief](research-brief.md) leads with PR #10's verified equipment-financing result. [PR #14](https://github.com/eidolon1222/competition-and-purpose/pull/14) records the exact publication revisions, review and hosted checks. The editorial base [952b55f](https://github.com/eidolon1222/competition-and-purpose/commit/952b55f30ac9212f9e33769efe9cfbbb7d37c387) includes PRs #6–13 and passed [eight hosted jobs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48746801486). It contains curated no-credit intakes through CP161. Dot's separately checked [CP169 snapshot](https://github.com/eidolon1222/competition-and-purpose/tree/234968006b2ca0988fdac590841549faca4cfbdb) is cited by revision. Consult the [study index](../studies/README.md) for the corresponding checks and the [release record](publication/release.md) for citation and publication status.
+
 ## Integration on 11 December 2026
 
 PRs 6–9 reached main in order through merge commits. For each PR, the checked trial merge and the published merge have the same tree and the same two parent revisions. The older tables below are dated snapshots.
