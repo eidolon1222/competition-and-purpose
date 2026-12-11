@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Change which firm actually got paid on H3](155-next-research-step.md).
+**Latest:** [Close the third receipt branch before reranking H3](156-next-research-step.md).
+
+**Completed matched-recipient waiting test:** [CP156: same bids, a different paid recipient](../docs/paid-recipient-waiting.md) executes [the CP155 continuation](155-next-research-step.md) for two actual H3 tickets without changing H3 plans.
 
 **Completed pre-demand decision:** [CP155: who waits before knowing demand?](../docs/pre-demand-waiting.md) executes [the CP154 continuation](154-next-research-step.md) for all complete joint pure H5 assignments on the fixed paid H3 history.
 

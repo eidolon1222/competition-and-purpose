@@ -1315,3 +1315,19 @@ synthetic case where some versus every assignment really differs.
 Nine standalone Lean 4.19.0 declarations audit scaled cutoff and
 dominance arithmetic. No conclusions about earlier bids, empirical
 motives or survival. [Next task](../prompts/155-next-research-step.md).
+
+
+## CP156: matched earlier paid recipient and waiting choice (11 December 2026)
+
+[Result](paid-recipient-waiting.md), [registration](../configs/paid-recipient-waiting.json)
+and [archive](../studies/archives/competition-purpose-cp156-paid-recipient-waiting.zip).
+CP155 full output is reproduced; the new f2-paid arm contributes 686
+book calls, 16 L projections and 286 H5 tickets with 36 refunds. Exact
+raw wallet and complete assignment outputs match on 64 H5 cells,
+546 tickets across both arms, 1,632 strategy comparisons and 658,884
+complete pure continuation assignments. Seven focused tests retain
+cash-zero active versus defaulted/withdrawn, exact weak ties, the
+charge-one/dry controls and the correct piece for the worked example.
+Nine Lean 4.19.0 declarations audit scaled local margins. No earlier
+bid-strategy, mixed or empirical conclusion.
+[Next task](../prompts/156-next-research-step.md).

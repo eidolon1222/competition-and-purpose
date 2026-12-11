@@ -1,0 +1,18 @@
+{
+  "study": "CP156: change the H3 paid recipient while keeping the bids",
+  "numbered_parent": "eabc903ff47883dc16453454435158357adc55a9",
+  "main_reference": "4280048a88b93af10ff04e475d261df76ce6f8d1",
+  "cp155_archive": ["competition-purpose-cp155-pre-demand-waiting.zip", "7798117bda52024997859a93d7977ca26abdabd7db7a43077289287e99fa950b"],
+  "cp155_report_sha256": "04fc6a0b531fa162c7fb70a58b3c6674d3161b44d32064692fe4268a7343fc56",
+  "fixed_prefix": "Both CP155 H1 declarations, original H1 paid to f1 and H2 paid to f2. H3 fixed floor/base for f1, f2, f3, three equal tickets. Compare the same H3 actions on tickets actually paid to f1 versus actually paid to f2. No stitched receipt or H3 re-ranking. Selected failure branches checked in inherited replay; no change to the witnessed H3 base plan.",
+  "L_and_H5": "Both entrants independently wait or attempt retirement on L before observing common p; H5 demand is revealed before choosing its actions. Common L charge c=1 or 0; H5 charge remains one even when dry or retiring. Preserve actual payments, fee/kit ages, cap4, default status and any shorts; a closed firm has only inactive. f5 admitted and holds kit/floor/base only if funded; others held at wait. No debt. Exact complete H5 lawful menus, one named paid recipient or refund without reassignment. Score K + w times own paid extra + lambda times real owner payouts, continuation discount 3/4.",
+  "selection": "Pure mutual best responses at H5 in each public L actions×funded/dry state. Select complete joint action assignments, including off path and zero-probability arms. Preserve multiplicities of identical joint vectors and report support counts and histogram over whole early pure support sets. No mixture or profiling different owners' receipts from different tickets.",
+  "charges": [1, 0],
+  "weights": [0, 3],
+  "p": ["0", "1/2", "1"],
+  "lambda_probes": ["0", "1/5", "2/3", "4/5", "1", "6/5"],
+  "lambda_extra": "For each p put the CP155 frontiers 2p/(5+3p) and 3p/(5+3p) on the grid, plus each candidate new f2 frontier t(c,w,p) and its ±1/100 nonnegative neighbors for c in {0,1} and w in {0,3}. Use exactly the same grid in both paid-recipient arms.",
+  "candidate_law": "If f2 was paid, f1 may have cash zero and last H3 kit after buying kit then losing. At L charge one an attempted retirement can still default. If f2 has cash four and no H3 kit, its L wait may have K1 versus payout 4-c at L retirement. Hypothesize funded H5 maximum before considering retirement is F=2-c/2+w/2, dry D=1-c, H5 voluntary payout 3-c. With f1 indifferent, candidate f2 indifference t=(4+3pF)/(7+9p) for c=0 and (4+3pF)/(6+6p) for c=1. Verify complete terminal payoffs and kink ordering before any continuous claim; lambda=4/5, p=1/2, c=0 probes costly-purpose versus material f2, comparing actual ledger scores rather than assuming a strict difference.",
+  "ceilings": {"new_book_calls": 5000, "complete_assignments": 2000000, "archive_compressed_bytes": 100000, "archive_uncompressed_bytes": 1200000, "seconds_per_validation_lane": 810},
+  "stop": "Stop on drift in frozen original receipt, missing pure support, or exceeded bounds, without changing scope. No H3 choice solve, no population, empirical motive, indefinite, optimized f5 or mixed conclusion."
+}

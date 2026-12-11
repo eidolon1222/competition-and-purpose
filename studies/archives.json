@@ -1380,5 +1380,16 @@
     "sha256": "7798117bda52024997859a93d7977ca26abdabd7db7a43077289287e99fa950b",
     "theorems": 9,
     "title": "pre-demand-waiting-with-complete-joint-continuations"
+  },
+  {
+    "archive": "competition-purpose-cp156-paid-recipient-waiting.zip",
+    "bytes": 43739,
+    "lean_audit": "RecipientWaitAudit",
+    "lean_source": "RecipientWait",
+    "prompt_member": "prompts/156-next-research-step.md",
+    "run": "156",
+    "sha256": "8ab7a92a0a12934324cfc5089953100757466a1e8d96690bb47c224c754ce293",
+    "theorems": 9,
+    "title": "matched-paid-recipient-before-waiting"
   }
 ]
