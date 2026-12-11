@@ -36,6 +36,10 @@ This track proceeds alongside the primary sequence above. It does not replace th
 | [CP-ID01: what behavior identifies under explicit assumptions](../docs/analysis/objective-identification.md) | [Can incentives separate purpose from unknown costs?](parallel-objective-identification-next.md) | Completed by CP-ID02 |
 | [CP-ID02: purpose and an unknown shared cost](../docs/analysis/robust-objective-identification.md) | [Can upfront affordability interventions separate cost from purpose?](parallel-affordability-identification-next.md) | Recommended; not yet implemented |
 
+## Supplier-linked payment evidence
+
+The [registered supplier pilot](../docs/supplier-linked-payment-pilot.md) found an exact contract and supplier for 60 invoices. Three contracts had a later recorded delivery, and the sample supplied no dated investment. [Next empirical task](post-supplier-linkage-pilot.md)
+
 ## Independent credit-state review
 
 [Check the registered equipment-credit state after Work publishes its result](review-equipment-credit-state.md). This review follows the separate [state projection audit](../docs/reviews/credit-state-projection.md). Work’s current experiment is described in the [equipment-credit prompt](post-funded-input-credit.md).
