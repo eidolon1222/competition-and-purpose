@@ -70,7 +70,8 @@ does not estimate the funding probability, motive, owner payout weight,
 welfare, long-run firm survival or population-wide persistence of purpose.
 The [next no-credit test](../prompts/post-no-credit-response-intake.md)
 asks whether the shared H5 award still permits separate continuation
-optimization with a different L charge. The separately registered
+optimization with a different L charge. That task is now completed and
+curated in the [CP154–157 waiting intake](waiting-receipt-intake.md). The separately registered
 [equipment-credit question](../prompts/post-pre-award-equipment.md) does
 not use this payout scalarization.
 
