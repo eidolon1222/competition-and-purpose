@@ -1490,5 +1490,16 @@
     "sha256": "66d204f16bd46f347fe0a37f3c6e0f4e9a327ddcd597e1d10a19cbe64870ac3b",
     "theorems": 8,
     "title": "pre-demand-waiting-probability-sensitivity"
+  },
+  {
+    "archive": "competition-purpose-cp166-local-funding-cutoffs.zip",
+    "bytes": 22700,
+    "lean_audit": "LocalWaitCutoffsAudit",
+    "lean_source": "LocalWaitCutoffs",
+    "prompt_member": "prompts/166-next-research-step.md",
+    "run": "166",
+    "sha256": "1f83d712bd5a9e66e685300d3ab93bc01edc9398f1be1f33d3282f2ea4c3a832",
+    "theorems": 8,
+    "title": "exact-local-pre-demand-wait-cutoffs"
   }
 ]

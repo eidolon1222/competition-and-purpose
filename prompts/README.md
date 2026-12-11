@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find exact local waiting cutoffs](165-next-research-step.md).
+**Latest:** [Does early support change between sampled odds?](166-next-research-step.md).
+
+**Completed local funding thresholds:** [CP166: exact wait-or-retire cutoffs](../docs/local-funding-cutoffs.md) executes [the CP165 continuation](165-next-research-step.md) after the same named paid histories.
 
 **Completed demand sensitivity:** [CP165: later demand and waiting](../docs/h5-funding-probability.md) executes [the CP164 follow-up](164-next-research-step.md) on the same four physical banks.
 

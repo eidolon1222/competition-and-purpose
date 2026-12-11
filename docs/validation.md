@@ -1470,3 +1470,18 @@ arithmetic and sign identities, not the strategic solver or actual
 demand. See [the worked cases](h5-funding-probability.md).
 The recent shard now covers CP161–165; all historical coverage,
 the DfE projection and the whole-registry Lean checks are retained.
+
+## CP166 exact local funding cutoffs after a fixed paid H3 history
+
+The [prospective registration](../configs/local-funding-cutoffs.json)
+pins CP161–165. CP165 still replays its exact native and independent
+outputs. CP166 reads the fixed wallets, checks all 48 prior local parity
+probes, and independently matches sixteen cases, 235 complete selectors,
+72 exact evaluations, equality ties and skipped-endpoint controls.
+Seven focused tests distinguish missing H5 from empty pure L support,
+hold fixed off-path candidates and retain dated variants at equal scores.
+Eight Lean 4.19.0 declarations check local affine margin arithmetic
+and integer signs, not full-game correctness or empirical funding.
+The recent shard now covers CP161–166; the early/DfE and historical
+late replays remain unchanged, and Lean audits the complete archive set.
+See [the worked results and limits](local-funding-cutoffs.md).
