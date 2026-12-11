@@ -39,3 +39,7 @@ This track proceeds alongside the primary sequence above. It does not replace th
 ## Supplier-linked payment evidence
 
 The [registered supplier pilot](../docs/supplier-linked-payment-pilot.md) found an exact contract and supplier for 60 invoices. Three contracts had a later recorded delivery, and the sample supplied no dated investment. [Next empirical task](post-supplier-linkage-pilot.md)
+
+## Independent credit-state review
+
+[Check the registered equipment-credit state after Work publishes its result](review-equipment-credit-state.md). This review follows the separate [state projection audit](../docs/reviews/credit-state-projection.md). Work’s current experiment is described in the [equipment-credit prompt](post-funded-input-credit.md).
