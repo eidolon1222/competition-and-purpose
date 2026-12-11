@@ -1386,3 +1386,21 @@ finite dominance margins and an empty-pure-support control. Eight
 Lean 4.19.0 declarations check the local choice logic and worked
 fractions, not the empirical validity or correctness of the whole
 simulator. See [the complete scope](joint-h3-bid-or-wait.md).
+
+## CP161 a paid extra at the same H3 bid price
+
+The [prospective registration](../configs/h3-paid-extra.json) keeps
+the no-credit prefix and the exact CP160 bank. CP161 rebooks 128 old
+cells, matches 64 grouped CP160 profile projections and 48 losing-A
+cells, and checks all 208 H5 banks against an independent wallet and
+strategic oracle. Native replay compares exact report, literal trace
+and independent digest bytes. Seven focused tests cover all unilateral
+deviations, a complete joint witness, strict margins, and negative and
+weak-tie controls. Nine Lean 4.19.0 declarations check local cash,
+conditional response structure and worked fractions, not the full
+simulation or its empirical validity. The [worked result](h3-paid-extra.md)
+separates paid work, retained cash and actual owner payouts.
+The required recent Python shard starts at CP161, preserving all 54
+early archives plus the DfE replay and all 77 historical late archives
+through CP160. The combined core job requires successful completion
+of all three Python archive shards; Lean still audits the entire registry.

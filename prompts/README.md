@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Let the second seller offer a paid extra at H3](160-next-research-step.md).
+**Latest:** [Stress-test the held fresh seller's floor price](161-next-research-step.md).
+
+**Completed paid-extra choice:** [CP161: same H3 price, different paid inputs](../docs/h3-paid-extra.md) completes [the CP160 follow-up](160-next-research-step.md) and checks every unilateral change in the six-profile game.
 
 **Completed joint entry comparison:** [CP160: which sellers bid when both can choose?](../docs/joint-h3-bid-or-wait.md) executes [the CP159 follow-up](159-next-research-step.md) and adds the actual sole-f3 receipt when both wait.
 

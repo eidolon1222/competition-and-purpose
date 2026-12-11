@@ -1435,5 +1435,16 @@
     "sha256": "0138404dd39d5fe96ca746f3ea25c9e827833a5b4fed14736a265baaa7b3a26b",
     "theorems": 8,
     "title": "simultaneous-two-by-two-h3-bid-or-wait"
+  },
+  {
+    "archive": "competition-purpose-cp161-h3-paid-extra.zip",
+    "bytes": 39795,
+    "lean_audit": "PaidExtraH3Audit",
+    "lean_source": "PaidExtraH3",
+    "prompt_member": "prompts/161-next-research-step.md",
+    "run": "161",
+    "sha256": "d1e2354ba9aafdd5f5824415891227ab1c46b010e4bc3fae68ed1562e9026799",
+    "theorems": 9,
+    "title": "same-price-h3-paid-extra-and-continuation"
   }
 ]

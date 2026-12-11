@@ -1,0 +1,96 @@
+{
+  "study": "CP161: optional paid extra at H3 under complete pure continuations",
+  "numbered_parent": "a20a5ecf6eac45a1ef87a2301dd2fa2be7290613",
+  "numbered_parent_tree": "d418a228ffce900fe97bed2b46eb957da92311fb",
+  "main_reference": "fd000f10b339e79b94d66cefba17141dede51067",
+  "cp160_archive": [
+    "competition-purpose-cp160-joint-h3-bid-or-wait.zip",
+    "0138404dd39d5fe96ca746f3ea25c9e827833a5b4fed14736a265baaa7b3a26b"
+  ],
+  "cp158_archive": [
+    "competition-purpose-cp158-h3-bid-or-wait.zip",
+    "5ef826bece0e22f86af65c3fa228248be6a4249923e4af6147b65989a2281a71"
+  ],
+  "rosters": {
+    "BB": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "BW": [
+      "f1",
+      "f3"
+    ],
+    "WB": [
+      "f2",
+      "f3"
+    ],
+    "WW": [
+      "f3"
+    ],
+    "BA": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "WA": [
+      "f2",
+      "f3"
+    ]
+  },
+  "profile_order": [
+    "BB",
+    "BW",
+    "WB",
+    "WW",
+    "BA",
+    "WA"
+  ],
+  "prefix": "Keep CP159/CP158 base incumbent declaration only, actual H1 recipient f1 and actual H2 recipient f2, old incumbent withdrawing at H3, and fresh f3 holding kit/floor/base. H3 open f1 cash2/no kit, f2 cash3/last kit. f1 B buys kit before offering and pays that cost even if losing, f2 B offers with its owned kit, W waits without kit purchase or withdrawal. f1 may B/W; f2 may B/W or A (same price 3 with own kit and explicitly paid extra if delivered, using one more input unit only on settlement). Both objective arms have the same menu. A joint H3 profile and its actual selected/paid history are public to L/H5 continuation.",
+  "settlement": "Rebook all six public profiles and all 13 named H3 receipts; retain actual named payouts, refunds and selected vs paid. A offers at the same floor; verify no extra or f2 input spending on losing tickets. Check that the selected f2 extra is paid and consumes one cash unit compared with the matched floor/base. Rebuild all L/H5 options for both charges, using the same fixed entrants, kit aging and no credit. Observe funding only after L choices.",
+  "parity": "Pin CP160 ZIP and compare all original H3, L and H5 literal traces and paired score multiplicities in all overlapping rows. Pure-support comparison adds two profiles and therefore is intentionally not forced equal. Use the exact pinned CP158 source constructor (it replays CP157/framework); CP160 full replay is retained independently in the historical Python shard. Same-charge outcome matching includes all H3 histories where A loses. No full CP160 recomputation inside the new job.",
+  "solution": "Select a joint pure H5 mutual best response in every public post-L/demand state, choose each compatible pure L response, then compare all unilateral H3 alternatives on the same six-profile assignment with all named paid histories. For each profile use its exact paired score group, never separate player marginals. Preserve empty pure H3 support, ties, possible and universal profiles and their exact strategy multiplicities, not a probability over strategies. Archive one complete witness for each support set and a metric partition for all rows.",
+  "objectives": "Each date K plus own weight times actual paid extra plus lambda times actual owner payout. Score H3 paid extra once at H3, with L discount 3/4 and H5 discount 9/16. Record H3/H5 extras, L/H5 owner payouts, and named H3/H5 receipts separately; no assumed payout of a retained wallet.",
+  "charges": [
+    0,
+    1
+  ],
+  "p": "1/2",
+  "payout_weights": [
+    "1/5",
+    "4/5",
+    "8/3",
+    "3"
+  ],
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "worked": {
+    "charge": 0,
+    "lambda": [
+      "1/5",
+      "4/5",
+      "8/3",
+      "3"
+    ]
+  },
+  "objection": "H3 is not a full market game: the fresh seller cannot respond, both focal sellers omit other prices, delivery failure and broader H3 opportunities, and the same public H3 award might call forth different continuations. Compare all favorable and unfavorable supported choices within the registered menus; do not assume an adverse or preferred equilibrium selection.",
+  "controls": "Retain ordinary-charge, losing-A cases and both sides of the earlier high-owner-weight boundary. A losing offer has no physical effect here but selections may depend on the observable H3 choice. Distinguish purpose-weight effect from changed available cash. Independently audit effective pre-booked roster/cash, H5 full menus/settlement tickets, grouped scores, named extra metrics and support histogram.",
+  "limits": "One no-credit prefix and one common funding probability, fixed f3/f5, finite pure continuation selection with incomplete H3 action space. No claim about motives, welfare, survival, full equilibrium or observations.",
+  "ceilings": {
+    "new_book_calls": 5000,
+    "complete_assignments": 2000000,
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "seconds_per_validation_lane": 810
+  },
+  "validation_shards": "Retain full early and historical late CP063\u2013160 coverage with the same caps. Add a dedicated recent Python shard for CP161+, and make combined Python require all three as successful. The old late job took close to its cap; never weaken history coverage to fit this addition.",
+  "stop": "Stop on predecessor or normalized bank drift, missing required downstream pure support, unreachable ticket or exceeded registered budget. Count explicitly visited conditional H5 selections and compressed H3 payoff products against cap; report implied full strategy counts separately. In a covered game preserve legitimate empty pure H3 support as a result."
+}
