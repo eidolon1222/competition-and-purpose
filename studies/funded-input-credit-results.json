@@ -1,0 +1,871 @@
+{
+  "enumerated_transitions_including_posted_cases": 17286,
+  "founder_cases": [
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/84",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/57",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/84",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/57",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/84",
+      "extra_cost": 0,
+      "first_dates": [
+        1
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/57",
+      "extra_cost": 0,
+      "first_dates": [
+        1
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        2
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        2
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": "1/84",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2,
+        3
+      ],
+      "no_early_primary": "27/16",
+      "phase": "H1",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": "1/84",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": "1/57",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": "1/84",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        3
+      ],
+      "no_early_primary": "27/16",
+      "phase": "H3",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        2,
+        3
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        2,
+        3
+      ],
+      "no_early_primary": "27/16",
+      "phase": "L",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/84",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/228",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/84",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/228",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/84",
+      "extra_cost": 1,
+      "first_dates": [
+        1
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": "1/228",
+      "extra_cost": 1,
+      "first_dates": [
+        1
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": null,
+      "extra_cost": 1,
+      "first_dates": [
+        2
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": false,
+      "early_floor": null,
+      "extra_cost": 1,
+      "first_dates": [
+        2
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": "1/84",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": "1/228",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": "1/84",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": "1/228",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": "1/84",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": "1/228",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 3
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 1,
+      "first_dates": [
+        2,
+        3
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 0
+    },
+    {
+      "cap": 4,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 1,
+      "first_dates": [
+        2,
+        3
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/140",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/95",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/140",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/95",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/140",
+      "extra_cost": 0,
+      "first_dates": [
+        1
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/95",
+      "extra_cost": 0,
+      "first_dates": [
+        1
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        2
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        2
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": "1/140",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2,
+        3
+      ],
+      "no_early_primary": "27/16",
+      "phase": "H1",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": "1/140",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": "1/95",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": "1/140",
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        1,
+        3
+      ],
+      "no_early_primary": "27/16",
+      "phase": "H3",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        2,
+        3
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 0,
+      "first_dates": [
+        2,
+        3
+      ],
+      "no_early_primary": "27/16",
+      "phase": "L",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/140",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/380",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/140",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/380",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/140",
+      "extra_cost": 1,
+      "first_dates": [
+        1
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": "1/380",
+      "extra_cost": 1,
+      "first_dates": [
+        1
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": null,
+      "extra_cost": 1,
+      "first_dates": [
+        2
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": false,
+      "early_floor": null,
+      "extra_cost": 1,
+      "first_dates": [
+        2
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": "1/140",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": "1/380",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H1",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": "1/140",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": "1/380",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        2
+      ],
+      "no_early_primary": "1",
+      "phase": "H2",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": "1/140",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": "1/380",
+      "extra_cost": 1,
+      "first_dates": [
+        1,
+        3
+      ],
+      "no_early_primary": "1",
+      "phase": "H3",
+      "weight": 3
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 1,
+      "first_dates": [
+        2,
+        3
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 0
+    },
+    {
+      "cap": 8,
+      "credit": true,
+      "early_floor": null,
+      "extra_cost": 1,
+      "first_dates": [
+        2,
+        3
+      ],
+      "no_early_primary": "0",
+      "phase": "L",
+      "weight": 3
+    }
+  ],
+  "one_date_classes": 224,
+  "posted_market_cases": 2784,
+  "simultaneous": {
+    "face": 9,
+    "funded_principal": 3,
+    "max_draw": 3,
+    "reservers": 3
+  },
+  "worked_premium_path": [
+    {
+      "capacity": 0,
+      "cash_after": 2,
+      "demand": "H",
+      "draw": 0,
+      "paid": false,
+      "unpaid_charge": 0
+    },
+    {
+      "capacity": 0,
+      "cash_after": 1,
+      "demand": "H",
+      "draw": 0,
+      "paid": false,
+      "unpaid_charge": 0
+    },
+    {
+      "capacity": 0,
+      "cash_after": 0,
+      "demand": "H",
+      "draw": 3,
+      "paid": true,
+      "unpaid_charge": 0
+    },
+    {
+      "capacity": 0,
+      "cash_after": null,
+      "demand": "L",
+      "draw": 0,
+      "paid": false,
+      "unpaid_charge": 1
+    }
+  ]
+}

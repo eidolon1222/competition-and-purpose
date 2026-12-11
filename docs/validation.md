@@ -5,6 +5,17 @@ earlier model verification. [Project status](project-status.md) fixes the
 source revisions. It is not a claim that the assembled models are
 empirically valid.
 
+## Working-credit experiment on 10 December 2026
+
+The [prospective contract](https://github.com/eidolon1222/competition-and-purpose/blob/1ce31328f2048a172473d918e2d22106cdb5fa2a/docs/funded-input-credit-registration.md) pins the budget and strategy class. The [implementation](https://github.com/eidolon1222/competition-and-purpose/commit/9dd868a179297fa71f709f304da30d511741f54b) was executed by GitHub-hosted [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48589017278). The [frozen output](../studies/funded-input-credit-results.json) preserves the actual results, including the free-purpose arm with an inconclusive early-receipt bound.
+
+| Verified object | Command or receipt | Result |
+| --- | --- | --- |
+| New main after PR 5 | [Exact main push](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48583873907) on [93586b6](https://github.com/eidolon1222/competition-and-purpose/commit/93586b6e5474801bfb7ae10b06cf9af0b3d10244) | 145 integrated core tests, 13 CLI checks, 90 core Lean declarations, and the complete 101-archive Python and Lean replay passed. |
+| Funded contract and timing | `python -m studies.verify_funded_input_credit` at [study 9dd868a](https://github.com/eidolon1222/competition-and-purpose/commit/9dd868a179297fa71f709f304da30d511741f54b) | The independent recurrence and the posted ledger agreed across 224 one-date state/control combinations and 2,784 actual market resolutions. Across 64 founder cases the program counted 17,286 transitions including the posted cases, under the 500,000 budget. Three nominal lines totalled 9 while the maximum actual draw was 3. [hosted results](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48589017278/job/149303407553) |
+| Additional arithmetic | `cd formal && lake env lean continuing_review/FundedInputCredit.lean` at [study 9dd868a](https://github.com/eidolon1222/competition-and-purpose/commit/9dd868a179297fa71f709f304da30d511741f54b) | All five local integer lemmas compiled. The reported dependencies were `propext` and `Quot.sound`. The probabilistic conditioning and strategic argument are in the [research note](funded-input-credit.md). |
+| Publication regressions | `python -m unittest discover -s tests -p test_funded_input_credit.py -v` and `python -m unittest discover -s tests -v` | Tests cover cash-funded fees, directed draws, repayment order, failed work, the outside option, the free-purpose case and exact agreement with the complete frozen result. The full workflow also preserves both identification suites, 13 CLI checks, the 90-declaration core Lean audit and the pinned CP140 111-archive replay. |
+
 ## Continuing-market review on 10 December 2026
 
 | Scope | Command and evidence |

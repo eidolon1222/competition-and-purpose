@@ -168,3 +168,8 @@ jobs:
       - name: Compile the continuing-market integer budget lemmas and list their axioms
         working-directory: formal
         run: lake env lean continuing_review/ReceiptBudget.lean
+      - name: Compare funded-credit ledger and independent exact bounds
+        run: python -m studies.verify_funded_input_credit
+      - name: Compile the funded-credit local cash lemmas
+        working-directory: formal
+        run: lake env lean continuing_review/FundedInputCredit.lean
