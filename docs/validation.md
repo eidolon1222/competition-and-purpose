@@ -5,6 +5,21 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP175: earlier third-seller exit (11 December 2026)
+
+- Nine focused Python tests and eight Lean 4.19.0 declarations audit distinct
+  retirement/default statuses, stalled-support distinctions, exact boundaries,
+  the full independent parity gates, and the worked receipt.
+- [CP175](earlier-third-seller-exit.md) matches 192 H5 case digests and 96 L
+  prefixes. Replayed all 7,500 retired named tickets again through the native
+  charge comparison and kept every prior waiting ticket. Both exact solvers
+  verify 24 full three-seller laws and the unchanged focal projection.
+- Reproduce with all three Python archive shards, the core suite and twelve
+  CLI checks, core Lean and standalone archived Lean. The CP175 archive
+  verifies both direct receipts, the native report, and focused tests.
+  Hosted checks are linked to the exact pushed commit, not implied by local
+  arithmetic or schema validation.
+
 ## Hosted archive partitions (10 December 2026)
 
 The [DfE push](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48586904761)

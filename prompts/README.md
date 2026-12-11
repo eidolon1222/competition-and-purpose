@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Let the third seller choose to wait or retire at the low-demand date](174-next-research-step.md).
+**Latest:** [Let the third seller choose after a dry final date](175-next-research-step.md).
+
+**Completed earlier third-seller exit:** [CP175: when the added bidder stays](../docs/earlier-third-seller-exit.md) executes [the CP174 follow-up](174-next-research-step.md) against all eight low-date profiles.
 
 **Completed fourth-offer settlement:** [CP174: new final awards, same focal waiting support](../docs/fourth-funded-settlement.md) executes [the CP173 reconstruction plan](173-next-research-step.md) against all registered cases.
 

@@ -1,0 +1,87 @@
+{
+  "actors": [
+    "f1",
+    "f2",
+    "f3",
+    "f5"
+  ],
+  "anchors": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "cash": "1/4",
+  "charges": [
+    0,
+    1
+  ],
+  "discount": "3/4",
+  "information": "L moves simultaneous without observing H5 demand; fresh f5 only at H5; f3 material and fixed passive on dry H5 if it waited at L; H3 bids and actual paid ticket held",
+  "l_moves": [
+    "wait",
+    "retire"
+  ],
+  "limitations": "A conditional finite pure continuation comparison, not observed field behavior, a causal estimate, a survival claim, a complete H3 or earlier game, equilibrium selection, or a full Lean formalization of Python.",
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "literal": "Book every CP172-projected retired named final settlement in both the original and charge-amended native ledgers, including dry, selected failures, not just a sample. At charge 0 the original control need not share an available final bid, so compare common H3 prefix only; charge 1 check whole native replay parity. Count all 106 pinned-prefix setup, 96 additional retire-prefix calls, 15000 final calls; exact total 15202. Never rerun CP174 native witness loop in this scope.",
+  "owner": "4/5",
+  "parent": "02c9b9a5e2ba82e7d0b38b2a47c95e14eb5c15f2",
+  "parent_tree": "1a00425732a297476df1f25576af3094a0aaca7b",
+  "payees": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "physical": "Recover CP174 waiting raw bank with pinned direct wallet and require all published native case hashes. Reuse its dual-H5-audited CP172 projection only for the retired case after proving other H5 menus same and comparing every normalized retained ticket against its named native dual replay, replacing f3 future status/zero cash and no charge. Compute independent direct retired bank and low state; hash all 192 cases, menus and exact physical counts before strategic comparisons.",
+  "pinned": {
+    "172": {
+      "archive": "competition-purpose-cp172-named-payee-wallets.zip",
+      "members": {
+        "ORACLE-172.json": "399cbfa1816f1a8a6dd188fdcee72614b662d9b0e7d57afc591f05cb516c3ea3",
+        "REGISTRATION-172.json": "2809b451f5b7d82f12be6253842423dc2c8e5eca5a11188575f6704bcc4b1765",
+        "REPORT-172.json": "1d7929584e8c02692ed83deaf97704bb919ee984e549285c14e2f43676f1d15f",
+        "oracle172.py": "b67e406c8c048d54f94de270e5ec2374701d71a56a011348957e4aeda9b4d759",
+        "payee172.py": "2496b024913ba1a6f6fe44e9392f9c1f4bb37db5cdf0b12a82e6fb9cdd6b5920"
+      },
+      "sha256": "201eea6193ccaf532433770836e8b0d73870bede213dbc244a9372c939202ae1"
+    },
+    "174": {
+      "archive": "competition-purpose-cp174-fourth-funded-settlement.zip",
+      "members": {
+        "DIRECT-PHYSICAL-174.json": "1d307d91b9551c03a6d3f5ad698750efe70d3a951374a0f3d31497db2a73fc64",
+        "DIRECT-STRATEGY-174.json": "2c7f817acbf58b623f3c4420654e32919d9a2c0d19eeddcaead8e5c3b52e9831",
+        "REGISTRATION-174.json": "4870a30e97a016613ea0332d01749a9601c8d3c0af18e627e6d7e80c3c154e09",
+        "REPORT-174.json": "3a54daeba476efe12e429bd697cfa8b0196aa6a130ad4ac933a6dd260f3f6fd2",
+        "oracle174.py": "e2d5dacf5c42e2020a8cc3280d4d324c94ad7f3994e237cafb785b543d51ffa2",
+        "settled174.py": "44d507ab8cd8d891ac320b468c93e9274e349bc38d694e6ebee57f451ac98d46"
+      },
+      "sha256": "7e817035c6b24b1c99ad8378315865fe118f8544c10a438b83b927de5f753370"
+    }
+  },
+  "profiles": [
+    "BB",
+    "BA"
+  ],
+  "quote": 3,
+  "scope": {
+    "H5_cases": 192,
+    "L_profiles": 96,
+    "objective_laws": 24
+  },
+  "selection": "Use complete pure H5 strategy vectors for both objectives, independently solved on all available profiles, and require every wait locus to equal pinned CP174 expanded terminal choices; retired f3 is inactive with zero new H5 payout. At L add K plus 4/5 actual own payout plus 3/4 expected terminal value; no extra L delivery, no double count. Group exact three-actor intercept/slope vectors at each of eight L nodes preserving every label multiplicity. For each of 12 undirected 3-cube edges enumerate all group-pair crossings and keep exact roots in (0,1); evaluate endpoints, roots, all interval midpoints and fixed anchors. At each full selector use only a one-bit unilateral deviation with the same off-path continuation, keep all ties. Distinguish zero compatible masks from missing terminal continuations. Compare projected mask sets against pinned CP174 on a common root grid, not counts across different sample grids.",
+  "study": 175,
+  "w": [
+    0,
+    3
+  ],
+  "work": "Check the sum cap as each explicit phase consumes unit operations. Charge per planned profile or named ticket row, native normalization/projection, terminal ticket observations and each best-response objective comparison, contingent pair, candidate affine root, and all grouped-selector comparisons; forecast whole local grids including an optional exact edge-sign event sweep of the same complete group products, and run no partial case domain if limit fails.",
+  "worked": "Preselect BA, payee f3, L charge 0, p=3/4 under both f2 objectives; compare original RR with f3 waiting or retired, its own payoff versus unilateral deviation, recipient/retail payout and projected L support. Check both endpoints and same-payee BB alias control without equating a paid extra with an unawarded promise."
+}

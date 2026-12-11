@@ -1589,5 +1589,16 @@
     "sha256": "7e817035c6b24b1c99ad8378315865fe118f8544c10a438b83b927de5f753370",
     "theorems": 8,
     "title": "verified-fourth-seller-final-response"
+  },
+  {
+    "archive": "competition-purpose-cp175-earlier-third-seller-exit.zip",
+    "bytes": 49840,
+    "lean_audit": "EarlierThirdExitAudit",
+    "lean_source": "EarlierThirdExit",
+    "prompt_member": "prompts/175-next-research-step.md",
+    "run": "175",
+    "sha256": "d8ded432b28d1934e3165a8a74b74169e087758988ad278638e0a8a0d8937a6a",
+    "theorems": 8,
+    "title": "earlier-third-seller-exit"
   }
 ]
