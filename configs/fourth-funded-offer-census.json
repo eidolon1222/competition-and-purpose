@@ -1,0 +1,83 @@
+{
+  "L": [
+    [
+      "wait",
+      "wait"
+    ],
+    [
+      "wait",
+      "retire"
+    ],
+    [
+      "retire",
+      "wait"
+    ],
+    [
+      "retire",
+      "retire"
+    ]
+  ],
+  "anchors": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "charges": [
+    0,
+    1
+  ],
+  "comparison": "Full all-payee funded f3 menu vs pinned CP172 held wait; dry and L f3 held passive, f5 as independently fresh, no transfers between sellers or credit; f3 material",
+  "cp172": {
+    "archive": "competition-purpose-cp172-named-payee-wallets.zip",
+    "members": {
+      "REGISTRATION-172.json": "2809b451f5b7d82f12be6253842423dc2c8e5eca5a11188575f6704bcc4b1765",
+      "REPORT-172.json": "1d7929584e8c02692ed83deaf97704bb919ee984e549285c14e2f43676f1d15f",
+      "TRACE-172.jsonl": "10042ad02140bfafe6e13b08c1973de20e210f7fe115648cbdf41f3672a28b19",
+      "oracle172.py": "b67e406c8c048d54f94de270e5ec2374701d71a56a011348957e4aeda9b4d759",
+      "payee172.py": "2496b024913ba1a6f6fe44e9392f9c1f4bb37db5cdf0b12a82e6fb9cdd6b5920"
+    },
+    "sha256": "201eea6193ccaf532433770836e8b0d73870bede213dbc244a9372c939202ae1"
+  },
+  "discount": "3/4",
+  "domain": "closed [0,1], both demand continuations explicitly checked even at endpoints",
+  "eta": "1/4",
+  "limits": {
+    "explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "literal_replays": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "objection": "Even expanded funded f3 retains a fixed policy at L/dry and cannot affect H3; equivalence of unawarded promise is mechanical under modeled no-signal/no-cost rule, not evidence of real procurement behavior.",
+  "owner": "4/5",
+  "parent": "d827400058c0f5d1a845d36cca2cc91b958c5910",
+  "preflight": [
+    "Count both raw whole offers and required new after excluding immutable dry and f3 pass-through wait; even previous inactive f3 is a pinned match, not new.",
+    "If raw exceeds bound, exact alias BB/BA only when same named f1/f3 payee, same L/charge and all preterminal books identical except unawarded f2 extra offer at H3. Verify equality before reusing; never merge a paid extra arm. Treat occurrences distinct in reports.",
+    "Report exact counts for both designs and fail closed before scores if even that exceeds bounds; thereafter retain full census as a verified design increment and propose exact settled-side wallet factorization separately.",
+    "Count every two-engine call including 106 setup before payoff evaluation; census must not book H5. Separately bound arithmetic and zip."
+  ],
+  "profiles": [
+    "BB",
+    "BA"
+  ],
+  "quote": 3,
+  "receipts": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "study": 173,
+  "w": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ]
+}

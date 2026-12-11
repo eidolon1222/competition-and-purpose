@@ -1582,3 +1582,19 @@ seven regressions and eight small Lean 4.19.0 declarations. See
 `python3 studies/verify.py python --archive-shard recent` (CP161–172)
 and `python3 studies/verify.py lean`; historical Python shards and
 the DfE projection are unchanged.
+
+## CP173: Fourth seller funded-offer census
+
+The [prospective limits](../configs/fourth-funded-offer-census.json)
+include 18,000 actual new dual ledger calls. The native prefix/menu
+census and independent affordability/tie census match all 96 cells,
+25,692 profiles and 35,892 logical tickets. Exact aliasing reduces the
+new budget to 33,658, so the registered design stops before any new
+H5 ledger replay or scoring. The forward held-ticket inclusion
+counts are a design planning check, not evidence that a reconstructed
+settlement succeeded. Seven focused tests and eight Lean checks
+verify the enumeration guards and local arithmetic. See the
+[census](fourth-funded-offer-census.md) and
+[next design](../prompts/173-next-research-step.md). Run
+`python3 studies/verify.py python --archive-shard recent` (CP161–173)
+and `python3 studies/verify.py lean`. Other shards are unchanged.

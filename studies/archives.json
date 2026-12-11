@@ -1567,5 +1567,16 @@
     "sha256": "201eea6193ccaf532433770836e8b0d73870bede213dbc244a9372c939202ae1",
     "theorems": 8,
     "title": "named-paid-recipient-wallets"
+  },
+  {
+    "archive": "competition-purpose-cp173-fourth-funded-offer-census.zip",
+    "bytes": 21688,
+    "lean_audit": "FinalOfferPreflightAudit",
+    "lean_source": "FinalOfferPreflight",
+    "prompt_member": "prompts/173-next-research-step.md",
+    "run": "173",
+    "sha256": "8f85708ac40a6f1daa9c89818be5979f3f45bb4b60fb3b594742521bd4d91600",
+    "theorems": 8,
+    "title": "fourth-funded-offer-preflight"
   }
 ]

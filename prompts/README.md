@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Let the third paid seller compete on the funded final date](172-next-research-step.md).
+**Latest:** [Reconstruct only tickets on which the third seller is not selected](173-next-research-step.md).
+
+**Completed fourth-offer census:** [CP173: the replay budget stops the raw comparison](../docs/fourth-funded-offer-census.md) preflights [the CP172 plan](172-next-research-step.md) without computing a payoff.
 
 **Completed named payee comparison:** [CP172: Same bids, different paid seller](../docs/named-payee-wallets.md) executes [the CP171 continuation](171-next-research-step.md) and retains the third early wallet without assigning it a bid.
 
