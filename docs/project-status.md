@@ -1,5 +1,18 @@
 # Project status and source snapshots
 
+## Integration on 11 December 2026
+
+PRs 6–9 reached main in order through merge commits. For each PR, the checked trial merge and the published merge have the same tree and the same two parent revisions. The older tables below are dated snapshots.
+
+| PR and contribution | Reviewed head | Merge on main | Pull-request check | Main push check |
+| --- | --- | --- | --- | --- |
+| [#6](https://github.com/eidolon1222/competition-and-purpose/pull/6) same-firm survival without borrowing | [e12446e](https://github.com/eidolon1222/competition-and-purpose/commit/e12446e468e472adc10185448e48d0badb3075a5) | [53b5fc0](https://github.com/eidolon1222/competition-and-purpose/commit/53b5fc039059c274f05b3c542328a751d7625919) | [PR run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48672419048) | [main run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48674583299) |
+| [#7](https://github.com/eidolon1222/competition-and-purpose/pull/7) supplier payment and later delivery | [4c37548](https://github.com/eidolon1222/competition-and-purpose/commit/4c375486e6ffb723e4adc06bb8bf448caaa37c0b) | [e9a55ef](https://github.com/eidolon1222/competition-and-purpose/commit/e9a55ef6ce1e20b50e24676a4c6c8f8b4f534364) | [PR run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48674818629) | [main run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48676748565) |
+| [#8](https://github.com/eidolon1222/competition-and-purpose/pull/8) working credit after the award | [7846d10](https://github.com/eidolon1222/competition-and-purpose/commit/7846d1064adf9c23dd7797d0569bdee0acf105d3) | [ff84a50](https://github.com/eidolon1222/competition-and-purpose/commit/ff84a50e862939d3e59a6860fd64d66caf889c20) | [PR run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48676839272) | [main run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48678576194) |
+| [#9](https://github.com/eidolon1222/competition-and-purpose/pull/9) rival budgets and named debts | [b9077b2](https://github.com/eidolon1222/competition-and-purpose/commit/b9077b226be568964350c64108382174fe3e5570) | [67b0098](https://github.com/eidolon1222/competition-and-purpose/commit/67b0098c2cc19b5e275bd35d322d5dfb9b288b20) | [PR run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48678698308) | [main run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48680455885) |
+
+[#10](https://github.com/eidolon1222/competition-and-purpose/pull/10) publishes the [equipment study](pre-award-equipment-credit.md) on top of [67b0098](https://github.com/eidolon1222/competition-and-purpose/commit/67b0098c2cc19b5e275bd35d322d5dfb9b288b20). Its [registration](https://github.com/eidolon1222/competition-and-purpose/commit/ac835a9db979c6f9b2ef28a43f79b5cf24bfbcb1), [frozen output](https://github.com/eidolon1222/competition-and-purpose/commit/8701e1bfcd77d6c2dd7f66cc2557e6cc59daadbc) and [report](https://github.com/eidolon1222/competition-and-purpose/commit/4233d6ad593d8fd9d962b6ab5bab4f8d3ba53a18) are separately pinned. The PR records its final merge and checks. The curated archive on main covers selected studies through CP140 and CI also replays the full pinned 111-archive source. Dot's numbered branch had reached [d8af65c](https://github.com/eidolon1222/competition-and-purpose/commit/d8af65c954a8dfff35bdcddd957ec4445afc4631) (CP151) at 01:19 Europe/Amsterdam. Its post-CP140 studies are linked in the [readable report](current-results.md#separate-numbered-work-through-cp151).
+
 ## Research locations checked on 10 December 2026
 
 | Location | Content and status |

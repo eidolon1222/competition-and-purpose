@@ -81,12 +81,14 @@ Both applicants start with the same access to a bank that can fund just one kit.
 
 [Full 64-cell result](../studies/pre-award-equipment-results.json) · [Assumptions, proofs and exact comparison](pre-award-equipment-credit.md) · [PR 9 audit](reviews/credit-state-projection.md)
 
-### Separate numbered work through CP150
+### Separate numbered work through CP151
 
 Dot's numbered branch extends the no-credit model. CP142 solved matched 32-date responses to a fresh floor bid. At both dates 8 and 32, the costly-purpose firm had lower survival in all eight cap/phase settings. The free-add-on control had equal survival bounds. CP143 changed H1 to a premium quote. CP144 found a strict 7/32 gain from a floor deviation in its held continuation. CP145 showed why the floor-versus-premium comparison depends on who can finance a return. [CP142](https://github.com/eidolon1222/competition-and-purpose/blob/85e025af09ad36f7efdb524c94736016e1ad8081/docs/floor-offer-exit-timing.md) · [CP143](https://github.com/eidolon1222/competition-and-purpose/blob/85e025af09ad36f7efdb524c94736016e1ad8081/docs/premium-phase-exit-timing.md) · [CP144](https://github.com/eidolon1222/competition-and-purpose/blob/85e025af09ad36f7efdb524c94736016e1ad8081/docs/h1-premium-offer-screen.md) · [CP145](https://github.com/eidolon1222/competition-and-purpose/blob/85e025af09ad36f7efdb524c94736016e1ad8081/docs/h1-continuation-coupling.md)
 
 CP146–149 progressively reopened incumbent and entrant bids. In CP149, allowing both entrants to respond at H3 shrank a prior 1/3 continuation gap to 0–1/6 across the supported pure responses. CP150 followed a specific paid add-on through a low-demand date. A seller with 2 cash and zero measured capacity could buy a kit and finance base work at the next tender. With a known funded order it preferred waiting to retiring by 3/4 in primary score. These are pinned, branch-only studies with their own bidder and continuation assumptions. The curated archive on main runs through CP140. [CP149](https://github.com/eidolon1222/competition-and-purpose/blob/85e025af09ad36f7efdb524c94736016e1ad8081/docs/h3-mutual-response.md) · [CP150](https://github.com/eidolon1222/competition-and-purpose/blob/85e025af09ad36f7efdb524c94736016e1ad8081/docs/next-funded-tender.md) · [Numbered CI](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48672535005)
 
+
+CP151 prices the option to wait when the next funded order has probability p and each unit of actual owner payout has score weight λ. After a paid add-on, waiting is weakly optimal exactly when λ ≤ 3p/(5+3p). At p = 1/2 the threshold is 3/13. The earlier order, the subsequent rival's policy and both possible demand outcomes are specified. The equipment experiment continues to use its original lexicographic payout tiebreak. [CP151, numbered branch](https://github.com/eidolon1222/competition-and-purpose/blob/d8af65c954a8dfff35bdcddd957ec4445afc4631/docs/uncertain-tender-payout.md) · [Numbered checks](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48677077598)
 
 ## Claim and evidence map
 

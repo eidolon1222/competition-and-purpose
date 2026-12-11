@@ -15,7 +15,9 @@ theorem written_off_principal (cash claim loss : Nat)
   omega
 
 theorem seed_after_one_losing_date (seed grant : Int) (s : seed = 3)
-    (g : grant = 0 ∨ grant = 1) : seed - (1 - grant) - 1 = 1 + grant := by
+    (g : grant = 0 ∨ grant = 1) :
+    seed - (1 - grant) - 1 = 1 + grant ∧
+    (seed - (1 - grant) - 1 = 1 ∨ seed - (1 - grant) - 1 = 2) := by
   omega
 
 theorem named_maturity_threshold (debt : Int) (h : debt = 0 ∨ debt = 1) :
