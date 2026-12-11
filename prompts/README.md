@@ -4,7 +4,7 @@ After every substantial model, theorem package, experiment, or material interpre
 
 **Current continuing-market prompt.** [Can optimizing rivals force a long enough run of missed payments?](post-pre-award-equipment.md) The [completed equipment-credit study](../docs/pre-award-equipment-credit.md) executes the [pre-award kit registration](../docs/pre-award-equipment-credit-registration.md). It supersedes the [earlier task](post-funded-input-credit.md).
 
-**Current no-credit prompt, separate from equipment.** [Test one H3 floor/base bid against a feasible wait](post-waiting-receipt-intake.md). It starts from the [CP154–157 waiting intake](../docs/waiting-receipt-intake.md), which completes the [earlier shared-award task](post-no-credit-response-intake.md).
+**Current no-credit prompt, separate from equipment.** [Test the fresh H3 seller's higher quote](post-h3-strategy-intake.md). Start from the [CP158–161 bid and paid-extra intake](../docs/h3-strategy-intake.md), which executes the [earlier bid/wait task](post-waiting-receipt-intake.md).
 
 **Earlier CP124 continuation.** [Register the funded-entry decision](post-joint-outcomes-review.md) after reading the [current result](../docs/current-results.md) and [execution record](../docs/execution/joint-outcomes.md). CP123's [locked prompt](123-next-research-step.md) was executed as [CP124](../docs/delivery-finance-joint-paid-purpose.md). The [numbered continuation](124-next-research-step.md) includes a distinct-value test for a next-opportunity threshold.
 

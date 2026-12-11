@@ -25,6 +25,18 @@ That source extends the exact 124-record CP153 registry and passed [its four hos
 The new lane preserves the earlier CP153, CP140 and equipment checks. These are
 fixed-H3-profile comparisons, not a solution of a new H3 bid game.
 
+## H3 strategy intake through CP161
+
+The [H3 intake](h3-strategy-intake.md) curates CP158–161 from the
+[exact numbered checkout](https://github.com/eidolon1222/competition-and-purpose/tree/325198b817cfe7a2f37a91ef3925a89e806a98de)
+and its [five hosted jobs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48737076583).
+A separate main workflow lane pins all 132 archive rows, compares the
+original 128 from CP157, then replays the four new packages and their
+34 local Lean declarations. Use the intake PR to distinguish its trial
+checks from the eventual main checks; the numbered checks certify
+the original source. Earlier locks and the equipment-credit experiment
+remain unchanged.
+
 ## Research locations checked on 10 December 2026
 
 | Location | Content and status |
