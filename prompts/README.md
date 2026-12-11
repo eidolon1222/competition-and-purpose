@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Reopen low-date waiting before the shared later order](154-next-research-step.md).
+**Latest:** [Change which firm actually got paid on H3](155-next-research-step.md).
+
+**Completed pre-demand decision:** [CP155: who waits before knowing demand?](../docs/pre-demand-waiting.md) executes [the CP154 continuation](154-next-research-step.md) for all complete joint pure H5 assignments on the fixed paid H3 history.
 
 **Completed same-ticket charge comparison:** [CP154: two funded bidders cannot both take the same order](../docs/shared-h5-award.md) completes the bounded [CP153 continuation](153-next-research-step.md) after the CP145–153 intake.
 

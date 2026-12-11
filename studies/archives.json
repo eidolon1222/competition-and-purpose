@@ -1369,5 +1369,16 @@
     "sha256": "4ba045e3e4333cc556fbee3833c2e21735efa2af0bbf5923f6efbffcb20d9b51",
     "theorems": 8,
     "title": "shared-H5-award-after-one-low-date-charge-change"
+  },
+  {
+    "archive": "competition-purpose-cp155-pre-demand-waiting.zip",
+    "bytes": 34049,
+    "lean_audit": "WaitChoiceAudit",
+    "lean_source": "WaitChoice",
+    "prompt_member": "prompts/155-next-research-step.md",
+    "run": "155",
+    "sha256": "7798117bda52024997859a93d7977ca26abdabd7db7a43077289287e99fa950b",
+    "theorems": 9,
+    "title": "pre-demand-waiting-with-complete-joint-continuations"
   }
 ]

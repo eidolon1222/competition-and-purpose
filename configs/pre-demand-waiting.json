@@ -1,0 +1,19 @@
+{
+  "study": "CP155: choose whether to wait before observing later demand",
+  "numbered_parent": "ce921ce8cb5aab0d81711a02a7b0ba86207352b6",
+  "main_reference": "4280048a88b93af10ff04e475d261df76ce6f8d1",
+  "cp154_archive": ["competition-purpose-cp154-shared-h5-award.zip", "4ba045e3e4333cc556fbee3833c2e21735efa2af0bbf5923f6efbffcb20d9b51"],
+  "cp154_report_sha256": "e93cc9c646758eba8380adc451e6258fab2f834a947c2fc7b402f80b669754d3",
+  "fixed_prefix": "Both CP154 H1 declarations, original H1 paid to f1 and H2 paid to f2. The single H3 profile is floor/base for f1 and f2 against held f3 at the floor; H3 actual f1 paid, f2 and f3 lose, tag withdraws. All earlier choices held. H3 closes f1 with 2 cash/last kit and f2 with 2 cash/no kit.",
+  "L": "Both entrants simultaneously choose wait or retire before H5 demand is revealed. Same public p, no grant or credit, no unordered kit purchase, same kit aging. All four public L profiles retained. Common dated L upkeep is 1 or 0, inherited from CP154. A retirement pays only actual cash remaining after that date's charge.",
+  "H5": "Observed funded or dry. Fresh f5 admitted, prescribed kit/floor/base only in funded arm; otherwise waits. Old nonfocal survivors wait. Both focal firms get all inherited lawful actions or inactive. H5 upkeep one even in dry or retirement, one uniform minimum-price award, selected failure refunded with no reaward. Each date earn closing capacity plus w times own paid extra plus lambda times actual owner distributions; H5 score discounted by 3/4 at L.",
+  "selection": "For each public L profile and demand arm, retain all H5 pure mutual best responses. Select a joint H5 pure action pair in each of eight continuations, including off-path and zero-probability arms as counterfactuals. Count all complete pure assignments and how many support each L pair; keep the histogram of whole L support sets. Grouping by equal joint score vectors is permitted only with exact action-assignment multiplicity. Union and intersection refer to assignments, not probabilities or mixtures.",
+  "charges": [1, 0],
+  "weights": [0, 3],
+  "p": ["0", "1/4", "1/2", "3/4", "1"],
+  "lambda_probes": ["0", "1/8", "1/5", "1/4", "3/8", "2/3", "4/5", "1", "6/5"],
+  "lambda_extra": "Include 2p/(5+3p), 3p/(5+3p) and each ±1/100 where nonnegative, at each p. Probe p=1/2 and lambda=1/5 plus the CP154 lambda=4/5 comparison.",
+  "candidate_law": "At charge zero, hypothesize both wait iff lambda <= 2p/(5+3p), opposite pure waiting pairs iff 2p/(5+3p) <= lambda <= 3p/(5+3p), both retire iff lambda >= 3p/(5+3p). Inclusive overlap at ties, all assignments. At charge one, speculate all L pairs tie at lambda zero and retire is strict at positive lambda. Derive and guard the complete-domain statement from all H5 payoff components and a selection-independent upper bound; otherwise report only checked rows.",
+  "ceilings": {"new_book_calls": 5000, "complete_assignments": 2000000, "archive_compressed_bytes": 100000, "archive_uncompressed_bytes": 1200000, "seconds_per_validation_lane": 810},
+  "stop": "Stop on drift in CP154 both-wait or in fixed named prefix, missing terminal pure support, or bounds exceeded. No H3 re-rank, optimizing f5, borrowing, mixed/full-market/indefinite or empirical inference."
+}

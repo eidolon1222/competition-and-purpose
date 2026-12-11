@@ -1299,3 +1299,19 @@ match the saved trace and ordered outcomes. Eight standalone Lean 4.19.0
 declarations check local cash, single-award capacity and scaled support
 inequalities. This does not re-solve waiting at L or establish survival
 or empirical effects. [Next task](../prompts/154-next-research-step.md).
+
+
+## CP155: choose to wait before the later funded order is known (11 December 2026)
+
+[Result](pre-demand-waiting.md), [registration](../configs/pre-demand-waiting.json)
+and [archive](../studies/archives/competition-purpose-cp155-pre-demand-waiting.zip).
+CP154 exact output and all both-waiting H5 cells are reproduced first.
+The new matched comparison books 618 calls, retaining 16 L profiles,
+196 terminal action pairs, 260 named tickets and 32 selected refunds.
+Across 1,088 comparisons, independent wallet replay and enumeration
+match all 706,728 ordinary pure continuation assignments and their
+early support histograms. Seven focused tests include a separate
+synthetic case where some versus every assignment really differs.
+Nine standalone Lean 4.19.0 declarations audit scaled cutoff and
+dominance arithmetic. No conclusions about earlier bids, empirical
+motives or survival. [Next task](../prompts/155-next-research-step.md).
