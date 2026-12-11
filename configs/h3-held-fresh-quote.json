@@ -1,0 +1,61 @@
+{
+  "study": "CP162: reprice only the held fresh H3 quote",
+  "numbered_parent": "325198b817cfe7a2f37a91ef3925a89e806a98de",
+  "numbered_parent_tree": "63623359006b69f17ac407900b15bdf00cdf4f9e",
+  "main_reference": "952b55f30ac9212f9e33769efe9cfbbb7d37c387",
+  "cp161_archive": [
+    "competition-purpose-cp161-h3-paid-extra.zip",
+    "d1e2354ba9aafdd5f5824415891227ab1c46b010e4bc3fae68ed1562e9026799"
+  ],
+  "cp161_native": {
+    "REPORT-161.json": "77a0a829bc3bb862f55555dd2fed95ab4ff5ec7c23836ca3c6bfba245eff00a0",
+    "TICKETS-161.jsonl": "b29d521d85790e7e2835f3c30d9e36058476e4e5c696eb38b6ffb5ca97858841",
+    "ORACLE-161.json": "e1f2ca00e8daa25fef8d7f68b1cfd45eea300ca72a7baa30520e337d06de9a62"
+  },
+  "fresh_quotes": [
+    3,
+    4
+  ],
+  "charges": [
+    0,
+    1
+  ],
+  "p": "1/2",
+  "payout_weights": [
+    "1/5",
+    "4/5",
+    "8/3",
+    "3"
+  ],
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "profile_order": [
+    "BB",
+    "BW",
+    "WB",
+    "WW",
+    "BA",
+    "WA"
+  ],
+  "design": "Same CP161 actual H1 f1 and H2 f2 paid receipts with base incumbent; H3 incumbent withdraws. H3 open f1 cash 2/no kit, f2 cash 3/owned last-use kit. f1 B buys kit/bids 3 or W waits; f2 B bids 3 with owned kit, A adds one real input on its own paid delivery at 3, or W waits. f3 buys kit and base-delivers under both held quotes. Fully rebook every actual minimum ticket, no ghost award. Preserve fresh seller and buyer wallets and transfers, including WW wholesale 3 versus 4; same shared funding chance and held H5 entrant f5.",
+  "outcomes": "Exact H3 roster/weights, named receipts and real extra/input spends; dated K, paid extras and actual owner payout; paired score distributions and all conditional pure H5, compatible L and complete H3 selections; support union/intersection, ties and empty sets across all six alternatives. Identify strictness of f2 and f1 responses; retain c=0 and c=1, worked lambda 4/5 and 3, plus full registered output. No probability over continuation choices.",
+  "controls": "Exact baseline native CP161 replay against pinned report, raw bank, all 13 H3 and 208 H5 outputs and dated full metrics. Compare profile-specific physically common price-arm histories without assuming identical global ledgers. Recompute new menus, enforce stated f1 guard or stop and document before conclusions if physical menu widens. Standalone exact oracle rebooks both opening balances, all new receipts, H5 menus and pure support, and compares metric digests.",
+  "score": "CP161 K + own weight times actual paid extra + lambda times actual owner transfer, discount L by 3/4 and H5 by 9/16. Same metric and feasible menus per treatment. Fresh and buyer cash analyzed separately rather than weighted by focal objective.",
+  "limited": "Held counterfactual, not an optimal fresh quote, global equilibrium, survival, motives, welfare, empirical calibration or evidence about vendors. One immutable prefix, six focal H3 moves, fixed H5 entrant, p=1/2. CP Work credit study separate.",
+  "ceilings": {
+    "new_book_calls": 5000,
+    "new_explicit_products": 2000000,
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "seconds_per_validation_lane": 810
+  },
+  "ceiling_scope": "Premium tests and new floor audit bookings count as new; separately count all baseline CP161 native replay work unchanged. Explicit premium H5 conditional/L selection products, roster pools and compact H3 products counted (baseline independently reported). The immutable CP161 baseline is rerun, not replaced with cached conclusions. Stop on drift or out-of-scope divergence; report only verified covered layers."
+}

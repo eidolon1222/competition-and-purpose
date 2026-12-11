@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Stress-test the held fresh seller's floor price](161-next-research-step.md).
+**Latest:** [Test the held fresh seller's price at H5](162-next-research-step.md).
+
+**Completed H3 quote sensitivity:** [CP162: a higher fresh quote changes who bids](../docs/h3-held-fresh-quote.md) executes [the CP161 follow-up](161-next-research-step.md), preserving actual receipt weights and the buyer ledger.
 
 **Completed paid-extra choice:** [CP161: same H3 price, different paid inputs](../docs/h3-paid-extra.md) completes [the CP160 follow-up](160-next-research-step.md) and checks every unilateral change in the six-profile game.
 

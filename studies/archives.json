@@ -1446,5 +1446,16 @@
     "sha256": "d1e2354ba9aafdd5f5824415891227ab1c46b010e4bc3fae68ed1562e9026799",
     "theorems": 9,
     "title": "same-price-h3-paid-extra-and-continuation"
+  },
+  {
+    "archive": "competition-purpose-cp162-h3-held-fresh-quote.zip",
+    "bytes": 39218,
+    "lean_audit": "HeldH3QuoteAudit",
+    "lean_source": "HeldH3Quote",
+    "prompt_member": "prompts/162-next-research-step.md",
+    "run": "162",
+    "sha256": "ef65d1a4fc16558064b342a248ae127953f82effafa824df580c451635bb982e",
+    "theorems": 9,
+    "title": "held-fresh-h3-floor-versus-premium"
   }
 ]

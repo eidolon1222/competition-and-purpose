@@ -1404,3 +1404,19 @@ The required recent Python shard starts at CP161, preserving all 54
 early archives plus the DfE replay and all 77 historical late archives
 through CP160. The combined core job requires successful completion
 of all three Python archive shards; Lean still audits the entire registry.
+
+## CP162 held H3 fresh quote
+
+The [prospective registration](../configs/h3-held-fresh-quote.json)
+pairs 16 settings per feasible held quote. Native recent-shard replay
+matches all of CP161's literal trace and report, the new exact report,
+all named H3 buyer/fresh wallet postings, and all 128 premium focal
+H5 cells. A separate direct wallet and strategic implementation checks
+32 rows, paired score multiplicities including ties, and both physical
+bank and dated metric digests. Seven focused tests cover quote weights,
+exact unilateral choices, the both-wait paid premium, the matched
+control and the sign reversal. Nine Lean 4.19.0 proofs check conditional
+minimum-price logic and stipulated wallet/score arithmetic, not
+full-game or empirical validity. See [the scope and results](h3-held-fresh-quote.md).
+The recent shard contains CP161 and CP162; early (54 plus DfE) and
+historical late (77) stay unchanged, with all shards required.
