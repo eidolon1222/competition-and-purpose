@@ -1,0 +1,57 @@
+{
+  "archive_rows": [
+    {
+      "archive": "competition-purpose-cp154-shared-h5-award.zip",
+      "bytes": 32078,
+      "lean_audit": "SharedAwardAudit",
+      "lean_source": "SharedAward",
+      "prompt_member": "prompts/154-next-research-step.md",
+      "run": "154",
+      "sha256": "4ba045e3e4333cc556fbee3833c2e21735efa2af0bbf5923f6efbffcb20d9b51",
+      "theorems": 8,
+      "title": "shared-H5-award-after-one-low-date-charge-change"
+    },
+    {
+      "archive": "competition-purpose-cp155-pre-demand-waiting.zip",
+      "bytes": 34049,
+      "lean_audit": "WaitChoiceAudit",
+      "lean_source": "WaitChoice",
+      "prompt_member": "prompts/155-next-research-step.md",
+      "run": "155",
+      "sha256": "7798117bda52024997859a93d7977ca26abdabd7db7a43077289287e99fa950b",
+      "theorems": 9,
+      "title": "pre-demand-waiting-with-complete-joint-continuations"
+    },
+    {
+      "archive": "competition-purpose-cp156-paid-recipient-waiting.zip",
+      "bytes": 43739,
+      "lean_audit": "RecipientWaitAudit",
+      "lean_source": "RecipientWait",
+      "prompt_member": "prompts/156-next-research-step.md",
+      "run": "156",
+      "sha256": "8ab7a92a0a12934324cfc5089953100757466a1e8d96690bb47c224c754ce293",
+      "theorems": 9,
+      "title": "matched-paid-recipient-before-waiting"
+    },
+    {
+      "archive": "competition-purpose-cp157-third-receipt.zip",
+      "bytes": 46641,
+      "lean_audit": "ThirdTicketAudit",
+      "lean_source": "ThirdTicket",
+      "prompt_member": "prompts/157-next-research-step.md",
+      "run": "157",
+      "sha256": "a497d0242e7a3b9bd65f27547b98fb01bd55cbf831ae96fb7d79c6b5b0fc240c",
+      "theorems": 9,
+      "title": "three-paid-h3-receipts-with-compatible-aggregation"
+    }
+  ],
+  "predecessor_commit": "c10ddc78d6ee5355238b22d145c559b7c1f73f43",
+  "predecessor_prefix_count": 124,
+  "predecessor_prefix_sha256": "cfe91c35980c2408c6dd64771ec81bba8548c6d25c8880b3cc3ab0cf58c2b60b",
+  "schema": 1,
+  "source_commit": "c69b7995f5ce55e3ea540d17b5d8561dea905a57",
+  "source_registry_count": 128,
+  "source_registry_sha256": "5f7ec4ed7c56dff114bfecd3ee44d5afd8b78477560a1817f8151de5a114368a",
+  "source_tree": "188558870fd334d25d971e48bb6cb619dd13a49c",
+  "source_verifier_sha256": "b6552c20ff7a8543b90423bf3ed0f2d36de06c5833d08d615cbb7104a0e0c455"
+}

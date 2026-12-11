@@ -443,3 +443,31 @@ Its local command is `python studies/verify_numbered_no_credit.py "$NUMBERED"`.
 See the candidate and eventual main [GitHub Actions runs](https://github.com/eidolon1222/competition-and-purpose/actions)
 for the separate hosted results. The legacy archive partitions, main core
 and Lean suites, and equipment job are unchanged.
+
+## Waiting-receipt intake
+
+The CP154–157 lane starts from a separate clean checkout of
+`c69b7995f5ce55e3ea540d17b5d8561dea905a57`, tree
+`188558870fd334d25d971e48bb6cb619dd13a49c`. The original exact-source
+[Actions run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48709550243)
+passed both Python archive partitions, Lean and Python core. Main's
+new [source lock](../studies/numbered-waiting-lock.json) verifies the
+complete 128-entry manifest and an unchanged canonical 124-entry CP153
+prefix. The original source itself checks all archive hashes and unpacked
+members.
+
+From main (Python 3.11+, with Lean 4.19.0 on PATH):
+
+```sh
+python -m unittest discover -s tests -p test_numbered_waiting_intake.py -v
+timeout 810s python -B -m studies.verify_numbered_waiting "$NUMBERED"
+```
+
+The seven focused intake controls exercise the exact four records, the
+predecessor boundary, registry/verifier tampering and pre-execution
+checkout validation. The separate native lane compares selected traces,
+exact reports, literal independent oracle stdout and focused archive
+tests; audits CP154/155/156/157's 8/9/9/9 Lean declarations. It does not
+replace the earlier six workflow jobs or alter the curated archive,
+core proofs or working/equipment-credit checks. See
+[the claim boundaries](waiting-receipt-intake.md#source-and-validation-boundaries).

@@ -17,6 +17,14 @@ PRs 6–9 reached main in order through merge commits. For each PR, the checked 
 
 The [separate intake](no-credit-response-intake.md) curates the CP145–153 claims and verifies their original source, including CP142–144 predecessors. It pins the [CP153 numbered checkout](https://github.com/eidolon1222/competition-and-purpose/tree/c10ddc78d6ee5355238b22d145c559b7c1f73f43) and retains the distinct curated CP140 registry, historical checks and equipment-credit lane. It does not import the numbered branch history. The integration record above is the earlier PR 6–10 snapshot.
 
+## Waiting and earlier-receipt intake through CP157
+
+The [waiting intake](waiting-receipt-intake.md) adds a separate reproduction lane
+for the four completed studies pinned at [CP157](https://github.com/eidolon1222/competition-and-purpose/tree/c69b7995f5ce55e3ea540d17b5d8561dea905a57).
+That source extends the exact 124-record CP153 registry and passed [its four hosted jobs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48709550243).
+The new lane preserves the earlier CP153, CP140 and equipment checks. These are
+fixed-H3-profile comparisons, not a solution of a new H3 bid game.
+
 ## Research locations checked on 10 December 2026
 
 | Location | Content and status |
