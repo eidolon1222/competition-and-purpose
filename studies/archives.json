@@ -1479,5 +1479,16 @@
     "sha256": "aca584526de83248ec6912bafcefc57a0cee5228efe3e6bb16d9f4db3667deca",
     "theorems": 8,
     "title": "early-by-late-held-price-interaction"
+  },
+  {
+    "archive": "competition-purpose-cp165-h5-funding-probability.zip",
+    "bytes": 55273,
+    "lean_audit": "DemandOddsAudit",
+    "lean_source": "DemandOdds",
+    "prompt_member": "prompts/165-next-research-step.md",
+    "run": "165",
+    "sha256": "66d204f16bd46f347fe0a37f3c6e0f4e9a327ddcd597e1d10a19cbe64870ac3b",
+    "theorems": 8,
+    "title": "pre-demand-waiting-probability-sensitivity"
   }
 ]

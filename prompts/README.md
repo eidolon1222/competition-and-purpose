@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test demand sensitivity of the price interaction](164-next-research-step.md).
+**Latest:** [Find exact local waiting cutoffs](165-next-research-step.md).
+
+**Completed demand sensitivity:** [CP165: later demand and waiting](../docs/h5-funding-probability.md) executes [the CP164 follow-up](164-next-research-step.md) on the same four physical banks.
 
 **Completed early-by-late interaction:** [CP164: early and late prices can change different decisions](../docs/early-late-quote-interaction.md) executes [the CP163 follow-up](163-next-research-step.md) and checks all four held price combinations.
 

@@ -1,0 +1,106 @@
+{
+  "study": "CP165: final funding probability on the fixed four quote corners",
+  "numbered_parent": "caf0ed08988ac145d9f1f8ecd030885f86970bc7",
+  "numbered_parent_tree": "b19181d1d9b883d74adc8a0f441127704945e8a5",
+  "main_reference": "952b55f30ac9212f9e33769efe9cfbbb7d37c387",
+  "pins": {
+    "161": {
+      "archive": "competition-purpose-cp161-h3-paid-extra.zip",
+      "sha256": "d1e2354ba9aafdd5f5824415891227ab1c46b010e4bc3fae68ed1562e9026799",
+      "native": {
+        "ORACLE-161.json": "e1f2ca00e8daa25fef8d7f68b1cfd45eea300ca72a7baa30520e337d06de9a62",
+        "REPORT-161.json": "77a0a829bc3bb862f55555dd2fed95ab4ff5ec7c23836ca3c6bfba245eff00a0",
+        "TICKETS-161.jsonl": "b29d521d85790e7e2835f3c30d9e36058476e4e5c696eb38b6ffb5ca97858841"
+      }
+    },
+    "162": {
+      "archive": "competition-purpose-cp162-h3-held-fresh-quote.zip",
+      "sha256": "ef65d1a4fc16558064b342a248ae127953f82effafa824df580c451635bb982e",
+      "native": {
+        "ORACLE-162.json": "6de0f3e876b913252ffbd7b834fd7a4d2eb32a8a42952a6b2bb4b235c4526124",
+        "REPORT-162.json": "cc36af52527f90f5b81ccc244f237f6e5a55ab917a59e971464bf0fefdfa71b1",
+        "TICKETS-162.jsonl": "eb28118412d5866f471e9129c10e76336dfd3268fd8eebd3f427bb8e14751372"
+      }
+    },
+    "163": {
+      "archive": "competition-purpose-cp163-h5-held-fresh-quote.zip",
+      "sha256": "ffe201fe2096d7f6a475d5b7832d63d37eff8f7dab2dd50f6a055ae4ef02eeda",
+      "native": {
+        "ORACLE-163.json": "c78b7fc215946fea357bec56f5f04092eb75f1be9c57f85c9e4fc0083dd1ea74",
+        "REPORT-163.json": "bfbfe8aa12921e1a1fbc16a1c691baa9139acdd4c848e069b7d25950416c2385",
+        "TICKETS-163.jsonl": "b0b7a682075bcaa41bb097a15e26d6426766917eb2fb3d99ff9a6721ef695759"
+      }
+    },
+    "164": {
+      "archive": "competition-purpose-cp164-early-late-quote-interaction.zip",
+      "sha256": "aca584526de83248ec6912bafcefc57a0cee5228efe3e6bb16d9f4db3667deca",
+      "native": {
+        "ORACLE-164.json": "b93a9227a1a5c9dda71f8ca756942afdab2468f08825ccaaf8fdf1247c3ea952",
+        "REPORT-164.json": "a64577db3d76c7114df6926ac5e5be147f3a29de37369615dbab7cd238170f46",
+        "TICKETS-164.jsonl": "8d61a9b2efed7f0a03cd1d5c7e1fb73ff16682eaa4af937341e14c9360650422"
+      }
+    }
+  },
+  "quote_corners": [
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "probabilities": [
+    "1/4",
+    "1/2",
+    "3/4"
+  ],
+  "charges": [
+    0,
+    1
+  ],
+  "payout_weights": [
+    "4/5",
+    "3"
+  ],
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "profile_order": [
+    "BB",
+    "BW",
+    "WB",
+    "WW",
+    "BA",
+    "WA"
+  ],
+  "held": "Same four physical CP164 banks, all six early profiles, actual H1/H2 receipts, exact H3 rosters and paid recipients, L and H5 balance transitions, kits, charges, and all feasible menus; no new quote, loan, order, booking or history. Keep a single L decision before funded/dry becomes known. Both branches possible at all three p values. The H5 best-reply condition is conditional on funded or dry, not p. Only pooling after the L action receives a changed demand weight.",
+  "verification": "Reproduce full byte-exact CP164 native report and trace and transitive CP163/162/161 native chain. Recover and rehash all four physical banks by chronology, profile, actual H3 paid recipient, L actions and funded/dry arm. Match half anchors, full paired payoff distributions and date-specific metrics. Independently re-implement direct wallets/strategy and match all arms, probabilities, exact supports and contrast intervals; preserve all off-path children and classify missing H5, rejected L and zero H3 support separately.",
+  "outcomes": "Compare the same three CP164 margins (f1 BB\u2212WB and BA\u2212WA, and f2 BA\u2212BB) and their four-corner interaction intervals. For each prospectively nominated worked setting compare all six profiles, decompose capability, actual paid extra, actual payouts and named recipients at H3/L/H5, without assigning frequency weights to selectors. Nominated settings: C0 \u03bb3 both weights (f1 bid\u2013wait), C0 and C1 \u03bb4/5 with f2=3 (extra margin). Keep inactive, dry, failed-selected refund and no-order distinct; report actual margin crossing or tie, unchanged control and negative alternatives if present.",
+  "bounds": "Score K plus own weighted paid extra plus \u03bb actual owner payout, discount 1,3/4,9/16 exactly. No extrapolation, estimated probability or objective, long-run strategy/exit/welfare, or inference about optimizing fresh firms or Land's thesis.",
+  "objection": "Varying a stipulation in a finite three-date model may change continuation incentives without changing an actual action or establish no evidence about procurement. Do not equate exact thresholds on these sampled p with a continuous boundary. The sensitivity is useful only if exact physical opportunities and equal information survive the probability change.",
+  "ceilings": {
+    "new_book_calls": 0,
+    "new_explicit_products": 2000000,
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "seconds_per_validation_lane": 810
+  },
+  "ceiling_scope": "New explicit products are both quarter arms across four price corners; separately count half parity, prior native replays, and report-level interval operations. No cap weakening or post hoc narrowing."
+}

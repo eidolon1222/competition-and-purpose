@@ -1453,3 +1453,20 @@ Eight Lean 4.19.0 declarations check local margin arithmetic and
 integer bounds, not simulation validity. See [the worked result](early-late-quote-interaction.md).
 The recent Python shard covers CP161–164; the earlier lanes, including
 DfE, and all prior Lean checks stay intact.
+
+## CP165 final funding probability before a low-date action
+
+The [prospective registration](../configs/h5-funding-probability.json)
+adds p=1/4 and 3/4 to the precise p=1/2 anchor, holding all four
+physical banks and their 672 H5 cells fixed. Native replay reproduces
+CP164 and its predecessors, matches half-anchor rows and dated
+outcomes, and reuses the same 42 early paid histories. A separate
+direct wallet and strategy solver reproduces all 96 rows, unchanged
+physical and settlement digests, dated score digests and 72 contrast
+ranges. Seven focused tests cover affected and unaffected margins,
+true local wait/retire switching, and equal-score but unequal paid
+extra outcomes. Eight Lean 4.19.0 declarations check conditional
+arithmetic and sign identities, not the strategic solver or actual
+demand. See [the worked cases](h5-funding-probability.md).
+The recent shard now covers CP161–165; all historical coverage,
+the DfE projection and the whole-registry Lean checks are retained.
