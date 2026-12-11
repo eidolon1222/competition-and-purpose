@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Review the completed receipt block for main, then open one controlled H3 choice](157-next-research-step.md).
+**Latest:** [Test the first seller's H3 bid when it must buy a kit](158-next-research-step.md).
+
+**Completed controlled H3 deviation:** [CP158: one seller's bid versus waiting](../docs/h3-bid-or-wait.md) executes the [CP157 continuation](157-next-research-step.md), after the separate CP154–157 main intake.
 
 **Completed fixed-profile receipt block:** [CP157: all three receipts of the same bid profile](../docs/three-paid-tickets.md) executes [the CP156 continuation](156-next-research-step.md) and keeps complete compatible selectors when pooling the actual tickets.
 

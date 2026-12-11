@@ -1,0 +1,20 @@
+{
+  "study": "CP158: one unilateral H3 floor/base offer versus one feasible wait",
+  "numbered_parent": "c69b7995f5ce55e3ea540d17b5d8561dea905a57",
+  "numbered_parent_tree": "188558870fd334d25d971e48bb6cb619dd13a49c",
+  "main_reference": "fd000f10b339e79b94d66cefba17141dede51067",
+  "cp157_archive": ["competition-purpose-cp157-third-receipt.zip", "a497d0242e7a3b9bd65f27547b98fb01bd55cbf831ae96fb7d79c6b5b0fc240c"],
+  "prior_history": "CP157 inherited base incumbent declaration only. Actual H1 payment to f1, actual H2 payment to f2. Keep the old incumbent's H3 withdrawal, fresh f3 floor/base, and f1 kit/floor/base. The focal f2 has 3 cash and the last usable kit at H3 entry. Compare f2 floor/base using that kit with f2 wait (no order, no new kit, no withdrawal). Identical physical menu in both objective arms.",
+  "receipt_reconstruction": "Both profiles' eligible ties must be obtained by the pinned physical ledger. Recompute award masses from the actual tie cardinality, require f1/f2/f3 for bid and f1/f3 for wait, and preserve each selected and paid recipient and transfer. Rebuild all L/H5 states, including no-credit, the immediate and later owner payouts, and fees, aging, defaults and single-ticket refunds. Fixed rivals and H5 technology stay the same as CP157. The fact an f2 bid lost must not be used as evidence that f2 would freely choose not to bid. If physical banks coincide for shared recipients, verify rather than assume it.",
+  "continuations": "Both focal entrants choose wait or attempt retirement at L before H5 funding is revealed. All pure simultaneous joint H5 best responses of feasible menus, one for each public L/demand state, including off path and zero-probability draws. Test both L deviations against that same complete joint continuation. Preserve all supported L ties, selected refunds, named paid receipts, capacity, paid extras and actual owner distributions. H3-origin score K_H3 + (3/4) score_L + (9/16) score_H5, using K+w paid extra+lambda actual owner payouts at each date.",
+  "comparison": "For each actual H3 roster and each receipt, get score/projection support from each complete H5 selector and supported L move. Conditional paths after either H3 announcement are distinguishable public histories, permitting a full strategy to specify both profiles. Combine conditional laws only within one profile using actual receipt masses, not strategy counts; compare support of both profiles without assuming an equilibrium selection. Report distinct paired delta scores, witnessed extrema and whether every/some complete choice supports a strict bid/wait difference or tie. Keep purpose, owner distributions and score as separate units. Mark any missing support rather than a mixed conclusion.",
+  "charges": [0, 1],
+  "demand": ["0", "1/2", "1"],
+  "payout_weights": ["0", "2/13", "1/5", "3/13", "4/5"],
+  "weights": [[0, 0], [0, 3]],
+  "worked": {"charge": 0, "p": "1/2", "lambda": "4/5"},
+  "control": "Verify CP157 full report byte-for-byte, all 48 original base declaration cells, and the worked projections (both weight arms) on the original bid profile. Charge one, p=0, p=1, and equalities 2/13 and 3/13 are prospective adverse or boundary controls, not interpolation of a general theorem.",
+  "objection": "Changing H3 behavior changes which firms can actually be paid and may change downstream bids or stopping. Independent policy maxima and strategy counts cannot replace the genuine roster or jointly feasible named payments. One comparison for f2 does not test all H3 deviations or the whole continuing game.",
+  "ceilings": {"new_book_calls": 5000, "complete_assignments": 2000000, "archive_compressed_bytes": 100000, "archive_uncompressed_bytes": 1200000, "seconds_per_validation_lane": 810},
+  "stop": "Stop on CP157 drift, unregistered state, missing pure support, or exceeded bounds. Preserve exact claims only for covered cells. No mixed equilibrium, market-wide persistence, empirical inference or intent estimate."
+}

@@ -1347,3 +1347,16 @@ score projections. Seven focused tests and nine audited Lean 4.19.0
 declarations check local status, cutoffs and rational arithmetic.
 No optimal H3 bid, actual motivations or real survival claims.
 [Next task](../prompts/157-next-research-step.md).
+
+## CP158 one controlled H3 deviation
+
+The [registered test](../configs/h3-bid-or-wait.json) selects one CP157
+base history and holds f1/f3 at their prior quotes. The CP158 archive
+reproduces the complete CP157 report and the original 48 base bank cells,
+then rebooks both H3 rosters and their L/H5 continuation. The native
+verifier checks the exact report, raw/selection trace, independent
+standalone wallet oracle and all seven focused tests. Eight Lean 4.19.0
+declarations audit local roster, score and gap arithmetic; these do not
+prove the market solver or an equilibrium that permits all H3 changes.
+The [scope and worked case](h3-bid-or-wait.md) give the outcome and stop
+boundary.

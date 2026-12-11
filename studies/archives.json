@@ -1402,5 +1402,16 @@
     "sha256": "a497d0242e7a3b9bd65f27547b98fb01bd55cbf831ae96fb7d79c6b5b0fc240c",
     "theorems": 9,
     "title": "three-paid-h3-receipts-with-compatible-aggregation"
+  },
+  {
+    "archive": "competition-purpose-cp158-h3-bid-or-wait.zip",
+    "bytes": 32003,
+    "lean_audit": "BidOrWaitAudit",
+    "lean_source": "BidOrWait",
+    "prompt_member": "prompts/158-next-research-step.md",
+    "run": "158",
+    "sha256": "5ef826bece0e22f86af65c3fa228248be6a4249923e4af6147b65989a2281a71",
+    "theorems": 8,
+    "title": "one-controlled-h3-floor-versus-wait"
   }
 ]
