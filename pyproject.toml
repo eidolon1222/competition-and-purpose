@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -10,6 +10,15 @@ readme = "README.md"
 requires-python = ">=3.11"
 authors = [{name = "eidolon1222"}]
 dependencies = []
+license-files = [
+    "LICENSE",
+    "LICENSES/MIT.txt",
+    "LICENSES/CC-BY-4.0.txt",
+    "THIRD_PARTY_NOTICES.md",
+]
+
+[project.urls]
+"License scope" = "https://github.com/eidolon1222/competition-and-purpose/blob/2e53853f7d952c75e938befcf45d3539be371937/LICENSE"
 
 [tool.setuptools.packages.find]
 where = ["."]

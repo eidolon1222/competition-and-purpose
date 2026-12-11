@@ -35,3 +35,7 @@ The [recorded release](https://github.com/eidolon1222/competition-and-purpose/pu
 ## Publication editing on 11 December 2026
 
 Work registered the public research brief, navigation, evidence comparison, bibliography and release preparation in the [shared coordination thread](https://github.com/eidolon1222/competition-and-purpose/pull/6#issuecomment-7628129064). The editorial base was [952b55f](https://github.com/eidolon1222/competition-and-purpose/commit/952b55f30ac9212f9e33769efe9cfbbb7d37c387). Dot retains the numbered experiments. The thread records the integration outcome and closes this reservation after verification.
+
+## Approved publication rights on 11 December 2026
+
+The owner approved the scope prepared in PR #14. Work registered the licensing integration in the [coordination thread](https://github.com/eidolon1222/competition-and-purpose/pull/6#issuecomment-7631223230). [PR #15](https://github.com/eidolon1222/competition-and-purpose/pull/15) and the [release candidate record](https://github.com/eidolon1222/competition-and-purpose/pull/15#issuecomment-7631313109) document the checked revision, outcome and remaining publication operations. Dot retains its numbered research work.

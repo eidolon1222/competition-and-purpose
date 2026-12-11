@@ -2,7 +2,7 @@
 
 **Repository:** [eidolon1222/competition-and-purpose](https://github.com/eidolon1222/competition-and-purpose). **Owner:** `eidolon1222`.
 
-The owner created this repository with **public** visibility. Its files and commit history are visible to other people. No publication license has been selected for this initial research draft.
+The owner created this repository with **public** visibility. The owner's original Python and Lean code uses MIT. Original research prose and explanatory figures use CC BY 4.0. See the [license scope](../LICENSE) and [notices for data, archives and sources](../THIRD_PARTY_NOTICES.md).
 
 ## Get a local copy
 
