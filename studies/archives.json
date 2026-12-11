@@ -1468,5 +1468,16 @@
     "sha256": "ffe201fe2096d7f6a475d5b7832d63d37eff8f7dab2dd50f6a055ae4ef02eeda",
     "theorems": 7,
     "title": "held-fresh-final-h5-floor-versus-premium"
+  },
+  {
+    "archive": "competition-purpose-cp164-early-late-quote-interaction.zip",
+    "bytes": 49588,
+    "lean_audit": "QuoteInteractionAudit",
+    "lean_source": "QuoteInteraction",
+    "prompt_member": "prompts/164-next-research-step.md",
+    "run": "164",
+    "sha256": "aca584526de83248ec6912bafcefc57a0cee5228efe3e6bb16d9f4db3667deca",
+    "theorems": 8,
+    "title": "early-by-late-held-price-interaction"
   }
 ]

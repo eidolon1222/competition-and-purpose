@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Complete the early-by-late quote interaction](163-next-research-step.md).
+**Latest:** [Test demand sensitivity of the price interaction](164-next-research-step.md).
+
+**Completed early-by-late interaction:** [CP164: early and late prices can change different decisions](../docs/early-late-quote-interaction.md) executes [the CP163 follow-up](163-next-research-step.md) and checks all four held price combinations.
 
 **Completed final-tender quote sensitivity:** [CP163: a higher H5 quote changes receipts, not early support](../docs/h5-held-fresh-quote.md) executes [the CP162 follow-up](162-next-research-step.md), retaining actual premium ties, settlements and refunds.
 

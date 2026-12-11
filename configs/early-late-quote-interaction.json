@@ -1,0 +1,93 @@
+{
+  "study": "CP164: early by late held fresh quotes",
+  "numbered_parent": "3661af27affdd7184fd1566f51ab8f6c4ba5ff95",
+  "numbered_parent_tree": "3530a3de52c2da5bfdafbb9ff59001baf8139012",
+  "main_reference": "952b55f30ac9212f9e33769efe9cfbbb7d37c387",
+  "pins": {
+    "161": {
+      "archive": "competition-purpose-cp161-h3-paid-extra.zip",
+      "sha256": "d1e2354ba9aafdd5f5824415891227ab1c46b010e4bc3fae68ed1562e9026799",
+      "native": {
+        "ORACLE-161.json": "e1f2ca00e8daa25fef8d7f68b1cfd45eea300ca72a7baa30520e337d06de9a62",
+        "REPORT-161.json": "77a0a829bc3bb862f55555dd2fed95ab4ff5ec7c23836ca3c6bfba245eff00a0",
+        "TICKETS-161.jsonl": "b29d521d85790e7e2835f3c30d9e36058476e4e5c696eb38b6ffb5ca97858841"
+      }
+    },
+    "162": {
+      "archive": "competition-purpose-cp162-h3-held-fresh-quote.zip",
+      "sha256": "ef65d1a4fc16558064b342a248ae127953f82effafa824df580c451635bb982e",
+      "native": {
+        "ORACLE-162.json": "6de0f3e876b913252ffbd7b834fd7a4d2eb32a8a42952a6b2bb4b235c4526124",
+        "REPORT-162.json": "cc36af52527f90f5b81ccc244f237f6e5a55ab917a59e971464bf0fefdfa71b1",
+        "TICKETS-162.jsonl": "eb28118412d5866f471e9129c10e76336dfd3268fd8eebd3f427bb8e14751372"
+      }
+    },
+    "163": {
+      "archive": "competition-purpose-cp163-h5-held-fresh-quote.zip",
+      "sha256": "ffe201fe2096d7f6a475d5b7832d63d37eff8f7dab2dd50f6a055ae4ef02eeda",
+      "native": {
+        "ORACLE-163.json": "c78b7fc215946fea357bec56f5f04092eb75f1be9c57f85c9e4fc0083dd1ea74",
+        "REPORT-163.json": "bfbfe8aa12921e1a1fbc16a1c691baa9139acdd4c848e069b7d25950416c2385",
+        "TICKETS-163.jsonl": "b0b7a682075bcaa41bb097a15e26d6426766917eb2fb3d99ff9a6721ef695759"
+      }
+    }
+  },
+  "new_arm": [
+    3,
+    4
+  ],
+  "controls": [
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "charges": [
+    0,
+    1
+  ],
+  "p": "1/2",
+  "payout_weights": [
+    "4/5",
+    "3"
+  ],
+  "weights": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "profile_order": [
+    "BB",
+    "BW",
+    "WB",
+    "WW",
+    "BA",
+    "WA"
+  ],
+  "held": "Same actual H1 paid f1/H2 paid f2 base, incumbent withdraws H3, f1 opens cash2 without kit, f2 cash3 with last-use kit. The same six focal moves, H3 13 actual paid histories at quote3, wait/retire at L before funding is known, same full physically available H5 menus, no credit. Vary only the two funded fresh equipped base quotes independently, at 3 and 4.",
+  "ledger": "Exact H3 floor wallet and actual paid receipt matched to CP161. Compare all common menus and 104 dry physical cells at H5 to the exact floor-H3 history, not to premium H3 by recipient alone. Full minimum funded roster, single selected ticket, actual wholesale or full refund, buyer and fresh cash/payout and all relevant fixed postings. Explicitly label the focal-bank projection and audit eligible f1 paid extra rather than assume.",
+  "strategy": "Hold all earlier receipts. For each of eight shared settings compare every compatible joint pure H5, L and H3 choice, all off-path children, weak ties, rejected L selectors, and empty H3 support distinction. No probability weight on numbers of pure selections. Compare exact score multiplicities, date-specific extras, payouts and paid names. Main interactions contrast f1 BB minus WB and f2 BA minus BB (plus f1 BA minus WA) at both H3 quotes: report set extrema for each within-arm gap, the conservative cross-arm difference-of-differences interval, and exact worked point where all four gaps are unique. Do not select a convenient continuation. Test retention/removal of charge-zero high-lambda waiting, with identical eight settings in all arms; no lambda 8/3 extension.",
+  "score": "K plus own weight times actual paid extra plus lambda times actual owner distributions (not retained cash), H3 + 3/4 L + 9/16 H5; probability half is stipulated. Held fresh positions are nonstrategic.",
+  "objection": "A higher H5 quote may merely change how often later continuation pays, with no change in early choice, or may simply transfer buyer cash to a held entrant. Opposite H3 prices change the history/ticket distribution. A controlled interaction distinguishes those channels only in the registered finite four corners; no claim of equilibrium among optimizing fresh bidders, identification, motive, survival, welfare, empirical calibration or Land's broad thesis.",
+  "ceilings": {
+    "new_book_calls": 5000,
+    "new_explicit_products": 2000000,
+    "archive_compressed_bytes": 100000,
+    "archive_uncompressed_bytes": 1200000,
+    "seconds_per_validation_lane": 810
+  },
+  "ceiling_scope": "New bookings, conditional products, roster products, compressed H3 products and explicit interaction comparisons count separately from pinned predecessor replays. Stop at a justified verified boundary rather than changing the domain after outcomes."
+}

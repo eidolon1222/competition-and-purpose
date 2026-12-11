@@ -1436,3 +1436,20 @@ synthetic cases. Seven Lean 4.19.0 declarations check local minimum
 price, escrow and score arithmetic, not the full model or field
 validity. See [the scope and results](h5-held-fresh-quote.md).
 Recent Python now includes CP161–163; early and late stay unchanged.
+
+## CP164 early-by-late held quote interaction
+
+The [prospective registration](../configs/early-late-quote-interaction.json)
+pins CP161–163 and adds one arm at H3 quote 3 and H5 quote 4. The
+native archive fully replays CP163 and its CP162/161 predecessors,
+matches all 208 focal menus and 104 dry banks, rebooks 13 H3 histories
+and all named H5 cash tickets, and checks exact report and trace
+bytes. An independent direct wallet and game solver replays four
+corners and matches the new raw, dated-metric and settlement digests,
+complete score distributions and all 24 interaction ranges. Seven
+focused tests cover both signs, the early wait guard, non-singleton
+extrema, the missing-versus-empty distinction, and actual refunds.
+Eight Lean 4.19.0 declarations check local margin arithmetic and
+integer bounds, not simulation validity. See [the worked result](early-late-quote-interaction.md).
+The recent Python shard covers CP161–164; the earlier lanes, including
+DfE, and all prior Lean checks stay intact.
