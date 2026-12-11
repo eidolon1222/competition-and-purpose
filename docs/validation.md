@@ -422,3 +422,24 @@ The 11 revised pages passed source checks for 126 relative link targets, 23 path
 ## Independent credit-state review
 
 The [state projection review](reviews/credit-state-projection.md) compares a fixed deviation at two reachable PR #8 histories and checks a separate named-debt maturity example. The exact [test revision](https://github.com/eidolon1222/competition-and-purpose/commit/a6dd6912cbc643984cf4f11390f142cb94725cd7) and its [GitHub Actions run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48617768879) identify the code used. The existing `python -m unittest discover -s tests -v` job discovers both new tests. The targeted reproduction command is `python -m unittest discover -s tests -p test_credit_state_projection.py -v`. The two financial examples have hand-worked accounts in the review. Their scope is exact finite ledger arithmetic; the existing exit argument is handwritten.
+
+## No-credit response intake
+
+The [scope, source pins and reproduction commands](no-credit-response-intake.md)
+keep the CP140 and CP153 checkouts distinct. On the local integration
+checkout, all seven new intake controls passed. They cover the intended
+chronological slice, altered verifier or registry bytes, an altered
+historical prefix, reordered or duplicate runs, different selected
+archive records, a wrong or modified checkout, and explicit Lean version
+selection outside the formal directory. Against the clean
+CP153 source, the native manifest accepted 124 archives, followed by
+12 successful CP142–153 Python replays and 77 strict standalone Lean
+declaration audits (Python 3.12.16 and Lean 4.19.0, Linux). The source
+and independent arithmetic outputs are reproduced using their original
+checks, not a second experimental run counted as new evidence.
+
+The extra workflow job uses Python 3.11 and the existing Lean toolchain.
+Its local command is `python studies/verify_numbered_no_credit.py "$NUMBERED"`.
+See the candidate and eventual main [GitHub Actions runs](https://github.com/eidolon1222/competition-and-purpose/actions)
+for the separate hosted results. The legacy archive partitions, main core
+and Lean suites, and equipment job are unchanged.

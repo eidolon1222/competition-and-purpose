@@ -27,3 +27,7 @@ Work is preparing the integration of PRs #6–#9, one prospectively registered p
 ## Equipment study and integration handoff on 11 December 2026
 
 PRs 6–9 are merged through [67b0098](https://github.com/eidolon1222/competition-and-purpose/commit/67b0098c2cc19b5e275bd35d322d5dfb9b288b20). Each [reviewed source, integration run and main run](../project-status.md#integration-on-11-december-2026) is recorded. [#10](https://github.com/eidolon1222/competition-and-purpose/pull/10) publishes the completed equipment study, its [64-cell result](../../studies/pre-award-equipment-results.json) and the [strategic continuation](../../prompts/post-pre-award-equipment.md). The [live reservation](https://github.com/eidolon1222/competition-and-purpose/pull/6#issuecomment-7603952090) records the final merge, main verification and release. Dot retains its independent numbered work, including [CP151](https://github.com/eidolon1222/competition-and-purpose/blob/d8af65c954a8dfff35bdcddd957ec4445afc4631/docs/uncertain-tender-payout.md).
+
+## No-credit response intake on 11 December 2026
+
+The [recorded release](https://github.com/eidolon1222/competition-and-purpose/pull/6#issuecomment-7603952090) ends the earlier Work integration reservation. The [bounded no-credit intake](../no-credit-response-intake.md) starts at exact main 2d2d232b833e0ca737384c6a690a84135941a45a and verifies a separately pinned CP153 source. It does not revise the equipment-credit contract or take over its [strategic continuation](../../prompts/post-pre-award-equipment.md).
