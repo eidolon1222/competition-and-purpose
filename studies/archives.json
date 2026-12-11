@@ -1600,5 +1600,16 @@
     "sha256": "d8ded432b28d1934e3165a8a74b74169e087758988ad278638e0a8a0d8937a6a",
     "theorems": 8,
     "title": "earlier-third-seller-exit"
+  },
+  {
+    "archive": "competition-purpose-cp176-dry-third-seller-retirement.zip",
+    "bytes": 44721,
+    "lean_audit": "DryThirdRetirementAudit",
+    "lean_source": "DryThirdRetirement",
+    "prompt_member": "prompts/176-next-research-step.md",
+    "run": "176",
+    "sha256": "2e2603b16690809d235317ef1b2c95e9ed199f12187413540610eed0f2d1fa4f",
+    "theorems": 8,
+    "title": "dry-third-seller-retirement"
   }
 ]

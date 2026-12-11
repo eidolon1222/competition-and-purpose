@@ -1,0 +1,70 @@
+{
+  "actors": [
+    "f1",
+    "f2",
+    "f3",
+    "f5"
+  ],
+  "anchors": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "cash": "1/4",
+  "charges": [
+    0,
+    1
+  ],
+  "discount": "3/4",
+  "hash_schema": "Reuse CP175 normalized 12-field four-seller named tickets and cases. Case [BB or BA,payee,charge,[f1 L,f2 L,f3 L],funded], each settled ticket one canonical compact JSON line. Same ordered action and tie order. No-order dry ticket has mass 1 and zero price, charges and payout observed independently; null quote is retained.",
+  "limitations": "Finite pure-continuation model with fixed H3 and fixed cash/discount weights. A funded order is not information observed at L. Not market calibration, a survival law, or a full-game or solver proof. Objective coefficient on firm cash versus owner payout is explicit, not estimated.",
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "owner": "4/5",
+  "parent": "7d4eaa6d425505814f30710629e79342324d738c",
+  "parent_tree": "aff981056765138154d0cd1a8a5abbc8de2566a5",
+  "payees": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "physical": "All 192 treatment cases and 96 paired L states, every affected dry menu. Preflight affected profiles without using scores. For active f3 waiting at L, book both H5 dry wait and retire against every combination of rival feasible moves using both native original and L-charge-amended ledgers; original charge 0 is only a prefix control, charge 1 complete parity. Confirm all other flows and dry no-order status. Recover all unchanged cases from CP175 direct literal bank and compare their exact digests to archived native and independent receipts rather than reminting native tickets. Inclusion of active zero-cash case: dry wait/retire may both default, not paid retirement; zero payout without shortfall is distinct. Record exact budget and independent physical parity before scores.",
+  "pinned": {
+    "175": {
+      "archive": "competition-purpose-cp175-earlier-third-seller-exit.zip",
+      "members": {
+        "DIRECT-PHYSICAL-175.json": "62f876e0487db166209cdc8d7d05c4080020a7194544c9905d1563901811dd7b",
+        "DIRECT-STRATEGY-175.json": "80cc6bc458308a7b5dbb49e249d1cedb5303a5cd00a9d245b179a1a5ee316ecb",
+        "REGISTRATION-175.json": "7c2fa90c3ce0a4b7d5cb1d021203c694529438647b3ab4e7ff9a1c735c058d05",
+        "REPORT-175.json": "70d412cac775cca9747afa24c78bfe95fae74dbcfd3f48c11a22f29f8cd57767",
+        "exit175.py": "96ae322154424fcd5d26aa0d21c77f66cd092e7e20cff788d66b298ce2d96fb7",
+        "oracle175.py": "5b66576d171ddd8bf54d0b13c5ea69638f4051beb3645d8fcec76d1998bd0d95"
+      },
+      "sha256": "d8ded432b28d1934e3165a8a74b74169e087758988ad278638e0a8a0d8937a6a"
+    }
+  },
+  "profiles": [
+    "BB",
+    "BA"
+  ],
+  "scope": {
+    "H5_cases": 192,
+    "L_profiles": 96,
+    "objective_laws": 24
+  },
+  "strategy": "Preserve all CP175 full pure H5 selections unchanged when case cash/actions unchanged, and compare the two immutable CP175 strategic receipts. Independently rescore all affected dry H5 terminal action profiles; native may use exact separability of others/no-order and check paid cash, charge, zero capacity and identical other wallets per pairing. Full 24 three-seller laws, 8 L possibilities, both demand branches when off path, every group of identical three-actor affine score vectors with retained label multiplicity. Keep non-strict ties, separately flag missing H5 vs no pure L. Compare both complete and focal-support sets at all roots and interval representatives plus endpoints and matched anchors, union with exact CP175 roots. No root-based trimming.",
+  "study": 176,
+  "treatment": "Only on dry H5, if and only if f3 is still active after waiting at L, its menu changes from forced wait to wait/retire. Retired and defaulted f3 remain inactive. All other menus, funded wallet histories, H3 receipts and physical parameters unchanged. No altered early stage decisions except as responses to the new continuation.",
+  "w": [
+    0,
+    3
+  ],
+  "worked": "Before scores: BA, actual f3 paid, charge0, focal RR and p=3/4 at both f2 weights. Compare L f3 wait or retire, dry H5 paid owner cash vs firm balance, expected f3 score at L, conditional funded ticket and buyer cash. Charge1 and actual payees f1/f2 are required negative and boundary controls."
+}

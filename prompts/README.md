@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Let the third seller choose after a dry final date](175-next-research-step.md).
+**Latest:** [Test a common dry-retirement cash cost](176-next-research-step.md).
+
+**Completed dry third-seller retirement:** [CP176: a wait option with late exit](../docs/dry-third-seller-retirement.md) executes [the CP175 follow-up](175-next-research-step.md) with both exact receipts.
 
 **Completed earlier third-seller exit:** [CP175: when the added bidder stays](../docs/earlier-third-seller-exit.md) executes [the CP174 follow-up](174-next-research-step.md) against all eight low-date profiles.
 
