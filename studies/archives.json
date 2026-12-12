@@ -1765,5 +1765,16 @@
     "sha256": "6f0d4dc2abe007f211e481765e4d79448c1686e0cfdd84ee3b2d9be5dda3df8e",
     "theorems": 8,
     "title": "terminal-replay-equivalence"
+  },
+  {
+    "archive": "competition-purpose-cp191-reduced-terminal-bank.zip",
+    "bytes": 69700,
+    "lean_audit": "ReducedTerminalBankAudit",
+    "lean_source": "ReducedTerminalBank",
+    "prompt_member": "prompts/191-next-research-step.md",
+    "run": "191",
+    "sha256": "b9c5b6ccc49aeb915c41a4652814eed2dbb6729a4939a804b3be6f15a1966e70",
+    "theorems": 8,
+    "title": "reduced-terminal-bank"
   }
 ]

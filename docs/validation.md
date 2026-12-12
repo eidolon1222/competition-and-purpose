@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP191: reduced physical terminal bank (12 December 2026)
+
+- [CP191](reduced-terminal-bank.md) independently reconciles 4,109
+  canonical physical receipts, 95 states and 1,104 public keys.
+  The large generated bank and all class and prefix hashes are pinned.
+- Ten focused Python checks and eight audited Lean 4.19.0 declarations
+  cover receipt reconstruction, fees and exact budgets. No strategic
+  scoring is performed.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP190: terminal replay equivalence (12 December 2026)
 
 - [CP190](terminal-replay-equivalence.md) independently maps all

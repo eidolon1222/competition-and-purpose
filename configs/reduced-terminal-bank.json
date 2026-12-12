@@ -1,0 +1,84 @@
+{
+  "limits": {
+    "explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "objection": "A compressed key, equal ending cash or agreement on funded winners would not validate allocation, refund and failed/unused flows, inactive states, public histories, dry fees or all legal unresolved tails. Preserve exact payer and receipt identity before any scoring.",
+  "parent": "c57c5dcb1e7d72d52eda812e5242490e037a3ca9",
+  "parent_tree": "4c08282692b3a1fbc1811efe78a7e1b2c579262e",
+  "pinned": {
+    "127": {
+      "archive": "competition-purpose-cp127-continuing-tender-ledger.zip",
+      "members": {
+        "ledger127.py": "873368f999f4ce2804437c8f924ade043f21b816463abb82ef92937d08985f4d",
+        "registration.json": "e6a79d5ae0035af65446df8b42ffbd211846d428309738eb2752a5db8290219a"
+      },
+      "sha256": "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"
+    },
+    "188": {
+      "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+      "members": {
+        "RECONCILE-188.json": "18afd66f4d8aad19b48158664c8dc7af27cc8194716b4a546376dff3a40d453d",
+        "REGISTRATION-188.json": "3723145e1f378649d74c0bc35d4b6a4b41d9ca194c1f048f665419c065c9b280"
+      },
+      "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d"
+    },
+    "189": {
+      "archive": "competition-purpose-cp189-prefix-preserving-witness-cover.zip",
+      "members": {
+        "COVER-189.json": "6baad113424a2d35f78722e9c7916ce3bedc7d7d9d020a0043d9ba277d1e871c",
+        "ORACLE-189.json": "8e72e4eda73a8fae154f989edaea680e9b33bbf79514a3ce4b5edcae096fbca5"
+      },
+      "sha256": "96d28a7d97701bd0a453edbcd3dc39a4f21e5f77e594b8cf0b48e8a26425a720"
+    },
+    "190": {
+      "archive": "competition-purpose-cp190-terminal-replay-equivalence.zip",
+      "members": {
+        "NATIVE-190.json": "a903688bd144045751141a11ec58bd0d0f7ab0cd3244378e2e3ef2789005959b",
+        "ORACLE-190.json": "80dc0a015ae492f22d0380387b5a98f33add535cca72d29eac4568733c980344",
+        "RECONCILE-190.json": "dd5fe8b48e3e4d2bc0bb9415563c799213552e4f6c43aaf1de19a696d25a35c2",
+        "REGISTRATION-190.json": "babddf3713619ad415c1aed5f05dd3557b66aae95fa22b9f4c287bd5a0537206",
+        "replay190.py": "ec74e29ec99ad4acf5d41731ac481ab2afb87b48836c4c556f9dc84d1850cff1"
+      },
+      "sha256": "6f0d4dc2abe007f211e481765e4d79448c1686e0cfdd84ee3b2d9be5dda3df8e"
+    }
+  },
+  "procedure": [
+    "Verify immutable CP127/188/189/190 identities; recover exact 1104 actual H3/L keys and their credit carries, including both intermediate charges, exact native predecessor controls and 95 matched full H5 states. Count all rebooked setup callbacks and any CP190 diagnostic replays.",
+    "Execute both isolated pinned original/amended day-five loops for every one of the 1457 actual wet cover witnesses and 884 dry class profiles at fees 0 and 1. Check every dry profile independently and against one additional native exact rational fee 1/6. Fund no credit and do not compare whole charge-0 original with amended. Check the same scope through an independent standalone direct ledger, matching full canonical events, balances, status, tie, nominee, transfer and flags.",
+    "Bind each state to the actual covered buyer and individual seat component keys, retaining the canonical representative receipts and ordered events. Enumerate the complete legal funded logical roster per exact class, checking lookup coverage of every seat and buyer component, exact predecessor roster digests, raw counts and actual min-price tie. Preserve all dry actions and both arms; report ticket counts as counts, not probability. Persist all public prefix-to-class associations, carry offsets, and per-prefix/branch reconstruction hashes. Held CP188 aggregate counts, CP189 complete coverage and CP190 live diagnostics must match. Match every representative literal row to the composition rule; all nonrepresentative tickets must have reconstructable compressed keys and actual observed components.",
+    "Run original/amended full-path controls for at least one all-wait case on both charges and the CP190 paired changed-price, losing-high and same-menu default/withdrawal controls (can reuse CP190 canonical diagnostic execution and compare exact result). Rule for interior dry fee: integer post-service cash and terminal-only capped levy, with original fee-zero cash conservation. Show that changing the fee cannot change offers, eligibility or statuses; carry identity must remain exact.",
+    "Archive reproducible source, processing digests and tight budget counts even if raw ledger bank is too large to archive. No strategic scores, equilibrium/empirical inference or broadened policy claim."
+  ],
+  "question": "Do the 95 matched terminal states support a complete independently reconciled H5 physical settlement bank under the existing caps?",
+  "scope": {
+    "dry_actions": 884,
+    "dry_endpoints": [
+      0,
+      1
+    ],
+    "dry_rational_probe": "1/6",
+    "funded_cover_witnesses": 1457,
+    "future_scoring_probes": [
+      [
+        "3/4",
+        "1/6"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "no_strategic_scoring": true,
+    "public_prefixes": 1104,
+    "state_classes": 95
+  },
+  "study": 191
+}
