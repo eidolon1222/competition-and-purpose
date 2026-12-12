@@ -303,3 +303,31 @@ jobs:
           use-github-cache: 'false'
       - name: Replay CP162–179 with original Python, oracles and Lean audits
         run: timeout 810s python -B -m studies.verify_numbered_exit .study-source/exit
+
+  numbered_choice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check out the exact CP180 source (not its moving branch)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 4e3459b0d2e890e3416fc121bbf4556171623550
+          path: .study-source/choice
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.11'
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: formal
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Replay CP180 and independently audit six-history deviations
+        run: timeout 810s python -B -m studies.verify_early_choice .study-source/choice

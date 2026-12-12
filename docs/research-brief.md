@@ -54,7 +54,9 @@ The standard-library command runs offline. It rebuilds the decision graph, solve
 
 In the [post-release no-credit comparison](current-results.md#who-stays-for-the-next-order), a seller can leave today or wait for an order that has a 75% chance of funding. A fee applies only if the order falls through and the seller then retires. After seller f3 wins the earlier order and faces no intermediate charge, with both incumbents retiring, it waits at fee 0, ties at 1/6 and leaves at 1/4. Its absence lets the remaining bidder sell for 4 instead of facing a tie at 3. The [worked calculation](current-results.md#a-fee-on-a-day-without-an-order) explains the owner payouts and the discount. These are conditional model units.
 
-[Next no-credit question](../prompts/README.md) — would seller f2 still offer the extra before it knows which seller will win or whether the later order will exist?
+## Would the promise be made in the first place?
+
+Seller f2 decides before the three-way lottery. When it wins, the extra costs one unit and earns no higher price. When it loses, it pays no production cost. Across all five tested funding and fee pairs and both intermediate charges, the material seller chooses base. The seller that values its own paid extra at 3 chooses the extra. This survives every supported pure continuation in those cases. The other early bidders still follow fixed offers. [All 20 comparisons and one winning ticket](current-results.md#would-f2-promise-the-extra-before-the-award) · [Independent replay](validation.md#independent-review-of-cp180) · [Test between the probes](../prompts/post-cp180-review.md)
 
 ## The separate equipment-credit question
 
