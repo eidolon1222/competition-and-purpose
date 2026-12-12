@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP185: continuous three-seller early support (12 December 2026)
+
+- [CP185](continuous-three-seller-early-support.md) checks 230 exact sign
+  cells, 672 compatible polygon witnesses, all 12 CP184 finite rows, and
+  all 250 held CP183 controls (2,500 local histories).
+- Nine focused Python checks and eight audited Lean 4.19.0 declarations
+  cover parameter faces, false extrapolated ties, named award arithmetic
+  and replay bounds. The whole game is not machine verified.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP184: three-seller early choice (12 December 2026)
 
 - [CP184](three-seller-early-choice.md) independently reconciles all 16

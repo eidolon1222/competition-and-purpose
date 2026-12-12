@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Cover the full range with all three sellers choosing](184-next-research-step.md).
+**Latest:** [Let the middle seller stay active without bidding](185-next-research-step.md).
+
+**Completed continuous three-seller early choices:** [CP185: exact full-square comparison](../docs/continuous-three-seller-early-support.md) executes [the CP184 continuation](184-next-research-step.md).
 
 **Completed three-seller early choice:** [CP184: bid or wait at three probes](../docs/three-seller-early-choice.md) executes [the CP183 continuation](183-next-research-step.md).
 

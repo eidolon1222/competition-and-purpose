@@ -1,0 +1,123 @@
+{
+  "coverage": "Start with a rigorous corner bound on every compatible early margin in its whole affine fee band. If non-strict, generate the exact refinement from CP181-style roots; use all local L root ordering and compatibility phases plus endpoints/collapsed zero-weight faces. Separately reconstruct bank with independent exact rational polygon clipping in (u=(1-p)x,p). Intersect only compatible histories, including all irrelevant branches through an extension proof; retain every nonempty lower-dimensional face and check attainable witnesses in true strata. Reconcile all 12 CP184 finite rows, predecessor CP183 exact held sign-stratum controls and published held response scope. No mixed, empirical, new credit, price or long-run claims.",
+  "domain": {
+    "charges": [
+      0,
+      1
+    ],
+    "f1": [
+      "bid",
+      "wait"
+    ],
+    "f2": [
+      "BB",
+      "BA"
+    ],
+    "f3": [
+      "bid",
+      "wait"
+    ],
+    "p": [
+      "0",
+      "1"
+    ],
+    "probes": [
+      [
+        "3/4",
+        "1/6"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "w2": [
+      0,
+      3
+    ],
+    "x": [
+      "0",
+      "1"
+    ]
+  },
+  "fixed": {
+    "H3_before_known_award": true,
+    "H3_service": 1,
+    "H5_service": 1,
+    "L_before_known_funding": true,
+    "credit": false,
+    "discount": "3/4",
+    "early_base_cost": 1,
+    "end_cash": "1/4",
+    "extra_cost": 1,
+    "kit_cost": 1,
+    "outer_objectives": "material",
+    "owner": "4/5",
+    "price": 3
+  },
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "objection": "Tightening the two-rival fixed strategy in CP183 hid actions now permitted. CP184's positive exact margins at three probes do not exclude later selection changes, unfavorable off-path continuations, a boundary tie or an interior reversal.",
+  "parent": "2af332011e0a7ab688806b2fe737cf4d3d0b2ab0",
+  "parent_tree": "87198390b7307f4c6a4a05322ed0dad65d56be9b",
+  "physical": "Use only immutable confirmed held CP183 and new CP184 H3/L/terminal physical inputs. In each new dry wallet, after the service charge, integer cash is zero or at least one, so over [0,1] retirement is affine and clipped only at zero. Derive and verify legal labels and pure responses against CP184 original dry receipts at 0, 1/6, 1, plus exact fee-crossing points. Validate booked and no-award first-seller balances and all 16 actual uniform named payee cases. Do no original or amended physical settlement calls in CP185.",
+  "pinned": {
+    "180": {
+      "archive": "competition-purpose-cp180-preaward-paid-extra.zip",
+      "members": {
+        "DIRECT-180.json": "7cfb5b39bcfb02c82cbda4a937f114cfc7e7a8a658da1ce5f19e8757f55a40fe",
+        "REPORT-180.json": "ea8a5acba60ad047a4c473c75e5934944e2e6f5f29e54842f436a6c138ac4646"
+      },
+      "sha256": "968022b27fe189c17760d9da852e57615938fcb7d9ed55ffc67eb30bc6cac6fd"
+    },
+    "181": {
+      "archive": "competition-purpose-cp181-continuous-early-ranking.zip",
+      "members": {
+        "REGISTRATION-181.json": "3e51479e6e9675103399729b031068ff07c702231fd7c1af33c4a53cca3a3d65",
+        "close181.py": "70d93e01d1c567ca03396290494a438f476012275e48a1f576c03fb4577e2272"
+      },
+      "sha256": "4ab6a3f23d06ef1ddbbeb034c586ceb5ba1755b3e91127f14e043d2d818e219d"
+    },
+    "182": {
+      "archive": "competition-purpose-cp182-third-seller-early-choice.zip",
+      "members": {
+        "DIRECT-PHYSICAL-182.json": "fabfc5ab5dd9b6a1beabb998287b79123374d21a1b1b79a8ad86bb5df23dd24c"
+      },
+      "sha256": "231b0b665a79fdf73f6a1da02c39daebcaecb8ce7195403a1c864b5fc8cf3794"
+    },
+    "183": {
+      "archive": "competition-purpose-cp183-continuous-joint-early-support.zip",
+      "members": {
+        "BANK-183.json": "98cb093e61254caf0ee5deb8c5090e55b5223865965890e196b0ceea740896cc",
+        "REGISTRATION-183.json": "09e34fbda328c870cd404a2423226761a539690e786f956a19c6fb88aefba3f7",
+        "REPORT-183.json": "e3b22e9c6891e9e7fb3f46f428e8689f63e75cacc7be81a0c7c76de41c40b083",
+        "TRACE-183.json": "b8a2f568efb66f910ffc0237154ff138e5746d2688d61849f9a8c8980edb55b8"
+      },
+      "sha256": "fe7b9a34d04a3df8fce035c855975ee40ec3d1fc7932cc3abc02a3d014873214"
+    },
+    "184": {
+      "archive": "competition-purpose-cp184-three-seller-early-choice.zip",
+      "members": {
+        "DIRECT-PHYSICAL-184.json": "8aba9952fb40fbd7188d2230193240c2236c69bf199f93939f978a344380f7bb",
+        "DIRECT-STRATEGY-184.json": "af7d977844b0212eaf1cf2d195cae5c0bada456d1a3a1d80cbaff61a5655867e",
+        "NATIVE-PHYSICAL-184.json": "7f9ebba1d9e64e3ffca3940ea8f22b3389eb9c49e6e760efc5ac226dc9d39e3e",
+        "RECONCILE-184.json": "424400f875e56d92c7900424b11a8743091da5009f8d4c28e5c6d6f8f68de07b",
+        "REGISTRATION-184.json": "76761fb54d04103cf0d23d75f8a04a9d71056c4cb2dbc6c2f6bad11fd4f9fa3b",
+        "REPORT-184.json": "4f66d7e85bada62f043c65ce32aeafa75daaab9539d7e3428babd2555ac28d3f"
+      },
+      "sha256": "e504f8fd729226fcefd0a67a752969dc98a07e7989bd2a7fdb016fd9ac7ffbde"
+    }
+  },
+  "question": "Can any dry fee or later funding probability reverse an early choice with all three sellers choosing?",
+  "strategy": "At each exact dry-fee face/band retain all eight L profiles and each pure terminal label grouped by exact objective-specific score coefficients; p=0/1 is not license to delete the other branch. Census full local terminal assignments, L supports including absence, and complete eight-profile H3 score groups formed over disjoint named histories before scoring H3 margins. Use only same-complete-plan deviations (12 paired against one-bit alternatives). Count label multiplicities and retain reconstructible representative indices. Keep ties, uncovered, absent and selector-dependent cases.",
+  "study": 185
+}

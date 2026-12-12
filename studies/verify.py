@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "185": [],  # replay the continuous three-seller choices
     "184": [],  # replay the three-seller finite early choices
     "183": [],  # replay the continuous joint early choices
     "182": [],  # replay the third seller early option
@@ -235,9 +236,9 @@ def unpack(item, dst):
         if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
-        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184"}:
+        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185"}:
             require(sum(i.file_size for i in infos) <= 1_200_000, f"CP{item['run']} archive size budget exceeded")
-        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184"}:
+        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185"}:
             require(path.stat().st_size <= 100_000, f"CP{item['run']} compressed archive budget exceeded")
         if item["run"] == "104":
             require(sum(i.file_size for i in infos) <= 1_600_000,
@@ -277,7 +278,24 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
-    if n == "184":
+    if n == "185":
+        name = "docs/continuous-three-seller-early-support.md"
+        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP185 result document drift")
+        require((dst/"REGISTRATION-185.json").read_bytes() ==
+                (ROOT/"configs/continuous-three-seller-early-support.json").read_bytes(), "CP185 registration drift")
+        native = run([PY, "solve185.py", str(ROOT), "--trace", "trace185.actual",
+                      "--bank", "bank185.actual"], dst, env)
+        require(native == (dst/"REPORT-185.json").read_bytes(), "CP185 native arrangement receipt drift")
+        require((dst/"trace185.actual").read_bytes() == (dst/"TRACE-185.json").read_bytes(),
+                "CP185 exact arrangement trace drift")
+        require(sha((dst/"bank185.actual").read_bytes()) == json.loads(native)["bank_sha256"],
+                "CP185 regenerated bank drift")
+        direct = run([PY, "polygon185.py", str(ROOT), "REGISTRATION-185.json"], dst, env)
+        require(direct == (dst/"POLYGON-185.json").read_bytes(), "CP185 independent exact polygon replay drift")
+        parity = run([PY, "reconcile185.py", "REPORT-185.json", "trace185.actual",
+                      "bank185.actual", "POLYGON-185.json"], dst, env)
+        require(parity == (dst/"RECONCILE-185.json").read_bytes(), "CP185 witness or budget drift")
+    elif n == "184":
         name = "docs/three-seller-early-choice.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP184 result document drift")
         require((dst/"REGISTRATION-184.json").read_bytes() ==
@@ -1464,8 +1482,8 @@ def main():
     if args.archive_shard and mode != "python":
         parser.error("--archive-shard requires python mode")
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, CP142, CP143, CP144, CP145, CP146, CP147, CP148, CP149, CP150, CP151, CP152, CP153, CP154, CP155, CP156, CP157, CP158, CP159, CP160, CP161, CP162, CP163, CP164, CP165, CP166, CP167, CP168, CP169, CP170, CP171, CP172, CP173, CP174, CP175, CP176, CP177, CP178, CP179, CP180, CP181, CP182, CP183, and CP184 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, CP142, CP143, CP144, CP145, CP146, CP147, CP148, CP149, CP150, CP151, CP152, CP153, CP154, CP155, CP156, CP157, CP158, CP159, CP160, CP161, CP162, CP163, CP164, CP165, CP166, CP167, CP168, CP169, CP170, CP171, CP172, CP173, CP174, CP175, CP176, CP177, CP178, CP179, CP180, CP181, CP182, CP183, CP184, and CP185 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     selected = archive_shards(registry)[args.archive_shard] if args.archive_shard else registry

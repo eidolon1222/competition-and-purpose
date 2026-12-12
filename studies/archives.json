@@ -1699,5 +1699,16 @@
     "sha256": "e504f8fd729226fcefd0a67a752969dc98a07e7989bd2a7fdb016fd9ac7ffbde",
     "theorems": 8,
     "title": "three-seller-early-choice"
+  },
+  {
+    "archive": "competition-purpose-cp185-continuous-three-seller-early-support.zip",
+    "bytes": 45745,
+    "lean_audit": "ContinuousThreeSellerAudit",
+    "lean_source": "ContinuousThreeSeller",
+    "prompt_member": "prompts/185-next-research-step.md",
+    "run": "185",
+    "sha256": "192f332556ff2f306ed8491417aad764ce4508dd8831e5b6b2a604375ea3d33c",
+    "theorems": 8,
+    "title": "continuous-three-seller-early-support"
   }
 ]
