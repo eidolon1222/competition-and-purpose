@@ -1,0 +1,95 @@
+{
+  "bank_bytes": 4432349,
+  "bank_sha256": "709136951686939b299df04eeb47b2e83521df7021b42c1e1d81f6723ab69d15",
+  "budget_plan": {
+    "CP191 native validated regeneration": 1292308,
+    "CP192 independent rational strategy": 430000,
+    "CP192 preflight, controls and reconciliation": 90000,
+    "CP192 scaled strategy": 180000
+  },
+  "capacity_weight": 1,
+  "dry_fees": [
+    "0",
+    "1/6",
+    "1"
+  ],
+  "f2_paid_extra_weights": [
+    0,
+    3
+  ],
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "method": "Full byte-replay native CP191 bank; do not repeat already audited independent physical replay inside this study. Verify exact native report and bank digests; compare whole exact sorted equilibrium labels and vectors between paid-share integer quote boxes and independently computed rational replies. Compare CP186 control labels after restricting H3 and compare terminal quoting results only on those named histories. Account for all fit paths before scoring, count composition and comparisons. Every action without a profitable unilateral deviation retained; if no pure profile record empty. Preserve endpoints and all ties.",
+  "names": [
+    "f1",
+    "f2",
+    "f3",
+    "f5"
+  ],
+  "native191_sha256": "3124822703b08f587bc95feb936b438a3149a4f314149d07336c1309e3203c02",
+  "objection": "A refunding low quote can deter higher offers despite paying nothing. Compressing by paid receipts, cash alone, or deleting apparent sham quotes can change best replies. Equivalent payoff vectors need not name identical actions; counts are not probabilities.",
+  "owner_payout": "4/5",
+  "parent": "2a695dab46c8b7282d82740cdb1257d5dda22b77",
+  "parent_tree": "b28115b409692e519b4f3703940fac2eef1f6acb",
+  "past_continuation_discount": "3/4",
+  "pinned": {
+    "186": {
+      "archive": "competition-purpose-cp186-middle-seller-voluntary-entry.zip",
+      "members": {
+        "DIRECT-PHYSICAL-186.json": "b27d2795d7e238d0579472c81bc7bbf8712a46124a8bf675697e7c5a949ce4d1",
+        "REGISTRATION-186.json": "d927493e5862d59f91adde131fa46b1f3254d24ed6153c21cb4004d37dc0e931"
+      },
+      "sha256": "3ef6da5b81284f262f23e87b496cb6db7ce41112388628dcd2df500945d8d91b"
+    },
+    "189": {
+      "archive": "competition-purpose-cp189-prefix-preserving-witness-cover.zip",
+      "members": {
+        "COVER-189.json": "6baad113424a2d35f78722e9c7916ce3bedc7d7d9d020a0043d9ba277d1e871c"
+      },
+      "sha256": "96d28a7d97701bd0a453edbcd3dc39a4f21e5f77e594b8cf0b48e8a26425a720"
+    },
+    "190": {
+      "archive": "competition-purpose-cp190-terminal-replay-equivalence.zip",
+      "members": {
+        "NATIVE-190.json": "a903688bd144045751141a11ec58bd0d0f7ab0cd3244378e2e3ef2789005959b"
+      },
+      "sha256": "6f0d4dc2abe007f211e481765e4d79448c1686e0cfdd84ee3b2d9be5dda3df8e"
+    },
+    "191": {
+      "archive": "competition-purpose-cp191-reduced-terminal-bank.zip",
+      "members": {
+        "REGISTRATION-191.json": "f6fcff14585deb66a73dc98313c70edfde5569aaea2ef1d8d702467f37c0387c",
+        "REPORT-191.json": "97344bfa9636010df9ae11a3cc74088bf018831328157f8acca0ea270d55ffb0",
+        "bank191.py": "5f851e5125fb46e6cea0130679c15a50eb1669bbdd755433c4a1bc08bc932d00"
+      },
+      "sha256": "b9c5b6ccc49aeb915c41a4652814eed2dbb6729a4939a804b3be6f15a1966e70"
+    }
+  },
+  "prices": [
+    3,
+    4
+  ],
+  "px": [
+    [
+      "3/4",
+      "1/6"
+    ],
+    [
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "question": "Can the same funded physical state support more than one exact final bidding/retirement outcome, and are those economically distinct or only alternative labels? Does f2\u2019s paid-extra objective change the final support or payouts?",
+  "scope": "All 95 CP191 physical classes, every legal named funded joint profile or its exactly equivalent quote box, both f2 weights, dry fixed fee probes, separately map every one of the 1,104 public H3/L prefixes. For CP186 recover its five newly opened fixed-price H3 histories (80 intermediate prefixes) from archived terminal controls. No H3 or L strategy, real-market prediction, or full fee continuum.",
+  "study": 192,
+  "terminal_cash": "1/4"
+}

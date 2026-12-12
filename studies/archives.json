@@ -1776,5 +1776,16 @@
     "sha256": "b9c5b6ccc49aeb915c41a4652814eed2dbb6729a4939a804b3be6f15a1966e70",
     "theorems": 8,
     "title": "reduced-terminal-bank"
+  },
+  {
+    "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+    "bytes": 36873,
+    "lean_audit": "TerminalPureSupportAudit",
+    "lean_source": "TerminalPureSupport",
+    "prompt_member": "prompts/192-next-research-step.md",
+    "run": "192",
+    "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7",
+    "theorems": 9,
+    "title": "final-bid-and-retirement-support"
   }
 ]

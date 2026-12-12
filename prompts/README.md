@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Solve the terminal game from the verified physical bank](191-next-research-step.md).
+**Latest:** [Carry exact H5 alternatives through L](192-next-research-step.md).
+
+**Completed final bid and retirement support:** [CP192: exact terminal strategic alternatives](../docs/final-bid-and-retirement-support.md) executes [the CP191 continuation](191-next-research-step.md).
 
 **Completed reduced terminal settlement:** [CP191: independently verified H5 physical bank](../docs/reduced-terminal-bank.md) executes [the CP190 continuation](190-next-research-step.md).
 

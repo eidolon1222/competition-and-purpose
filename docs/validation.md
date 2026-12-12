@@ -5,6 +5,21 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP192: final bidding and retirement support (12 December 2026)
+
+- [CP192](final-bid-and-retirement-support.md) independently agrees on
+  exact final labels and all four score coordinates in 95 classes
+  across two objectives and three dry fees. Exact dispatch of all
+  1,104 public keys, 320 CP186 controls and a fully literal adverse
+  funded state are replayed. The archive retains the exact payoff bank.
+- Ten focused Python checks and nine audited Lean 4.19.0 declarations
+  cover receipt and score guards, example fees, labels and exact
+  budgets. This is terminal-only finite comparison, not early-game
+  equilibrium or empirical validation.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP191: reduced physical terminal bank (12 December 2026)
 
 - [CP191](reduced-terminal-bank.md) independently reconciles 4,109
