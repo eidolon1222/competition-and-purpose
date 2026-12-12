@@ -1,0 +1,83 @@
+{
+  "domain": {
+    "charge": 1,
+    "discount": "3/4",
+    "gaps": "both grant labels even at zero mass",
+    "grants": [
+      0,
+      3
+    ],
+    "laws": [
+      "G revealed after L",
+      "G revealed before L"
+    ],
+    "p": [
+      "0",
+      "17/24",
+      "1"
+    ],
+    "target_balance": 1,
+    "tender": "explicit dry at B=1",
+    "w": [
+      0,
+      3
+    ],
+    "x": "1/14"
+  },
+  "limits": {
+    "archive_bytes": 100000,
+    "combined_operations": 2000000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "unpacked_bytes": 1200000
+  },
+  "parent": "93fd4db8c77e22f1c586b0efabc9ed5122b623f3",
+  "parent_tree": "36650cf9d14c5e00c1f3b844b14f854840dcec6e",
+  "pinned": {
+    "192": {
+      "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+      "members": {
+        "SUPPORT-192.json": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+      },
+      "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7"
+    },
+    "201": {
+      "archive": "competition-purpose-cp201-buyer-cash-carry.zip",
+      "members": {
+        "oracle201.py": "8b30484a11dbc4f7e43241fbdb50333639c82e84701f293d28c817b6a6a74e29"
+      },
+      "sha256": "716a64dccf075ffaacf29bbb23b669f6d455fee288da9f5e1c0fe7478d0f9f92"
+    },
+    "204": {
+      "archive": "competition-purpose-cp204-grant-probability-line.zip",
+      "members": {
+        "MODEL-204.json": "85f1713ddfb570b5e82dd437733f54d7e33e07a5c06002cabc14a5c7733c8ba6",
+        "REGISTRATION-204.json": "46f08e491d966d2228ed1668c4745743110add6086580a2001ba6e16ca528a10",
+        "REGISTRATION-204.md": "7b16c299b27c6bf7491553b94335a32cb06befe287fd98dc972f651bf6f54697",
+        "oracle204.py": "b22a222ac3a4ebdaab877c5e8ad259d577700117f1b3e0b296bb02d1c640d76a",
+        "physical204.py": "ece969fb6f4cbfeff9fb28ddb28fc79314e27669193402aef92aceb4a67fa655",
+        "review204.py": "64ed1ae561d08157352a1b7bf9d26bf538e227eae1e2dbfe358d948a267ca478",
+        "solve204.py": "c5faaf877d84f592838ab5f7db54b37fe90992b0ed88d45880f5b99b8fa5220c"
+      },
+      "sha256": "d9190ade1b09dddc91e0c9b6662d7e9429d27267499fe564268c50c40851916c"
+    },
+    "206": {
+      "archive": "competition-purpose-cp206-cash-one-fee-line.zip",
+      "members": {
+        "MODEL-206.json": "022cd198f24701141b2451d35a7efff51bb680cfd0bc6c2306a058d685581209",
+        "solve206.py": "92719a049496b24e8efde1d1e62c37bc33dcf1fa3261dbcf933f198ecded251c"
+      },
+      "sha256": "d937578343aae5f3a230773e649476e9ed4ddefefd87b2b4c905c4b02dc381ce"
+    },
+    "207": {
+      "archive": "competition-purpose-cp207-grant-fee-triangle.zip",
+      "members": {
+        "MODEL-207.json": "287d7194ae6f30bd8ac80e616ede704b7b2d02b2c84b7a3cf2d2ce2fa00ab54f",
+        "oracle207.py": "70b585c04be3077a0e5251c07ce06a26f4ca577d41d650122a0abe8ab902ea55"
+      },
+      "sha256": "adcee35325213c2644d879ad543d852d6168a03bf47c1bd49d1cf6d0941c7428"
+    }
+  },
+  "registration_sha256": "fc99d0cb636aca1032140268539ee6798cb80da65c4d27c36fd62dd36d9c44ba",
+  "study": 208
+}

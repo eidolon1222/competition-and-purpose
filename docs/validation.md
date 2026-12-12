@@ -2045,3 +2045,18 @@ attainable cash and paid outcomes retain both material tie
 branches. Reuses 4,256 inherited native calls and 1,700,856
 counted operations. Ten focused Python and eight standalone
 Lean checks pass. No empirical claim. [Results and limits](grant-fee-triangle.md).
+
+## CP208: matched grant disclosure before and after L (12 December 2026)
+
+[Registration](../configs/grant-disclosure.json) keeps the grant
+draw, affordability, terminal rules and all opportunities fixed.
+Exact-rational and separate literal implementations agree on
+1,242 L subgames and 540 H3 profile evaluations over twelve arms;
+all six delayed controls match the pinned CP207 faces. One inherited
+bank replay accounts for 4,256 native calls; 1,603,848 counted
+operations. Ten focused Python and eight standalone Lean 4.19.0
+checks pass. Payoff arithmetic is formal; whole-game support is an
+exact finite computation; no empirical claim. See
+[paired results and limitations](grant-disclosure.md) and
+[replay archive](../studies/archives/competition-purpose-cp208-grant-disclosure.zip).
+The existing archive lanes and core checks are unchanged.

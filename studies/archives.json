@@ -1952,5 +1952,16 @@
     "sha256": "adcee35325213c2644d879ad543d852d6168a03bf47c1bd49d1cf6d0941c7428",
     "theorems": 8,
     "title": "grant-fee-triangle"
+  },
+  {
+    "archive": "competition-purpose-cp208-grant-disclosure.zip",
+    "bytes": 24704,
+    "lean_audit": "GrantDisclosureAudit",
+    "lean_source": "GrantDisclosure",
+    "prompt_member": "prompts/208-next-research-step.md",
+    "run": "208",
+    "sha256": "de7d88a9e58e063ad9e032111aa7d54460c2ff564aa6a1c185aac087f39b721a",
+    "theorems": 8,
+    "title": "grant-disclosure"
   }
 ]
