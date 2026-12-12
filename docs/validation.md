@@ -5,6 +5,17 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP186: voluntary middle-seller early entry (12 December 2026)
+
+- [CP186](middle-seller-voluntary-early-entry.md) reconciles 21 public H3
+  histories, 48,456 new raw funded named tickets and 12 finite strategic
+  probes. It recovers 12 CP184 rows and eight held CP185 boundary controls.
+- Ten focused Python checks and eight audited Lean 4.19.0 arithmetic
+  declarations cover the no-award branch, masks, margins and call budget.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP185: continuous three-seller early support (12 December 2026)
 
 - [CP185](continuous-three-seller-early-support.md) checks 230 exact sign

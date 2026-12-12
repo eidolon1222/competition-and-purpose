@@ -1710,5 +1710,16 @@
     "sha256": "192f332556ff2f306ed8491417aad764ce4508dd8831e5b6b2a604375ea3d33c",
     "theorems": 8,
     "title": "continuous-three-seller-early-support"
+  },
+  {
+    "archive": "competition-purpose-cp186-middle-seller-voluntary-entry.zip",
+    "bytes": 63780,
+    "lean_audit": "MiddleSellerWaitAudit",
+    "lean_source": "MiddleSellerWait",
+    "prompt_member": "prompts/186-next-research-step.md",
+    "run": "186",
+    "sha256": "3ef6da5b81284f262f23e87b496cb6db7ce41112388628dcd2df500945d8d91b",
+    "theorems": 8,
+    "title": "middle-seller-voluntary-entry"
   }
 ]
