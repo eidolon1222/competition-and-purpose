@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Jointly close the grant odds and cash-one fee](206-next-research-step.md).
+**Latest:** [Test whether revealing the grant before waiting changes pure play](207-next-research-step.md).
+
+**Completed joint grant and fee closure:** [CP207: exact transformed triangle](../docs/grant-fee-triangle.md) executes [the CP206 continuation](206-next-research-step.md).
 
 **Completed continuous cash-one fee:** [CP206: exact fee threshold at fixed grant odds](../docs/cash-one-fee-line.md) executes [the CP205 continuation](205-next-research-step.md).
 

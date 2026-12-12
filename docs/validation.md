@@ -2033,3 +2033,15 @@ vectors and physical outcomes. Native calls 4,256 inherited,
 1,397,709 counted operations. Ten focused Python and eight
 Lean 4.19.0 checks passed. No joint parameter or empirical
 claim. [Worked case and result](cash-one-fee-line.md).
+
+## CP207: joint grant probability and cash-one exit fee (12 December 2026)
+
+[Registration](../configs/grant-fee-triangle.json) maps the joint
+rectangle to a closed triangle via t=(1−p)x. Exact clipping and
+an independent literal/vertical method agree on all 46 published
+faces and pure opening support; 36 base cells and 40 refined
+cells from the two CP205 boundaries and CP206 slice match. Joint
+attainable cash and paid outcomes retain both material tie
+branches. Reuses 4,256 inherited native calls and 1,700,856
+counted operations. Ten focused Python and eight standalone
+Lean checks pass. No empirical claim. [Results and limits](grant-fee-triangle.md).

@@ -1941,5 +1941,16 @@
     "sha256": "d937578343aae5f3a230773e649476e9ed4ddefefd87b2b4c905c4b02dc381ce",
     "theorems": 8,
     "title": "cash-one-fee-line"
+  },
+  {
+    "archive": "competition-purpose-cp207-grant-fee-triangle.zip",
+    "bytes": 27477,
+    "lean_audit": "GrantFeeTriangleAudit",
+    "lean_source": "GrantFeeTriangle",
+    "prompt_member": "prompts/207-next-research-step.md",
+    "run": "207",
+    "sha256": "adcee35325213c2644d879ad543d852d6168a03bf47c1bd49d1cf6d0941c7428",
+    "theorems": 8,
+    "title": "grant-fee-triangle"
   }
 ]
