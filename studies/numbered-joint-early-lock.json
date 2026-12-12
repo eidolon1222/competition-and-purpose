@@ -1,0 +1,54 @@
+{
+  "archive_rows": [
+    {
+      "archive": "competition-purpose-cp181-continuous-early-ranking.zip",
+      "bytes": 27383,
+      "lean_audit": "ClosedEarlyRankingAudit",
+      "lean_source": "ClosedEarlyRanking",
+      "prompt_member": "prompts/181-next-research-step.md",
+      "run": "181",
+      "sha256": "4ab6a3f23d06ef1ddbbeb034c586ceb5ba1755b3e91127f14e043d2d818e219d",
+      "theorems": 8,
+      "title": "continuous-early-ranking"
+    },
+    {
+      "archive": "competition-purpose-cp182-third-seller-early-choice.zip",
+      "bytes": 46208,
+      "lean_audit": "ThirdSellerEntryAudit",
+      "lean_source": "ThirdSellerEntry",
+      "prompt_member": "prompts/182-next-research-step.md",
+      "run": "182",
+      "sha256": "231b0b665a79fdf73f6a1da02c39daebcaecb8ce7195403a1c864b5fc8cf3794",
+      "theorems": 8,
+      "title": "third-seller-early-choice"
+    },
+    {
+      "archive": "competition-purpose-cp183-continuous-joint-early-support.zip",
+      "bytes": 51629,
+      "lean_audit": "JointEarlySupportAudit",
+      "lean_source": "JointEarlySupport",
+      "prompt_member": "prompts/183-next-research-step.md",
+      "run": "183",
+      "sha256": "fe7b9a34d04a3df8fce035c855975ee40ec3d1fc7932cc3abc02a3d014873214",
+      "theorems": 8,
+      "title": "continuous-joint-early-support"
+    }
+  ],
+  "numbered_chain": [
+    "124057be24ce2e254766fffb9054597ace2fbc59",
+    "f0e3cf82f81a14770f2e1756751989a0964b9a9d",
+    "36751d057f687d8d320f86ecaf2bcbd716f52a52",
+    "4e3459b0d2e890e3416fc121bbf4556171623550"
+  ],
+  "schema": 1,
+  "source_commit": "124057be24ce2e254766fffb9054597ace2fbc59",
+  "source_registry_count": 154,
+  "source_registry_sha256": "bda6b8040fdcb0a39004d056753bef61baa5b56e68fee6ca45b154650fd8c011",
+  "source_tree": "30724e0b3ac015a27e51ee7f65615be4fbd5f924",
+  "source_verifier_sha256": "cea8fae07b11a5a4a4ce0b390574b19cf1451d745d9218dad16bce6e03dc37c9",
+  "source_zip_blobs": {
+    "181": "5f88b73be8cd85298a28fc1b78d6d71853dd8ed0",
+    "182": "3dbdf2c153f7fb09f834b91057a94612d3dbbdb9",
+    "183": "36606fa8a9d8c4754288f6f828a57e349c6c0aa0"
+  }
+}
