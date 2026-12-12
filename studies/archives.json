@@ -1655,5 +1655,16 @@
     "sha256": "968022b27fe189c17760d9da852e57615938fcb7d9ed55ffc67eb30bc6cac6fd",
     "theorems": 8,
     "title": "preaward-paid-extra"
+  },
+  {
+    "archive": "competition-purpose-cp181-continuous-early-ranking.zip",
+    "bytes": 27383,
+    "lean_audit": "ClosedEarlyRankingAudit",
+    "lean_source": "ClosedEarlyRanking",
+    "prompt_member": "prompts/181-next-research-step.md",
+    "run": "181",
+    "sha256": "4ab6a3f23d06ef1ddbbeb034c586ceb5ba1755b3e91127f14e043d2d818e219d",
+    "theorems": 8,
+    "title": "continuous-early-ranking"
   }
 ]

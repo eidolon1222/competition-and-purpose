@@ -1,0 +1,85 @@
+{
+  "certificate": "For each c,w and each exact dry boundary or open dry band, independently reconstruct the same first arrangement and all compatible joined outcomes, then final exact fee cuts and p probes. For each (x,p) retain six L masks, per-history complete terminal label counts, number of projected score joins, total labeled choices, and signed outcomes by sign with labeled count and a valid six-index witness. Digest canonical JSON across whole cells and archive summary counts, support changes, signs, examples and replayable trace. Historical five probes checked even if not sampling representatives.",
+  "coordinate": "Work with exact rationals. A triple (a,b,c) denotes (a+b*x)*(1-p)+c*p; actual H3 immediate and CP180 discount applied before comparing six histories. Every fixed fee regime uses exact dry boundary values or an affine open interval. Two triples are comparable at a fixed fee with slopes collapsed, for point slices only; over an interval merge only identical triples. p=0, p=1, and all root ties explicit.",
+  "domain": {
+    "charges": [
+      0,
+      1
+    ],
+    "fee": [
+      "0",
+      "1"
+    ],
+    "funding": [
+      "0",
+      "1"
+    ],
+    "historical_probes": [
+      [
+        "3/4",
+        "0"
+      ],
+      [
+        "3/4",
+        "1/6"
+      ],
+      [
+        "3/4",
+        "1/4"
+      ],
+      [
+        "3/4",
+        "1"
+      ],
+      [
+        "1/4",
+        "85/288"
+      ]
+    ],
+    "purpose_scores": [
+      0,
+      3
+    ]
+  },
+  "first": "At open dry band, take union of six histories 12 directed wait-to-retire margins each. For each distinct nonzero coefficient curve up to nonzero scalar, include roots in fee of A=0, A=B and pair A_i B_j-A_j B_i=0. Include crossings of different histories and harmless out-of-range events. Partition on every resulting exact event and open intervals. At each x sample sweep every p root, endpoint and midpoint to recover feasible six masks and terminal label multiplicities. At exact dry boundaries recompute separately. Ensure no missing pure support.",
+  "fixed": "Apply CP180 choice, named three equal 1/3 tickets, public offer/payee histories, no credit, same two offers and fixed rival bids, L simultaneous after public H3 and before demand, all terminal subgames even when demand branch has zero probability; score immediate capacity + own actual paid extra + 4/5 payout; discounts 1, 3/4, 9/16, terminal cash weight 1/4 only.",
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "objection": "A continuation tie may mask a reversal outside sampled corners; exhaustive joint arrangement required. Fixed other early bidders, stipulated valuation, public information, pure finite horizon only. Not empirical evidence, survival, full equilibrium or a verdict on Land.",
+  "parent": "4e3459b0d2e890e3416fc121bbf4556171623550",
+  "parent_tree": "c20521454b6d26e7f69461e6a8bee645139e2456",
+  "physical": "Match CP179 continuous native wallet and independent direct physical receipt; all six CP180 H3 states and named weights, CP179 dry best-payoff piece boundaries and invariant first-three funded scores with all eligible pure labels. CP180 labels must also match exact historical terminal digest, all node vectors, grouping, counts, witnesses and margins.",
+  "pinned": {
+    "179": {
+      "archive": "competition-purpose-cp179-joint-fee-funding-boundaries.zip",
+      "members": {
+        "DIRECT-PHYSICAL-179.json": "13e5a47d1510475d18661d883e3024732b61d3911751d7e16eaeff484015ad53",
+        "DIRECT-STRATEGY-179.json": "25bd9f465c8356d7a025b3cbd52831b2d663aa4ac7047eba725be5edb67a3308",
+        "REGISTRATION-179.json": "5234b482430a487bf6924d5cfeeb9b42d62d49831978456c163ab2a2270aab39",
+        "REPORT-179.json": "5ee6e4347e676babe727f9542bb2e351a7b619959dd5c7cb6e466c828f69e2eb",
+        "closure179.py": "209d996663a33e6e99733f89083f82b6d9ab11bb086fee2eab9f2185c878f56d",
+        "oracle179.py": "09062d1640432fd5f18143d137019657ae38b2a1e0c45a7b721f048232f5c474"
+      },
+      "sha256": "7b06dfdd7e062202c28651074503f11203591e1a32ff77abda2589744c5858ee"
+    },
+    "180": {
+      "archive": "competition-purpose-cp180-preaward-paid-extra.zip",
+      "members": {
+        "DIRECT-180.json": "7cfb5b39bcfb02c82cbda4a937f114cfc7e7a8a658da1ce5f19e8757f55a40fe",
+        "REGISTRATION-180.json": "0fa4c2db94cb806efaadd4401367d74b742071d03338d0f746547b1a39146fa8",
+        "REPORT-180.json": "ea8a5acba60ad047a4c473c75e5934944e2e6f5f29e54842f436a6c138ac4646",
+        "choice180.py": "cbb2173fad445837a8f851ffc226020a52f79308d8370d56f02dad80a9ce1307",
+        "oracle180.py": "bfa6a82330b807e810a036b90a1e5c3c81f56aaa0dc048de2f5aa22044847eba"
+      },
+      "sha256": "968022b27fe189c17760d9da852e57615938fcb7d9ed55ffc67eb30bc6cac6fd"
+    }
+  },
+  "preflight": "Before scoring H3 margins, use all first-pass six mask tuples to count complete projected strategy joins by exact nodal coefficient vector (and counts/witnesses). Check charge/objective/dry scope against caps. The join uses compatible complete public-history L action group domains, never independently averaged extrema. Sum multiplicities when differences coincide; weights only the award probabilities.",
+  "second": "Add every joined-margin curve that can be supported anywhere in the dry band to its L edge set. Refine fee cuts including joined-vs-L and joined-vs-joined crossings and p endpoint/slope events. Sweep fee endpoints and open interval midpoints and p endpoints, roots and midpoints. Recompute the supported masks; evaluate the exact point sign vector over all compatible joins. True dry boundaries use their own exact masks, groups and p roots. Continuous sign invariance follows from affine event numerators and constant indexed root ordering. Retain zero-only, mixed selector signs, strictly material/purpose, or absent support; no favorable truncation. No volume weighting or probabilities for selectors.",
+  "study": 181
+}

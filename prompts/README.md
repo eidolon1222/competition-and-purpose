@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Close the before-award ranking over fee and funding](180-next-research-step.md).
+**Latest:** [Reopen the third seller's early bid](181-next-research-step.md).
+
+**Completed continuous before-award ranking:** [CP181: exact fee and funding coverage](../docs/continuous-early-ranking.md) executes [the CP180 continuation](180-next-research-step.md) on the full square.
 
 **Completed before-award choice:** [CP180: extra work before the winner is known](../docs/preaward-paid-extra.md) executes [the CP179 continuation](179-next-research-step.md) on all 20 registered comparisons.
 
