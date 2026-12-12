@@ -1,0 +1,81 @@
+{
+  "coverage": "Derive global dry crossings from both physical banks and outer fees 0/1. First examine a uniform independent sign bound on feasible polygon restrictions in coordinates (u,p) with u=(1-p)x; otherwise keep ambiguities. Main implementation forms common exact L arrangement on each band, tracking every compatible grouped assignment; refine by all compatible H3 unilateral gains, including tie/boundary faces. Fee events from A=0, A=C and pair A_i*C_j=A_j*C_i; include p=0/1 to cover degenerate loci. Reconcile all 12 exact CP182 rows, full applicable CP181 held diagram from its exact retained traces, and off-path label multiplicities. At cap produce exact obstruction & uncovered domain.",
+  "domain": {
+    "charges": [
+      0,
+      1
+    ],
+    "discount": "3/4",
+    "dry_fee": "0 <= x <= 1",
+    "early_profiles": [
+      [
+        "BB",
+        "bid"
+      ],
+      [
+        "BB",
+        "wait"
+      ],
+      [
+        "BA",
+        "bid"
+      ],
+      [
+        "BA",
+        "wait"
+      ]
+    ],
+    "funding": "0 <= p <= 1",
+    "objective_weights_f2": [
+      0,
+      3
+    ],
+    "payout_weight": "4/5",
+    "terminal_cash_weight": "1/4"
+  },
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "objection": "Sampled CP182 outcomes may miss an exact tie, unfavorable off-path selection, or an intermediate reversal; f1 still fixed, both other early menus restricted; no empirical, mixed, causal or long-horizon claim.",
+  "parent": "f0e3cf82f81a14770f2e1756751989a0964b9a9d",
+  "parent_tree": "8d46803887301969b845cd0915c13f8c6811459e",
+  "physical": "No changes in state, credit, horizon, settlement or information. Reuse verified immutable physical banks. Verify archive and member hashes, ledger-derived named receipt sets with counts and approval thresholds, actual paid extra only, each H3 value once, fee applied after H5 service and capped by nonnegative integral remaining cash. Check full normalized dry-menu pure labels and first-three scores at all existing wait anchors, plus inherited CP179/181 comparisons. Independently validate the inherited native and direct provenance. Do not replay old physical tickets inside new cells.",
+  "pinned": {
+    "178": {
+      "archive": "competition-purpose-cp178-quarter-unit-exit-cost.zip",
+      "members": {
+        "DIRECT-PHYSICAL-178.json": "b7723b68cfbd5e8d57d8c087f3697d4a050a7e13f016617eb0be9f508d0fe664",
+        "REPORT-178.json": "4e663a12111dfd08260d5366d1150a74f297f314ed3d422e013a64082606b36b"
+      },
+      "sha256": "356a6813d107ad67a8c35400427ae4a3a78cd8a618a5b825f1488168bd9109c8"
+    },
+    "181": {
+      "archive": "competition-purpose-cp181-continuous-early-ranking.zip",
+      "members": {
+        "DIRECT-181.json": "9abb4b29e367df8c02870abf1138700685b6f6f004d080e03a32e2e885dbff4f",
+        "REGISTRATION-181.json": "3e51479e6e9675103399729b031068ff07c702231fd7c1af33c4a53cca3a3d65",
+        "REPORT-181.json": "98b45fbd74b0cb56e776e438b1011344495a702cad647efb8b398a2e31f2b03e",
+        "TRACE-181.json": "e8f0b88f378db4924ba7699ea5209fa19e278526c33903f19594b90fd4dc01db",
+        "close181.py": "70d93e01d1c567ca03396290494a438f476012275e48a1f576c03fb4577e2272"
+      },
+      "sha256": "4ab6a3f23d06ef1ddbbeb034c586ceb5ba1755b3e91127f14e043d2d818e219d"
+    },
+    "182": {
+      "archive": "competition-purpose-cp182-third-seller-early-choice.zip",
+      "members": {
+        "DIRECT-PHYSICAL-182.json": "fabfc5ab5dd9b6a1beabb998287b79123374d21a1b1b79a8ad86bb5df23dd24c",
+        "DIRECT-STRATEGY-182.json": "be838d09aa63723499667c76874288f24debcab2e54599c6f63f1ba0b26fb028",
+        "REGISTRATION-182.json": "953f18e2423f6314c91da6c91fd3b323b0d81316ad14a8c703a66e9bf02aa19d",
+        "REPORT-182.json": "1ab3d5b9afbdd8ff7e1b047f899422583a4506b2f5cce8494178b1aa3c2bb2b5",
+        "entry182.py": "05afbf2dfb015ba6ae3f671589bca193b564f6a4096221c9f614b2f3fb79d08e"
+      },
+      "sha256": "231b0b665a79fdf73f6a1da02c39daebcaecb8ce7195403a1c864b5fc8cf3794"
+    }
+  },
+  "strategy": "Exact coefficient groups preserve distinct funded score vectors even at p=0; retain dry labels at p=1. Each terminal assignment chooses a funded and dry label at all eight L profiles; on exact fee faces, allow coalescence only with identical values and reconstructable distinct labels. Census assignments before any early result. Use all three L unilateral inequalities and all ten existing public histories before joining complete profiles. Every simultaneous H3 profile is evaluated with the same continuation specification through each deviation. Keep masks, counts, witnesses, explicit empty and tie cases. Counts not probabilities.",
+  "study": 183
+}

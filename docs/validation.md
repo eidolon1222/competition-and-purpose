@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP183: continuous joint early support (12 December 2026)
+
+- [CP183](continuous-joint-early-support.md) archives the complete 250-row
+  exact sign-cell trace, independently checked polygon extrema, all 12
+  CP182 finite controls and 198 CP181 held-rival representatives.
+- Ten focused Python checks cover compatibility, real ties and empty
+  masks, fee clipping, zero-weight labels, predecessors and corruption.
+  Eight Lean 4.19.0 declarations check selected arithmetic and bounds.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP182: the third seller's early choice (12 December 2026)
 
 - Eight focused Python checks and eight audited Lean 4.19.0 declarations
