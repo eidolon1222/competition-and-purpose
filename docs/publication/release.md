@@ -2,6 +2,8 @@
 
 **Licensing approved on 11 December 2026.** Version 0.2.0 identifies the software. The [owner's decision](licensing-proposal.md) applies MIT to owner-controlled original Python and Lean and CC BY 4.0 to original research prose and explanatory figures. The [scope notice](../../LICENSE) and [third-party notices](../../THIRD_PARTY_NOTICES.md) identify exclusions and existing rights. The [release candidate record](https://github.com/eidolon1222/competition-and-purpose/pull/15#issuecomment-7631313109) gives the integration status, exact checked source and release text. GitHub published [the v0.2.0 prerelease](https://github.com/eidolon1222/competition-and-purpose/releases/tag/v0.2.0) on 11 December 2026.
 
+**GitHub publication is complete.** External DOI archiving is optional and outside the current work plan.
+
 ## Question and finding
 
 Can a seller that pursues a costly purpose remain in a market with repeated tenders and scarce working funds? A founder starts with 3 and waits twice. On one feasible late sale, a lender-funded kit lets it close with 3 cash and an equipment debt of 1. The next principal payment and upkeep leave 1. The matched input-only sale leaves zero. Discounted closing capacity from the late equipment sale alone is 9/8. The earlier ceiling of 1 cannot be carried across the contract change. If a funded rival delivers at the floor on every H date, the original still exits almost surely. The proof with optimizing entrants under the equipment contract remains open. [Brief](../research-brief.md) · [Technical argument](../pre-award-equipment-credit.md)
@@ -26,17 +28,13 @@ python -m studies.verify_pre_award_equipment --check studies/pre-award-equipment
 
 A match prints `EQUIPMENT_RESULT` and the complete JSON. The hosted solver has a limit of 810 seconds. Lean 4.19.0 and the named upstream checkouts are required for their separate audit lanes. The [verification section](../validation.md#publication-verification) provides the commands and scope.
 
-## Archive metadata and account action
+## Rights and attribution
 
-Use [CITATION.cff](../../CITATION.cff) for the title, creator **eidolon1222**, version **0.2.0**, abstract, keywords and repository URL. The resource type is **software** and the documentation language is **English**. For an issued release, use its release date, full source SHA and GitHub release URL. The CFF points to the immutable scope notice. Listing MIT and CC BY 4.0 as alternatives in CFF would let a reader choose either license for the same work. This project assigns them to different material. [CFF field definitions](https://github.com/citation-file-format/citation-file-format/blob/1.2.0/schema-guide.md#license)
-
-**Rights description for the archive record**
+The [machine-readable citation](../../CITATION.cff) links to the [approved scope notice](https://github.com/eidolon1222/competition-and-purpose/blob/2e53853f7d952c75e938befcf45d3539be371937/LICENSE). The [third-party notices](../../THIRD_PARTY_NOTICES.md) give the applicable sources and attributions.
 
 > MIT covers owner-controlled original Python and Lean code, including proofs and tests. CC BY 4.0 covers owner-controlled original research prose and explanatory figures. Datasets, machine-generated results, historical study archives, pinned external sources, quotations and third-party material are outside these grants. The UK DSIT records carry the Open Government Licence v3.0 attribution. Preserve the applicable source notices.
 
-Link the [approved scope notice](https://github.com/eidolon1222/competition-and-purpose/blob/2e53853f7d952c75e938befcf45d3539be371937/LICENSE) and [third-party attributions](https://github.com/eidolon1222/competition-and-purpose/blob/2e53853f7d952c75e938befcf45d3539be371937/THIRD_PARTY_NOTICES.md) in the deposit. Zenodo supports mixed licenses and a custom title, description and link. Its GitHub import can fall back to a default license. Check the mapped rights for this mixed collection. Where the import cannot express them, use a manual software deposit with the rights description above and the applicable licenses. [Zenodo mixed-license guidance](https://help.zenodo.org/docs/deposit/describe-records/licenses/) · [GitHub import license precedence](https://support.zenodo.org/help/en-gb/24-github-integration/149-how-to-specify-a-license-for-a-software-record-on-github)
-
-An authorized Zenodo account can open the GitHub integration, choose **Sync now** and enable this exact repository for release import. For a manual deposit, use the same tagged source from an authorized cloud workspace and check for an existing record first. Verify the record's creator, version, rights, release tag and archive status, then resolve the **version DOI**. A concept DOI identifies the group of versions. A Zenodo record and its version DOI are pending verification. [Enable the repository](https://help.zenodo.org/docs/vcs/enable-repository/) · [Archive a release](https://help.zenodo.org/docs/vcs/archive-software/vcs-upload/) · [DOI versioning](https://support.zenodo.org/help/en-gb/1-upload-deposit/97-what-is-doi-versioning)
+The [original Zenodo deposit guidance](https://github.com/eidolon1222/competition-and-purpose/blob/1523625ce9c85c31e0735babafa1e8ebd6fb4bf0/docs/publication/release.md#archive-metadata-and-account-action) is preserved as an optional reference.
 
 ## Repository discovery fields
 
