@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Separate unaffordable tender from buyer refusal at cash 1](204-next-research-step.md).
+**Latest:** [Find the cash-one exit fee that changes material waiting](205-next-research-step.md).
+
+**Completed matched cash-one refusal:** [CP205: willingness versus the exit fee](../docs/cash-one-refusal.md) executes [the CP204 continuation](204-next-research-step.md).
 
 **Completed continuous grant probability:** [CP204: exact cash-grant probability line](../docs/grant-probability-line.md) executes [the CP203 continuation](203-next-research-step.md).
 

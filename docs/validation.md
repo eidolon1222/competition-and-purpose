@@ -2009,3 +2009,15 @@ calls; total counted work 1,458,385. Ten focused Python and
 eight standalone Lean 4.19.0 declarations passed. The archive
 registry, full Lean check and three Python shards retain all
 historical checks. [Findings and scope](grant-probability-line.md).
+
+## CP205: matched buyer refusal at spendable cash one (12 December 2026)
+
+[Registration](../configs/cash-one-refusal.json) compares open fee 0,
+explicitly dry fee 0 and explicitly dry fee 1/6 with spendable cash
+matched. All 44 B1 classes have equal complete scores in the first
+two laws, but different physical verification and sometimes kit
+events. The fee changes all 44 vectors; both exact continuous
+methods agree on changed-law L and H3 certificates. Native calls
+4,256 inherited, 1,456,847 counted operations. All ten focused
+Python and eight standalone Lean 4.19.0 checks passed. No empirical
+claim. [Worked threshold and limitations](cash-one-refusal.md).

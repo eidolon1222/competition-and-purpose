@@ -1919,5 +1919,16 @@
     "sha256": "d9190ade1b09dddc91e0c9b6662d7e9429d27267499fe564268c50c40851916c",
     "theorems": 8,
     "title": "grant-probability-line"
+  },
+  {
+    "archive": "competition-purpose-cp205-cash-one-refusal.zip",
+    "bytes": 24940,
+    "lean_audit": "CashOneRefusalAudit",
+    "lean_source": "CashOneRefusal",
+    "prompt_member": "prompts/205-next-research-step.md",
+    "run": "205",
+    "sha256": "e7365f35f4ba848652142b1bdf186028c38801b779b26c41e5f655c2dc86eb98",
+    "theorems": 8,
+    "title": "cash-one-refusal"
   }
 ]
