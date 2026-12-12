@@ -1,0 +1,88 @@
+{
+  "domain": {
+    "c": [
+      0,
+      1
+    ],
+    "discount": "3/4",
+    "fee": [
+      "0",
+      "1"
+    ],
+    "funding": [
+      "0",
+      "1"
+    ],
+    "low_profiles": 8,
+    "named_awards": 69,
+    "owner_payout": "4/5",
+    "profiles": 45,
+    "terminal_retained_cash": "1/4",
+    "w": [
+      0,
+      3
+    ]
+  },
+  "limits": {
+    "canonical_ops": 1100000,
+    "combined_explicit_operations": 2000000,
+    "cut_pair_candidates": 20000,
+    "independent_ops": 900000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "registered_strata": 95,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "method": "Recover all CP197 95 strata, their coupled-selector support and affine-hull equality. Freeze all registered H3 menus and actual lowest-price named award probabilities; compose stage score with one 3/4 discount of the attained value per public history. Preflight unordered signed-deviation lines per arm, unique clipped cuts/intersections and exact lower-dimensional contacts before drawing any support conclusion. Prefer exact all-vertex fixed-unilateral-witness certification for each excluded profile and all-vertex losses for each supported profile; preserve off-support sign reversals. Treat fee rays and p=0/1 slots separately. If a tight positive certificate is unavailable, clip scoped inequalities only if the runtime and archival bounds permit, otherwise record unresolved strata and witnesses rather than infer uniqueness. Independently validate canonical affine coefficients on every hull, complete named lotteries, payoff/profit controls, and proofs.",
+  "objection": "Old fixed-fee or funding-edge robustness does not rule out a competing profile or pure-support gap in the interior. An affine payoff averaged across incompatible selector assignments or evaluated only at representative points is not a certificate. Boundary ties must survive; a weakly improving deviation is not exclusion.",
+  "parent": "bfb0ff26c3667891a3f092712f46312a28448481",
+  "parent_tree": "a2af98a7ba247b8fde10454e55d3935b7dffa3c3",
+  "pinned": {
+    "187": {
+      "archive": "competition-purpose-cp187-continuous-middle-seller-voluntary-entry.zip",
+      "members": {
+        "POLYGON-187.json": "f71590fda9ecae7a55ca38c95d4b5ea6ae2db6b4fd44b56e499b016778c48ba6",
+        "TRACE-187.json": "39d0ad205dfc8c4bd3efae0902d8e1deb9b787377e719fc93a34a2e7cd342859"
+      },
+      "sha256": "950439276ff0dc574ba5bbc58d8e82811fa3a79c6658efd5552a0f2e0d816092"
+    },
+    "194": {
+      "archive": "competition-purpose-cp194-symmetric-early-price-support.zip",
+      "members": {
+        "OUTCOMES-194.json": "2ba9c70813af3218966a33ed608f8c7ae731f0b9a43690b2bf2a21841ab9434b"
+      },
+      "sha256": "ce24f4669f07033297e5ca8c98511689c55d12e1279d5b273d1cae0626ffed29"
+    },
+    "195": {
+      "archive": "competition-purpose-cp195-continuous-dry-fee-edge.zip",
+      "members": {
+        "MODEL-195.json": "abc735e36c812e4e7abcf838af5c6dc53be1f29e0562b8a452e60efbb18d081f"
+      },
+      "sha256": "8f405daafd45a42abecb1a17d7f4daa115c8c41fe12bc26929770ba3f86e4eeb"
+    },
+    "196": {
+      "archive": "competition-purpose-cp196-continuous-fixed-fee-funding.zip",
+      "members": {
+        "MODEL-196.json": "8ce544d4a5988578210f2a5c1867d242615303860932830dfc21a340ec745090"
+      },
+      "sha256": "44ea6785cffb6188cf2e13686fbb0b66e464137f7ba3519b0ebdb8c74fa4e561"
+    },
+    "197": {
+      "archive": "competition-purpose-cp197-joint-fee-funding-arrangement.zip",
+      "members": {
+        "MODEL-197.json": "1710fe39c4d95c6ca69a8ab2b7ffcd535f57491728bcb13da0fa8f4d05f7cb05",
+        "PREFLIGHT-197.json": "7b687a5ebfce421bd8ae4ebcbe82d430c90604285dd0ed256121aac0b63de042",
+        "REGISTRATION-197.json": "0c02d9850932a6bbceb0c0120a5439e4969fc8a5a9a5deeef241e0481d9b15e1",
+        "REPORT-197.json": "d7b5f050a28243bf9aa4d7886ac54466f9d9bf64f08db611b13e6ee2c9157b99",
+        "geometry197.py": "229fd74de83353ce39f7a7e016ad4a18341a3258741d98648ef1d1e643040df8",
+        "model197.py": "a2d3e3449ba6dec9080cd31d072a860e19aa761242ef7093efb040b760e955b6",
+        "oracle197.py": "7867fcbf0bd915335ce16036c0e5ce0f0897105e9cbd091f893fb4f69b5d9701",
+        "review197.py": "eea0bc5f59864b7bb0eda9625b16664e6b36b129bbbf2ff23ac21e3eb9415a03"
+      },
+      "sha256": "432fa25db87fba7a1654fbc0f784e5245939eefcd6377d307257f01909b94458"
+    }
+  },
+  "question": "Can changing funding and exit fees jointly change the pure initial price equilibrium, rather than only the already-observed continuation decisions and off-equilibrium price rankings?",
+  "study": 198
+}

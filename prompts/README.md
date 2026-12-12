@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Close H3 best responses on the certified two-parameter arrangement](197-next-research-step.md).
+**Latest:** [Let the later funding probability respond to a paid early receipt](198-next-research-step.md).
+
+**Completed joint early-price support:** [CP198: strict pure H3 price 3 on the full square](../docs/joint-fee-funding-early-prices.md) executes [the CP197 continuation](197-next-research-step.md).
 
 **Completed joint fee/funding arrangement:** [CP197: wait or retire on the full square](../docs/joint-fee-funding-arrangement.md) executes [the CP196 continuation](196-next-research-step.md).
 

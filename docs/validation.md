@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP198: joint fee/funding early prices (12 December 2026)
+
+[Registration](../configs/joint-fee-funding-early-prices.json) pins
+CP197's exact hulls and all named receipt weights. Two methods
+match 104,220 vertex payoff coordinates, the 176 strict exclusion
+witnesses and the seven off-equilibrium cut cells. Ten focused
+Python and eight scoped audited Lean 4.19.0 checks reproduce the
+[closed-square pure result](joint-fee-funding-early-prices.md).
+Run `python3 studies/verify.py python --archive-shard recent` and
+`python3 studies/verify.py lean`. The two methods count 1,595,045
+operations, no new ledger booking, and no new empirical evidence.
+
 ## CP197: joint fee/funding wait-or-retire arrangement (12 December 2026)
 
 [Registration](../configs/joint-fee-funding-arrangement.json) bounds the

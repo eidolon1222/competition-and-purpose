@@ -1842,5 +1842,16 @@
     "sha256": "432fa25db87fba7a1654fbc0f784e5245939eefcd6377d307257f01909b94458",
     "theorems": 8,
     "title": "joint-fee-funding-arrangement"
+  },
+  {
+    "archive": "competition-purpose-cp198-joint-fee-funding-early-prices.zip",
+    "bytes": 47343,
+    "lean_audit": "JointFeeFundingEarlyAudit",
+    "lean_source": "JointFeeFundingEarly",
+    "prompt_member": "prompts/198-next-research-step.md",
+    "run": "198",
+    "sha256": "38ceb754fca4a590f52569f24e85367e608bc9678f00798a1c31d28e14966dad",
+    "theorems": 8,
+    "title": "joint-fee-funding-early-prices"
   }
 ]
