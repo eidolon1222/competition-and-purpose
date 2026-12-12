@@ -64,7 +64,7 @@ python -m unittest discover -s tests -p test_numbered_h3_intake.py -v
 timeout 810s python -B -m studies.verify_numbered_h3 "$NUMBERED"
 ```
 
-[Next: relax the fixed floor quote](../prompts/post-h3-strategy-intake.md).
+[Historical CP161 handoff to relax the fixed floor quote](../prompts/post-h3-strategy-intake.md). [Current task](../prompts/README.md).
 
 [158]: https://github.com/eidolon1222/competition-and-purpose/blob/325198b817cfe7a2f37a91ef3925a89e806a98de/docs/h3-bid-or-wait.md
 [159]: https://github.com/eidolon1222/competition-and-purpose/blob/325198b817cfe7a2f37a91ef3925a89e806a98de/docs/h3-kit-at-risk.md

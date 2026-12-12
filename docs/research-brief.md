@@ -50,6 +50,12 @@ python -m studies.verify_pre_award_equipment --check studies/pre-award-equipment
 
 The standard-library command runs offline. It rebuilds the decision graph, solves the finite optimization with rational and scaled-integer methods, and compares the entire result with the frozen JSON. Success prints `EQUIPMENT_RESULT` followed by JSON for 64 cells, 736 decision states and 29,359 counted calls. The hosted command has an 810-second limit. The seven local Lean statements require Lean 4.19.0 and cover funding and settlement arithmetic. The infinite-horizon probability argument is handwritten. [Verification commands and evidence](validation.md#publication-verification) · [Citation and release notes](publication/release.md)
 
-## The next question
+## How an exit fee can change a funded auction
+
+In the [post-release no-credit comparison](current-results.md#who-stays-for-the-next-order), a seller can leave today or wait for an order that has a 75% chance of funding. A fee applies only if the order falls through and the seller then retires. After seller f3 wins the earlier order and faces no intermediate charge, with both incumbents retiring, it waits at fee 0, ties at 1/6 and leaves at 1/4. Its absence lets the remaining bidder sell for 4 instead of facing a tie at 3. The [worked calculation](current-results.md#a-fee-on-a-day-without-an-order) explains the owner payouts and the discount. These are conditional model units.
+
+[Next no-credit question](../prompts/README.md) — would seller f2 still offer the extra before it knows which seller will win or whether the later order will exist?
+
+## The separate equipment-credit question
 
 Will an optimizing fresh rival choose to enter, apply for a kit and bid low often enough to force the original seller to miss payments? Answering requires feasible deviations at the same public history, including who owes the bank, who can still apply and which rival can afford to return. The later no-credit studies establish how changing a named payee can change waiting and bidding. Their financing rules and payout objectives differ from those in the equipment experiment. [Strategic continuation](../prompts/post-pre-award-equipment.md) · [Detailed research record](current-results.md)

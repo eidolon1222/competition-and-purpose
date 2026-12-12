@@ -507,3 +507,27 @@ original checkout. Previous workflow jobs and locks remain intact. See
 python -m unittest discover -s tests -p test_numbered_h3_intake.py -v
 timeout 810s python -B -m studies.verify_numbered_h3 "$NUMBERED"
 ```
+
+## No-credit intake through CP179
+
+**12 December 2026, post-release.** The [intake implementation](https://github.com/eidolon1222/competition-and-purpose/commit/efbc9b5812809ba0bcbed8f3fc008c7e7f5f78a8) extends main at `8784af4cdfa2d2934f613070b2c97821b81d469a`. The [lock](../studies/numbered-exit-lock.json) checks CP179 commit `7b143b4bb3e93804f3d8cdbdb389ef1aced7a0cf`, tree `33cf483f72511e6a97a4312cdb55393aaf2112bb`, the native verifier, registry and 18 ordered records. The 132 inherited entries must reproduce the unchanged CP161 registry digest. Supply a separate clean checkout at that exact commit, including the predecessor ZIPs. For example, from a full clone with that commit available, use `git worktree add --detach ../numbered 7b143b4bb3e93804f3d8cdbdb389ef1aced7a0cf`.
+
+**Executed in the cloud workspace** with Python 3.12.16 and Lean 4.19.0. The main-based tests and intake ran from the repository root.
+
+```sh
+python -m unittest discover -s tests -p test_numbered_exit_intake.py -v
+python -m unittest discover -s tests -v
+timeout 810s python -B -m studies.verify_numbered_exit ../numbered
+```
+
+All seven intake controls and all 212 tests passed. The intake matched all 150 manifest entries, replayed CP162–179 with 132 focused tests and audited 144 local declarations. It rechecked the source after execution. Separate source commands also passed from the CP179 checkout.
+
+```sh
+python -B studies/verify.py manifest
+timeout 810s python3 -B studies/verify.py python --archive-shard recent
+timeout 810s python3 -B studies/verify.py lean
+```
+
+The recent partition has 19 archives including CP161. The Lean run covers all 150 packages, including the 18 in this intake. Counts overlap. The native audit rejects proof holes, nonstandard axioms and mismatched declaration sets. It covers specified arithmetic and local rules. The Python replays compare receipts, oracle outputs, support and exact ties. CP173 is a census. CP174 independently compares all 35,892 named settlements. CP179 checks 24 laws, 328 fee samples and 2,031 funding classifications. [Interpretation and worked comparison](current-results.md#who-stays-for-the-next-order)
+
+**Prior hosted evidence.** The [five source jobs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48902378802) passed on CP179 and the [eight starting-main jobs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48906415597) passed on 8784af4. The integration adds a ninth job. Its PR and resulting main checks have separate run records. No release metadata is changed.

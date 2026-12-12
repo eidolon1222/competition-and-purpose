@@ -1,0 +1,210 @@
+{
+  "archive_rows": [
+    {
+      "archive": "competition-purpose-cp162-h3-held-fresh-quote.zip",
+      "bytes": 39218,
+      "lean_audit": "HeldH3QuoteAudit",
+      "lean_source": "HeldH3Quote",
+      "prompt_member": "prompts/162-next-research-step.md",
+      "run": "162",
+      "sha256": "ef65d1a4fc16558064b342a248ae127953f82effafa824df580c451635bb982e",
+      "theorems": 9,
+      "title": "held-fresh-h3-floor-versus-premium"
+    },
+    {
+      "archive": "competition-purpose-cp163-h5-held-fresh-quote.zip",
+      "bytes": 42876,
+      "lean_audit": "HeldH5QuoteAudit",
+      "lean_source": "HeldH5Quote",
+      "prompt_member": "prompts/163-next-research-step.md",
+      "run": "163",
+      "sha256": "ffe201fe2096d7f6a475d5b7832d63d37eff8f7dab2dd50f6a055ae4ef02eeda",
+      "theorems": 7,
+      "title": "held-fresh-final-h5-floor-versus-premium"
+    },
+    {
+      "archive": "competition-purpose-cp164-early-late-quote-interaction.zip",
+      "bytes": 49588,
+      "lean_audit": "QuoteInteractionAudit",
+      "lean_source": "QuoteInteraction",
+      "prompt_member": "prompts/164-next-research-step.md",
+      "run": "164",
+      "sha256": "aca584526de83248ec6912bafcefc57a0cee5228efe3e6bb16d9f4db3667deca",
+      "theorems": 8,
+      "title": "early-by-late-held-price-interaction"
+    },
+    {
+      "archive": "competition-purpose-cp165-h5-funding-probability.zip",
+      "bytes": 55273,
+      "lean_audit": "DemandOddsAudit",
+      "lean_source": "DemandOdds",
+      "prompt_member": "prompts/165-next-research-step.md",
+      "run": "165",
+      "sha256": "66d204f16bd46f347fe0a37f3c6e0f4e9a327ddcd597e1d10a19cbe64870ac3b",
+      "theorems": 8,
+      "title": "pre-demand-waiting-probability-sensitivity"
+    },
+    {
+      "archive": "competition-purpose-cp166-local-funding-cutoffs.zip",
+      "bytes": 22700,
+      "lean_audit": "LocalWaitCutoffsAudit",
+      "lean_source": "LocalWaitCutoffs",
+      "prompt_member": "prompts/166-next-research-step.md",
+      "run": "166",
+      "sha256": "1f83d712bd5a9e66e685300d3ab93bc01edc9398f1be1f33d3282f2ea4c3a832",
+      "theorems": 8,
+      "title": "exact-local-pre-demand-wait-cutoffs"
+    },
+    {
+      "archive": "competition-purpose-cp167-early-support-funding-intervals.zip",
+      "bytes": 39006,
+      "lean_audit": "EarlyFundingSupportAudit",
+      "lean_source": "EarlyFundingSupport",
+      "prompt_member": "prompts/167-next-research-step.md",
+      "run": "167",
+      "sha256": "1db1df897f186368e2830a1304fc785aca67f34df4a2d48ab3afab2328ace7ea",
+      "theorems": 8,
+      "title": "exact-early-support-between-final-funding-probes"
+    },
+    {
+      "archive": "competition-purpose-cp168-final-fresh-bid-response.zip",
+      "bytes": 43824,
+      "lean_audit": "FreshTerminalResponseAudit",
+      "lean_source": "FreshTerminalResponse",
+      "prompt_member": "prompts/168-next-research-step.md",
+      "run": "168",
+      "sha256": "645262b8ee6cde3d86a5e4351634814458e292d6bb08ce5476cf7dc21ce3939e",
+      "theorems": 8,
+      "title": "endogenous-final-fresh-terminal-bid"
+    },
+    {
+      "archive": "competition-purpose-cp169-response-aware-waiting.zip",
+      "bytes": 31734,
+      "lean_audit": "ResponseAwareWaitAudit",
+      "lean_source": "ResponseAwareWait",
+      "prompt_member": "prompts/169-next-research-step.md",
+      "run": "169",
+      "sha256": "b85f023bd516df9c9fd461c2c0672df402c6daa08770617862c8dc166bdff5a0",
+      "theorems": 8,
+      "title": "endogenous-final-rival-local-waiting"
+    },
+    {
+      "archive": "competition-purpose-cp170-terminal-retained-cash.zip",
+      "bytes": 41067,
+      "lean_audit": "TerminalCashSensitivityAudit",
+      "lean_source": "TerminalCashSensitivity",
+      "prompt_member": "prompts/170-next-research-step.md",
+      "run": "170",
+      "sha256": "668a3900c0d035f1cbca62081a41bae2f1364a53c724ef426087ccad6d7d9bec",
+      "theorems": 8,
+      "title": "symmetric-terminal-retained-cash-sensitivity"
+    },
+    {
+      "archive": "competition-purpose-cp171-voluntary-dry-retirement.zip",
+      "bytes": 39596,
+      "lean_audit": "VoluntaryDryRetirementAudit",
+      "lean_source": "VoluntaryDryRetirement",
+      "prompt_member": "prompts/171-next-research-step.md",
+      "run": "171",
+      "sha256": "b34f95c465d8d3fc6cdc78b127459e3d0e3a978a7cdfd022a3a9f72d58e851e0",
+      "theorems": 8,
+      "title": "voluntary-fresh-dry-retirement"
+    },
+    {
+      "archive": "competition-purpose-cp172-named-payee-wallets.zip",
+      "bytes": 35981,
+      "lean_audit": "PaidRecipientWalletAudit",
+      "lean_source": "PaidRecipientWallet",
+      "prompt_member": "prompts/172-next-research-step.md",
+      "run": "172",
+      "sha256": "201eea6193ccaf532433770836e8b0d73870bede213dbc244a9372c939202ae1",
+      "theorems": 8,
+      "title": "named-paid-recipient-wallets"
+    },
+    {
+      "archive": "competition-purpose-cp173-fourth-funded-offer-census.zip",
+      "bytes": 21688,
+      "lean_audit": "FinalOfferPreflightAudit",
+      "lean_source": "FinalOfferPreflight",
+      "prompt_member": "prompts/173-next-research-step.md",
+      "run": "173",
+      "sha256": "8f85708ac40a6f1daa9c89818be5979f3f45bb4b60fb3b594742521bd4d91600",
+      "theorems": 8,
+      "title": "fourth-funded-offer-preflight"
+    },
+    {
+      "archive": "competition-purpose-cp174-fourth-funded-settlement.zip",
+      "bytes": 48366,
+      "lean_audit": "SettledFourthOfferAudit",
+      "lean_source": "SettledFourthOffer",
+      "prompt_member": "prompts/174-next-research-step.md",
+      "run": "174",
+      "sha256": "7e817035c6b24b1c99ad8378315865fe118f8544c10a438b83b927de5f753370",
+      "theorems": 8,
+      "title": "verified-fourth-seller-final-response"
+    },
+    {
+      "archive": "competition-purpose-cp175-earlier-third-seller-exit.zip",
+      "bytes": 49840,
+      "lean_audit": "EarlierThirdExitAudit",
+      "lean_source": "EarlierThirdExit",
+      "prompt_member": "prompts/175-next-research-step.md",
+      "run": "175",
+      "sha256": "d8ded432b28d1934e3165a8a74b74169e087758988ad278638e0a8a0d8937a6a",
+      "theorems": 8,
+      "title": "earlier-third-seller-exit"
+    },
+    {
+      "archive": "competition-purpose-cp176-dry-third-seller-retirement.zip",
+      "bytes": 44721,
+      "lean_audit": "DryThirdRetirementAudit",
+      "lean_source": "DryThirdRetirement",
+      "prompt_member": "prompts/176-next-research-step.md",
+      "run": "176",
+      "sha256": "2e2603b16690809d235317ef1b2c95e9ed199f12187413540610eed0f2d1fa4f",
+      "theorems": 8,
+      "title": "dry-third-seller-retirement"
+    },
+    {
+      "archive": "competition-purpose-cp177-common-dry-exit-cost.zip",
+      "bytes": 50037,
+      "lean_audit": "CommonDryExitCostAudit",
+      "lean_source": "CommonDryExitCost",
+      "prompt_member": "prompts/177-next-research-step.md",
+      "run": "177",
+      "sha256": "249a818fa5120228c6a52b9e062c093f64e10a2d6cf8875da379bab6079a0943",
+      "theorems": 8,
+      "title": "common-dry-exit-cost"
+    },
+    {
+      "archive": "competition-purpose-cp178-quarter-unit-exit-cost.zip",
+      "bytes": 42764,
+      "lean_audit": "QuarterDryExitAudit",
+      "lean_source": "QuarterDryExit",
+      "prompt_member": "prompts/178-next-research-step.md",
+      "run": "178",
+      "sha256": "356a6813d107ad67a8c35400427ae4a3a78cd8a618a5b825f1488168bd9109c8",
+      "theorems": 8,
+      "title": "quarter-unit-dry-exit-cost"
+    },
+    {
+      "archive": "competition-purpose-cp179-joint-fee-funding-boundaries.zip",
+      "bytes": 25667,
+      "lean_audit": "JointFeeFundingAudit",
+      "lean_source": "JointFeeFunding",
+      "prompt_member": "prompts/179-next-research-step.md",
+      "run": "179",
+      "sha256": "7b06dfdd7e062202c28651074503f11203591e1a32ff77abda2589744c5858ee",
+      "theorems": 8,
+      "title": "joint-fee-funding-boundaries"
+    }
+  ],
+  "predecessor_commit": "325198b817cfe7a2f37a91ef3925a89e806a98de",
+  "predecessor_prefix_count": 132,
+  "schema": 1,
+  "source_commit": "7b143b4bb3e93804f3d8cdbdb389ef1aced7a0cf",
+  "source_registry_count": 150,
+  "source_registry_sha256": "dc145024468fbc3c71da67ae51ef42ae692e83a6c515e69ae03cee982b085010",
+  "source_tree": "33cf483f72511e6a97a4312cdb55393aaf2112bb",
+  "source_verifier_sha256": "a1bf48c730423394b00e48ee817c780d3669627fe13049604ad378504261df93"
+}

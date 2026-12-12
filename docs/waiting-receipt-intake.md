@@ -70,7 +70,7 @@ python -m unittest discover -s tests -p test_numbered_waiting_intake.py -v
 timeout 810s python -B -m studies.verify_numbered_waiting "$NUMBERED"
 ```
 
-[Next: test a genuine H3 deviation](../prompts/post-waiting-receipt-intake.md).
+[Historical CP157 handoff to test a genuine H3 deviation](../prompts/post-waiting-receipt-intake.md). [Current task](../prompts/README.md).
 
 [154]: https://github.com/eidolon1222/competition-and-purpose/blob/c69b7995f5ce55e3ea540d17b5d8561dea905a57/docs/shared-h5-award.md
 [155]: https://github.com/eidolon1222/competition-and-purpose/blob/c69b7995f5ce55e3ea540d17b5d8561dea905a57/docs/pre-demand-waiting.md

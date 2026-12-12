@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**GitHub publication complete.** Work maintains the [v0.2.0 release and citation handoff](publication-continuation.md). Dot owns the [numbered continuation at CP169](https://github.com/eidolon1222/competition-and-purpose/blob/234968006b2ca0988fdac590841549faca4cfbdb/prompts/169-next-research-step.md).
+**Current no-credit task.** [Check f2’s early choice against the complete CP179 continuations](post-cp179-intake.md). Dot owns the [numbered continuation](https://github.com/eidolon1222/competition-and-purpose/blob/7b143b4bb3e93804f3d8cdbdb389ef1aced7a0cf/prompts/179-next-research-step.md). Work owns the main-side review. Check for a completed result before starting.
+
+**GitHub publication complete.** The [v0.2.0 handoff](publication-continuation.md) is a publication snapshot.
 
 **Open equipment-credit research question.** [Can optimizing rivals force a long enough run of missed payments?](post-pre-award-equipment.md) The [completed equipment-credit study](../docs/pre-award-equipment-credit.md) executes the [pre-award kit registration](../docs/pre-award-equipment-credit-registration.md). It supersedes the [earlier task](post-funded-input-credit.md).
 
