@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP196: continuous fixed-fee funding (12 December 2026)
+
+[Registration](../configs/continuous-fixed-fee-funding.json) pins the
+immutable settlement projection and holds the fee at 1/6. Two
+methods match 3,624 affine intermediate gains and 21,600 directed
+early comparisons across 15 strata and four arms. Exact CP187,
+CP193, CP194 and CP195 controls, ten focused Python checks, and
+eight Lean 4.19.0 declarations verify the stated [scope](continuous-fixed-fee-funding.md).
+Reproduce with `python3 studies/verify.py python --archive-shard recent`
+and `python3 studies/verify.py lean`. The report records 861,439
+counted operations, no new booking, and no new empirical evidence.
+
 ## CP195: continuous dry fee edge (12 December 2026)
 
 - [CP195](continuous-dry-fee-edge.md) reproduces exact H5 cuts,

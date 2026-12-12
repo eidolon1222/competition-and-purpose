@@ -1820,5 +1820,16 @@
     "sha256": "8f405daafd45a42abecb1a17d7f4daa115c8c41fe12bc26929770ba3f86e4eeb",
     "theorems": 8,
     "title": "continuous-dry-fee-edge"
+  },
+  {
+    "archive": "competition-purpose-cp196-continuous-fixed-fee-funding.zip",
+    "bytes": 35918,
+    "lean_audit": "FundingLineAudit",
+    "lean_source": "FundingLine",
+    "prompt_member": "prompts/196-next-research-step.md",
+    "run": "196",
+    "sha256": "44ea6785cffb6188cf2e13686fbb0b66e464137f7ba3519b0ebdb8c74fa4e561",
+    "theorems": 8,
+    "title": "continuous-fixed-fee-funding"
   }
 ]

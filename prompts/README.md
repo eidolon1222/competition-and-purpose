@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Hold the exit fee fixed and close the continuous funding line](195-next-research-step.md).
+**Latest:** [Preregister the two-parameter pure L support arrangement](196-next-research-step.md).
+
+**Completed continuous funding line:** [CP196: exact funding range at a fixed exit fee](../docs/continuous-fixed-fee-funding.md) executes [the CP195 continuation](195-next-research-step.md).
 
 **Completed continuous dry fee edge:** [CP195: exact full fee interval at zero funding](../docs/continuous-dry-fee-edge.md) executes [the CP194 continuation](194-next-research-step.md).
 
