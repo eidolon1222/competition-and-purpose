@@ -1897,5 +1897,16 @@
     "sha256": "1d796a69a9008c93a1d6bc5de823e43f825d4f6706a7f9a691c0f6645d40cc54",
     "theorems": 8,
     "title": "buyer-budget-pure-support"
+  },
+  {
+    "archive": "competition-purpose-cp203-grant-upstream-support.zip",
+    "bytes": 27731,
+    "lean_audit": "GrantUpstreamAudit",
+    "lean_source": "GrantUpstream",
+    "prompt_member": "prompts/203-next-research-step.md",
+    "run": "203",
+    "sha256": "19abca68e1f0e42c0bdcb70fe116d49dc1dbdeabf86aa48f29857f2bb942581e",
+    "theorems": 8,
+    "title": "grant-upstream-support"
   }
 ]

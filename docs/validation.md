@@ -1981,3 +1981,17 @@ Reproduce via `python3 studies/verify.py python --archive-shard recent`
 and `python3 studies/verify.py lean`. The two historical Python
 shards, DfE projection, and core gates are unchanged. See
 [the worked comparison and limitations](buyer-budget-pure-support.md).
+
+## CP203: cash-carry grant lottery at H3 and L (12 December 2026)
+
+[Registration](../configs/grant-upstream-support.json) fixes weights
+0 and 3, charge 1, fee 1/6 on dry H5, active tender at B>0 and odds
+0, 1/2 and 1. Independent exact-rational solvers agree on the complete
+L support (414 subgames) and all 270 H3 profile arms, with actual named
+lotteries and both physical grant branches. The 4,256 native calls
+are inherited from one pinned CP202 replay; combined work counts
+1,214,821 operations. Ten focused Python and eight audited Lean 4.19.0
+checks pass. No whole-game claim between probes and no empirical claim.
+The repository verifier retains all historical lanes and exact pins.
+See [worked calculations](grant-upstream-support.md) and the
+[executable replay archive](../studies/archives/competition-purpose-cp203-grant-upstream-support.zip).

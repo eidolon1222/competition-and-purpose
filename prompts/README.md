@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Re-solve waiting and early bidding with actual buyer cash](202-next-research-step.md).
+**Latest:** [Close the common grant probability line](203-next-research-step.md).
+
+**Completed grant-cash upstream probes:** [CP203: pure waiting and bidding under buyer grants](../docs/grant-upstream-support.md) executes [the CP202 continuation](202-next-research-step.md).
 
 **Completed pure H5 under cash limits:** [CP202: pure terminal support with buyer budgets](../docs/buyer-budget-pure-support.md) executes [the CP201 continuation](201-next-research-step.md).
 

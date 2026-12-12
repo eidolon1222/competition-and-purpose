@@ -1,0 +1,80 @@
+{
+  "cp202_support_sha256": "829169e00d11ac99df4797c751a9c5cd0887f36633c9577f0c8e3207839f5cff",
+  "domain": {
+    "charge": 1,
+    "discount": "3/4",
+    "dry_fee": "1/6",
+    "grants": [
+      0,
+      3
+    ],
+    "open_rule": "B > 0",
+    "p": [
+      "0",
+      "1/2",
+      "1"
+    ],
+    "prices": [
+      3,
+      4
+    ],
+    "w": [
+      0,
+      3
+    ]
+  },
+  "limits": {
+    "archive_bytes": 100000,
+    "combined_operations": 2000000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "unpacked_bytes": 1200000
+  },
+  "parent": "e74496c83d974e25ea4d750b8947a3756cb158ba",
+  "parent_tree": "fae08ac65e3c1de1253137bfd459979145cb1ccb",
+  "pinned": {
+    "188": {
+      "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+      "members": {
+        "RECONCILE-188.json": "18afd66f4d8aad19b48158664c8dc7af27cc8194716b4a546376dff3a40d453d"
+      },
+      "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d"
+    },
+    "190": {
+      "archive": "competition-purpose-cp190-terminal-replay-equivalence.zip",
+      "members": {
+        "NATIVE-190.json": "a903688bd144045751141a11ec58bd0d0f7ab0cd3244378e2e3ef2789005959b"
+      },
+      "sha256": "6f0d4dc2abe007f211e481765e4d79448c1686e0cfdd84ee3b2d9be5dda3df8e"
+    },
+    "199": {
+      "archive": "competition-purpose-cp199-receipt-conditioned-funding.zip",
+      "members": {
+        "MODEL-199.json": "9a89d0edc48c6b131b914d74e89f7868b3ae35b816eaf40864777f293eb8a4f6"
+      },
+      "sha256": "0ee17ca47bbff5a4b0140ef313a004b7f33edb494861695cdf17ca694a4d6bc5"
+    },
+    "200": {
+      "archive": "competition-purpose-cp200-buyer-reserve-funding.zip",
+      "members": {
+        "MODEL-200.json": "23eca3b424e4e7dbba15bdb0bdaec35284712e551304f6977f331086d3ce6580"
+      },
+      "sha256": "6771a7a7123ed478a8d66ef347048e1ebf06b9227fb4fc90e0136586c4c6ae45"
+    },
+    "202": {
+      "archive": "competition-purpose-cp202-buyer-budget-pure-support.zip",
+      "members": {
+        "MODEL-202.json": "70cb384195d17a32f2d8e3e41b87972eecc0eefc01d6c4647a5e5e67cfb7379b",
+        "REGISTRATION-202.json": "ba766776b10b73dd3d5833d2d1e74ac744b82dfb4838cbf07f8908f44935910a",
+        "REGISTRATION-202.md": "03932b444ea29410c227dfb6531f8e010b0b0510750de4d968b508209f7c0686",
+        "REPORT-202.json": "15ca6b613a4a74d46efbbf518e371133de6a2a5cf088c673390edf8c92420b4d",
+        "oracle202.py": "8d49bea2d11a06b006091d6ba26063cab39ff0aaa2fbbb9a686206f18fb7754e",
+        "review202.py": "4a9b7aeb50219868f5487a09b02588b6e0f54786e9c34309f5313bd5b9102568",
+        "solve202.py": "abb5e6163cab03b824919de68174e49bd633e1aba655ed957b73f3cf620380bc"
+      },
+      "sha256": "1d796a69a9008c93a1d6bc5de823e43f825d4f6706a7f9a691c0f6645d40cc54"
+    }
+  },
+  "registration_sha256": "ae11365bc2721c9791d1d945d8d987f575c87c6aaa0fee159ba28b618da1d77b",
+  "study": 203
+}
