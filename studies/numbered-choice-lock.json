@@ -1,0 +1,23 @@
+{
+  "archive_rows": [
+    {
+      "archive": "competition-purpose-cp180-preaward-paid-extra.zip",
+      "bytes": 27872,
+      "lean_audit": "AnteAwardExtraAudit",
+      "lean_source": "AnteAwardExtra",
+      "prompt_member": "prompts/180-next-research-step.md",
+      "run": "180",
+      "sha256": "968022b27fe189c17760d9da852e57615938fcb7d9ed55ffc67eb30bc6cac6fd",
+      "theorems": 8,
+      "title": "preaward-paid-extra"
+    }
+  ],
+  "predecessor_commit": "7b143b4bb3e93804f3d8cdbdb389ef1aced7a0cf",
+  "predecessor_prefix_count": 150,
+  "schema": 1,
+  "source_commit": "4e3459b0d2e890e3416fc121bbf4556171623550",
+  "source_registry_count": 151,
+  "source_registry_sha256": "34f17be41f2c5add92b37ae51d07149167c38f7b19480507e88962be8270903b",
+  "source_tree": "c20521454b6d26e7f69461e6a8bee645139e2456",
+  "source_verifier_sha256": "89616e425a237364c19a7b05d9ba47f6e215bb00c082082b66a4bff629f52835"
+}
