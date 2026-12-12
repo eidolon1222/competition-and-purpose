@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test whether noisy early notice reproduces exact grant disclosure](208-next-research-step.md).
+**Latest:** [Find exact notice accuracy thresholds at fixed grant odds](209-next-research-step.md).
+
+**Completed noisy early funding notice:** [CP209: grant notices versus an uninformative public coin](../docs/noisy-funding-notice.md) executes [the CP208 continuation](208-next-research-step.md).
 
 **Completed matched grant disclosure:** [CP208: the same grant, with different information timing](../docs/grant-disclosure.md) executes [the CP207 continuation](207-next-research-step.md).
 

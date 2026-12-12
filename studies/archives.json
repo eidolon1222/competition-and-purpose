@@ -1963,5 +1963,16 @@
     "sha256": "de7d88a9e58e063ad9e032111aa7d54460c2ff564aa6a1c185aac087f39b721a",
     "theorems": 8,
     "title": "grant-disclosure"
+  },
+  {
+    "archive": "competition-purpose-cp209-noisy-funding-notice.zip",
+    "bytes": 23164,
+    "lean_audit": "FundingNoticeAudit",
+    "lean_source": "FundingNotice",
+    "prompt_member": "prompts/209-next-research-step.md",
+    "run": "209",
+    "sha256": "ea5f372a07ebb30b450d6b7b421776ab60f79b02295fa0af21697c11acc47899",
+    "theorems": 8,
+    "title": "noisy-funding-notice"
   }
 ]

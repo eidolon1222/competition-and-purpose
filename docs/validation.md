@@ -2060,3 +2060,17 @@ exact finite computation; no empirical claim. See
 [paired results and limitations](grant-disclosure.md) and
 [replay archive](../studies/archives/competition-purpose-cp208-grant-disclosure.zip).
 The existing archive lanes and core checks are unchanged.
+
+## CP209: noisy common funding notice (12 December 2026)
+
+[Registration](../configs/noisy-funding-notice.json) keeps actual
+cash and the grant prior fixed at 17/24. Exact joint-mass and literal
+solvers agree across 966 L subgames, 360 H3 profile evaluations, and
+eight arms. Four CP208 endpoint arms match exactly. At 1/2 accuracy
+all conditional L scores match no notice, without discarding the
+public coin's extra attainable joint outcome. One inherited bank
+replay yields 4,256 native calls and 1,813,511 counted operations.
+Ten focused Python checks and eight standalone Lean 4.19.0
+checks pass. No empirical claim. See [results](noisy-funding-notice.md)
+and [archive](../studies/archives/competition-purpose-cp209-noisy-funding-notice.zip).
+Historical gates are unchanged.
