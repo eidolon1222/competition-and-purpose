@@ -2021,3 +2021,15 @@ methods agree on changed-law L and H3 certificates. Native calls
 4,256 inherited, 1,456,847 counted operations. All ten focused
 Python and eight standalone Lean 4.19.0 checks passed. No empirical
 claim. [Worked threshold and limitations](cash-one-refusal.md).
+
+## CP206: continuous dry cash-one fee at fixed grant odds (12 December 2026)
+
+[Registration](../configs/cash-one-fee-line.json) closes x in
+[0,1/6] at p=17/24. The exact methods agree on eight strata;
+118 named cash-one terminal profiles retain their support, and
+only the material L root at 1/14 occurs in the interior.
+Both CP205 laws at the fee endpoints reproduce exact earlier
+vectors and physical outcomes. Native calls 4,256 inherited,
+1,397,709 counted operations. Ten focused Python and eight
+Lean 4.19.0 checks passed. No joint parameter or empirical
+claim. [Worked case and result](cash-one-fee-line.md).

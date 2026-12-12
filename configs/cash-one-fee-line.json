@@ -1,0 +1,70 @@
+{
+  "cp205_changed_certificate_sha256": "2492267ce97540df22a8eb13d43670afef77e961013a70addc366e3e2f352231",
+  "domain": {
+    "charge": 1,
+    "discount": "3/4",
+    "grants": [
+      0,
+      3
+    ],
+    "p": "17/24",
+    "target_balance": 1,
+    "tender": "explicit dry at B=1",
+    "w": [
+      0,
+      3
+    ],
+    "x": [
+      "0",
+      "1/6"
+    ]
+  },
+  "limits": {
+    "archive_bytes": 100000,
+    "combined_operations": 2000000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "unpacked_bytes": 1200000
+  },
+  "parent": "408f5f69a16030d6838726359f78b8f7198f30dd",
+  "parent_tree": "2bee42c88c0be04adb73efc6d1d73b1cf4c93a09",
+  "pinned": {
+    "192": {
+      "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+      "members": {
+        "SUPPORT-192.json": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+      },
+      "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7"
+    },
+    "201": {
+      "archive": "competition-purpose-cp201-buyer-cash-carry.zip",
+      "members": {
+        "oracle201.py": "8b30484a11dbc4f7e43241fbdb50333639c82e84701f293d28c817b6a6a74e29"
+      },
+      "sha256": "716a64dccf075ffaacf29bbb23b669f6d455fee288da9f5e1c0fe7478d0f9f92"
+    },
+    "204": {
+      "archive": "competition-purpose-cp204-grant-probability-line.zip",
+      "members": {
+        "MODEL-204.json": "85f1713ddfb570b5e82dd437733f54d7e33e07a5c06002cabc14a5c7733c8ba6",
+        "REGISTRATION-204.json": "46f08e491d966d2228ed1668c4745743110add6086580a2001ba6e16ca528a10",
+        "REGISTRATION-204.md": "7b16c299b27c6bf7491553b94335a32cb06befe287fd98dc972f651bf6f54697",
+        "oracle204.py": "b22a222ac3a4ebdaab877c5e8ad259d577700117f1b3e0b296bb02d1c640d76a",
+        "physical204.py": "ece969fb6f4cbfeff9fb28ddb28fc79314e27669193402aef92aceb4a67fa655",
+        "review204.py": "64ed1ae561d08157352a1b7bf9d26bf538e227eae1e2dbfe358d948a267ca478",
+        "solve204.py": "c5faaf877d84f592838ab5f7db54b37fe90992b0ed88d45880f5b99b8fa5220c"
+      },
+      "sha256": "d9190ade1b09dddc91e0c9b6662d7e9429d27267499fe564268c50c40851916c"
+    },
+    "205": {
+      "archive": "competition-purpose-cp205-cash-one-refusal.zip",
+      "members": {
+        "MODEL-205.json": "8ba3cb3fd0342d3a86fd58dd39b27da3bd82953ed9efb95a7b7ad8bc2bc54982",
+        "REPORT-205.json": "071e93cfe77963ccdb0c3d671bb0c9b498c8f5548e0072a83569047fd4a7b83d"
+      },
+      "sha256": "e7365f35f4ba848652142b1bdf186028c38801b779b26c41e5f655c2dc86eb98"
+    }
+  },
+  "registration_sha256": "8388d56c052a23580db326b58417b2a8ca4ec1d88856b8265ba1ee9e3c0ce55d",
+  "study": 206
+}

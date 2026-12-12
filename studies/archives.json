@@ -1930,5 +1930,16 @@
     "sha256": "e7365f35f4ba848652142b1bdf186028c38801b779b26c41e5f655c2dc86eb98",
     "theorems": 8,
     "title": "cash-one-refusal"
+  },
+  {
+    "archive": "competition-purpose-cp206-cash-one-fee-line.zip",
+    "bytes": 26926,
+    "lean_audit": "CashOneFeeLineAudit",
+    "lean_source": "CashOneFeeLine",
+    "prompt_member": "prompts/206-next-research-step.md",
+    "run": "206",
+    "sha256": "d937578343aae5f3a230773e649476e9ed4ddefefd87b2b4c905c4b02dc381ce",
+    "theorems": 8,
+    "title": "cash-one-fee-line"
   }
 ]
