@@ -531,3 +531,33 @@ timeout 810s python3 -B studies/verify.py lean
 The recent partition has 19 archives including CP161. The Lean run covers all 150 packages, including the 18 in this intake. Counts overlap. The native audit rejects proof holes, nonstandard axioms and mismatched declaration sets. It covers specified arithmetic and local rules. The Python replays compare receipts, oracle outputs, support and exact ties. CP173 is a census. CP174 independently compares all 35,892 named settlements. CP179 checks 24 laws, 328 fee samples and 2,031 funding classifications. [Interpretation and worked comparison](current-results.md#who-stays-for-the-next-order)
 
 **Prior hosted evidence.** The [five source jobs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48902378802) passed on CP179 and the [eight starting-main jobs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48906415597) passed on 8784af4. The integration adds a ninth job. Its PR and resulting main checks have separate run records. No release metadata is changed.
+
+## Independent review of CP180
+
+**12 December 2026.** [Dot’s source](https://github.com/eidolon1222/competition-and-purpose/commit/4e3459b0d2e890e3416fc121bbf4556171623550) is a direct child of CP179. [Work’s verifier](https://github.com/eidolon1222/competition-and-purpose/commit/dafa8341d8aa23f877434adff44e227a23077568) runs on the reviewed CP162–179 intake. The [new lock](../studies/numbered-choice-lock.json) checks the source commit, tree, registry and verifier, plus the 150-record prefix against the [CP179 lock](../studies/numbered-exit-lock.json). Use a separate, clean CP180 checkout with its full dependencies.
+
+```sh
+git worktree add --detach ../cp180 4e3459b0d2e890e3416fc121bbf4556171623550
+python -m unittest discover -s tests -p test_early_choice_review.py -v
+python -m unittest discover -s tests -v
+timeout 810s python -B -m studies.verify_early_choice ../cp180
+```
+
+**Executed in the cloud workspace.** Python 3.12.16 and Lean 4.19.0. All eight review controls and the full 220-test suite passed. The review command checked all 151 manifest entries, the original CP180 reports, eight source tests and eight Lean declarations. Their axiom outputs contained only propext or no axioms. The statements cover specified weights, retained capacity, selected expected scores, selector counts and size identities. They do not prove the solver. These additional commands passed from the CP180 source.
+
+```sh
+python3 -B studies/verify.py manifest
+timeout 810s python3 -B studies/verify.py python --archive-shard recent
+timeout 810s python3 -B studies/verify.py lean
+```
+
+The recent partition covered CP161–180. The Lean run covered 151 archives. Counts overlap. The original source reports 5,972 native calls and 308,028 combined counted operations. The CP180 ZIP is 27,872 bytes, 149,915 unpacked. The [review](../studies/verify_early_choice.py) adds no native ledger calls. Its preflight bounds the source replay plus the review at 847,180 model operations using profile and reply counts. This is a work estimate in the stated counting convention, independent of the runtime cap.
+
+**Independent challenge.** The source methods reuse earlier funded response records. Work instead checked the following from the pinned predecessors.
+
+- Match CP161’s actual price-tie rosters and weights with all six CP172 wallets. Reconstruct L charges, default and distributions for the 96 physical prefixes. No award information enters the H3 decision.
+- Check every feasible funded menu against CP176. A seller facing one indivisible order needs the lowest rival price and the number tied there to price its own move. A selected failure refunds the buyer without another award. Rebuild all pure replies over 31,200 funded profiles for each objective. Check dry optima separately after service and the capped fee. Recover the terminal label digests even off path.
+- At fixed funding anchors use a CP179 fee midpoint only for support inside a certified open interval. Recompute amounts at the actual fee. Check all 960 L payoff vectors, 1,920 terminal subgames across probes, 120 held masks and complete label counts. The 3,408 supported six-history L combinations were counted before the review replay and then directly enumerated. Different public histories admit independent continuations. Within a history each one-bit deviation uses the selected reply at its destination. Equal terminal payoff vectors for the three L movers justify carrying label multiplicity as a product.
+- Match every resulting margin, count and witness without grouping L choices by score. Independent adversarial review checked the source and integration, including fee placement, the worked ticket arithmetic and the distinction between equal scores and equal behavior. All 20 [reported margins](current-results.md#would-f2-promise-the-extra-before-the-award) match the review output. The two exact fee ties are later decisions. Neither creates an early tie here.
+
+The [numbered source run](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48909622466) and the main-side review job are separate hosted evidence. Consult the review PR for the tested head, merge and main run.

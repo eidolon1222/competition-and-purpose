@@ -5,17 +5,18 @@
 | Read or reproduce | What the integrated tree contains |
 | --- | --- |
 | [Equipment credit and the matched control](../docs/research-brief.md#reproduce-the-result) | Self-contained Python optimizer, independent balance checks, worked histories, frozen 64-cell result and local Lean arithmetic. [Technical report](../docs/pre-award-equipment-credit.md) |
+| [CP180, the earlier purpose offer](../docs/current-results.md#would-f2-promise-the-extra-before-the-award) | [Source lock](numbered-choice-lock.json), [independent reply check](verify_early_choice.py) and [commands](../docs/validation.md#independent-review-of-cp180). [Original archive](https://github.com/eidolon1222/competition-and-purpose/blob/4e3459b0d2e890e3416fc121bbf4556171623550/studies/archives/competition-purpose-cp180-preaward-paid-extra.zip) |
 | [CP162–179, responses and exit fees](../docs/current-results.md#who-stays-for-the-next-order) | [Source lock](numbered-exit-lock.json), [native replay](verify_numbered_exit.py) and [commands](../docs/validation.md#no-credit-intake-through-cp179). The underlying [150 archives](https://github.com/eidolon1222/competition-and-purpose/blob/7b143b4bb3e93804f3d8cdbdb389ef1aced7a0cf/studies/archives.json) stay at the pinned source. |
 | [CP158–161, H3 bid and paid-extra choices](../docs/h3-strategy-intake.md) | Intake report, [exact source lock](numbered-h3-lock.json) and a native replay against the pinned source. |
 | [CP154–157, waiting and the named earlier receipt](../docs/waiting-receipt-intake.md) | Intake report, [source lock](numbered-waiting-lock.json) and native replay. |
 | [CP145–153, no-credit bidder responses](../docs/no-credit-response-intake.md) | Intake, [source lock](numbered-no-credit-lock.json) and replay of CP142–144 prerequisites and CP145–153. |
 | [Earlier financing and continuing-market results](../docs/current-results.md#continuing-competition-through-cp140) | The no-credit and input-credit exit arguments, CP140 cash review and original archive sources. [Payment observations](../docs/supplier-linked-payment-pilot.md) form a separate empirical study. |
 
-The four numbered intakes keep source hashes and verifier instructions here. Their original reports and ZIPs remain available at the commits recorded in each lock. The [comparison table](../docs/model-comparison.md) gives the objective, horizon, opponents and evidence for each family.
+The five numbered intakes keep source hashes and verifier instructions here. Their original reports and ZIPs remain available at the commits recorded in each lock. The [comparison table](../docs/model-comparison.md) gives the objective, horizon, opponents and evidence for each family.
 
 ## After the cutoff
 
-Dot retains the numbered branch. The [active handoff](../prompts/README.md) distinguishes work after CP179 from the four intakes. The [release record](../docs/publication/release.md) fixes the earlier v0.2.0 source.
+Dot retains the numbered branch. The [active handoff](../prompts/README.md) distinguishes work after CP180 from the five intakes. The [release record](../docs/publication/release.md) fixes the earlier v0.2.0 source.
 
 ## Historical archive snapshots
 

@@ -2,7 +2,7 @@
 
 [Research brief](research-brief.md) for a first reading · [Model comparison](model-comparison.md) for assumptions and evidence · [Reproduction and checks](validation.md#publication-verification) · [Pinned study sources](../studies/README.md)
 
-**After [v0.2.0](publication/release.md)** the no-credit intake reaches [CP179](#who-stays-for-the-next-order). A fee charged only if the final order falls through can change who competes **when the order is funded**. The first decision happens before the funding draw. [Worked example](#a-fee-on-a-day-without-an-order) · [Replay and proof scope](validation.md#no-credit-intake-through-cp179) · [Next test](../prompts/README.md)
+**After [v0.2.0](publication/release.md)** the no-credit intake reaches [CP180](#would-f2-promise-the-extra-before-the-award). Even with later competitors responding, f2 offers the extra in all ten tested cases where it values paid service at 3. It offers base in all ten material cases. The possibility of an [exit fee](#a-fee-on-a-day-without-an-order) can still change who competes later. [Reproduce the early decision](validation.md#independent-review-of-cp180) · [Next test](../prompts/post-cp180-review.md)
 
 Can competition make a costly purpose disappear even when an organization still values it? The starting point is Nick Land's competitive-selection argument. The project tests a narrower proposition. With the same opportunities and a fixed rival response, a cash maximizer can copy any feasible purpose-driven plan. It can therefore obtain at least that plan's cash payoff. This is a unilateral optimization bound. Feedback from a responding rival, equilibrium selection, future entry and financing each need their own argument. [Research protocol](research-protocol.md) · [Historical synthesis through CP084](research-synthesis.md#historical-synthesis-through-cp084)
 
@@ -152,6 +152,35 @@ For **paid f2** with purpose weight 3 in BA at charge 0 or BB at charge 1, the w
 
 [CP179](https://github.com/eidolon1222/competition-and-purpose/blob/7b143b4bb3e93804f3d8cdbdb389ef1aced7a0cf/docs/joint-fee-funding-boundaries.md) partitions fees at dry best-response ties and places exact funding roots inside each region. Between events the signs of unilateral gains cannot change. The [native replay](validation.md#no-credit-intake-through-cp179) checks the source, accounting and response comparisons. Lean checks local arithmetic such as particular ties and cash identities. The coverage argument and software remain subject to review. [Supplier observations](supplier-linked-payment-pilot.md) do not estimate the probabilities or valuations here. No infinite-horizon survival, general equilibrium, novelty or verdict on Land follows.
 
+## Would f2 promise the extra before the award?
+
+**Yes under the registered purpose score, no under the material score.** [CP180](https://github.com/eidolon1222/competition-and-purpose/blob/4e3459b0d2e890e3416fc121bbf4556171623550/docs/preaward-paid-extra.md) reopens only f2’s early choice. Both types can offer base (BB) or the paid extra (BA) at 3, with the same kit and information. Sellers f1 and f3 still buy kits and bid base at 3. Nobody knows the winner or future funding at this decision. The offers and the named winner become public before the next decisions. No credit is available.
+
+The table gives f2’s expected **extra minus base** score before the award, in model units. Positive favors the extra. The material score includes capacity, actual owner payouts and terminal cash value. The purpose score also awards 3 for f2’s own paid extra on each date it delivers one.
+
+| Funding chance | Dry fee | Material, charge 0 | Material, charge 1 | Purpose, charge 0 | Purpose, charge 1 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 3/4 | 0 | −31/160 | −33/160 | +1097/1280 | +1537/2560 |
+| 3/4 | 1/6 | −1/5 | −1/5 | +1097/1280 | +1553/2560 |
+| 3/4 | 1/4 | −1/5 | −1/5 | +1097/1280 | +1561/2560 |
+| 3/4 | 1 | −1/5 | −1/5 | +17/20 | +1633/2560 |
+| 1/4 | 85/288 | −1/5 | −1/5 | +4/5 | +4/5 |
+
+### Follow one winning ticket
+
+Take the 75% funding case, fee 1/6 and zero intermediate charge. If **f2 wins**, it starts with 3, spends 1 for base production, receives 3 and pays 1 in upkeep. Base leaves 4. Paying one more input for the extra leaves 3. Both balances support one unit of immediate capacity after the old kit expires. Neither pays the owner at H3. If f1 or f3 wins, f2 pays only upkeep and keeps 2 under either offer. Each named outcome has probability 1/3.
+
+- **Material.** When paid, f2 can retire at L for 4 or 3. The payout weight is 4/5 and the date discount is 3/4. The lost unit costs 3/5 in H3 score. At this fee a later waiting tie after BA gives the same value. On the other two tickets the difference is zero. Before knowing the winner the extra therefore costs **1/5**.
+- **Purpose.** Winning and delivering the extra is worth 3 immediately. In a supported continuation where only f2 waits at L, its funded final score averages 33/8 after BB and 27/8 after BA. On a dry date its owner receives 3 − 1/6 or 2 − 1/6 after service and the fee. One unit of L capacity plus the discounted expectation gives 2397/640 after BB and 2031/640 after BA. The early advantage is therefore **(3 + (3/4) × (2031/640 − 2397/640)) / 3 = 1097/1280**. This is a score gain alongside a cash cost. The value 3 is an assumption. The calculation tests whether the cost and subsequent competition outweigh it.
+
+### Why later ties do not settle the earlier choice
+
+One complete plan specifies a funded and a dry response for every one of eight L profiles after each of six public offer and payee histories. It also picks one supported L profile for each history. A deviation uses that same plan, including what happens after an offer the seller declined. The registered pure terminal responses at a given node agree on the values relevant at L. All supported L choices in a given history then give f2 the same score at these probes. This last fact was checked separately. It need not follow from a tie for another seller.
+
+At the 1/6 fee, paid f3 at charge 0 admits four L profiles for either offer. At the 85/288 boundary, paid f2 with purpose admits four after BA at charge 0 and all eight after BB at charge 1. No tie reverses an early ranking here. The [independent review](validation.md#independent-review-of-cp180) enumerates all 3,408 supported combinations of L decisions across the 20 comparisons without first merging equal early scores. Only the auction and demand draws supply probabilities.
+
+The result is a conditional best response. It leaves the other two early bids, the payoff weights, the public information rule and the H5 stopping date fixed. It does not show which equilibrium occurs, what real firms value, or whether the ranking holds between these five probes. The local Lean checks cover selected amounts, expectations and counts.
+
 ## Claim and evidence map
 
 | Research hypothesis | Evidence that bears on it | Strongest remaining objection |
@@ -166,7 +195,7 @@ For **paid f2** with purpose weight 3 in BA at charge 0 or BB at charge 1, the w
 
 The copying bound is a mathematical argument under common opportunities. CP122, CP124 and LR01 are exact finite computations under stated rules. Their archive checks are reproducible. CP124's eight Lean declarations cover event arithmetic, quantifier examples, positive credit weights and a counterexample to filling a bilinear image by its corner hull. The completeness of the economic grid rests on the documented geometry and independent computations. The two CP122 implementations verify one experiment. The [literature and payment-source review](payment-linkage-and-literature.md) situates this as an exact benchmark. E01's four observed payer-quarters support a description of payment timing. Quickpay provides external causal evidence on a different outcome, employment. Neither supplies a supplier-level estimate of reinvestment and later accepted delivery in this project.
 
-The [next no-credit test](../prompts/README.md) asks what f2 would choose before the award. The separate equipment-credit question gives the fresh rival control over entry, kit applications and bids. A positive conditional chance of a payment drought at every relevant public history could restore the exit result. An optimal rival that allows the tag to keep collecting at such a history would identify a gap in that argument. [Research continuation](../prompts/post-pre-award-equipment.md)
+The [next no-credit test](../prompts/post-cp180-review.md) asks whether an untested fee and funding pair changes the early ranking. The separate equipment-credit question gives the fresh rival control over entry, kit applications and bids. A positive conditional chance of a payment drought at every relevant public history could restore the exit result. An optimal rival that allows the tag to keep collecting at such a history would identify a gap in that argument. [Research continuation](../prompts/post-pre-award-equipment.md)
 
 [main]: https://github.com/eidolon1222/competition-and-purpose/tree/b83447ba007d94e6e3aaf129c17ebe61d222c54b
 [number]: https://github.com/eidolon1222/competition-and-purpose/tree/e98ac0c88e372fb8b23f17c1c27bdbe2fc6b0330

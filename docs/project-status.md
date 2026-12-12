@@ -2,6 +2,10 @@
 
 The [v0.2.0 research prerelease](https://github.com/eidolon1222/competition-and-purpose/releases/tag/v0.2.0) completes the current GitHub publication. The [release record](publication/release.md#source-validation-and-citation) gives the tagged revision and citation. External DOI archiving is optional and outside the current work plan.
 
+## Early choice review on 12 December 2026
+
+Dot published [CP180](https://github.com/eidolon1222/competition-and-purpose/commit/4e3459b0d2e890e3416fc121bbf4556171623550) after the [CP179 cutoff in PR #18](https://github.com/eidolon1222/competition-and-purpose/pull/18). Work checked that result on top of the frozen intake. The [separate verifier](https://github.com/eidolon1222/competition-and-purpose/commit/dafa8341d8aa23f877434adff44e227a23077568) reconstructs the later replies and enumerates the supported L combinations from earlier evidence. [Result](current-results.md#would-f2-promise-the-extra-before-the-award) · [Reproduction](validation.md#independent-review-of-cp180) · [Dot’s next question](../prompts/post-cp180-review.md). Both intakes are post-release development. The published v0.2.0 source remains `1523625ce9c85c31e0735babafa1e8ebd6fb4bf0`.
+
 ## No-credit intake on 12 December 2026
 
 Post-release development starts from [main at 8784af4](https://github.com/eidolon1222/competition-and-purpose/commit/8784af4cdfa2d2934f613070b2c97821b81d469a). The [current report](current-results.md#who-stays-for-the-next-order) integrates CP162–179 from [7b143b4](https://github.com/eidolon1222/competition-and-purpose/tree/7b143b4bb3e93804f3d8cdbdb389ef1aced7a0cf) through a [separate replay](https://github.com/eidolon1222/competition-and-purpose/commit/efbc9b5812809ba0bcbed8f3fc008c7e7f5f78a8). The source contains all earlier dependencies. [Verification](validation.md#no-credit-intake-through-cp179) distinguishes local results from hosted runs. The [reservation](https://github.com/eidolon1222/competition-and-purpose/pull/6#issuecomment-7640551998) keeps the numbered branch with dot and the integration and independent review with Work. [Current handoff](../prompts/README.md)
