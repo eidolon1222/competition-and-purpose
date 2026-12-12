@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "210": [],  # replay the exact funding notice accuracy line
     "209": [],  # replay the matched noisy funding notice
     "208": [],  # replay the matched grant disclosure timing
     "207": [],  # replay the joint grant and fee triangle
@@ -260,9 +261,9 @@ def unpack(item, dst):
         if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
-        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209"}:
+        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210"}:
             require(sum(i.file_size for i in infos) <= 1_200_000, f"CP{item['run']} archive size budget exceeded")
-        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209"}:
+        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210"}:
             require(path.stat().st_size <= 100_000, f"CP{item['run']} compressed archive budget exceeded")
         if item["run"] == "104":
             require(sum(i.file_size for i in infos) <= 1_600_000,
@@ -276,6 +277,24 @@ def unpack(item, dst):
                     and p not in seen, f"Unsafe or repeated archive entry: {i.filename}")
             seen.add(p)
         z.extractall(dst)
+    if item["run"] == "210":
+        require({p.as_posix() for p in seen} == {
+            "EXECUTION-210.md",
+            "LEAN-AUDIT.txt",
+            "MODEL-210.json",
+            "NoticeAccuracy.lean",
+            "NoticeAccuracyAudit.lean",
+            "REGISTRATION-210.json",
+            "REGISTRATION-210.md",
+            "REPORT-210.json",
+            "SHA256SUMS",
+            "docs/funding-notice-accuracy-line.md",
+            "oracle210.py",
+            "prompts/210-next-research-step.md",
+            "review210.py",
+            "solve210.py",
+            "test_notice_accuracy210.py",
+        }, "Unexpected CP210 archive contents")
     if item["run"] == "209":
         require({p.as_posix() for p in seen} == {
             "EXECUTION-209.md",
@@ -668,7 +687,16 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
-    if n == "209":
+    if n == "210":
+        name = "docs/funding-notice-accuracy-line.md"
+        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP210 result document drift")
+        require((dst/"REGISTRATION-210.json").read_bytes() ==
+                (ROOT/"configs/funding-notice-accuracy-line.json").read_bytes(), "CP210 registration drift")
+        replay = run([PY, "review210.py", str(ROOT), "--model", "model.actual"], dst, env)
+        require(replay == (dst/"REPORT-210.json").read_bytes(), "CP210 report drift")
+        require((dst/"model.actual").read_bytes() == (dst/"MODEL-210.json").read_bytes(),
+                "CP210 exact accuracy line drift")
+    elif n == "209":
         name = "docs/noisy-funding-notice.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP209 result document drift")
         require((dst/"REGISTRATION-209.json").read_bytes() ==
@@ -2150,8 +2178,8 @@ def main():
     if args.archive_shard and mode != "python":
         parser.error("--archive-shard requires python mode")
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209"],
-            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, CP142, CP143, CP144, CP145, CP146, CP147, CP148, CP149, CP150, CP151, CP152, CP153, CP154, CP155, CP156, CP157, CP158, CP159, CP160, CP161, CP162, CP163, CP164, CP165, CP166, CP167, CP168, CP169, CP170, CP171, CP172, CP173, CP174, CP175, CP176, CP177, CP178, CP179, CP180, CP181, CP182, CP183, CP184, CP185, CP186, CP187, CP188, CP189, CP190, CP191, CP192, CP193, CP194, CP195, CP196, CP197, CP198, CP199, CP200, CP201, CP202, CP203, CP204, CP205, CP206, CP207, CP208, and CP209 once (intervening design-only runs omitted)")
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210"],
+            "Expected CP009 through CP086, CP088, CP090, CP092, CP094, CP095, CP097, CP098, CP100, CP102, CP104, CP106, CP107, CP109, CP110, CP112, CP113, CP115, CP116, CP118, CP119, CP120, CP122, CP124, CP127, CP128, CP129, CP130, CP131, CP132, CP134, CP136, CP138, CP140, CP141, CP142, CP143, CP144, CP145, CP146, CP147, CP148, CP149, CP150, CP151, CP152, CP153, CP154, CP155, CP156, CP157, CP158, CP159, CP160, CP161, CP162, CP163, CP164, CP165, CP166, CP167, CP168, CP169, CP170, CP171, CP172, CP173, CP174, CP175, CP176, CP177, CP178, CP179, CP180, CP181, CP182, CP183, CP184, CP185, CP186, CP187, CP188, CP189, CP190, CP191, CP192, CP193, CP194, CP195, CP196, CP197, CP198, CP199, CP200, CP201, CP202, CP203, CP204, CP205, CP206, CP207, CP208, CP209, and CP210 once (intervening design-only runs omitted)")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
     selected = archive_shards(registry)[args.archive_shard] if args.archive_shard else registry

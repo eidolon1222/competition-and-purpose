@@ -1974,5 +1974,16 @@
     "sha256": "ea5f372a07ebb30b450d6b7b421776ab60f79b02295fa0af21697c11acc47899",
     "theorems": 8,
     "title": "noisy-funding-notice"
+  },
+  {
+    "archive": "competition-purpose-cp210-funding-notice-accuracy-line.zip",
+    "bytes": 22813,
+    "lean_audit": "NoticeAccuracyAudit",
+    "lean_source": "NoticeAccuracy",
+    "prompt_member": "prompts/210-next-research-step.md",
+    "run": "210",
+    "sha256": "5ec52a06588053ff75509e3141683d55c2f4e7d24bd8b6bd3be40244bfc57d6a",
+    "theorems": 8,
+    "title": "funding-notice-accuracy-line"
   }
 ]

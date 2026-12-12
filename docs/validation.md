@@ -2074,3 +2074,18 @@ Ten focused Python checks and eight standalone Lean 4.19.0
 checks pass. No empirical claim. See [results](noisy-funding-notice.md)
 and [archive](../studies/archives/competition-purpose-cp209-noisy-funding-notice.zip).
 Historical gates are unchanged.
+
+## CP210: exact symmetric funding notice accuracy line (12 December 2026)
+
+[Registration](../configs/funding-notice-accuracy-line.json) closes
+the entire symmetric accuracy interval from 1/2 to 1 at fixed
+buyer liquidity and p=17/24. Exact affine and separate literal
+methods agree on all L knots and 18 audited points including eight
+CP209 controls. Fourteen point/interval strata preserve strict
+opening bids, with no late pure gap or new interior H3 cut.
+One inherited bank uses 4,256 native calls; 1,597,608 combined
+counted operations. Ten focused Python and eight standalone
+Lean checks pass. No empirical claim. See
+[results](funding-notice-accuracy-line.md) and
+[archive](../studies/archives/competition-purpose-cp210-funding-notice-accuracy-line.zip).
+Historical gates are unchanged.
