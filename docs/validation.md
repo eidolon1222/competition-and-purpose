@@ -1995,3 +1995,17 @@ checks pass. No whole-game claim between probes and no empirical claim.
 The repository verifier retains all historical lanes and exact pins.
 See [worked calculations](grant-upstream-support.md) and the
 [executable replay archive](../studies/archives/competition-purpose-cp203-grant-upstream-support.zip).
+
+## CP204: exact common buyer-grant probability line (12 December 2026)
+
+[Registration](../configs/grant-probability-line.json) closes the
+unchanged CP203 rule over p in [0,1]. Independent endpoint-vector
+and affine-line methods agree on 16 base and 18 refined strata;
+all six CP203 probes replay byte-exact. Literal named terminal
+tickets independently verify the joint paid-outcome forms,
+including both exact pure payment possibilities at p=2/3.
+One CP202 bank replay accounts for the 4,256 inherited native
+calls; total counted work 1,458,385. Ten focused Python and
+eight standalone Lean 4.19.0 declarations passed. The archive
+registry, full Lean check and three Python shards retain all
+historical checks. [Findings and scope](grant-probability-line.md).

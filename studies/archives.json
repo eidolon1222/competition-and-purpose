@@ -1908,5 +1908,16 @@
     "sha256": "19abca68e1f0e42c0bdcb70fe116d49dc1dbdeabf86aa48f29857f2bb942581e",
     "theorems": 8,
     "title": "grant-upstream-support"
+  },
+  {
+    "archive": "competition-purpose-cp204-grant-probability-line.zip",
+    "bytes": 26407,
+    "lean_audit": "GrantProbabilityLineAudit",
+    "lean_source": "GrantProbabilityLine",
+    "prompt_member": "prompts/204-next-research-step.md",
+    "run": "204",
+    "sha256": "d9190ade1b09dddc91e0c9b6662d7e9429d27267499fe564268c50c40851916c",
+    "theorems": 8,
+    "title": "grant-probability-line"
   }
 ]

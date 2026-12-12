@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Close the common grant probability line](203-next-research-step.md).
+**Latest:** [Separate unaffordable tender from buyer refusal at cash 1](204-next-research-step.md).
+
+**Completed continuous grant probability:** [CP204: exact cash-grant probability line](../docs/grant-probability-line.md) executes [the CP203 continuation](203-next-research-step.md).
 
 **Completed grant-cash upstream probes:** [CP203: pure waiting and bidding under buyer grants](../docs/grant-upstream-support.md) executes [the CP202 continuation](202-next-research-step.md).
 

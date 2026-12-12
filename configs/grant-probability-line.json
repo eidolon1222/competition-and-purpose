@@ -1,0 +1,45 @@
+{
+  "cp203": {
+    "archive": "competition-purpose-cp203-grant-upstream-support.zip",
+    "members": {
+      "MODEL-203.json": "c6d8fdbdd322aecbb766dd3ec8481c4dca56bc49569edae8ca286c9725ca9bcd",
+      "REGISTRATION-203.json": "aa0aeb27e5a4523e3d40ba5e83523ce1d532c6ab36ad974cfd2b02aaec9cea7f",
+      "REGISTRATION-203.md": "ae11365bc2721c9791d1d945d8d987f575c87c6aaa0fee159ba28b618da1d77b",
+      "REPORT-203.json": "cd6b2fb326162d0a67f7620b5207944d5c2c9acaadab7cf17fa46a9f79fea40b",
+      "oracle203.py": "2858ebf8794e14f99b35aab54aa0fa90b501850e3fa156ffb372a042bde27964",
+      "review203.py": "385c21e8acc7ef3f6073435b609095cc52423bcd0a1b14e491f505a522ea622b",
+      "solve203.py": "e389f264105561934f468245b9c9eccb8d2aae705ed6bc486ce089420ea77d07"
+    },
+    "sha256": "19abca68e1f0e42c0bdcb70fe116d49dc1dbdeabf86aa48f29857f2bb942581e"
+  },
+  "domain": {
+    "charge": 1,
+    "discount": "3/4",
+    "dry_fee": "1/6",
+    "grants": [
+      0,
+      3
+    ],
+    "open_rule": "B > 0",
+    "p": [
+      "0",
+      "1"
+    ],
+    "p_topology": "closed exact affine arrangement",
+    "w": [
+      0,
+      3
+    ]
+  },
+  "limits": {
+    "archive_bytes": 100000,
+    "combined_operations": 2000000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "unpacked_bytes": 1200000
+  },
+  "parent": "85c3cc01c977fe9cf3c494c03f5ff53c2a685e5f",
+  "parent_tree": "675687c7ac173cb12ac3ffb2a15df4262cea59bc",
+  "registration_sha256": "7b16c299b27c6bf7491553b94335a32cb06befe287fd98dc972f651bf6f54697",
+  "study": 204
+}
