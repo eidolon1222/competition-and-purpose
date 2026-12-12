@@ -1,0 +1,109 @@
+{
+  "bank_sha256": "5901c31e19b9d8a03845b73e8da9ce395f76be265b0adc1c6d58e1d73e7a09e2",
+  "budget_plan": {
+    "CP194 independent rational early strategy": 130000,
+    "CP194 input compatibility, controls and reconciliation": 260000,
+    "CP194 scaled early strategy": 110000
+  },
+  "domain": {
+    "discount": "3/4",
+    "initial_cash": [
+      2,
+      3,
+      3
+    ],
+    "middle": [
+      "base3",
+      "extra3",
+      "base4",
+      "extra4",
+      "wait"
+    ],
+    "names": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "objectives": [
+      0,
+      3
+    ],
+    "outer": [
+      "bid3",
+      "bid4",
+      "wait"
+    ],
+    "owner_payout": "4/5",
+    "px": [
+      [
+        "3/4",
+        "1/6"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "same_credit_free_rules": true,
+    "service_charges": [
+      0,
+      1
+    ],
+    "terminal_cash": "1/4"
+  },
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "method": "Pin CP193 unique H3-origin values and re-evaluate their support receipts/weights from CP192 and CP188 physical history, not raw label frequency. Verify CP188 registered menu and exact buyer/seller award chronology. Scale exact fractions for native expectations, and compare to independently enumerated named Fraction lotteries and coordinate replacements. Recover old CP186 exact expected values and supported profiles at its menu, including gain parity. Quantify active exits and price4 offers versus paid price4 separately. Keep repeated work, registration, archive tests and interpretation distinct.",
+  "objection": "Price 4 can be affordable at submission yet lose to price 3; changing the quote changes the named payee lottery and the seller's future cash. One must not compare purposes at different effective award chances or omit a credible unilateral bid.",
+  "parent": "734848af0cb378e31cdb95f8bce9955c45f6a79b",
+  "parent_tree": "7b59a8aacf1b3b0e2944aa0a3f84948107580de6",
+  "pinned": {
+    "186": {
+      "archive": "competition-purpose-cp186-middle-seller-voluntary-entry.zip",
+      "members": {
+        "DIRECT-STRATEGY-186.json": "ef9791697591e970a2244994de3884ea6fca83cfc98e3112b49fc6c5d7570867",
+        "RECONCILE-186.json": "aa6ae59b60e726cf24e0a39eee7500f4ce2caa366a571ea91e6a1157abbab276",
+        "REPORT-186.json": "c974af1a24839c8410fe5422280ed3245ce1afdd4816dfe296dee81d230ea089"
+      },
+      "sha256": "3ef6da5b81284f262f23e87b496cb6db7ce41112388628dcd2df500945d8d91b"
+    },
+    "188": {
+      "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+      "members": {
+        "RECONCILE-188.json": "18afd66f4d8aad19b48158664c8dc7af27cc8194716b4a546376dff3a40d453d",
+        "REGISTRATION-188.json": "3723145e1f378649d74c0bc35d4b6a4b41d9ca194c1f048f665419c065c9b280"
+      },
+      "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d"
+    },
+    "192": {
+      "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+      "members": {
+        "REPORT-192.json": "ea8a091c2cfcb78e4429be93306ef690c8bd3438835a0d0ac26a133ca1e56c05",
+        "SUPPORT-192.json": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+      },
+      "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7"
+    },
+    "193": {
+      "archive": "competition-purpose-cp193-intermediate-wait-and-exit-support.zip",
+      "members": {
+        "L-BANK-193.json": "5901c31e19b9d8a03845b73e8da9ce395f76be265b0adc1c6d58e1d73e7a09e2",
+        "REGISTRATION-193.json": "9e87aedd7a0eb6fbce5d95685e9df576ce085a93e691e2964f704d5ec1e0943b",
+        "REPORT-193.json": "4034b8deb76f1d6b824b14d76a42340e4119f0d94a98ab3f55ebc6be2937eccb"
+      },
+      "sha256": "6df3351e4ab8ebc4dd97a59f9e086790373c26b97c9e58d7597d161a238d0238"
+    }
+  },
+  "question": "At the three registered probes, does allowing all sellers to quote either 3 or 4 plus opt out preserve the fixed-price ranking and pure support? Which actual unilateral choice drives any displacement or new supported offer?",
+  "scope": "All 45 actual early joint profiles, 69 named award observations, 138 charge-keyed histories, 12 fee/funding/objective/charge arms, and all 360 directed unilateral alternatives per arm. Winner unknown when choosing. Use only actual minimum-price selected named receipts, with null only for all-wait. Rejoin all pinned H3-origin values with the actual uniform minimum-price lottery. Keep all pure profiles including ties, strictness, and for every excluded profile one strict-deviation certificate (including all candidates under an empty pure arm). Compare the restricted fixed-price subgame at all 12 arms against CP186. No new credit, continuous or mixed-strategy solve, new empirical inference, or historical novelty claim.",
+  "study": 194,
+  "terminal_sha256": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+}

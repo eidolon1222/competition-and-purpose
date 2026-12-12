@@ -1798,5 +1798,16 @@
     "sha256": "6df3351e4ab8ebc4dd97a59f9e086790373c26b97c9e58d7597d161a238d0238",
     "theorems": 8,
     "title": "intermediate-wait-and-exit-support"
+  },
+  {
+    "archive": "competition-purpose-cp194-symmetric-early-price-support.zip",
+    "bytes": 32158,
+    "lean_audit": "EarlyQuoteSupportAudit",
+    "lean_source": "EarlyQuoteSupport",
+    "prompt_member": "prompts/194-next-research-step.md",
+    "run": "194",
+    "sha256": "ce24f4669f07033297e5ca8c98511689c55d12e1279d5b273d1cae0626ffed29",
+    "theorems": 8,
+    "title": "symmetric-early-price-support"
   }
 ]

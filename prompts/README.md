@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Solve the early-price game at the registered probes](193-next-research-step.md).
+**Latest:** [Close the full early-price game along the dry funding edge](194-next-research-step.md).
+
+**Completed symmetric early-price support:** [CP194: exact strategic H3 prices at the three probes](../docs/symmetric-early-price-support.md) executes [the CP193 continuation](193-next-research-step.md).
 
 **Completed intermediate wait and exit support:** [CP193: compatible intermediate outcomes](../docs/intermediate-wait-and-exit-support.md) executes [the CP192 continuation](192-next-research-step.md).
 

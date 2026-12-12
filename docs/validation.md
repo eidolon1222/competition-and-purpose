@@ -5,6 +5,19 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP194: symmetric early-price support (12 December 2026)
+
+- [CP194](symmetric-early-price-support.md) matches all 45 early profiles,
+  69 named receipts, 12 arms and 4,320 directed gains. All 144 payoff
+  and 576 gain controls from restricted CP186 reproduce. Exact
+  non-support deviation witnesses are stored for every excluded profile.
+- Ten focused Python checks and eight audited Lean 4.19.0 declarations
+  cover named probabilities, exact alternatives and arithmetic. No new
+  physical transactions, between-probe result or empirical estimate.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP193: intermediate wait and exit support (12 December 2026)
 
 - [CP193](intermediate-wait-and-exit-support.md) exactly reconciles 828
