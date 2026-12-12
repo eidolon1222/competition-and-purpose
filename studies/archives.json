@@ -1875,5 +1875,16 @@
     "sha256": "6771a7a7123ed478a8d66ef347048e1ebf06b9227fb4fc90e0136586c4c6ae45",
     "theorems": 8,
     "title": "buyer-reserve-funding"
+  },
+  {
+    "archive": "competition-purpose-cp201-buyer-cash-carry.zip",
+    "bytes": 43939,
+    "lean_audit": "BuyerCashCarryAudit",
+    "lean_source": "BuyerCashCarry",
+    "prompt_member": "prompts/201-next-research-step.md",
+    "run": "201",
+    "sha256": "716a64dccf075ffaacf29bbb23b669f6d455fee288da9f5e1c0fe7478d0f9f92",
+    "theorems": 8,
+    "title": "buyer-cash-carry"
   }
 ]

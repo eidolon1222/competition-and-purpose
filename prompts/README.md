@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Let the buyer actually carry cash into the last auction](200-next-research-step.md).
+**Latest:** [Solve the final auction with real buyer affordability](201-next-research-step.md).
+
+**Completed buyer cash carry:** [CP201: actual buyer affordability at H5](../docs/buyer-cash-carry.md) executes [the CP200 continuation](200-next-research-step.md).
 
 **Completed buyer-cash eligibility:** [CP200: buyer reserve gate leaves pure early bidding unchanged](../docs/buyer-reserve-funding.md) executes [the CP199 continuation](199-next-research-step.md).
 

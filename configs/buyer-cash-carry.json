@@ -1,0 +1,80 @@
+{
+  "domain": {
+    "buyer_cap": 4,
+    "charge": 1,
+    "diagnostic_common_odds": [
+      "0",
+      "1/2",
+      "1"
+    ],
+    "dry_fee": "1/6",
+    "grants": [
+      0,
+      3
+    ],
+    "physical_only": true,
+    "quotes": [
+      3,
+      4
+    ]
+  },
+  "limits": {
+    "archive_bytes": 100000,
+    "combined_operations": 2000000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "unpacked_bytes": 1200000
+  },
+  "parent": "9255eb396d958e548e7ad8a8250ff624406fd50f",
+  "parent_tree": "a3cf21c30d9e7558f2e53cbc24104c47d3ccf6e6",
+  "pinned": {
+    "188": {
+      "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+      "members": {
+        "RECONCILE-188.json": "18afd66f4d8aad19b48158664c8dc7af27cc8194716b4a546376dff3a40d453d"
+      },
+      "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d"
+    },
+    "189": {
+      "archive": "competition-purpose-cp189-prefix-preserving-witness-cover.zip",
+      "members": {
+        "COVER-189.json": "6baad113424a2d35f78722e9c7916ce3bedc7d7d9d020a0043d9ba277d1e871c"
+      },
+      "sha256": "96d28a7d97701bd0a453edbcd3dc39a4f21e5f77e594b8cf0b48e8a26425a720"
+    },
+    "190": {
+      "archive": "competition-purpose-cp190-terminal-replay-equivalence.zip",
+      "members": {
+        "NATIVE-190.json": "a903688bd144045751141a11ec58bd0d0f7ab0cd3244378e2e3ef2789005959b",
+        "REGISTRATION-190.json": "babddf3713619ad415c1aed5f05dd3557b66aae95fa22b9f4c287bd5a0537206",
+        "replay190.py": "ec74e29ec99ad4acf5d41731ac481ab2afb87b48836c4c556f9dc84d1850cff1"
+      },
+      "sha256": "6f0d4dc2abe007f211e481765e4d79448c1686e0cfdd84ee3b2d9be5dda3df8e"
+    },
+    "191": {
+      "archive": "competition-purpose-cp191-reduced-terminal-bank.zip",
+      "members": {
+        "REGISTRATION-191.json": "f6fcff14585deb66a73dc98313c70edfde5569aaea2ef1d8d702467f37c0387c",
+        "REPORT-191.json": "97344bfa9636010df9ae11a3cc74088bf018831328157f8acca0ea270d55ffb0",
+        "bank191.py": "5f851e5125fb46e6cea0130679c15a50eb1669bbdd755433c4a1bc08bc932d00"
+      },
+      "sha256": "b9c5b6ccc49aeb915c41a4652814eed2dbb6729a4939a804b3be6f15a1966e70"
+    },
+    "192": {
+      "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+      "members": {
+        "SUPPORT-192.json": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+      },
+      "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7"
+    },
+    "200": {
+      "archive": "competition-purpose-cp200-buyer-reserve-funding.zip",
+      "members": {
+        "MODEL-200.json": "23eca3b424e4e7dbba15bdb0bdaec35284712e551304f6977f331086d3ce6580"
+      },
+      "sha256": "6771a7a7123ed478a8d66ef347048e1ebf06b9227fb4fc90e0136586c4c6ae45"
+    }
+  },
+  "registration_sha256": "b96797a186bfe82dcf64419b09950127507b21bd8601acd571766558b8ddf7b0",
+  "study": 201
+}

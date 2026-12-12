@@ -1943,3 +1943,23 @@ Reproduce via `python3 studies/verify.py python --archive-shard recent`
 and `python3 studies/verify.py lean`. The two historical Python
 shards, DfE projection, and core gates are unchanged. See
 [the worked comparison and limitations](buyer-reserve-funding.md).
+
+## CP201: Charge-1 buyer cash and a grant at H5
+
+The [registration](../configs/buyer-cash-carry.json) rechecks all
+69 immutable H3 receipts and both grant branches of 552 charge-1
+public prefixes, separating spendable, locked and undrawn cash.
+Full buyer/seat component covers at the 79 reached B=1 and B=3
+states use 679 native witnesses plus 121 held-out controls on each
+engine. An independent direct ledger matches every booked row;
+its histogram census checks the 25,458 possible named tickets.
+The replay, prior controls, examples and two intentional old-engine
+rejections use 1,856 native calls. Ten focused Python and eight
+audited Lean 4.19.0 checks cover local conservation, affordability,
+receipt and census controls. No H5 strategy, early equilibrium
+or empirical claim follows.
+
+Reproduce via `python3 studies/verify.py python --archive-shard recent`
+and `python3 studies/verify.py lean`. The two historical Python
+shards, DfE projection, and core gates are unchanged. See
+[the worked comparison and limitations](buyer-cash-carry.md).
