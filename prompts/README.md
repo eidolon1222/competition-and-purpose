@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Preregister the two-parameter pure L support arrangement](196-next-research-step.md).
+**Latest:** [Close H3 best responses on the certified two-parameter arrangement](197-next-research-step.md).
+
+**Completed joint fee/funding arrangement:** [CP197: wait or retire on the full square](../docs/joint-fee-funding-arrangement.md) executes [the CP196 continuation](196-next-research-step.md).
 
 **Completed continuous funding line:** [CP196: exact funding range at a fixed exit fee](../docs/continuous-fixed-fee-funding.md) executes [the CP195 continuation](195-next-research-step.md).
 

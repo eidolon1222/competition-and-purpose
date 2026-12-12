@@ -1831,5 +1831,16 @@
     "sha256": "44ea6785cffb6188cf2e13686fbb0b66e464137f7ba3519b0ebdb8c74fa4e561",
     "theorems": 8,
     "title": "continuous-fixed-fee-funding"
+  },
+  {
+    "archive": "competition-purpose-cp197-joint-fee-funding-arrangement.zip",
+    "bytes": 41156,
+    "lean_audit": "FundingFeeArrangementAudit",
+    "lean_source": "FundingFeeArrangement",
+    "prompt_member": "prompts/197-next-research-step.md",
+    "run": "197",
+    "sha256": "432fa25db87fba7a1654fbc0f784e5245939eefcd6377d307257f01909b94458",
+    "theorems": 8,
+    "title": "joint-fee-funding-arrangement"
   }
 ]

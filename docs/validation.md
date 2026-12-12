@@ -5,6 +5,19 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP197: joint fee/funding wait-or-retire arrangement (12 December 2026)
+
+[Registration](../configs/joint-fee-funding-arrangement.json) bounds the
+full fee/funding square at H5 and L. Exact global polygon splitting
+and an independent local rational half-edge method match all 95
+strata, including the seven original full-funding fee slots.
+CP192–196 controls, ten focused Python checks, and eight audited
+Lean 4.19.0 declarations reproduce the [limited result](joint-fee-funding-arrangement.md).
+Run `python3 studies/verify.py python --archive-shard recent` and
+`python3 studies/verify.py lean`. The two methods count 1,553,825
+operations, no new ledger booking or H3 support solution, and no
+empirical claim.
+
 ## CP196: continuous fixed-fee funding (12 December 2026)
 
 [Registration](../configs/continuous-fixed-fee-funding.json) pins the

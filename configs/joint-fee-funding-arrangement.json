@@ -1,0 +1,104 @@
+{
+  "domain": {
+    "c": [
+      0,
+      1
+    ],
+    "discount": "3/4",
+    "fee": [
+      "0",
+      "1"
+    ],
+    "funding": [
+      "0",
+      "1"
+    ],
+    "low_profiles": 8,
+    "named_awards": 69,
+    "owner_payout": "4/5",
+    "profiles": 45,
+    "terminal_retained_cash": "1/4",
+    "w": [
+      0,
+      3
+    ]
+  },
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "forecast_max_canonical": 900000,
+    "forecast_max_oracle": 850000,
+    "forecast_max_reconciliation": 250000,
+    "geometry_cell_cap": 400,
+    "h3_payoff_solve_calls": 0,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "method": "Immutable exact H5 dry CP195 curves and funded CP192 correspondences. Recover all dry endpoint/face labels and rational affine pieces; independently check against CP190 physical-key literal cash formulas. Retain all CP188/190 named receipts. Make exact affine L gains under u=(1-p)x, with p=1 solved directly and distinct fee labels retained. Census normalized lines and all stratified cells including vertices, edges, fee rays and p=0 before solving L. Deduplicate geometry but not public selectors or labels. Compute equality of jointly attained L vector functions only on affine hull of each open cell, and independently compare feasible masks using a second geometry algorithm. If counted cost would exceed guard, give exact solved domain and stop before extrapolation. Do not solve H3 support.",
+  "objection": "The old axes can miss a change in a jointly varying interior. A complete terminal selector must be shared across paired deviations, and a tie in one seller's value can change another seller's continuation. Counting H5 labels or using pointwise average continuations would not check either objection.",
+  "parent": "a50b702deb1f33023f10555451b5ca87c372abd2",
+  "parent_tree": "b8c842234ecb4368e1f0c9cd3719ae80f6caf45b",
+  "pinned": {
+    "188": {
+      "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+      "members": {
+        "RECONCILE-188.json": "18afd66f4d8aad19b48158664c8dc7af27cc8194716b4a546376dff3a40d453d"
+      },
+      "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d"
+    },
+    "190": {
+      "archive": "competition-purpose-cp190-terminal-replay-equivalence.zip",
+      "members": {
+        "NATIVE-190.json": "a903688bd144045751141a11ec58bd0d0f7ab0cd3244378e2e3ef2789005959b"
+      },
+      "sha256": "6f0d4dc2abe007f211e481765e4d79448c1686e0cfdd84ee3b2d9be5dda3df8e"
+    },
+    "191": {
+      "archive": "competition-purpose-cp191-reduced-terminal-bank.zip",
+      "members": {
+        "REPORT-191.json": "97344bfa9636010df9ae11a3cc74088bf018831328157f8acca0ea270d55ffb0"
+      },
+      "sha256": "b9c5b6ccc49aeb915c41a4652814eed2dbb6729a4939a804b3be6f15a1966e70"
+    },
+    "192": {
+      "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+      "members": {
+        "SUPPORT-192.json": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+      },
+      "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7"
+    },
+    "193": {
+      "archive": "competition-purpose-cp193-intermediate-wait-and-exit-support.zip",
+      "members": {
+        "L-BANK-193.json": "5901c31e19b9d8a03845b73e8da9ce395f76be265b0adc1c6d58e1d73e7a09e2"
+      },
+      "sha256": "6df3351e4ab8ebc4dd97a59f9e086790373c26b97c9e58d7597d161a238d0238"
+    },
+    "194": {
+      "archive": "competition-purpose-cp194-symmetric-early-price-support.zip",
+      "members": {
+        "OUTCOMES-194.json": "2ba9c70813af3218966a33ed608f8c7ae731f0b9a43690b2bf2a21841ab9434b"
+      },
+      "sha256": "ce24f4669f07033297e5ca8c98511689c55d12e1279d5b273d1cae0626ffed29"
+    },
+    "195": {
+      "archive": "competition-purpose-cp195-continuous-dry-fee-edge.zip",
+      "members": {
+        "MODEL-195.json": "abc735e36c812e4e7abcf838af5c6dc53be1f29e0562b8a452e60efbb18d081f"
+      },
+      "sha256": "8f405daafd45a42abecb1a17d7f4daa115c8c41fe12bc26929770ba3f86e4eeb"
+    },
+    "196": {
+      "archive": "competition-purpose-cp196-continuous-fixed-fee-funding.zip",
+      "members": {
+        "MODEL-196.json": "8ce544d4a5988578210f2a5c1867d242615303860932830dfc21a340ec745090",
+        "oracle196.py": "7c7af3a15bba990ef2cd0021a2fbefea0b445e1a2f064f499c989bca2a3fd3b9",
+        "solve196.py": "0925d65d2f29ffb3fcca1b4debb2546307bdd1b9fc817b000aa09c14ecaccc4f"
+      },
+      "sha256": "44ea6785cffb6188cf2e13686fbb0b66e464137f7ba3519b0ebdb8c74fa4e561"
+    }
+  },
+  "question": "Can a joint change in future funding and exit fees create gaps or different attainable values in the intermediate wait/retire game, despite the previously checked fee edge and funding line?",
+  "study": 197
+}
