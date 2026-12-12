@@ -1688,5 +1688,16 @@
     "sha256": "fe7b9a34d04a3df8fce035c855975ee40ec3d1fc7932cc3abc02a3d014873214",
     "theorems": 8,
     "title": "continuous-joint-early-support"
+  },
+  {
+    "archive": "competition-purpose-cp184-three-seller-early-choice.zip",
+    "bytes": 62758,
+    "lean_audit": "ThreeSellerEarlyAudit",
+    "lean_source": "ThreeSellerEarly",
+    "prompt_member": "prompts/184-next-research-step.md",
+    "run": "184",
+    "sha256": "e504f8fd729226fcefd0a67a752969dc98a07e7989bd2a7fdb016fd9ac7ffbde",
+    "theorems": 8,
+    "title": "three-seller-early-choice"
   }
 ]

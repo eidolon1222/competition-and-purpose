@@ -5,6 +5,17 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP184: three-seller early choice (12 December 2026)
+
+- [CP184](three-seller-early-choice.md) independently reconciles all 16
+  H3 offer/payee histories, 73,512 new raw funded named tickets and 12 finite
+  strategic probes. It recovers 12 CP182 rows and eight CP183 boundary controls.
+- Nine focused Python checks and eight audited Lean 4.19.0 declarations
+  cover settlement, liveness of waiting, budget and selected arithmetic.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP183: continuous joint early support (12 December 2026)
 
 - [CP183](continuous-joint-early-support.md) archives the complete 250-row

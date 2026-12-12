@@ -1,0 +1,97 @@
+{
+  "basis_reuse": "Before outcomes, compile first-cover schedules only once per identical native ordered terminal action menus with attached action payloads. Still book all first-cover witnesses in every new actual history/L case. After these tests, share full reconstructed ticket rows or score work only across equal complete wet menu, seat component dictionaries, buyer component dictionary, and tie logic, with exact dictionary equivalence checked before reuse. The independent physical path may separately group only by H5-relevant opening status/cash/kit for all seats and both fixed buyer-demand regimes; validate every H3/L transition and never use this to merge earlier payouts. A menu match alone is insufficient to share physical receipt outcomes. Dry endpoints booked in each actual case. Predeclare probe suite and all support comparisons before scoring.",
+  "domain": {
+    "charges": [
+      0,
+      1
+    ],
+    "f1": [
+      "bid",
+      "wait"
+    ],
+    "f1_w": 0,
+    "f2": [
+      "BB",
+      "BA"
+    ],
+    "f3": [
+      "bid",
+      "wait"
+    ],
+    "f3_w": 0,
+    "f5_w": 0,
+    "px": [
+      [
+        "3/4",
+        "1/6"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "w2": [
+      0,
+      3
+    ]
+  },
+  "fixed": {
+    "H3_before_known_award": true,
+    "H3_service": 1,
+    "H5_service": 1,
+    "L_before_known_funding": true,
+    "credit": false,
+    "discount": "3/4",
+    "early_base_cost": 1,
+    "end_cash": "1/4",
+    "extra_cost": 1,
+    "kit_cost": 1,
+    "owner": "4/5",
+    "price": 3
+  },
+  "history": "All eight simultaneous H3 profiles; active-wait means no kit, no bid, no exit. Same inherited wallet (2,3,3), same service, actual uniform named award among bidders; f2's prior kit permits bidding under either offer. Six amended histories with f1 waiting plus ten unchanged CP182 histories. Compare all 96 new and 160 held L prefixes, all eight joint L actions, both H5 funding arms even at probability zero.",
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "objection": "Earlier f1 was forced to buy a kit and bid. Its own ability to refrain alters both private cost and the award roster; compare joint strategies, not unrelated optimal continuation values.",
+  "parent": "124057be24ce2e254766fffb9054597ace2fbc59",
+  "parent_tree": "30724e0b3ac015a27e51ee7f65615be4fbd5f924",
+  "pinned": {
+    "182": {
+      "archive": "competition-purpose-cp182-third-seller-early-choice.zip",
+      "members": {
+        "DIRECT-PHYSICAL-182.json": "fabfc5ab5dd9b6a1beabb998287b79123374d21a1b1b79a8ad86bb5df23dd24c",
+        "DIRECT-STRATEGY-182.json": "be838d09aa63723499667c76874288f24debcab2e54599c6f63f1ba0b26fb028",
+        "REGISTRATION-182.json": "953f18e2423f6314c91da6c91fd3b323b0d81316ad14a8c703a66e9bf02aa19d",
+        "REPORT-182.json": "1ab3d5b9afbdd8ff7e1b047f899422583a4506b2f5cce8494178b1aa3c2bb2b5",
+        "entry182.py": "05afbf2dfb015ba6ae3f671589bca193b564f6a4096221c9f614b2f3fb79d08e",
+        "wallet182.py": "dbaa738b965f957780633d172c2a4658306a507f2a81c362fc224e90c7cef528"
+      },
+      "sha256": "231b0b665a79fdf73f6a1da02c39daebcaecb8ce7195403a1c864b5fc8cf3794"
+    },
+    "183": {
+      "archive": "competition-purpose-cp183-continuous-joint-early-support.zip",
+      "members": {
+        "BANK-183.json": "98cb093e61254caf0ee5deb8c5090e55b5223865965890e196b0ceea740896cc",
+        "REGISTRATION-183.json": "09e34fbda328c870cd404a2423226761a539690e786f956a19c6fb88aefba3f7",
+        "REPORT-183.json": "e3b22e9c6891e9e7fb3f46f428e8689f63e75cacc7be81a0c7c76de41c40b083",
+        "TRACE-183.json": "b8a2f568efb66f910ffc0237154ff138e5746d2688d61849f9a8c8980edb55b8",
+        "bank183.py": "7c4bda332305af9c83e5329e6dbeab5db123046599f79c3dbaaf8649d9887344",
+        "solve183.py": "eb5eb39b2d61d59f63340e883fadcbdcf832f0299b41942febe10ad0884d0a98"
+      },
+      "sha256": "fe7b9a34d04a3df8fce035c855975ee40ec3d1fc7932cc3abc02a3d014873214"
+    }
+  },
+  "preflight": "Before payoff evaluation native and independent named ledgers census every new H3/L wallet, legal H5 menu, funded named receipt and possible refund. Safe native CP182 compositional classes keep own kit and withdrawal, own price and extra only if paid, and separate buyer class including actual selected/paid identity, quote and refund. All class components must be tested using genuine native witnesses; independently verify full reconstructed ticket digests, including failed orders, no offer and fee endpoints. H3 states and cash transfers checked separately. Do not book CP183 ancestors again. Retain a verified preflight and explicitly uncovered domain if complete replays/joins exceed cap.",
+  "question": "Does a matched H3 active-wait option for f1 change jointly supported early selection with f2 and f3 also choosing?",
+  "strategy": "Use complete local selectors over every L action profile including counterfactual payees and both terminal demands. Group only exact objective-specific three-role vectors, retain multiplicities and witnesses, and preserve distinct physical funded vectors at p=0 using label counts. For each profile average over actual named weights, group equal triple only and join the eight resulting profile supports. Derive all 12 paired edges (24 directions) from the same complete selection. Keep mixed signs, zeros, all pure masks including 0, and failures of local/global feasibility distinct. Compare the fixed f1 slice against CP183 and CP182 controls. No count is a selection probability. Do not extrapolate between probes, to continuous domain, mixed strategies, credit, indefinite survival, or actual field selection.",
+  "study": 184
+}

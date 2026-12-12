@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Let the first seller choose whether to bid](183-next-research-step.md).
+**Latest:** [Cover the full range with all three sellers choosing](184-next-research-step.md).
+
+**Completed three-seller early choice:** [CP184: bid or wait at three probes](../docs/three-seller-early-choice.md) executes [the CP183 continuation](183-next-research-step.md).
 
 **Completed continuous joint early choices:** [CP183: exact joint support](../docs/continuous-joint-early-support.md) executes [the CP182 continuation](182-next-research-step.md) across the whole fee and funding square.
 
