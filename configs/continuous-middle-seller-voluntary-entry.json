@@ -1,0 +1,115 @@
+{
+  "coverage": "Start with exact whole-band structural payoff signs and test candidate cohort score factorization only after identifying all admissible L coefficients; equal wallets are not enough. For remaining early edges alongside all local L support edges, explicitly enumerate exact root order cells across the whole closed square. Independently reconstruct all relevant affine coefficients and use exact polygon clipping in (u=(1-p)x,p), reviewing off-path extendability and strict/open-face handling including collapsed p=1. Recover every exact CP186 finite row and held CP185 full sign-stratum comparison. Keep adverse outcomes/ties/missing support; finite sign-cell coverage is algebraic, not dense sampling. No economic credit, empirical, pricing, mixed, or long-run claims.",
+  "domain": {
+    "charges": [
+      0,
+      1
+    ],
+    "f1": [
+      "bid",
+      "wait"
+    ],
+    "f2": [
+      "BB",
+      "BA",
+      "FW"
+    ],
+    "f3": [
+      "bid",
+      "wait"
+    ],
+    "p": [
+      "0",
+      "1"
+    ],
+    "probes": [
+      [
+        "3/4",
+        "1/6"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "w2": [
+      0,
+      3
+    ],
+    "x": [
+      "0",
+      "1"
+    ]
+  },
+  "fixed": {
+    "H3_before_known_award": true,
+    "H3_service": 1,
+    "H5_service": 1,
+    "L_before_known_funding": true,
+    "credit": false,
+    "discount": "3/4",
+    "early_base_cost": 1,
+    "end_cash": "1/4",
+    "extra_cost": 1,
+    "kit_cost": 1,
+    "outer_objectives": "material",
+    "owner": "4/5",
+    "price": 3
+  },
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "objection": "The CP186 finite probes missed entire strips and selector changes. In the new outside option, paid-rival histories and the no-award branch are distinct public events. Matching wallets do not on their own establish matching continuation strategies or prove voluntary entry.",
+  "parent": "628237b21ed7c547c546df7d6316c69df159d653",
+  "parent_tree": "9a2885e869353718621e76bb1288c668bac30447",
+  "physical": "Use only immutable confirmed held CP185 and new CP186 H3/L/terminal physical inputs. Verify physical H3 roster cases, actual uniform weight 1/3,1/2,1 or certain no-award when none bids. CP186 all-wait closes buyer at 4 without paying, escrow, production, failure or retail, all sellers stay active. Dry retirement only after full service; nonnegative integer remaining cash is zero or \u22651, so fee over [0,1] clips only at zero. Verify every new dry menu and score/label bank at original CP186 anchors, derive all exact dry piecewise-affine crossing faces. No new native ledger calls.",
+  "pinned": {
+    "181": {
+      "archive": "competition-purpose-cp181-continuous-early-ranking.zip",
+      "members": {
+        "REGISTRATION-181.json": "3e51479e6e9675103399729b031068ff07c702231fd7c1af33c4a53cca3a3d65",
+        "close181.py": "70d93e01d1c567ca03396290494a438f476012275e48a1f576c03fb4577e2272"
+      },
+      "sha256": "4ab6a3f23d06ef1ddbbeb034c586ceb5ba1755b3e91127f14e043d2d818e219d"
+    },
+    "185": {
+      "archive": "competition-purpose-cp185-continuous-three-seller-early-support.zip",
+      "members": {
+        "POLYGON-185.json": "af30f02d851c2bfe98047f77ece26453ed90fc2340c80080c53e3d6b3036d883",
+        "RECONCILE-185.json": "143717492fc5744e45c0b04ef22850e746fe306f7868512766efbe881ef6f06f",
+        "REGISTRATION-185.json": "1cf6624cc964febe920f38872574bb54c8a1478195bb87560169c27b5792d9bc",
+        "REPORT-185.json": "7f564e8084195a95faf2875a00c147c22aab8468fb4c743e9df55628b105de6e",
+        "TRACE-185.json": "331399c03dd703f7c9241b5e46475cb947c23898a8270ab11e51c233d021eba8",
+        "bank185.py": "db26d0408aa56d8cd885718b1e2eb27f4a83da2b183bf1277523964bfcb1746c",
+        "polygon185.py": "8fbb1c27f90a1932926aced26dcba7f30af017e38e5b9a7dfa5d987afb85df4e"
+      },
+      "sha256": "192f332556ff2f306ed8491417aad764ce4508dd8831e5b6b2a604375ea3d33c"
+    },
+    "186": {
+      "archive": "competition-purpose-cp186-middle-seller-voluntary-entry.zip",
+      "members": {
+        "DIRECT-CENSUS-186.json": "5b68fdd7c0ed4999e20d73423318e6e75e0eb85dc24d7e157a882b423e1c7c57",
+        "DIRECT-PHYSICAL-186.json": "b27d2795d7e238d0579472c81bc7bbf8712a46124a8bf675697e7c5a949ce4d1",
+        "DIRECT-STRATEGY-186.json": "ef9791697591e970a2244994de3884ea6fca83cfc98e3112b49fc6c5d7570867",
+        "NATIVE-PHYSICAL-186.json": "52b8c0f72a8d4c60bea0f3db1b65ed4d62d7e015fdfaf799b7761a56bf72ecb6",
+        "RECONCILE-186.json": "aa6ae59b60e726cf24e0a39eee7500f4ce2caa366a571ea91e6a1157abbab276",
+        "REGISTRATION-186.json": "d927493e5862d59f91adde131fa46b1f3254d24ed6153c21cb4004d37dc0e931",
+        "REPORT-186.json": "c974af1a24839c8410fe5422280ed3245ce1afdd4816dfe296dee81d230ea089",
+        "base186.py": "17548ffe267e86b342ebac1445f5257d49e34dff507195764b1671aa45d838ba",
+        "strategy186.py": "97fb119794ffa3eda88109fff3bca9635bd5fc197f3a5765b004cc3368171b52"
+      },
+      "sha256": "3ef6da5b81284f262f23e87b496cb6db7ce41112388628dcd2df500945d8d91b"
+    }
+  },
+  "question": "Can any dry fee or later funding probability make the middle seller voluntarily abstain from both of its early offers?",
+  "strategy": "Reconstruct all eight L profiles for every one of 21 actual H3 histories, preserving both H5 demand arms at p=0/1, distinct funded score vectors, label counts and actual witnesses. Census full local terminal assignments and all complete L support choices in every feasible stratum including absence or ties; then group only exact objective-specific three-role H3 coefficient vectors per profile. Join all 12 across disjoint histories, same complete plan for all 48 ordered (24 paired) early unilateral comparisons including both alternatives for middle seller. No comparability obtained by separately maximizing later histories or by label multiplicity interpreted as probability.",
+  "study": 187
+}

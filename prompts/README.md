@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Check the full fee and funding range with voluntary middle-seller entry](186-next-research-step.md).
+**Latest:** [Make the early quote a symmetric choice](187-next-research-step.md).
+
+**Completed continuous voluntary entry:** [CP187: whole-square outside option](../docs/continuous-middle-seller-voluntary-entry.md) executes [the CP186 continuation](186-next-research-step.md).
 
 **Completed middle-seller active waiting:** [CP186: voluntary entry at three probes](../docs/middle-seller-voluntary-early-entry.md) executes [the CP185 continuation](185-next-research-step.md).
 

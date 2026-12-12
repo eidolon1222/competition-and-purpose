@@ -1721,5 +1721,16 @@
     "sha256": "3ef6da5b81284f262f23e87b496cb6db7ce41112388628dcd2df500945d8d91b",
     "theorems": 8,
     "title": "middle-seller-voluntary-entry"
+  },
+  {
+    "archive": "competition-purpose-cp187-continuous-middle-seller-voluntary-entry.zip",
+    "bytes": 56854,
+    "lean_audit": "ContinuousMiddleWaitAudit",
+    "lean_source": "ContinuousMiddleWait",
+    "prompt_member": "prompts/187-next-research-step.md",
+    "run": "187",
+    "sha256": "950439276ff0dc574ba5bbc58d8e82811fa3a79c6658efd5552a0f2e0d816092",
+    "theorems": 8,
+    "title": "continuous-middle-seller-voluntary-entry"
   }
 ]
