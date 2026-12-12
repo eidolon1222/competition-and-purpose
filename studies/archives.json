@@ -1666,5 +1666,16 @@
     "sha256": "4ab6a3f23d06ef1ddbbeb034c586ceb5ba1755b3e91127f14e043d2d818e219d",
     "theorems": 8,
     "title": "continuous-early-ranking"
+  },
+  {
+    "archive": "competition-purpose-cp182-third-seller-early-choice.zip",
+    "bytes": 46208,
+    "lean_audit": "ThirdSellerEntryAudit",
+    "lean_source": "ThirdSellerEntry",
+    "prompt_member": "prompts/182-next-research-step.md",
+    "run": "182",
+    "sha256": "231b0b665a79fdf73f6a1da02c39daebcaecb8ce7195403a1c864b5fc8cf3794",
+    "theorems": 8,
+    "title": "third-seller-early-choice"
   }
 ]

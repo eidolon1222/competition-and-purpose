@@ -5,6 +5,17 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP182: the third seller's early choice (12 December 2026)
+
+- Eight focused Python checks and eight audited Lean 4.19.0 declarations
+  cover the two lotteries, component census and worked arithmetic.
+- [CP182](third-seller-early-choice.md) reconciles all 49,680 new funded
+  named tickets by native seat/buyer component and independent wallet,
+  and checks all 12 joint early comparisons with separate strategy replay.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP181: complete fee and funding ranking (12 December 2026)
 
 - Eight focused Python checks and eight audited Lean 4.19.0 declarations

@@ -1,0 +1,145 @@
+{
+  "choice": "No new credit. Simultaneous H3 f2 BB vs BA and f3 kit/3/base deliver vs active founder waiting without kit or bid. f1 remains kit/3/base deliver. New entrant f3 receives the same initial founder cash 3 and service charge 1 either way. Native feasibility-only check confirms wait is genuinely active with cash 2, no kit or capacity, with two receipt names only. Match all actual pure named receipts, equal weight 1/3 under bid and 1/2 under wait, neither foreknown. Profile/payee public after draw; L sees it but not demand. One unit of extra charge only follows actual paid extra.",
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "objection": "f1 H3 fixed and f3 has only two stipulated actions; public histories, probabilities, scoring and finite pure horizon assumed, not evidence about real firm motives, survival, field competition, mixed play or Land.",
+  "order": {
+    "H5_players": [
+      "f1",
+      "f2",
+      "f3",
+      "f5"
+    ],
+    "L_players": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "charges": [
+      0,
+      1
+    ],
+    "f2_objective_weights": [
+      0,
+      3
+    ],
+    "f3": [
+      "bid",
+      "wait"
+    ],
+    "f3_objective_weight": 0,
+    "offer": [
+      "BB",
+      "BA"
+    ],
+    "p_x": [
+      [
+        "3/4",
+        "0"
+      ],
+      [
+        "3/4",
+        "1/6"
+      ],
+      [
+        "8/9",
+        "1"
+      ]
+    ],
+    "payee": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "parent": "36751d057f687d8d320f86ecaf2bcbd716f52a52",
+  "parent_tree": "4de292402e89297da1c7db1e03a0b45672d951d0",
+  "physical": "All 10 actual H3 histories (six bid, four wait); L two actions for all three active firms, both charges, all H5 legal pure actions and both demand states. Open new banks for every wait history even if unchosen. Before score computation, verify four wait H3 native prefixes and 64 L prefixes, full native/direct menu/award census. Feasibility-only raw forecast all 64 funded cases 33,120 profiles and 49,680 named tickets; 64 dry cases 396 profiles/tickets. Naive dual exceeds 18,000. For funded, reconstruct all tickets from audited native settlement component classes for each named L case: per-seat own action effect with status/cash/kit fixed, distinction paid/unpaid, actual selected price only for paid seat, plus buyer state/escrow/refund and named equal tie roster. A no-payment class ignores own unexercised addon/failure and quote, not the pre-bought kit. Use deterministic first representative giving a still-uncovered seat component class or buyer price/paid/refund category per case, replay each native through authentic original/amended L-charge boundary with full documented audit. Use fixed winners/actions actual distinct tags outside class in the projected full receipt. No arbitrary omission. Compare every full native-composed ticket digest against separately implemented direct full wallet. For dry book every native named ticket at x=0 and x=1; show integer cash after service and zero/positive eligibility justifies every intermediate fee exactly, not rounded. Held f3-bid bank only from pinned independently audited CP181/CP179 source and verify exact support parity all selected probes.",
+  "pinned": {
+    "172": {
+      "archive": "competition-purpose-cp172-named-payee-wallets.zip",
+      "members": {
+        "ORACLE-172.json": "399cbfa1816f1a8a6dd188fdcee72614b662d9b0e7d57afc591f05cb516c3ea3",
+        "REGISTRATION-172.json": "2809b451f5b7d82f12be6253842423dc2c8e5eca5a11188575f6704bcc4b1765",
+        "REPORT-172.json": "1d7929584e8c02692ed83deaf97704bb919ee984e549285c14e2f43676f1d15f"
+      },
+      "sha256": "201eea6193ccaf532433770836e8b0d73870bede213dbc244a9372c939202ae1"
+    },
+    "174": {
+      "archive": "competition-purpose-cp174-fourth-funded-settlement.zip",
+      "members": {
+        "REGISTRATION-174.json": "4870a30e97a016613ea0332d01749a9601c8d3c0af18e627e6d7e80c3c154e09",
+        "oracle174.py": "e2d5dacf5c42e2020a8cc3280d4d324c94ad7f3994e237cafb785b543d51ffa2",
+        "settled174.py": "44d507ab8cd8d891ac320b468c93e9274e349bc38d694e6ebee57f451ac98d46"
+      },
+      "sha256": "7e817035c6b24b1c99ad8378315865fe118f8544c10a438b83b927de5f753370"
+    },
+    "175": {
+      "archive": "competition-purpose-cp175-earlier-third-seller-exit.zip",
+      "members": {
+        "REGISTRATION-175.json": "7c2fa90c3ce0a4b7d5cb1d021203c694529438647b3ab4e7ff9a1c735c058d05",
+        "exit175.py": "96ae322154424fcd5d26aa0d21c77f66cd092e7e20cff788d66b298ce2d96fb7"
+      },
+      "sha256": "d8ded432b28d1934e3165a8a74b74169e087758988ad278638e0a8a0d8937a6a"
+    },
+    "176": {
+      "archive": "competition-purpose-cp176-dry-third-seller-retirement.zip",
+      "members": {
+        "DIRECT-STRATEGY-176.json": "1253ddcd29fb4e7b78051a21a1c96823010077ed2bc73b84234d22f6f83c741a",
+        "REGISTRATION-176.json": "b4749e4ea7f287e80caaee6ecdd410272ddbc3c31a5cb6f0e7ea7e6d8a71be9f",
+        "oracle176.py": "6c6201917a5dfc7fd85c1bfc34f34317c72990d918ebbf77f157e4d397f334c7"
+      },
+      "sha256": "2e2603b16690809d235317ef1b2c95e9ed199f12187413540610eed0f2d1fa4f"
+    },
+    "177": {
+      "archive": "competition-purpose-cp177-common-dry-exit-cost.zip",
+      "members": {
+        "REGISTRATION-177.json": "0db5be28bd515c93b766890daf01918a8340dd33c3d1011175d9f824041c031f",
+        "fee177.py": "3565d6c825797cc08c31b7b99a48a19b18f3706bb1c0d92bb82e10f83ac67b94"
+      },
+      "sha256": "249a818fa5120228c6a52b9e062c093f64e10a2d6cf8875da379bab6079a0943"
+    },
+    "179": {
+      "archive": "competition-purpose-cp179-joint-fee-funding-boundaries.zip",
+      "members": {
+        "DIRECT-PHYSICAL-179.json": "13e5a47d1510475d18661d883e3024732b61d3911751d7e16eaeff484015ad53",
+        "DIRECT-STRATEGY-179.json": "25bd9f465c8356d7a025b3cbd52831b2d663aa4ac7047eba725be5edb67a3308",
+        "REGISTRATION-179.json": "5234b482430a487bf6924d5cfeeb9b42d62d49831978456c163ab2a2270aab39",
+        "closure179.py": "209d996663a33e6e99733f89083f82b6d9ab11bb086fee2eab9f2185c878f56d",
+        "oracle179.py": "09062d1640432fd5f18143d137019657ae38b2a1e0c45a7b721f048232f5c474"
+      },
+      "sha256": "7b06dfdd7e062202c28651074503f11203591e1a32ff77abda2589744c5858ee"
+    },
+    "180": {
+      "archive": "competition-purpose-cp180-preaward-paid-extra.zip",
+      "members": {
+        "DIRECT-180.json": "7cfb5b39bcfb02c82cbda4a937f114cfc7e7a8a658da1ce5f19e8757f55a40fe",
+        "REGISTRATION-180.json": "0fa4c2db94cb806efaadd4401367d74b742071d03338d0f746547b1a39146fa8",
+        "REPORT-180.json": "ea8a5acba60ad047a4c473c75e5934944e2e6f5f29e54842f436a6c138ac4646",
+        "choice180.py": "cbb2173fad445837a8f851ffc226020a52f79308d8370d56f02dad80a9ce1307",
+        "oracle180.py": "bfa6a82330b807e810a036b90a1e5c3c81f56aaa0dc048de2f5aa22044847eba"
+      },
+      "sha256": "968022b27fe189c17760d9da852e57615938fcb7d9ed55ffc67eb30bc6cac6fd"
+    },
+    "181": {
+      "archive": "competition-purpose-cp181-continuous-early-ranking.zip",
+      "members": {
+        "DIRECT-181.json": "9abb4b29e367df8c02870abf1138700685b6f6f004d080e03a32e2e885dbff4f",
+        "REGISTRATION-181.json": "3e51479e6e9675103399729b031068ff07c702231fd7c1af33c4a53cca3a3d65",
+        "REPORT-181.json": "98b45fbd74b0cb56e776e438b1011344495a702cad647efb8b398a2e31f2b03e",
+        "TRACE-181.json": "e8f0b88f378db4924ba7699ea5209fa19e278526c33903f19594b90fd4dc01db",
+        "close181.py": "70d93e01d1c567ca03396290494a438f476012275e48a1f576c03fb4577e2272"
+      },
+      "sha256": "4ab6a3f23d06ef1ddbbeb034c586ceb5ba1755b3e91127f14e043d2d818e219d"
+    }
+  },
+  "scores": "At each date own capacity plus w times own delivered paid extra plus 4/5 actual owner payout. Terminal only add retained cash weight 1/4. Dates H3,L,H5 weighted 1,3/4,9/16. Both f2 objectives have exactly the same menus and information. f3 material and f5 material. No fresh menu or financing changes at H5.",
+  "strategy": "For each H5 subgame solve all pure replies; leave choices even at zero probability. For L pure continuation plans group only identical first-three payoff vectors per terminal node and retain counts and actual lex witnesses. Preflight every compatible Cartesian assignment at all eight nodes; for each complete assignment check all three unilateral L deviations and group each actual supported L profile by exact f2 and f3 total score. For each H3 cell then preflight full join over 10 histories. Each joined selection must specify the histories after both deviations. Properly pool actual H3 weights per profile, compute both unilateral margins and full pure-support masks; keep ties, empty supports, unequal-score supported selectors and full multiplicities with witnesses. Label counts are not probabilities. Keep both objectives matched. At any preflight cap, stop at complete census plus omitted scope, not favorable partial scores.",
+  "study": 182,
+  "worked": "Use both at p=3/4, x=1/6, C0 and the p=8/9,x=1 C1 control, keep all registered cells. Explain whether giving f3 an H3 wait option changes focal preference or supported pure H3 profiles, not merely the identity of the payee."
+}

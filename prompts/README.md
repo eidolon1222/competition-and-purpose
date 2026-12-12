@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Reopen the third seller's early bid](181-next-research-step.md).
+**Latest:** [Close the third seller's early choice between probes](182-next-research-step.md).
+
+**Completed third-seller early choice:** [CP182: wait without a kit or bid](../docs/third-seller-early-choice.md) executes [the CP181 continuation](181-next-research-step.md) against all ten actual public histories.
 
 **Completed continuous before-award ranking:** [CP181: exact fee and funding coverage](../docs/continuous-early-ranking.md) executes [the CP180 continuation](180-next-research-step.md) on the full square.
 
