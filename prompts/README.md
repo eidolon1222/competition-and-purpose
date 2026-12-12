@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Cover the same terminal ledger facts with fewer witnesses](188-next-research-step.md).
+**Latest:** [Prove whether H5 settlement depends on the full public prefix](189-next-research-step.md).
+
+**Completed exact funded witness cover:** [CP189: attained minimum and budget obstruction](../docs/prefix-preserving-witness-cover.md) executes [the CP188 continuation](188-next-research-step.md).
 
 **Completed symmetric early-quote feasibility:** [CP188: clearing and cap audit](../docs/symmetric-early-quote-census.md) executes [the CP187 continuation](187-next-research-step.md), with new terminal settlement and scoring stopped by the registered budget.
 

@@ -1743,5 +1743,16 @@
     "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d",
     "theorems": 8,
     "title": "symmetric-early-quote-census"
+  },
+  {
+    "archive": "competition-purpose-cp189-prefix-preserving-witness-cover.zip",
+    "bytes": 32849,
+    "lean_audit": "WitnessCoverAudit",
+    "lean_source": "WitnessCover",
+    "prompt_member": "prompts/189-next-research-step.md",
+    "run": "189",
+    "sha256": "96d28a7d97701bd0a453edbcd3dc39a4f21e5f77e594b8cf0b48e8a26425a720",
+    "theorems": 8,
+    "title": "prefix-preserving-witness-cover"
   }
 ]

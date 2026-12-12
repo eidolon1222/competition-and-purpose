@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP189: exact prefix-preserving witness cover (12 December 2026)
+
+- [CP189](prefix-preserving-witness-cover.md) exactly attains the
+  lower bound of 10,040 funded witnesses over all 768 new public
+  prefixes. Both funding arms and 336 held prefixes remain in scope.
+- Ten focused Python checks and eight audited Lean 4.19.0 declarations
+  cover the distinct-key bound, actual witness identities and arithmetic.
+  No new H5 settlements or strategic scoring are performed.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP188: symmetric quote feasibility and call census (12 December 2026)
 
 - [CP188](symmetric-early-quote-census.md) reconciles 45 joint offer

@@ -1,0 +1,48 @@
+{
+  "accounting": {
+    "dry_forecast": 1536,
+    "dual_calls_per_funded_witness": 2,
+    "previous_buyer_floor": 5888,
+    "previous_sample": 13484,
+    "setup": 2281
+  },
+  "limits": {
+    "explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "objection": "A greedy cover can be wasteful, but buyer-only accounting can also understate the exact obligations: one award at a given price cannot audit every distinct paid production recipe. A witness cover is not a verified settlement and equal cash does not permit aliasing distinct public histories.",
+  "parent": "dd7ce516fa11c5247f5bfdb8b5604c1dc6ec9235",
+  "parent_tree": "467b79b0c93b88b541f65ecb1ad2066139b7bbc1",
+  "pinned": {
+    "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+    "members": {
+      "RECONCILE-188.json": "18afd66f4d8aad19b48158664c8dc7af27cc8194716b4a546376dff3a40d453d",
+      "REGISTRATION-188.json": "3723145e1f378649d74c0bc35d4b6a4b41d9ca194c1f048f665419c065c9b280",
+      "direct188.py": "baf0a1635d5a90d8641c348e357671f2d887725f2ba5583b6de0af3e103dde38"
+    },
+    "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d"
+  },
+  "procedure": [
+    "Recover the exact four role labels and namespaces from CP188, complete public keys, actual terminal nominees, normal/failed/no award buyer classes, exact four seat component keys, parent compact receipt and its pinned detailed receipt hashes. Regenerate complete roster hashes and first-cover counts over identical menus, preserving each public prefix of the finite design.",
+    "Compress candidate tickets only if all four exact seat components and the buyer class agree, keeping representative actual action labels and nominee. Never merge settlement results across distinct public prefixes. Prefixes with identical menus may share combinatorial plans, not settlement receipts. Prove a lower bound via distinct buyer classes enriched only on successful payment by the paid seat's exact component. Every such mandatory class needs its own ticket under the registered audit. Construct a simultaneous cover of all other required nonpaying seat keys with those witnesses if possible; otherwise retain exact lower and validated upper bounds. Retain all failed attempts and the no-award control.",
+    "Use an independent formula from production affordability to verify the lower bound without importing native reducer; reconstruct actual winner weights and components of each published witness, cover per seat and buyer and all allocated public keys. Keep weighted repetitions distinct from unique menu shapes and preserve both H5 funding arms and established CP186 three probes for a future scoring run.",
+    "Forecast dual original/amended calls against unchanged setup and one dual dry control per new prefix. No new H5 booking or scoring in this certification increment. If the bound exceeds the cap, stop and identify exact headroom, with next option either audit redesign with explicit physical separability proof or a future prospectively approved batching plan. No retrospective cap increase, price result, strategic or empirical claim."
+  ],
+  "question": "What is the smallest funded terminal witness cover that can actually preserve every CP188 prefix and accounting component?",
+  "scope": {
+    "early_and_low_game_unchanged": true,
+    "early_histories": 69,
+    "early_profiles": 45,
+    "existing_H5_settlement_rules_unchanged": true,
+    "held_prefixes": 336,
+    "new_prefixes": 768,
+    "retained_quote_menu": [
+      3,
+      4
+    ]
+  },
+  "study": 189
+}
