@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Constrain the funding promise by the buyer's retained budget](199-next-research-step.md).
+**Latest:** [Let the buyer actually carry cash into the last auction](200-next-research-step.md).
+
+**Completed buyer-cash eligibility:** [CP200: buyer reserve gate leaves pure early bidding unchanged](../docs/buyer-reserve-funding.md) executes [the CP199 continuation](199-next-research-step.md).
 
 **Completed receipt-conditioned funding:** [CP199: fixed early support under both odds](../docs/receipt-conditioned-funding.md) executes [the CP198 continuation](198-next-research-step.md).
 

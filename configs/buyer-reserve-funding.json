@@ -1,0 +1,52 @@
+{
+  "domain": {
+    "c": [
+      0,
+      1
+    ],
+    "floor": [
+      0,
+      1
+    ],
+    "pE": [
+      "0",
+      "1"
+    ],
+    "pN": [
+      "0",
+      "1"
+    ],
+    "w": [
+      0,
+      3
+    ],
+    "x": "1/6"
+  },
+  "limits": {
+    "archive_bytes": 100000,
+    "canonical_operations": 1250000,
+    "clipping_edge_checks": 30000,
+    "combined_operations": 2000000,
+    "independent_operations": 750000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "registered_cells": 169,
+    "unpacked_bytes": 1200000
+  },
+  "parent": "b9b81b7ba296cce9b7a851fa15e05abbe9e92045",
+  "parent_tree": "8cbe0b72f03f9904ffa940815016e012554861d8",
+  "pinned_cp199": {
+    "archive": "competition-purpose-cp199-receipt-conditioned-funding.zip",
+    "members": {
+      "MODEL-199.json": "9a89d0edc48c6b131b914d74e89f7868b3ae35b816eaf40864777f293eb8a4f6",
+      "REGISTRATION-199.json": "5aafe77577e03b6194e1d9b30f713091027a645288af0014d73a51c76b227547",
+      "REGISTRATION-199.md": "9d8ad32f76edf70bdc8a57792113be531332ad04b2dbfd5598ad6863660f5115",
+      "oracle199.py": "d917bbc2f8095912a36f7ad65382b822f40f1445a264897c4b75c1a9696ffbe0",
+      "review199.py": "8fa8a2bbf93873a79d97fb9fb3bd94708cbe053feab4a8145a539bd3027b36aa",
+      "solve199.py": "84df1ebae65ff6097aa9cfc9d94cd7da72891317cdef5dccb3f3475201b3c5fa"
+    },
+    "sha256": "0ee17ca47bbff5a4b0140ef313a004b7f33edb494861695cdf17ca694a4d6bc5"
+  },
+  "registration_sha256": "ecc1e173c74401cfb810873e9089db19526165cef6d01c9083ad86d2a908641f",
+  "study": 200
+}

@@ -1924,3 +1924,22 @@ Reproduce with `python3 studies/verify.py python --archive-shard recent`
 and `python3 studies/verify.py lean`. The two historical Python shards,
 DfE projection and core suite are unchanged. See
 [worked comparison and limits](receipt-conditioned-funding.md).
+
+## CP200: Buyer-retained cash eligibility for later funding
+
+The [registration](../configs/buyer-reserve-funding.json) freezes
+all 69 named receipts, menus, scores other than funding effects,
+both objective weights and service charges, and fee 1/6.
+The two probability axes cover 169 exact strata per arm. Floor 0
+matches both complete CP199 digests; floor 1 independently matches
+the gated payoff and pure-support digests, all 176 uniform exclusion
+witnesses, 78 sign-crossing memberships, and literal routing of 20
+blocked and 49 eligible receipts. Zero native calls. Ten focused
+Python and eight Lean 4.19.0 checks verify the ledger controls,
+certificates, and local proofs; no claim of Lean verification of
+the game solver or empirical funding behavior.
+
+Reproduce via `python3 studies/verify.py python --archive-shard recent`
+and `python3 studies/verify.py lean`. The two historical Python
+shards, DfE projection, and core gates are unchanged. See
+[the worked comparison and limitations](buyer-reserve-funding.md).
