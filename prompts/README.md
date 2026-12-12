@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Prove whether H5 settlement depends on the full public prefix](189-next-research-step.md).
+**Latest:** [Build the complete reduced H5 settlement bank](190-next-research-step.md).
+
+**Completed terminal replay equivalence:** [CP190: exact state map and literal diagnostics](../docs/terminal-replay-equivalence.md) executes [the CP189 continuation](189-next-research-step.md).
 
 **Completed exact funded witness cover:** [CP189: attained minimum and budget obstruction](../docs/prefix-preserving-witness-cover.md) executes [the CP188 continuation](188-next-research-step.md).
 

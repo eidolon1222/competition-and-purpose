@@ -1,0 +1,81 @@
+{
+  "limits": {
+    "explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "selected_H5_diagnostics": 5000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "method": [
+    "Freeze CP127 source, CP154 day-4 charge patch, CP177 dry fee patch, native CP188 named-prefix rebooking path, all CP189 public/witness input bytes and verification identities. Inventory every live dependency of final-day transition and distinguish row-local outputs from cumulative reports.",
+    "Preserve exact seat status, kit, seller cash and identities, both funding sources, buyer/escrow/clerk/household opening and relevant controls. Reconstruct the existing terminal loop from the pinned source. Carry credit-only balances additively and verify exact full H5 row reconstruction. Discharge the age guard only for this known terminal date and cap with the tag inactive; preserve first tag exit as prefix data. Prove/check that no ignored opening coordinate can alter booked deltas; mutate inside and outside the key and retain adverse diagnostics.",
+    "Rebook each named H3/L prefix through pinned original/amended path; account for full-horizon source reservations, keep original-only charge-1 state separate from charge-0 rebooking. Independently census all 1104 public prefixes and coverage witnesses keyed by exact future inputs, not merely cash or legal menus. Forward both H5 arms and exact named actions, never merge strategic observations or past cash receipts.",
+    "Diagnostic only: pick one deterministic representative per qualifying state class in either charge for applicable original or amended full-path checks, dry fee endpoints, plus explicitly varied earlier price/winner cases and equal-menu distinct-status controls. Count all full-path and extracted-loop calls. Forecast the complete audited H5 package separately; do not score terminal or early payoffs this run."
+  ],
+  "objection": "Identical menus or active cash do not determine the full terminal row. Inactive statuses, cumulative prefix balances, the native age guard, funding reserves and actual nominee can matter. No alias may discard any of those silently.",
+  "parent": "0570b578f4eafc7322895adca208cf61743a8852",
+  "parent_tree": "9a4661bce10b6223153d5649a6c897df30ac77e2",
+  "pinned": {
+    "127": {
+      "archive": "competition-purpose-cp127-continuing-tender-ledger.zip",
+      "members": {
+        "ledger127.py": "873368f999f4ce2804437c8f924ade043f21b816463abb82ef92937d08985f4d",
+        "registration.json": "e6a79d5ae0035af65446df8b42ffbd211846d428309738eb2752a5db8290219a"
+      },
+      "sha256": "666323895f5ab0df2aacb6d1fd79b9d91ae621a3a033144392fdfe6473cef9ee"
+    },
+    "154": {
+      "archive": "competition-purpose-cp154-shared-h5-award.zip",
+      "members": {
+        "shared154.py": "4210a1700d6649988f00c61350a74207cfc232eea5c7bc93b92a7e1aee2926dd"
+      },
+      "sha256": "4ba045e3e4333cc556fbee3833c2e21735efa2af0bbf5923f6efbffcb20d9b51"
+    },
+    "177": {
+      "archive": "competition-purpose-cp177-common-dry-exit-cost.zip",
+      "members": {
+        "fee177.py": "3565d6c825797cc08c31b7b99a48a19b18f3706bb1c0d92bb82e10f83ac67b94"
+      },
+      "sha256": "249a818fa5120228c6a52b9e062c093f64e10a2d6cf8875da379bab6079a0943"
+    },
+    "188": {
+      "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+      "members": {
+        "RECONCILE-188.json": "18afd66f4d8aad19b48158664c8dc7af27cc8194716b4a546376dff3a40d453d",
+        "REGISTRATION-188.json": "3723145e1f378649d74c0bc35d4b6a4b41d9ca194c1f048f665419c065c9b280",
+        "native188.py": "ceb236ec6ae83af08257dfb9552121fb0fd1d9e4e327bc044dda32c89be0f176"
+      },
+      "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d"
+    },
+    "189": {
+      "archive": "competition-purpose-cp189-prefix-preserving-witness-cover.zip",
+      "members": {
+        "COVER-189.json": "6baad113424a2d35f78722e9c7916ce3bedc7d7d9d020a0043d9ba277d1e871c",
+        "ORACLE-189.json": "8e72e4eda73a8fae154f989edaea680e9b33bbf79514a3ce4b5edcae096fbca5"
+      },
+      "sha256": "96d28a7d97701bd0a453edbcd3dc39a4f21e5f77e594b8cf0b48e8a26425a720"
+    }
+  },
+  "question": "Can the exact H5 ledger transition be replayed once per verified source-state equivalence class while preserving every public prefix?",
+  "scope": {
+    "dry_endpoint_fees": [
+      0,
+      1
+    ],
+    "early_histories": 69,
+    "early_profiles": 45,
+    "funded_quotes": [
+      3,
+      4
+    ],
+    "held_prefixes": 336,
+    "low_charges": [
+      0,
+      1
+    ],
+    "new_prefixes": 768,
+    "no_early_or_terminal_rules_changed": true
+  },
+  "study": 190
+}

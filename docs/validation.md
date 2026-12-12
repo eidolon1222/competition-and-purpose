@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP190: terminal replay equivalence (12 December 2026)
+
+- [CP190](terminal-replay-equivalence.md) independently maps all
+  1,104 public prefixes into 95 exact terminal states. The diagnostic
+  ledger calls and 8,731-call future forecast are kept separate.
+- Ten focused Python checks and eight audited Lean 4.19.0 declarations
+  cover receipt reconstruction, age and ledger arithmetic. The full
+  terminal bank and strategic scoring are not part of this run.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP189: exact prefix-preserving witness cover (12 December 2026)
 
 - [CP189](prefix-preserving-witness-cover.md) exactly attains the
