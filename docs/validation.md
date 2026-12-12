@@ -5,6 +5,20 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP195: continuous dry fee edge (12 December 2026)
+
+- [CP195](continuous-dry-fee-edge.md) reproduces exact H5 cuts,
+  all named dry and intermediate supports and early gains on the
+  full closed fee interval at zero funding. Both methods agree
+  over three open affine bands and four closed faces; the 176
+  excluded early candidates each have a fixed uniform witness.
+- Ten focused Python checks and eight audited Lean 4.19.0 declarations
+  cover boundary ties, exact score arithmetic and fixed dry invariance.
+  No positive-funding, empirical or long-run claim.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP194: symmetric early-price support (12 December 2026)
 
 - [CP194](symmetric-early-price-support.md) matches all 45 early profiles,

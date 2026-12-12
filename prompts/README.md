@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Close the full early-price game along the dry funding edge](194-next-research-step.md).
+**Latest:** [Hold the exit fee fixed and close the continuous funding line](195-next-research-step.md).
+
+**Completed continuous dry fee edge:** [CP195: exact full fee interval at zero funding](../docs/continuous-dry-fee-edge.md) executes [the CP194 continuation](194-next-research-step.md).
 
 **Completed symmetric early-price support:** [CP194: exact strategic H3 prices at the three probes](../docs/symmetric-early-price-support.md) executes [the CP193 continuation](193-next-research-step.md).
 

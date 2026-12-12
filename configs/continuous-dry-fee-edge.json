@@ -1,0 +1,125 @@
+{
+  "bank_bytes": 4432349,
+  "bank_sha256": "709136951686939b299df04eeb47b2e83521df7021b42c1e1d81f6723ab69d15",
+  "budget_plan": {
+    "CP191 native validated regeneration": 1292308,
+    "CP195 canonical affine model": 230000,
+    "CP195 independent rational oracle": 220000,
+    "CP195 preflight, controls and reconciliation": 250000
+  },
+  "domain": {
+    "L_actions": [
+      "wait",
+      "retire"
+    ],
+    "capacity_weight": 1,
+    "discount": "3/4",
+    "dry_fee_interval": [
+      "0",
+      "1"
+    ],
+    "f2_paid_extra_weights": [
+      0,
+      3
+    ],
+    "funded_probability": "0",
+    "middle": [
+      "base3",
+      "extra3",
+      "base4",
+      "extra4",
+      "wait"
+    ],
+    "names": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "outer": [
+      "bid3",
+      "bid4",
+      "wait"
+    ],
+    "owner_payout": "4/5",
+    "service_charges": [
+      0,
+      1
+    ],
+    "terminal_cash": "1/4",
+    "terminal_names": [
+      "f1",
+      "f2",
+      "f3",
+      "f5"
+    ]
+  },
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "method": "Full digest-pinned CP191 native replay. H5 current owner credit/capacity/retained cash from audited physical endpoints. Verify wallet affine interpolation on [0,1] and own-action-only scores for all dry menus/contexts. Consider exact roots of nonidentically-zero pair differences only inside each previous open interval; separately check every prior boundary. In each stage check fee cuts at both ends and interior sample; establish piecewise-affine payoffs after exact cuts, not grid evidence. Check L separability against all actual conditional wallet keys and exact H5 affine own values; if it fails preserve full compatible L selectors and stop rather than assume unique values. Form H3-origin values with once-per-stage discount and exactly the CP188 named lottery. Compare two independent exact methods, prior CP192 dry full labels, CP193 masks/values, CP194 full x=1 expectations and signed gains, and all applicable CP187 p=0 old-menu point exact gains and masks. Preserve genuine reversals and excluded alternatives.",
+  "native191_sha256": "3124822703b08f587bc95feb936b438a3149a4f314149d07336c1309e3203c02",
+  "objection": "Verifying x=0 and x=1 cannot rule out a middle interval where fees change retirement or shift earlier price incentives. Dry exit fees can change one stage without changing the ex-ante best reply; every intervening affine root and genuine tie must be handled.",
+  "parent": "f5c4f536a5d0404c57c38a3a81949d04beeff13a",
+  "parent_tree": "3ec9b8c5c9efc6721d96c7eb6f58807829c07eda",
+  "pinned": {
+    "187": {
+      "archive": "competition-purpose-cp187-continuous-middle-seller-voluntary-entry.zip",
+      "members": {
+        "POLYGON-187.json": "f71590fda9ecae7a55ca38c95d4b5ea6ae2db6b4fd44b56e499b016778c48ba6",
+        "RECONCILE-187.json": "e6a48d7a19e569e65f7628353605752f5d936a15e4fda9affb6429fdc4e687b2",
+        "REPORT-187.json": "7fc0645cc1ca954900a45e0440673239785770fba570a7f42de19d33020c4d1d",
+        "TRACE-187.json": "39d0ad205dfc8c4bd3efae0902d8e1deb9b787377e719fc93a34a2e7cd342859"
+      },
+      "sha256": "950439276ff0dc574ba5bbc58d8e82811fa3a79c6658efd5552a0f2e0d816092"
+    },
+    "188": {
+      "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+      "members": {
+        "RECONCILE-188.json": "18afd66f4d8aad19b48158664c8dc7af27cc8194716b4a546376dff3a40d453d",
+        "REGISTRATION-188.json": "3723145e1f378649d74c0bc35d4b6a4b41d9ca194c1f048f665419c065c9b280"
+      },
+      "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d"
+    },
+    "191": {
+      "archive": "competition-purpose-cp191-reduced-terminal-bank.zip",
+      "members": {
+        "REGISTRATION-191.json": "f6fcff14585deb66a73dc98313c70edfde5569aaea2ef1d8d702467f37c0387c",
+        "REPORT-191.json": "97344bfa9636010df9ae11a3cc74088bf018831328157f8acca0ea270d55ffb0",
+        "bank191.py": "5f851e5125fb46e6cea0130679c15a50eb1669bbdd755433c4a1bc08bc932d00"
+      },
+      "sha256": "b9c5b6ccc49aeb915c41a4652814eed2dbb6729a4939a804b3be6f15a1966e70"
+    },
+    "192": {
+      "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+      "members": {
+        "REPORT-192.json": "ea8a091c2cfcb78e4429be93306ef690c8bd3438835a0d0ac26a133ca1e56c05",
+        "SUPPORT-192.json": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+      },
+      "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7"
+    },
+    "193": {
+      "archive": "competition-purpose-cp193-intermediate-wait-and-exit-support.zip",
+      "members": {
+        "L-BANK-193.json": "5901c31e19b9d8a03845b73e8da9ce395f76be265b0adc1c6d58e1d73e7a09e2",
+        "REPORT-193.json": "4034b8deb76f1d6b824b14d76a42340e4119f0d94a98ab3f55ebc6be2937eccb"
+      },
+      "sha256": "6df3351e4ab8ebc4dd97a59f9e086790373c26b97c9e58d7597d161a238d0238"
+    },
+    "194": {
+      "archive": "competition-purpose-cp194-symmetric-early-price-support.zip",
+      "members": {
+        "OUTCOMES-194.json": "2ba9c70813af3218966a33ed608f8c7ae731f0b9a43690b2bf2a21841ab9434b",
+        "REPORT-194.json": "da7501f38bbb4f428b0874524f50c5b71610d3e3bd02b1af5c9464bd85b43b87"
+      },
+      "sha256": "ce24f4669f07033297e5ca8c98511689c55d12e1279d5b273d1cae0626ffed29"
+    }
+  },
+  "question": "At zero final funding, does the strict early price-3 profile survive the whole exit-fee interval, including exact ties and any intermediate changes hidden between prior probes?",
+  "scope": "p=0, all x in the exact closed interval [0,1], all 95 CP191 physical classes, 1,104 named L prefixes, 69 named H3 award records, 45 early profiles, both objectives and service charges. Retain every tie/action label and both zero-probability funded options by digest-pinned CP192 source. Every early seller plays a registered action before knowing its award. No p>0, mixed equilibrium, arbitrary prices, credit, new empirical tests, or long-run claim.",
+  "study": 195,
+  "support192_sha256": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+}

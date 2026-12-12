@@ -1809,5 +1809,16 @@
     "sha256": "ce24f4669f07033297e5ca8c98511689c55d12e1279d5b273d1cae0626ffed29",
     "theorems": 8,
     "title": "symmetric-early-price-support"
+  },
+  {
+    "archive": "competition-purpose-cp195-continuous-dry-fee-edge.zip",
+    "bytes": 43573,
+    "lean_audit": "DryFeeEdgeAudit",
+    "lean_source": "DryFeeEdge",
+    "prompt_member": "prompts/195-next-research-step.md",
+    "run": "195",
+    "sha256": "8f405daafd45a42abecb1a17d7f4daa115c8c41fe12bc26929770ba3f86e4eeb",
+    "theorems": 8,
+    "title": "continuous-dry-fee-edge"
   }
 ]
