@@ -1,0 +1,120 @@
+{
+  "bank_bytes": 4432349,
+  "bank_sha256": "709136951686939b299df04eeb47b2e83521df7021b42c1e1d81f6723ab69d15",
+  "budget_plan": {
+    "CP191 native validated regeneration": 1292308,
+    "CP193 independent rational L selection": 220000,
+    "CP193 preflight, controls and reconciliation": 280000,
+    "CP193 scaled L selection": 190000
+  },
+  "domain": {
+    "L_actions": [
+      "wait",
+      "retire"
+    ],
+    "capacity_weight": 1,
+    "charges": [
+      0,
+      1
+    ],
+    "discount": "3/4",
+    "f2_paid_extra_weights": [
+      0,
+      3
+    ],
+    "names": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "owner_payout": "4/5",
+    "px": [
+      [
+        "3/4",
+        "1/6"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "terminal_cash": "1/4",
+    "terminal_names": [
+      "f1",
+      "f2",
+      "f3",
+      "f5"
+    ]
+  },
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "method": "Full digest-pinned native CP191 bank regeneration once. Use immutable CP192 SUPPORT-192.json, verify exact named dispatch and original CP188 H3 receipts. Work through complete pure groups, disjoint current capacity/owner receipt and discounted future terminal value; never count H5 retained cash or f2 paid purpose earlier unless defined at that date. Independent Fraction ledger and direct all-directed best response algorithm. Compare full exact native/oracle outputs. Recover CP186 paired exact fixed-price intermediate rows including held CP184, without re-solving H3. Preserve selector-sensitive and empty masks, all compatible multiplicities, explicit worked examples and any absent effect.",
+  "native191_sha256": "3124822703b08f587bc95feb936b438a3149a4f314149d07336c1309e3203c02",
+  "objection": "Calling a seller's apparently best continuation its inevitable outcome overstates L waiting or retirement incentives. Every L deviation must face the same complete terminal selector; never choose a fresh convenient future outcome for each rival's deviation.",
+  "parent": "134927277d9a6703bd6cbe3fb6a1e8a3d31000d0",
+  "parent_tree": "df660367b8a5d82d42acf975cf56f5cd2c422152",
+  "pinned": {
+    "184": {
+      "archive": "competition-purpose-cp184-three-seller-early-choice.zip",
+      "members": {
+        "DIRECT-STRATEGY-184.json": "af7d977844b0212eaf1cf2d195cae5c0bada456d1a3a1d80cbaff61a5655867e",
+        "RECONCILE-184.json": "424400f875e56d92c7900424b11a8743091da5009f8d4c28e5c6d6f8f68de07b",
+        "REPORT-184.json": "4f66d7e85bada62f043c65ce32aeafa75daaab9539d7e3428babd2555ac28d3f"
+      },
+      "sha256": "e504f8fd729226fcefd0a67a752969dc98a07e7989bd2a7fdb016fd9ac7ffbde"
+    },
+    "186": {
+      "archive": "competition-purpose-cp186-middle-seller-voluntary-entry.zip",
+      "members": {
+        "DIRECT-PHYSICAL-186.json": "b27d2795d7e238d0579472c81bc7bbf8712a46124a8bf675697e7c5a949ce4d1",
+        "RECONCILE-186.json": "aa6ae59b60e726cf24e0a39eee7500f4ce2caa366a571ea91e6a1157abbab276",
+        "REPORT-186.json": "c974af1a24839c8410fe5422280ed3245ce1afdd4816dfe296dee81d230ea089"
+      },
+      "sha256": "3ef6da5b81284f262f23e87b496cb6db7ce41112388628dcd2df500945d8d91b"
+    },
+    "188": {
+      "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+      "members": {
+        "RECONCILE-188.json": "18afd66f4d8aad19b48158664c8dc7af27cc8194716b4a546376dff3a40d453d"
+      },
+      "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d"
+    },
+    "190": {
+      "archive": "competition-purpose-cp190-terminal-replay-equivalence.zip",
+      "members": {
+        "NATIVE-190.json": "a903688bd144045751141a11ec58bd0d0f7ab0cd3244378e2e3ef2789005959b"
+      },
+      "sha256": "6f0d4dc2abe007f211e481765e4d79448c1686e0cfdd84ee3b2d9be5dda3df8e"
+    },
+    "191": {
+      "archive": "competition-purpose-cp191-reduced-terminal-bank.zip",
+      "members": {
+        "REGISTRATION-191.json": "f6fcff14585deb66a73dc98313c70edfde5569aaea2ef1d8d702467f37c0387c",
+        "REPORT-191.json": "97344bfa9636010df9ae11a3cc74088bf018831328157f8acca0ea270d55ffb0",
+        "bank191.py": "5f851e5125fb46e6cea0130679c15a50eb1669bbdd755433c4a1bc08bc932d00"
+      },
+      "sha256": "b9c5b6ccc49aeb915c41a4652814eed2dbb6729a4939a804b3be6f15a1966e70"
+    },
+    "192": {
+      "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+      "members": {
+        "REPORT-192.json": "ea8a091c2cfcb78e4429be93306ef690c8bd3438835a0d0ac26a133ca1e56c05",
+        "SUPPORT-192.json": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+      },
+      "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7"
+    }
+  },
+  "question": "Do dry-exit fees, low-date service charges, or alternative supported terminal firm identities change L wait/retire choices at the registered probes? Do the funded H5 selector alternatives ever change the earlier pure mask?",
+  "scope": "Preserve all CP192 funded and dry label sets matched to the 1,104 actual CP191 public keys. Solve L after exactly 69 observed H3 offer/payee pairs, each under two L charges. Preserve all eight L profiles and twelve unilateral edges per scope under each complete terminal selector, at all three probes and both weights. Retain all H5 support including off-path and weight-zero arms, each distinct four-vector even if its L coefficient is zero. Keep exact terminal label cardinalities as multiplicities, not empirical or equilibrium-selection probabilities. H3 fixed public observations; do not score H3 equilibrium or average over public payees.",
+  "study": 193,
+  "support192_sha256": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+}

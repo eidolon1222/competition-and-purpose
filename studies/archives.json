@@ -1787,5 +1787,16 @@
     "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7",
     "theorems": 9,
     "title": "final-bid-and-retirement-support"
+  },
+  {
+    "archive": "competition-purpose-cp193-intermediate-wait-and-exit-support.zip",
+    "bytes": 27437,
+    "lean_audit": "IntermediatePureSupportAudit",
+    "lean_source": "IntermediatePureSupport",
+    "prompt_member": "prompts/193-next-research-step.md",
+    "run": "193",
+    "sha256": "6df3351e4ab8ebc4dd97a59f9e086790373c26b97c9e58d7597d161a238d0238",
+    "theorems": 8,
+    "title": "intermediate-wait-and-exit-support"
   }
 ]

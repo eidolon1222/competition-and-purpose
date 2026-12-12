@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Carry exact H5 alternatives through L](192-next-research-step.md).
+**Latest:** [Solve the early-price game at the registered probes](193-next-research-step.md).
+
+**Completed intermediate wait and exit support:** [CP193: compatible intermediate outcomes](../docs/intermediate-wait-and-exit-support.md) executes [the CP192 continuation](192-next-research-step.md).
 
 **Completed final bid and retirement support:** [CP192: exact terminal strategic alternatives](../docs/final-bid-and-retirement-support.md) executes [the CP191 continuation](191-next-research-step.md).
 

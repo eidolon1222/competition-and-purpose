@@ -5,6 +5,20 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP193: intermediate wait and exit support (12 December 2026)
+
+- [CP193](intermediate-wait-and-exit-support.md) exactly reconciles 828
+  scope/arm outcomes, 906 complete terminal selectors, 10,872 paired
+  intermediate edges and 252 CP186 controls, retaining all original
+  CP192 terminal labels. Exact H3-origin continuation values and witnesses
+  are archived with the CP192 terminal source identity.
+- Ten focused Python checks and eight audited Lean 4.19.0 declarations
+  cover stage value, exact ties, compatible alternatives and local
+  arithmetic. No early competitive equilibrium or empirical result.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP192: final bidding and retirement support (12 December 2026)
 
 - [CP192](final-bid-and-retirement-support.md) independently agrees on
