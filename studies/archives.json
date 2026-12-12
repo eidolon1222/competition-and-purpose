@@ -1644,5 +1644,16 @@
     "sha256": "7b06dfdd7e062202c28651074503f11203591e1a32ff77abda2589744c5858ee",
     "theorems": 8,
     "title": "joint-fee-funding-boundaries"
+  },
+  {
+    "archive": "competition-purpose-cp180-preaward-paid-extra.zip",
+    "bytes": 27872,
+    "lean_audit": "AnteAwardExtraAudit",
+    "lean_source": "AnteAwardExtra",
+    "prompt_member": "prompts/180-next-research-step.md",
+    "run": "180",
+    "sha256": "968022b27fe189c17760d9da852e57615938fcb7d9ed55ffc67eb30bc6cac6fd",
+    "theorems": 8,
+    "title": "preaward-paid-extra"
   }
 ]

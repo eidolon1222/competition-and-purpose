@@ -1,0 +1,97 @@
+{
+  "charges": [
+    0,
+    1
+  ],
+  "choice": "Isolate f2 choosing between the same quote-3 base and quote-3 extra. f1/f3 H3 actions held including kit purchases. Only the actual paid f2-extra buys an extra input. No seller observes H3 payee or later demand at choice. Register H3 announced offers and actual payee as public continuation keys. Do not equate conditional on payment with the prior decision. Verify three named equal-weight awards at both offers via native ties, exact independent f2 wallet and the pinned CP157 uniform equal-price allocation design. Preserve H3 cash/status/kit/capacity/payout for all three sellers.",
+  "conditional": "Four roles at H5 as in CP179. For each of six H3 profile/actual-payee public histories independently assign a supported pure H5 joint label to every (eight L profiles times dry/funded) subgame, including off-path. Check all three earlier unilateral response inequalities at all eight nodes. From a full supported-L mask choose one L equilibrium. Keep all compatible labeled continuation selections, not probabilities. Audit same exact CP179 fee strata and p-root signs for both held profiles and all recipients/charges/objectives.",
+  "discount": "3/4",
+  "horizon": "H3 immediate f2 capacity plus w times f2 actual paid H3 extra plus lambda times actual owner payout. Then add discount 3/4 once times CP179 L continuation, which already discounts H5 by 3/4. Count retained cash in the H5 retained-cash term only, not H3 cash or buyer escrow; no earlier payoff terms. Same deterministic finance timeline for all arms.",
+  "join": "Enumerate complete Cartesian product of score-distinct groups for all six public histories within each charge/objective/parameter slice. Use f2 score only (pre-registered projection); equal group score is the only grouping, sum exact compatible label multiplicities and retain supported L masks, values and lowest-index six-historical L profile witnesses by group. Terminal label domains can be reconstructed by exact pinned dry rules and funded tuple menu records across every node. H3 fair-weights apply to the six branch scores, never to selector multiplicities. Report all exact base vs extra margins, counts, evidence witnesses, pure preference and whether robust/selector-dependent. No separately averaged arm extrema or assumption of common selectors across public histories. Preflight native call and all grouping/join work before H3 comparisons; if over budget emit census, not a favorable subset.",
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "named_weights": [
+    "1/3",
+    "1/3",
+    "1/3"
+  ],
+  "parent": "7b143b4bb3e93804f3d8cdbdb389ef1aced7a0cf",
+  "parent_tree": "33cf483f72511e6a97a4312cdb55393aaf2112bb",
+  "payees": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "payout_weight": "4/5",
+  "pinned": {
+    "157": {
+      "archive": "competition-purpose-cp157-third-receipt.zip",
+      "members": {
+        "REGISTRATION-157.json": "4cb3982a2b4fb00a2805c465db645a27d759c91bfa6e429fc19f888d2a66ba8f",
+        "REPORT-157.json": "dab401b330d22be39d6454470d9e5ef1e1946e420bad229be434618db559bf2d",
+        "tickets157.py": "44af9609cf497b4b9791562d66b3871c51e62922d6df4692ce1625c40f030604"
+      },
+      "sha256": "a497d0242e7a3b9bd65f27547b98fb01bd55cbf831ae96fb7d79c6b5b0fc240c"
+    },
+    "172": {
+      "archive": "competition-purpose-cp172-named-payee-wallets.zip",
+      "members": {
+        "ORACLE-172.json": "399cbfa1816f1a8a6dd188fdcee72614b662d9b0e7d57afc591f05cb516c3ea3",
+        "REGISTRATION-172.json": "2809b451f5b7d82f12be6253842423dc2c8e5eca5a11188575f6704bcc4b1765",
+        "REPORT-172.json": "1d7929584e8c02692ed83deaf97704bb919ee984e549285c14e2f43676f1d15f",
+        "oracle172.py": "b67e406c8c048d54f94de270e5ec2374701d71a56a011348957e4aeda9b4d759"
+      },
+      "sha256": "201eea6193ccaf532433770836e8b0d73870bede213dbc244a9372c939202ae1"
+    },
+    "179": {
+      "archive": "competition-purpose-cp179-joint-fee-funding-boundaries.zip",
+      "members": {
+        "DIRECT-PHYSICAL-179.json": "13e5a47d1510475d18661d883e3024732b61d3911751d7e16eaeff484015ad53",
+        "DIRECT-STRATEGY-179.json": "25bd9f465c8356d7a025b3cbd52831b2d663aa4ac7047eba725be5edb67a3308",
+        "REGISTRATION-179.json": "5234b482430a487bf6924d5cfeeb9b42d62d49831978456c163ab2a2270aab39",
+        "REPORT-179.json": "5ee6e4347e676babe727f9542bb2e351a7b619959dd5c7cb6e466c828f69e2eb",
+        "closure179.py": "209d996663a33e6e99733f89083f82b6d9ab11bb086fee2eab9f2185c878f56d",
+        "oracle179.py": "09062d1640432fd5f18143d137019657ae38b2a1e0c45a7b721f048232f5c474"
+      },
+      "sha256": "7b06dfdd7e062202c28651074503f11203591e1a32ff77abda2589744c5858ee"
+    }
+  },
+  "primary_example": "Use p=3/4, x=1/6 and zero charge for both objectives, all three named recipient scores, no observed winner before choice. Retain all other cases, uncertainty and ties. Strongest objection: other H3 sellers remain held; public offers, horizon, supported pure selector convention, probabilities and payoffs are assumed, not evidence about field competition or survival.",
+  "probes": [
+    [
+      "3/4",
+      "0"
+    ],
+    [
+      "3/4",
+      "1/6"
+    ],
+    [
+      "3/4",
+      "1/4"
+    ],
+    [
+      "3/4",
+      "1"
+    ],
+    [
+      "1/4",
+      "85/288"
+    ]
+  ],
+  "profiles": [
+    "BB",
+    "BA"
+  ],
+  "study": 180,
+  "terminal_retained_cash_weight": "1/4",
+  "w": [
+    0,
+    3
+  ]
+}

@@ -5,6 +5,17 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP180: same-price extra before the award (12 December 2026)
+
+- Eight focused Python checks and eight audited Lean 4.19.0 arithmetic
+  declarations cover the weighted award, cash, selection counts and ties.
+- [CP180](preaward-paid-extra.md) combines the full six-history selectors
+  across 20 comparisons and independently reconciles all 120 conditional
+  masks, 960 L node vectors and every reconstructed H5 pure label digest.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP179: exact joint fee and funding boundaries (11 December 2026)
 
 - Eight focused Python checks and eight audited Lean 4.19.0 arithmetic

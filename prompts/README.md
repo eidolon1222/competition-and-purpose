@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Reopen f2's same-price H3 purpose choice](179-next-research-step.md).
+**Latest:** [Close the before-award ranking over fee and funding](180-next-research-step.md).
+
+**Completed before-award choice:** [CP180: extra work before the winner is known](../docs/preaward-paid-extra.md) executes [the CP179 continuation](179-next-research-step.md) on all 20 registered comparisons.
 
 **Completed joint fee and funding boundaries:** [CP179: the exact continuous response diagram](../docs/joint-fee-funding-boundaries.md) executes [the CP178 follow-up](178-next-research-step.md) against all 24 laws.
 
