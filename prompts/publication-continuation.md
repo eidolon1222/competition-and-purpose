@@ -1,4 +1,6 @@
-# Continue the research publication
+# Publication handoff for v0.2.0
+
+**GitHub publication is complete.** On 11 December 2026 GitHub published the [v0.2.0 research prerelease](https://github.com/eidolon1222/competition-and-purpose/releases/tag/v0.2.0). Cite its release URL and tagged commit [`1523625ce9c85c31e0735babafa1e8ebd6fb4bf0`](https://github.com/eidolon1222/competition-and-purpose/commit/1523625ce9c85c31e0735babafa1e8ebd6fb4bf0). External DOI archiving is optional and outside the current work plan.
 
 Read [project instructions](../AGENTS.md), the [advisory agreement](../docs/advisory-protocol.md), the [ownership record](../docs/execution/joint-outcomes.md) and [publication PR #14](https://github.com/eidolon1222/competition-and-purpose/pull/14). Use only SofiyaGithub. Verify account eidolon1222, ID 266383255, before every remote write. Use connected GitHub or an authorized cloud checkout. Keep project files off the owner's PC. Preserve concurrent work with non-forced updates.
 
@@ -6,17 +8,20 @@ Read [project instructions](../AGENTS.md), the [advisory agreement](../docs/advi
 
 PR #14 merged the editorial package at [ab1d17f904584c9648ea12b4f44088ed8cfc04bd](https://github.com/eidolon1222/competition-and-purpose/commit/ab1d17f904584c9648ea12b4f44088ed8cfc04bd). All [eight research jobs](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48836679698) and the [citation check](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48836679856) passed. The owner expressly approved MIT for original Python and Lean and CC BY 4.0 for original prose and explanatory figures on 11 December 2026. Datasets, machine-generated outputs, historical archives, quotations and third-party material stay outside those grants. [Approved scope](../LICENSE) · [Decision record](../docs/publication/licensing-proposal.md) · [Exact licensing commit](https://github.com/eidolon1222/competition-and-purpose/commit/2e53853f7d952c75e938befcf45d3539be371937)
 
-Use [PR #15's candidate record](https://github.com/eidolon1222/competition-and-purpose/pull/15#issuecomment-7631313109) for the full merged SHA, integration checks and release notes. The [coordination conversation](https://github.com/eidolon1222/competition-and-purpose/pull/6#issuecomment-7631223230) records the maintenance reservation. Main includes curated no-credit intakes through CP161. Later work on Dot's numbered branch has its own source and review. The citation and archive for version 0.2.0 must describe the reviewed release contents.
+Use [PR #15's candidate record](https://github.com/eidolon1222/competition-and-purpose/pull/15#issuecomment-7631313109) for the full merged SHA, integration checks and release notes. The [coordination conversation](https://github.com/eidolon1222/competition-and-purpose/pull/6#issuecomment-7631223230) records the release of the licensing reservation. Main includes curated no-credit intakes through CP161. Later work on Dot's numbered branch has its own source and review. [PR #16](https://github.com/eidolon1222/competition-and-purpose/pull/16) recorded the published release in [CITATION.cff](../CITATION.cff) and the [release notes](../docs/publication/release.md).
 
 ## The claim to preserve
 
 Reproduce the two waits, the bank's vendor payment, the late base sale, the named unit still owed at close and next settlement. At 3 cash with a remaining kit date, closing capacity is 2. At the next dry settlement cash falls to 1 after principal and upkeep. The date-three contribution of 9/8 breaks the old input-only upper bound of 1 in the relevant windows. The posted lender's participation and any fresh bidder prescribed to deliver at the floor are assumptions. Conditional eventual exit under that bidder, an optimized three-date unilateral response and strategic exclusion with unrestricted competitors are different propositions. The last remains open. Keep the research and archive cutoffs in the [comparison](../docs/model-comparison.md) and the [merged intakes](../studies/README.md).
 
-Dot owns the numbered experiments. The equipment [open research prompt](post-pre-award-equipment.md) has its own strategic scope. This publication task changes no economic parameters, creates no new experiment and sends no outreach. The three [communications drafts](../docs/publication/communications.md) are ready for owner review.
+For further research, use the [equipment-credit prompt](post-pre-award-equipment.md) or the [prompt index](README.md). Dot owns the numbered experiments. The three [communications drafts](../docs/publication/communications.md) are available for owner review.
 
-## Next executable task
+## Reproducing the published result
 
-1. Read the candidate record, refresh the exact main and release refs, and verify the current source, tests and rights notices. The headline command from the root is `python -m studies.verify_pre_award_equipment --check studies/pre-award-equipment-results.json` with Python 3.11+. Expect 64 cases, 736 states and 29,359 calls. The metadata workflow also builds both Python distributions and compares their notices to the reviewed source.
-2. With the authorized SofiyaGithub connection, check for an existing tag or release for `v0.2.0`. Use the approved candidate's full SHA for the prerelease target. If a tag exists, confirm its resolved commit and preserve it. Where the connection supports releases, use the [prepared release text](https://github.com/eidolon1222/competition-and-purpose/pull/15#issuecomment-7631313109), publish the reviewed prerelease and read back its tag, SHA, URL and public status. Otherwise retain the exact candidate and identify the missing write operation. The owner's license choice is settled.
-3. Apply the [prepared About fields](../docs/publication/release.md#repository-discovery-fields) when the authorized connection exposes those operations, then read the settings back. Archive the same released tag using an authorized Zenodo account. Transfer the material-specific rights description and original attributions to the [archive record](../docs/publication/release.md#archive-metadata-and-account-action), verify its files and rights, and resolve the version DOI. Use the actual release date. Keep the concept DOI separate.
-4. Record the verified release and archive URLs when available. Keep the source, GitHub release and DOI statuses independently verifiable. No new economic experiment or external outreach is part of this continuation.
+Run this command from the repository root with Python 3.11 or newer.
+
+```sh
+python -m studies.verify_pre_award_equipment --check studies/pre-award-equipment-results.json
+```
+
+The expected result covers 64 cases, 736 decision states and 29,359 checked calls. The [verification record](../docs/validation.md#publication-verification) also links the citation, package and licensing checks.
