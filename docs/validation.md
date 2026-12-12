@@ -1963,3 +1963,21 @@ Reproduce via `python3 studies/verify.py python --archive-shard recent`
 and `python3 studies/verify.py lean`. The two historical Python
 shards, DfE projection, and core gates are unchanged. See
 [the worked comparison and limitations](buyer-cash-carry.md).
+
+## CP202: Pure H5 support with actual buyer affordability
+
+The [registration](../configs/buyer-budget-pure-support.json) freezes
+CP201's charge-1 states and both objective weights. The replay pins
+the regenerated CP201 physical bank, matches pure seller scores and
+named moves against a separate literal normal form for 158 new-budget
+arms and 114 full-budget controls, and verifies both fees on all
+dry profiles at 79 dry state/budget pairs. The named support file for
+all 318 reached arms is regenerated and checked against its model
+digest. Replaying CP201 and the matched dry controls uses 4,256
+native calls; ten focused Python and eight local Lean checks pass.
+The scope is pure H5, not upstream play or empirical outcomes.
+
+Reproduce via `python3 studies/verify.py python --archive-shard recent`
+and `python3 studies/verify.py lean`. The two historical Python
+shards, DfE projection, and core gates are unchanged. See
+[the worked comparison and limitations](buyer-budget-pure-support.md).

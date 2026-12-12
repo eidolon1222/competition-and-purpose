@@ -1886,5 +1886,16 @@
     "sha256": "716a64dccf075ffaacf29bbb23b669f6d455fee288da9f5e1c0fe7478d0f9f92",
     "theorems": 8,
     "title": "buyer-cash-carry"
+  },
+  {
+    "archive": "competition-purpose-cp202-buyer-budget-pure-support.zip",
+    "bytes": 33491,
+    "lean_audit": "BuyerBudgetSupportAudit",
+    "lean_source": "BuyerBudgetSupport",
+    "prompt_member": "prompts/202-next-research-step.md",
+    "run": "202",
+    "sha256": "1d796a69a9008c93a1d6bc5de823e43f825d4f6706a7f9a691c0f6645d40cc54",
+    "theorems": 8,
+    "title": "buyer-budget-pure-support"
   }
 ]

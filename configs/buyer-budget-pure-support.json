@@ -1,0 +1,67 @@
+{
+  "domain": {
+    "budget": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "charge": 1,
+    "dry_control_fees": [
+      "0",
+      "1/6"
+    ],
+    "prices": [
+      3,
+      4
+    ],
+    "upstream_scored": false,
+    "w": [
+      0,
+      3
+    ]
+  },
+  "limits": {
+    "archive_bytes": 100000,
+    "combined_operations": 2000000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "unpacked_bytes": 1200000
+  },
+  "parent": "08bacdd39cdba20a3265371b65df6da58ae4aaf6",
+  "parent_tree": "abd0a1c561dde579feb22c147bebd3ca0157efd1",
+  "pinned": {
+    "190": {
+      "archive": "competition-purpose-cp190-terminal-replay-equivalence.zip",
+      "members": {
+        "NATIVE-190.json": "a903688bd144045751141a11ec58bd0d0f7ab0cd3244378e2e3ef2789005959b"
+      },
+      "sha256": "6f0d4dc2abe007f211e481765e4d79448c1686e0cfdd84ee3b2d9be5dda3df8e"
+    },
+    "192": {
+      "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+      "members": {
+        "SUPPORT-192.json": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81",
+        "solve192.py": "6492461caf8716d4bf1464a1599a1c38e9db91c7b2d177490a96926940e96e9c"
+      },
+      "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7"
+    },
+    "201": {
+      "archive": "competition-purpose-cp201-buyer-cash-carry.zip",
+      "members": {
+        "MODEL-201.json": "0fe4db7342d87ee8569b1180d74a9e700eddfd810636eb13ccc27dbb175fff8e",
+        "REGISTRATION-201.json": "a8132432453500ba6995bcbcde74215a82c87783ccdeba94d43bb3e91f1ec10e",
+        "REGISTRATION-201.md": "b96797a186bfe82dcf64419b09950127507b21bd8601acd571766558b8ddf7b0",
+        "REPORT-201.json": "99ab0015cb390784b25b0467f0a12f5ecd720022328cd7d0f0f4d5c889f31cad",
+        "cover201.py": "0f873e5db932a4c0b25a2816b056071d42d0ac3a77373dbd30ccd2786cc4ed62",
+        "oracle201.py": "8b30484a11dbc4f7e43241fbdb50333639c82e84701f293d28c817b6a6a74e29",
+        "replay201.py": "a6ab618b9af2541498ce4b916eac57f1b2316dc42208154893c5cee1c8187d7b",
+        "review201.py": "3c87d0584af5394e408e2211fce5e40e23cd78941111846e36810074b71bfa37"
+      },
+      "sha256": "716a64dccf075ffaacf29bbb23b669f6d455fee288da9f5e1c0fe7478d0f9f92"
+    }
+  },
+  "regenerated_component_bank_sha256": "126c5e88d5da495fe3e2d36901f7042fc5fbf0a0763dad40dbb78578dba9018d",
+  "registration_sha256": "03932b444ea29410c227dfb6531f8e010b0b0510750de4d968b508209f7c0686",
+  "study": 202
+}
