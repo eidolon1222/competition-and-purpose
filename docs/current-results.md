@@ -2,7 +2,7 @@
 
 [Research brief](research-brief.md) for a first reading · [Model comparison](model-comparison.md) for assumptions and evidence · [Reproduction and checks](validation.md#publication-verification) · [Pinned study sources](../studies/README.md)
 
-**After [v0.2.0](publication/release.md)** the no-credit intake reaches [CP180](#would-f2-promise-the-extra-before-the-award). Even with later competitors responding, f2 offers the extra in all ten tested cases where it values paid service at 3. It offers base in all ten material cases. The possibility of an [exit fee](#a-fee-on-a-day-without-an-order) can still change who competes later. [Reproduce the early decision](validation.md#independent-review-of-cp180) · [Next test](../prompts/post-cp180-review.md)
+**After [v0.2.0](publication/release.md)** the no-credit intake reaches [CP183](#does-the-third-seller-ever-wait). Across the full registered fee and funding range, the third seller bids, while the second offers base under the material objective and paid extra under the purpose objective. [Exact scope and checks](validation.md#curated-intake-of-cp181183) · [Next test](https://github.com/eidolon1222/competition-and-purpose/blob/124057be24ce2e254766fffb9054597ace2fbc59/prompts/183-next-research-step.md)
 
 Can competition make a costly purpose disappear even when an organization still values it? The starting point is Nick Land's competitive-selection argument. The project tests a narrower proposition. With the same opportunities and a fixed rival response, a cash maximizer can copy any feasible purpose-driven plan. It can therefore obtain at least that plan's cash payoff. This is a unilateral optimization bound. Feedback from a responding rival, equilibrium selection, future entry and financing each need their own argument. [Research protocol](research-protocol.md) · [Historical synthesis through CP084](research-synthesis.md#historical-synthesis-through-cp084)
 
@@ -151,6 +151,36 @@ If f3 retires, f5 alone sells at 4 when funded. The buyer’s owner receives 0 i
 For **paid f2** with purpose weight 3 in BA at charge 0 or BB at charge 1, the waiting threshold is $(32+96x)/(213+96x)$. Fee 85/288 gives exactly 1/4 funding. The dry terminal ties at 11/16 and 13/16 can multiply labeled plans without moving earlier support. Those counts carry no probability.
 
 [CP179](https://github.com/eidolon1222/competition-and-purpose/blob/7b143b4bb3e93804f3d8cdbdb389ef1aced7a0cf/docs/joint-fee-funding-boundaries.md) partitions fees at dry best-response ties and places exact funding roots inside each region. Between events the signs of unilateral gains cannot change. The [native replay](validation.md#no-credit-intake-through-cp179) checks the source, accounting and response comparisons. Lean checks local arithmetic such as particular ties and cash identities. The coverage argument and software remain subject to review. [Supplier observations](supplier-linked-payment-pilot.md) do not estimate the probabilities or valuations here. No infinite-horizon survival, general equilibrium, novelty or verdict on Land follows.
+
+## Does the third seller ever wait?
+
+Not in the registered no-credit comparison. The first seller's price-3
+base bid is fixed. Before knowing either the winning seller or later
+funding, the second seller chooses a base or extra offer at the same
+price, and the third chooses whether to buy a kit and bid or stay active
+without bidding. The actual award lottery then has three or two tickets.
+
+[CP181](https://github.com/eidolon1222/competition-and-purpose/blob/36751d057f687d8d320f86ecaf2bcbd716f52a52/docs/continuous-early-ranking.md) checks
+the entire fee/funding square with both rivals fixed.
+[CP182](https://github.com/eidolon1222/competition-and-purpose/blob/f0e3cf82f81a14770f2e1756751989a0964b9a9d/docs/third-seller-early-choice.md) opens
+the third seller's choice at three probes.
+[CP183](https://github.com/eidolon1222/competition-and-purpose/blob/124057be24ce2e254766fffb9054597ace2fbc59/docs/continuous-joint-early-support.md) opens that choice across the entire square. With either
+intermediate charge and every admissible pure continuation, bidding gains
+at least 17/15 for the third seller. The second seller's minimum advantage
+when the third bids is 7/40 for base under the material objective and
+331/640 for paid extra under the purpose objective. At zero exit fee and
+certain funding with the intermediate charge on, the paid conditional
+purpose scores are 467/128 for base and 26/5 for extra. The other two
+payees' scores match, so the early gain is one third of the difference,
+331/640. These are scores within a finite game, not observed returns.
+
+The numbered analysis includes both funding branches even at endpoints,
+all ten public payee histories, and compatible continuations for each
+unilateral deviation. The exact arrangement and independent polygon
+replay agree. Lean verifies selected arithmetic, not the whole game.
+Neither actual motives, field survival, mixed play, nor the first seller's
+best response is identified. [Reproduction and source pins](validation.md#curated-intake-of-cp181183)
+· [Next experiment](https://github.com/eidolon1222/competition-and-purpose/blob/124057be24ce2e254766fffb9054597ace2fbc59/prompts/183-next-research-step.md).
 
 ## Would f2 promise the extra before the award?
 

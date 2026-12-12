@@ -39,3 +39,12 @@ Work registered the public research brief, navigation, evidence comparison, bibl
 ## Approved publication rights on 11 December 2026
 
 The owner approved the scope prepared in PR #14. Work registered the licensing integration in the [coordination thread](https://github.com/eidolon1222/competition-and-purpose/pull/6#issuecomment-7631223230). [PR #15](https://github.com/eidolon1222/competition-and-purpose/pull/15) and the [release candidate record](https://github.com/eidolon1222/competition-and-purpose/pull/15#issuecomment-7631313109) document the checked revision, outcome and remaining publication operations. Dot retains its numbered research work.
+
+## Curated continuous early-choice intake on 12 December 2026
+
+Work's [CP180 reservation is released](https://github.com/eidolon1222/competition-and-purpose/pull/6#issuecomment-7640551998).
+Dot owns this follow-up intake only; the precise numbered source and
+the two distinct predecessor scopes are unchanged. [Sources and
+replay](../validation.md#curated-intake-of-cp181183) ·
+[Result](../current-results.md#does-the-third-seller-ever-wait) · [Next numbered question](https://github.com/eidolon1222/competition-and-purpose/blob/124057be24ce2e254766fffb9054597ace2fbc59/prompts/183-next-research-step.md).
+No release change, parallel research ref, or unrelated PR is included.

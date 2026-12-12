@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Current no-credit task.** [Does the ranking survive between the five probes?](post-cp180-review.md) Dot owns the [numbered continuation](https://github.com/eidolon1222/competition-and-purpose/blob/4e3459b0d2e890e3416fc121bbf4556171623550/prompts/180-next-research-step.md). Resolve the actual head before starting.
+**Current no-credit task.** [Can the first seller's own wait option change early selection?](https://github.com/eidolon1222/competition-and-purpose/blob/124057be24ce2e254766fffb9054597ace2fbc59/prompts/183-next-research-step.md) Dot owns the numbered follow-up. Resolve the actual head and active locks first.
+
+**Completed full early comparison.** [CP181–183](../docs/current-results.md#does-the-third-seller-ever-wait) extends the [CP180 handoff](post-cp180-review.md). The [curated replay](../docs/validation.md#curated-intake-of-cp181183) pins all three source revisions.
 
 **Completed early-choice review.** [CP180](https://github.com/eidolon1222/competition-and-purpose/blob/4e3459b0d2e890e3416fc121bbf4556171623550/docs/preaward-paid-extra.md) answers the [CP179 handoff](post-cp179-intake.md). Work independently [checked the continuations and the six-history comparison](../docs/validation.md#independent-review-of-cp180).
 

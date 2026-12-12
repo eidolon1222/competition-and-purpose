@@ -5,6 +5,26 @@ earlier model verification. [Project status](project-status.md) fixes the
 source revisions. It is not a claim that the assembled models are
 empirically valid.
 
+## Curated intake of CP181–183
+
+This intake preserves and replays the original numbered sources. It does not merge the numbered branch or alter the v0.2.0 release. Each source was already published and independently checked before this intake. The narrower proof, exact-computation and no-empirical-evidence distinctions remain.
+
+| Study | Exact numbered source | Hosted source evidence |
+| --- | --- | --- |
+| CP181 | [`36751d0`](https://github.com/eidolon1222/competition-and-purpose/commit/36751d057f687d8d320f86ecaf2bcbd716f52a52) | [Exact source workflow](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48913289987) |
+| CP182 | [`f0e3cf8`](https://github.com/eidolon1222/competition-and-purpose/commit/f0e3cf82f81a14770f2e1756751989a0964b9a9d) | [Exact source workflow](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48916508197) |
+| CP183 | [`124057b`](https://github.com/eidolon1222/competition-and-purpose/commit/124057be24ce2e254766fffb9054597ace2fbc59) | [Exact source workflow](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48921021196) |
+
+From this main worktree, pass a clean checkout of the exact source at full lineage depth (four commits suffice):
+
+```sh
+git clone https://github.com/eidolon1222/competition-and-purpose.git /tmp/cp183-source
+git -C /tmp/cp183-source checkout --detach 124057be24ce2e254766fffb9054597ace2fbc59
+timeout 810s python -B -m studies.verify_joint_early /tmp/cp183-source
+```
+
+The verifier enforces the exact revision and tree, the CP180 registry prefix, all archive pins and the three original ZIP blobs. It reruns CP181's 198 sign strata, CP182's 12 simultaneous cases, and CP183's 250 sign strata and independent polygon bounds. It audits 24 original standalone Lean declarations. The Lean scope is local arithmetic; the full finite game is not machine verified. The integrated hosted run is attached to the exact intake PR and merge revisions.
+
 ## Publication verification
 
 On 12 December 2026 the [public v0.2.0 prerelease](https://github.com/eidolon1222/competition-and-purpose/releases/tag/v0.2.0) and [CITATION.cff](../CITATION.cff) were checked against the tag. The version, publication date (11 December 2026) and [source revision](https://github.com/eidolon1222/competition-and-purpose/commit/1523625ce9c85c31e0735babafa1e8ebd6fb4bf0) matched. The About description and all six topics matched the [release notes](publication/release.md#repository-discovery-fields), and the homepage opened the [research brief](research-brief.md). The [citation and package check](https://github.com/eidolon1222/competition-and-purpose/actions/runs/48876466987) passed on the commit that recorded the release.
