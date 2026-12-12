@@ -1903,3 +1903,24 @@ the [worked comparison and the limits](fourth-funded-settlement.md).
 Use `python3 studies/verify.py python --archive-shard recent`
 (CP161–174) and `python3 studies/verify.py lean`. Historical Python
 shards and the DfE projection are unchanged.
+
+## CP199: Funding conditioned on actually paid extra work
+
+The [registration](../configs/receipt-conditioned-funding.json) fixes
+the common settlement, fee and menu, and crosses both probability
+axes in 169 exact strata. It routes the 13 actual f2 paid-extra
+receipts separately from the other 56, including losing extra bids
+and no award. Canonical and independent literal reconstructions
+agree on all 676 H3 arm-strata, 176 uniform strict exclusions,
+61 within-stratum off-support sign-crossing memberships, all
+60 CP196 common-law arm-stratum H3 score and deviation digests,
+and the two prior CP198 fixed-fee worked rows. The canonical lane
+also matches every CP196 diagonal L selector digest. Total counted
+analysis: 1,304,393 operations and zero native calls. Ten focused
+Python checks and eight Lean 4.19.0 declarations check the staged
+comparison; Lean does not prove the full game result.
+
+Reproduce with `python3 studies/verify.py python --archive-shard recent`
+and `python3 studies/verify.py lean`. The two historical Python shards,
+DfE projection and core suite are unchanged. See
+[worked comparison and limits](receipt-conditioned-funding.md).

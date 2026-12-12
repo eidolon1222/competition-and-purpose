@@ -1853,5 +1853,16 @@
     "sha256": "38ceb754fca4a590f52569f24e85367e608bc9678f00798a1c31d28e14966dad",
     "theorems": 8,
     "title": "joint-fee-funding-early-prices"
+  },
+  {
+    "archive": "competition-purpose-cp199-receipt-conditioned-funding.zip",
+    "bytes": 30712,
+    "lean_audit": "ReceiptFundingAudit",
+    "lean_source": "ReceiptFunding",
+    "prompt_member": "prompts/199-next-research-step.md",
+    "run": "199",
+    "sha256": "0ee17ca47bbff5a4b0140ef313a004b7f33edb494861695cdf17ca694a4d6bc5",
+    "theorems": 8,
+    "title": "receipt-conditioned-funding"
   }
 ]

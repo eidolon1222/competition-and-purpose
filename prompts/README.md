@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Let the later funding probability respond to a paid early receipt](198-next-research-step.md).
+**Latest:** [Constrain the funding promise by the buyer's retained budget](199-next-research-step.md).
+
+**Completed receipt-conditioned funding:** [CP199: fixed early support under both odds](../docs/receipt-conditioned-funding.md) executes [the CP198 continuation](198-next-research-step.md).
 
 **Completed joint early-price support:** [CP198: strict pure H3 price 3 on the full square](../docs/joint-fee-funding-early-prices.md) executes [the CP197 continuation](197-next-research-step.md).
 

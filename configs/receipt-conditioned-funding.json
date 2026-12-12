@@ -1,0 +1,93 @@
+{
+  "award_probability": "uniform among lowest named offered sellers; no award is a single receipt",
+  "axis_order": [
+    "pN",
+    "pE"
+  ],
+  "domain": {
+    "c": [
+      0,
+      1
+    ],
+    "discount": "3/4",
+    "fee": "1/6",
+    "low_profiles": 8,
+    "named_awards": 69,
+    "pE": [
+      "0",
+      "1"
+    ],
+    "pN": [
+      "0",
+      "1"
+    ],
+    "profiles": 45,
+    "w": [
+      0,
+      3
+    ]
+  },
+  "limits": {
+    "allowed_operations": 2000000,
+    "archive_bytes": 100000,
+    "canonical_operations": 1100000,
+    "clipping_edge_checks": 30000,
+    "independent_operations": 900000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "registered_cells": 169,
+    "unpacked_bytes": 1200000
+  },
+  "parent": "e746ecb651544512b0822fc3c2757338e41998ad",
+  "parent_tree": "13773966bb7183a121f6b7a4dc33cb7387ddade3",
+  "pinned": {
+    "188": {
+      "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+      "members": {
+        "RECONCILE-188.json": "18afd66f4d8aad19b48158664c8dc7af27cc8194716b4a546376dff3a40d453d"
+      },
+      "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d"
+    },
+    "190": {
+      "archive": "competition-purpose-cp190-terminal-replay-equivalence.zip",
+      "members": {
+        "NATIVE-190.json": "a903688bd144045751141a11ec58bd0d0f7ab0cd3244378e2e3ef2789005959b"
+      },
+      "sha256": "6f0d4dc2abe007f211e481765e4d79448c1686e0cfdd84ee3b2d9be5dda3df8e"
+    },
+    "192": {
+      "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+      "members": {
+        "SUPPORT-192.json": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+      },
+      "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7"
+    },
+    "193": {
+      "archive": "competition-purpose-cp193-intermediate-wait-and-exit-support.zip",
+      "members": {
+        "L-BANK-193.json": "5901c31e19b9d8a03845b73e8da9ce395f76be265b0adc1c6d58e1d73e7a09e2"
+      },
+      "sha256": "6df3351e4ab8ebc4dd97a59f9e086790373c26b97c9e58d7597d161a238d0238"
+    },
+    "196": {
+      "archive": "competition-purpose-cp196-continuous-fixed-fee-funding.zip",
+      "members": {
+        "MODEL-196.json": "8ce544d4a5988578210f2a5c1867d242615303860932830dfc21a340ec745090",
+        "REGISTRATION-196.json": "6fa3e32bfa1295c85d929d53a29775eec37c0ad8534c36761054859a126c4b5a",
+        "oracle196.py": "7c7af3a15bba990ef2cd0021a2fbefea0b445e1a2f064f499c989bca2a3fd3b9",
+        "solve196.py": "0925d65d2f29ffb3fcca1b4debb2546307bdd1b9fc817b000aa09c14ecaccc4f"
+      },
+      "sha256": "44ea6785cffb6188cf2e13686fbb0b66e464137f7ba3519b0ebdb8c74fa4e561"
+    },
+    "198": {
+      "archive": "competition-purpose-cp198-joint-fee-funding-early-prices.zip",
+      "members": {
+        "MODEL-198.json": "0e1c6054788ef7ace548a7a29a609c738e88bbdbba2ee6d14c2a4458967054b1"
+      },
+      "sha256": "38ceb754fca4a590f52569f24e85367e608bc9678f00798a1c31d28e14966dad"
+    }
+  },
+  "positive_trigger": "f2 paid for delivered extra on actual H3 receipt",
+  "registration_sha256": "9d8ad32f76edf70bdc8a57792113be531332ad04b2dbfd5598ad6863660f5115",
+  "study": 199
+}
