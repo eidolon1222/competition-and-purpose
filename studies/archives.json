@@ -1732,5 +1732,16 @@
     "sha256": "950439276ff0dc574ba5bbc58d8e82811fa3a79c6658efd5552a0f2e0d816092",
     "theorems": 8,
     "title": "continuous-middle-seller-voluntary-entry"
+  },
+  {
+    "archive": "competition-purpose-cp188-symmetric-early-quote-census.zip",
+    "bytes": 22570,
+    "lean_audit": "SymmetricQuoteCensusAudit",
+    "lean_source": "SymmetricQuoteCensus",
+    "prompt_member": "prompts/188-next-research-step.md",
+    "run": "188",
+    "sha256": "13eaceea151a5e1fd88a68547cdbc3113f4912d3ed1c4f90f8dfe56c38cc515d",
+    "theorems": 8,
+    "title": "symmetric-early-quote-census"
   }
 ]

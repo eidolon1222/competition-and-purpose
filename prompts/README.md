@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Make the early quote a symmetric choice](187-next-research-step.md).
+**Latest:** [Cover the same terminal ledger facts with fewer witnesses](188-next-research-step.md).
+
+**Completed symmetric early-quote feasibility:** [CP188: clearing and cap audit](../docs/symmetric-early-quote-census.md) executes [the CP187 continuation](187-next-research-step.md), with new terminal settlement and scoring stopped by the registered budget.
 
 **Completed continuous voluntary entry:** [CP187: whole-square outside option](../docs/continuous-middle-seller-voluntary-entry.md) executes [the CP186 continuation](186-next-research-step.md).
 

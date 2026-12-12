@@ -5,6 +5,18 @@
 This record describes the initial project's observed GitHub verification and the current extension's local checks. These checks verify implementation/model statements within their stated scope; they do not empirically validate the research hypothesis. Per-revision hosted results are available under [Research checks](https://github.com/eidolon1222/competition-and-purpose/actions/workflows/research-checks.yml).
 
 
+## CP188: symmetric quote feasibility and call census (12 December 2026)
+
+- [CP188](symmetric-early-quote-census.md) reconciles 45 joint offer
+  profiles, 69 public award histories, 1,104 L prefixes, and both
+  funding rosters. The registered forecast exceeds the call cap;
+  no new terminal bookings or strategic scoring are performed.
+- Ten focused Python checks and eight audited Lean 4.19.0 arithmetic
+  declarations cover affordability, custody, tie weights and the budget.
+- Reproduce all three Python archive shards, core and archived Lean,
+  core Python and twelve CLI checks. Hosted status belongs to the exact
+  pushed commit's Research checks run.
+
 ## CP187: continuous voluntary middle-seller entry (12 December 2026)
 
 - [CP187](continuous-middle-seller-voluntary-entry.md) replays 230 exact

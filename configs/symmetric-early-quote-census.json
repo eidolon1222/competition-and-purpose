@@ -1,0 +1,113 @@
+{
+  "domain": {
+    "charges": [
+      0,
+      1
+    ],
+    "middle": [
+      "base3",
+      "extra3",
+      "base4",
+      "extra4",
+      "wait"
+    ],
+    "outer": [
+      "bid3",
+      "bid4",
+      "wait"
+    ],
+    "probes": [
+      [
+        "3/4",
+        "1/6"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "w2": [
+      0,
+      3
+    ]
+  },
+  "fixed": {
+    "H3_service": 1,
+    "H5_service": 1,
+    "buyer_open": 4,
+    "buyer_retail": 4,
+    "credit": false,
+    "discount": "3/4",
+    "early_delivery": true,
+    "end_cash": "1/4",
+    "extra_cost": 1,
+    "kit_cost": 1,
+    "later_quote_menu": [
+      3,
+      4
+    ],
+    "low_choices": [
+      "wait",
+      "retire"
+    ],
+    "owner": "4/5",
+    "same_H2_named_f2_seed": true
+  },
+  "limits": {
+    "combined_explicit_operations": 2000000,
+    "lane_seconds": 810,
+    "native_original_amended_calls": 18000,
+    "unpacked_bytes": 1200000,
+    "zip_bytes": 100000
+  },
+  "objection": "CP187 compels the same selling price. A higher quote can be affordable at submission yet lose to a cheaper valid bid; a paid higher quote changes the seller's wallet and the buyer's surplus. Equal terminal wallets cannot license dropping early histories or fabricating a continuation equilibrium.",
+  "parent": "e3769325713f3dc82d70f48263e876c04514450b",
+  "parent_tree": "b3d725d41f7511ca1033d7664e337c836c234766",
+  "pinned": {
+    "184": {
+      "archive": "competition-purpose-cp184-three-seller-early-choice.zip",
+      "members": {
+        "REPORT-184.json": "4f66d7e85bada62f043c65ce32aeafa75daaab9539d7e3428babd2555ac28d3f",
+        "base184.py": "ff5368f6f5e507e45a90e81a080691527eb9e58562fd5bc1b83ade302a5aef50",
+        "native184.py": "3d84517b07169e859357b77fe75a26356e9fdc477a49d2020a19ce67f05fb377"
+      },
+      "sha256": "e504f8fd729226fcefd0a67a752969dc98a07e7989bd2a7fdb016fd9ac7ffbde"
+    },
+    "186": {
+      "archive": "competition-purpose-cp186-middle-seller-voluntary-entry.zip",
+      "members": {
+        "DIRECT-CENSUS-186.json": "5b68fdd7c0ed4999e20d73423318e6e75e0eb85dc24d7e157a882b423e1c7c57",
+        "DIRECT-PHYSICAL-186.json": "b27d2795d7e238d0579472c81bc7bbf8712a46124a8bf675697e7c5a949ce4d1",
+        "NATIVE-PHYSICAL-186.json": "52b8c0f72a8d4c60bea0f3db1b65ed4d62d7e015fdfaf799b7761a56bf72ecb6",
+        "REGISTRATION-186.json": "d927493e5862d59f91adde131fa46b1f3254d24ed6153c21cb4004d37dc0e931",
+        "REPORT-186.json": "c974af1a24839c8410fe5422280ed3245ce1afdd4816dfe296dee81d230ea089",
+        "base186.py": "17548ffe267e86b342ebac1445f5257d49e34dff507195764b1671aa45d838ba",
+        "direct186.py": "ac1e3b6ed8d2ec8c20dbf9b89622a5181f61e5218042f92c4a65d80553b1477b",
+        "native186.py": "de73570ad9a29e9374257bf5ab273a5f3ef3f78c51bd78ff96844bc2163cc71d"
+      },
+      "sha256": "3ef6da5b81284f262f23e87b496cb6db7ce41112388628dcd2df500945d8d91b"
+    },
+    "187": {
+      "archive": "competition-purpose-cp187-continuous-middle-seller-voluntary-entry.zip",
+      "members": {
+        "REGISTRATION-187.json": "fb5791fae90f3c7a0122e8fa945e75a4dadedc8b51d44d619b642983c7bc6f73",
+        "REPORT-187.json": "7fc0645cc1ca954900a45e0440673239785770fba570a7f42de19d33020c4d1d",
+        "bank187.py": "3d5393f8864a2e7c8b1048e9d1fb61c2c40de9cf193f5251aa5687b75be1c581"
+      },
+      "sha256": "950439276ff0dc574ba5bbc58d8e82811fa3a79c6658efd5552a0f2e0d816092"
+    }
+  },
+  "procedure": [
+    "Compare all 45 early profiles. Derive named cohorts exactly from native legal planned offers, buyer affordability, and the lowest admissible price; register genuine all-wait no-award. Audit wholesale, retail sweep, seller production/service/stock, purpose receipt, and all 21 held price-3 public histories and their L prefixes.",
+    "Before new H5 booking or scoring, build native and separately programmed direct budgets for both funding arms and all eight L choices after every true H3 cohort. No merging of public histories or bank results based only on equal cash. Within one public prefix, count terminal ticket and seat component covering schedules, retaining all original profile/nominee/refund identities.",
+    "Count CP186-identical no-price-4 payloads as held only after exact public name and physical projection equality. Count all other full public histories as new even if their terminal wallet coordinates match. H5 no-funding and zero-probability arms remain distinct.",
+    "Explicit physical preflight may book H3 and L, not new H5. Forecast dual original/amended funded sampled tickets plus setup and one original/amended dry control per new L prefix under the conservative full public-prefix replay; count exactly numbered new native calls. If projected scope exceeds cap, stop before new H5; state the obstruction for this replay design only. Do not equate exceedance of one covering schedule with mathematical impossibility, omit hard cases, or create strategy scores as a substitute.",
+    "If preflight fits, preserve matched CP186 cases, score under full compatible continuation plans, or stage a validated explicit physical preflight with any still-uncovered scope. Lean checks declared arithmetic only. No empirical, mixed-strategy, novelty, or broader market conclusion."
+  ],
+  "question": "Can the symmetric early quote menu at 3 and 4 be faithfully booked and evaluated without exhausting the established replay budget?",
+  "study": 188
+}
