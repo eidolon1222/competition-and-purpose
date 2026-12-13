@@ -2260,5 +2260,16 @@
     "sha256": "3dc3fe5bfefc90d9d14bac068207baf8dba1f81002a079e845f67d84a51d3f13",
     "theorems": 10,
     "title": "single-payment-observation"
+  },
+  {
+    "archive": "competition-purpose-cp236-payment-observation-lattice.zip",
+    "bytes": 26598,
+    "lean_audit": "ObsLatAudit",
+    "lean_source": "ObsLat",
+    "prompt_member": "prompts/236-next-research-step.md",
+    "run": "236",
+    "sha256": "6b194286d49ea7b0d28e13263ed189ae2767b7747db591c872188bb77c39e0ab",
+    "theorems": 9,
+    "title": "payment-observation-lattice"
   }
 ]

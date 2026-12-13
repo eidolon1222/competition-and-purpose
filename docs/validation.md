@@ -2426,3 +2426,14 @@ by key and membership. Eighteen focused Python and ten standalone Lean
 replayed on the parent. No source refresh or game recalibration.
 [Results](single-payment-observation.md) and
 [archive](../studies/archives/competition-purpose-cp235-single-payment-observation.zip).
+
+## CP236: payment-observation lattice (13 December 2026)
+
+[Registration](../configs/payment-observation-lattice.json) pins CP234
+and CP235 exact report bytes. The independent enumeration matches 192
+anonymous partitions, 12 named comparators, 384 one-atom refinement
+edges, all target minima and full-mask witnesses. Seventeen focused
+Python and nine standalone Lean 4.19.0 checks passed. CP235's exact
+report, 18 Python and ten Lean checks replayed; no empirical refresh.
+[Results](payment-observation-lattice.md) and
+[archive](../studies/archives/competition-purpose-cp236-payment-observation-lattice.zip).
