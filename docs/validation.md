@@ -2186,3 +2186,18 @@ to succeed, in addition to the unchanged early and late jobs.
 The ordered registry and all replay commands and tests per study
 are unchanged. The local `--archive-shard recent` command still
 replays both portions together. No scientific result changed.
+
+## CP217: voluntary public confirmation (13 December 2026)
+
+[Registration](../configs/voluntary-public-confirmation.json) holds
+cash, realized funding and timely notices fixed while the paid H3
+winner can opt into public truth after a blank. Exact joint-mass
+and independent normalized-posterior methods match all conditional
+purchase comparisons, 343 applicable L games per objective and
+270 H3 profile evaluations over six arms. The CP215 unresolved and
+truth downstream controls match in each arm. The single inherited
+bank uses 4,256 native calls and 1,450,958 counted operations. Ten
+focused Python tests and eight standalone Lean 4.19.0 declarations
+pass. All historical gates are unchanged. See [results](voluntary-public-confirmation.md)
+and [archive](../studies/archives/competition-purpose-cp217-voluntary-public-confirmation.zip).
+No empirical claim.

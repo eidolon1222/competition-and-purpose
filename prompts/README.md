@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test voluntary purchase of a public funding confirmation](216-next-research-step.md).
+**Latest:** [Close the voluntary confirmation toll interval](217-next-research-step.md).
+
+**Completed voluntary confirmation probes:** [CP217: who buys and who declines](../docs/voluntary-public-confirmation.md) executes [the CP216 continuation](216-next-research-step.md).
 
 **Completed partial confirmation closure:** [CP216: fixed label frequencies, varying information](../docs/partial-blank-confirmation-line.md) executes [the CP215 continuation](215-next-research-step.md).
 

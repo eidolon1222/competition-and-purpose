@@ -2051,5 +2051,16 @@
     "sha256": "1e59e0f11c68bfadcff47f6ea950c626b654d051805fa6bd6dcc6b9d261c1d97",
     "theorems": 8,
     "title": "partial-blank-confirmation-line"
+  },
+  {
+    "archive": "competition-purpose-cp217-voluntary-public-confirmation.zip",
+    "bytes": 24825,
+    "lean_audit": "VerifyTollAudit",
+    "lean_source": "VerifyToll",
+    "prompt_member": "prompts/217-next-research-step.md",
+    "run": "217",
+    "sha256": "b4c7aa5ebc43ca101f83c4d607dc286341e4b737aed72746735c90c15917140f",
+    "theorems": 8,
+    "title": "voluntary-public-confirmation"
   }
 ]
