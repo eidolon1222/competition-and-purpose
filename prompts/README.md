@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test repeated eligibility without double counting cash](228-next-research-step.md).
+**Latest:** [Compare payment priorities under identical admitted funds](229-next-research-step.md).
+
+**Completed prefix cash ledger:** [CP229: running balance and duplicate protection](../docs/prefix-cash-ledger.md) executes [the CP228 continuation](228-next-research-step.md).
 
 **Completed payment-clock admission:** [CP228: public record, private notice and spendable cash](../docs/payment-clock-admission.md) executes [the CP227 continuation](227-next-research-step.md).
 

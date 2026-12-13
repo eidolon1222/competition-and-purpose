@@ -1,0 +1,49 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "grid": {
+    "a_days": [
+      1,
+      2,
+      3,
+      null
+    ],
+    "a_usable": 60,
+    "b_days": [
+      2,
+      3,
+      null
+    ],
+    "b_usable": [
+      30,
+      60
+    ],
+    "d1_days": [
+      1,
+      2
+    ],
+    "d2_days": [
+      2,
+      3
+    ],
+    "face": 60,
+    "obligation": 60,
+    "opening": 40
+  },
+  "matched": {
+    "cut": 2,
+    "notice_days": [
+      2,
+      3
+    ],
+    "public_day": 3
+  },
+  "parent": "f6715d44dadfce74429f511353115dbada38a10e",
+  "parent_archive": "competition-purpose-cp228-payment-clock-admission.zip",
+  "parent_archive_sha256": "4d89c204a36fa1a5bf9eb4edb2e7138359c5c4fc1f0671fef811e16bf8dd0b6c",
+  "parent_report_sha256": "b141ee0f5e5feef274de9c74c87941f116cda2fe9f516099d6c9c5df3cef50ec",
+  "registration_sha256": "69311d4b6311212d3ebd3a77fe833faee9c883ad0b5054dbaa703d53997cb27b",
+  "study": 229
+}

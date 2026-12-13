@@ -2183,5 +2183,16 @@
     "sha256": "4d89c204a36fa1a5bf9eb4edb2e7138359c5c4fc1f0671fef811e16bf8dd0b6c",
     "theorems": 10,
     "title": "payment-clock-admission"
+  },
+  {
+    "archive": "competition-purpose-cp229-prefix-cash-ledger.zip",
+    "bytes": 14833,
+    "lean_audit": "PrefixCashAudit",
+    "lean_source": "PrefixCash",
+    "prompt_member": "prompts/229-next-research-step.md",
+    "run": "229",
+    "sha256": "adc90b34b54360d655cd02f9cb61af95a525e3fc98e10604c5c21ea8834c6c07",
+    "theorems": 10,
+    "title": "prefix-cash-ledger"
   }
 ]

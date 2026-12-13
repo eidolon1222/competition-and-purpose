@@ -2347,3 +2347,13 @@ scope, unknown and boundary controls. No observed funds or private
 notice values or changes to the game. See
 [results](payment-clock-admission.md) and
 [archive](../studies/archives/competition-purpose-cp228-payment-clock-admission.zip).
+
+## CP229: prefix cash ledger (13 December 2026)
+
+[Registration](../configs/prefix-cash-ledger.json) pins CP228 and a
+separate 96-cell synthetic grid. An independent prefix oracle matches all
+328 events. Fourteen focused Python tests and ten audited standalone
+Lean 4.19.0 declarations cover conservation, idempotency, rejection and
+admission boundaries. No new empirical fill or change to the game.
+[Results](prefix-cash-ledger.md) and
+[archive](../studies/archives/competition-purpose-cp229-prefix-cash-ledger.zip).
