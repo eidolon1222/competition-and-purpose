@@ -1996,5 +1996,16 @@
     "sha256": "1a2dd68a442b5ab41235488d6fa1e5442097d9f31aa3cd5675d611b566f99e99",
     "theorems": 8,
     "title": "asymmetric-funding-notice"
+  },
+  {
+    "archive": "competition-purpose-cp212-funding-notice-error-mix-line.zip",
+    "bytes": 21982,
+    "lean_audit": "ErrorMixLineAudit",
+    "lean_source": "ErrorMixLine",
+    "prompt_member": "prompts/212-next-research-step.md",
+    "run": "212",
+    "sha256": "192378ba2dfa6844c2de932df1d3b42f6c978e2a23206e05cb0c354acc7dbcf5",
+    "theorems": 8,
+    "title": "funding-notice-error-mix-line"
   }
 ]

@@ -2102,3 +2102,17 @@ Python and eight standalone Lean 4.19.0 checks pass. No empirical
 claim. See [results](asymmetric-funding-notice.md) and
 [archive](../studies/archives/competition-purpose-cp211-asymmetric-funding-notice.zip).
 Historical gates are unchanged.
+
+## CP212: exact funding notice error-mix line (13 December 2026)
+
+[Registration](../configs/funding-notice-error-mix-line.json) closes
+the feasible error mix at fixed correctness 3/4 and grant prior
+17/24. Exact affine and independent literal methods agree on 14
+point/interval strata, 18 audited points including eight CP211 arms,
+and paired H3 endpoint comparisons in all six open L intervals.
+No pure gap or interior H3 cut. One inherited bank uses 4,256 native
+calls; 1,616,237 counted operations. Ten focused Python and eight
+standalone Lean 4.19.0 checks pass. No empirical claim. See
+[results](funding-notice-error-mix-line.md) and
+[archive](../studies/archives/competition-purpose-cp212-funding-notice-error-mix-line.zip).
+Historical gates are unchanged.
