@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test how much one extra observation reveals about payment timing](234-next-research-step.md).
+**Latest:** [Find minimal combinations of extra anonymous payment observations](235-next-research-step.md).
+
+**Completed one-extra-observation test:** [CP235: attempt balances and first debit amount](../docs/single-payment-observation.md) executes [the CP234 continuation](234-next-research-step.md).
 
 **Completed payment reporting identification:** [CP234: daily totals, names and hidden sequence](../docs/payment-report-identification.md) executes [the CP233 continuation](233-next-research-step.md).
 

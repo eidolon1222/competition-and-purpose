@@ -2249,5 +2249,16 @@
     "sha256": "eb7e8e69aebac136ded1039305753a561c0445150f8a4bb48e5e0319b74e5b86",
     "theorems": 11,
     "title": "payment-report-identification"
+  },
+  {
+    "archive": "competition-purpose-cp235-single-payment-observation.zip",
+    "bytes": 18903,
+    "lean_audit": "OneObsAudit",
+    "lean_source": "OneObs",
+    "prompt_member": "prompts/235-next-research-step.md",
+    "run": "235",
+    "sha256": "3dc3fe5bfefc90d9d14bac068207baf8dba1f81002a079e845f67d84a51d3f13",
+    "theorems": 10,
+    "title": "single-payment-observation"
   }
 ]

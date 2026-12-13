@@ -2414,3 +2414,15 @@ standalone Lean 4.19.0 checks passed. The pinned CP233 report, 16 focused
 Python and eleven Lean checks replayed; no empirical refresh or game change.
 [Results](payment-report-identification.md) and
 [archive](../studies/archives/competition-purpose-cp234-payment-report-identification.zip).
+
+## CP235: one extra payment observation (13 December 2026)
+
+[Registration](../configs/single-payment-observation.json) pins all
+288 CP234 traces before projecting six reports. The independent oracle
+matches 173 classes and all 180 pairwise comparisons with exact
+directional witnesses. The original CP234 daily and named blocks match
+by key and membership. Eighteen focused Python and ten standalone Lean
+4.19.0 checks passed. CP234's report, 17 Python and 11 Lean checks
+replayed on the parent. No source refresh or game recalibration.
+[Results](single-payment-observation.md) and
+[archive](../studies/archives/competition-purpose-cp235-single-payment-observation.zip).
