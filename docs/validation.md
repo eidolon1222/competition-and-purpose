@@ -2215,3 +2215,18 @@ eight standalone Lean 4.19.0 checks pass. No empirical claim.
 See [results](voluntary-confirmation-toll-line.md) and
 [archive](../studies/archives/competition-purpose-cp218-voluntary-confirmation-toll-line.zip).
 Historical gates are unchanged.
+
+## CP219: earmarked owner verification wallet (13 December 2026)
+
+[Registration](../configs/owner-verification-wallet.json) matches
+equal owner endowment with two available balances across five
+prices and both weights. Independent exact methods agree on 20 arms,
+900 opening profiles, 80 atomic escrow and debit branches including
+19 rejected payments, and linked owner/provider and ordinary wallet
+outcomes. All ten fully liquid CP218 controls match after removing
+the common starting cash valuation. One inherited bank uses 4,256
+native calls and 1,487,445 counted operations. Ten focused Python
+and eight standalone Lean 4.19.0 checks pass. No empirical claim.
+See [results](owner-verification-wallet.md) and
+[archive](../studies/archives/competition-purpose-cp219-owner-verification-wallet.zip).
+Historical gates are unchanged.

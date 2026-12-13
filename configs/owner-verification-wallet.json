@@ -1,0 +1,140 @@
+{
+  "domain": {
+    "blank_dry_mass": "7/96",
+    "cash_conservation": "three end owner accounts plus separate provider receipts equals 3/4 on every branch",
+    "charge": 1,
+    "control": "CP215 no-extra and truthful L games, each with original signal joint mass",
+    "delay": "1/4",
+    "discount": "3/4",
+    "exact_score_control": "CP218 c=4/5 price and subtract common 3/20 from full opening score",
+    "fee": "1/14",
+    "gaps": "all positive-mass public L subgames; retain zero-joint-mass G labels",
+    "grants": [
+      0,
+      3
+    ],
+    "liquid": [
+      "1/4",
+      "1/16"
+    ],
+    "on_time_accuracy": "3/4 conditional on each G",
+    "owner_endowment": "1/4",
+    "p": "17/24",
+    "prices": [
+      "0",
+      "1/16",
+      "17/192",
+      "7/64",
+      "17/96"
+    ],
+    "release": "restriction lifted after purchase decision and before L-node wallet valuation",
+    "retained_cash_valuation": "4/5 L-score per owner cash unit",
+    "target_balance": 1,
+    "tender": "explicit dry at B=1",
+    "timing": "Actual award then G then timely0/timely1/blank; on blank only the paid winner may buy and reveal G to all before L",
+    "w": [
+      0,
+      3
+    ]
+  },
+  "limits": {
+    "archive_bytes": 100000,
+    "combined_operations": 2000000,
+    "lane_seconds": 810,
+    "native_calls": 18000,
+    "unpacked_bytes": 1200000
+  },
+  "parent": "4f3112d9480a53d9746c19bd58229bf4f12c5eac",
+  "parent_tree": "46da874af7ff4addbe57c3ccf1ea6bb4f182b137",
+  "pinned": {
+    "192": {
+      "archive": "competition-purpose-cp192-final-bid-and-retirement-support.zip",
+      "members": {
+        "SUPPORT-192.json": "9bded59f1ca9a52ef9fffc9bb1d83f48670346e6a3d9f4e23b749e99ec60ea81"
+      },
+      "sha256": "68afa6f2b757626eeff92840782de3215b9ef00c3c0a958be990bdb568b350c7"
+    },
+    "201": {
+      "archive": "competition-purpose-cp201-buyer-cash-carry.zip",
+      "members": {
+        "oracle201.py": "8b30484a11dbc4f7e43241fbdb50333639c82e84701f293d28c817b6a6a74e29"
+      },
+      "sha256": "716a64dccf075ffaacf29bbb23b669f6d455fee288da9f5e1c0fe7478d0f9f92"
+    },
+    "204": {
+      "archive": "competition-purpose-cp204-grant-probability-line.zip",
+      "members": {
+        "MODEL-204.json": "85f1713ddfb570b5e82dd437733f54d7e33e07a5c06002cabc14a5c7733c8ba6",
+        "REGISTRATION-204.json": "46f08e491d966d2228ed1668c4745743110add6086580a2001ba6e16ca528a10",
+        "REGISTRATION-204.md": "7b16c299b27c6bf7491553b94335a32cb06befe287fd98dc972f651bf6f54697",
+        "oracle204.py": "b22a222ac3a4ebdaab877c5e8ad259d577700117f1b3e0b296bb02d1c640d76a",
+        "physical204.py": "ece969fb6f4cbfeff9fb28ddb28fc79314e27669193402aef92aceb4a67fa655",
+        "review204.py": "64ed1ae561d08157352a1b7bf9d26bf538e227eae1e2dbfe358d948a267ca478",
+        "solve204.py": "c5faaf877d84f592838ab5f7db54b37fe90992b0ed88d45880f5b99b8fa5220c"
+      },
+      "sha256": "d9190ade1b09dddc91e0c9b6662d7e9429d27267499fe564268c50c40851916c"
+    },
+    "206": {
+      "archive": "competition-purpose-cp206-cash-one-fee-line.zip",
+      "members": {
+        "MODEL-206.json": "022cd198f24701141b2451d35a7efff51bb680cfd0bc6c2306a058d685581209",
+        "solve206.py": "92719a049496b24e8efde1d1e62c37bc33dcf1fa3261dbcf933f198ecded251c"
+      },
+      "sha256": "d937578343aae5f3a230773e649476e9ed4ddefefd87b2b4c905c4b02dc381ce"
+    },
+    "208": {
+      "archive": "competition-purpose-cp208-grant-disclosure.zip",
+      "members": {
+        "oracle208.py": "7fad8c7ce1d883bef71fce19a4ef361d6c6e853dd8767f324b5ee8b776331afb",
+        "solve208.py": "f84db92d263a31b20c5f1c178a85376d30116870e67e8d80837d3bc49b4d0d4e"
+      },
+      "sha256": "de7d88a9e58e063ad9e032111aa7d54460c2ff564aa6a1c185aac087f39b721a"
+    },
+    "209": {
+      "archive": "competition-purpose-cp209-noisy-funding-notice.zip",
+      "members": {
+        "solve209.py": "abcdf7f517547d3e8fef94740f89c0b70081f2cac8400b718a3cd123825ec55b"
+      },
+      "sha256": "ea5f372a07ebb30b450d6b7b421776ab60f79b02295fa0af21697c11acc47899"
+    },
+    "210": {
+      "archive": "competition-purpose-cp210-funding-notice-accuracy-line.zip",
+      "members": {
+        "oracle210.py": "af38c9a6e7e8cebf15ba3a119c4f7514430bcaca75e71cb765f6750c07e43d46"
+      },
+      "sha256": "5ec52a06588053ff75509e3141683d55c2f4e7d24bd8b6bd3be40244bfc57d6a"
+    },
+    "213": {
+      "archive": "competition-purpose-cp213-missing-funding-notice.zip",
+      "members": {
+        "solve213.py": "16a05637da6ce6b6a86803e36d59fb6591bd23af3d9b15381a5dc165e74eed43"
+      },
+      "sha256": "4c6719fdd7b21d4b87c200617a8e40767048f8cfc78a6d6a1d83a07ab7a0e376"
+    },
+    "215": {
+      "archive": "competition-purpose-cp215-blank-confirmation.zip",
+      "members": {
+        "oracle215.py": "4e55fd2952b5f875a468721a372b5562f0023b61f483268a5cfb0be300dd32d3",
+        "solve215.py": "d95477d4555ebfebfbd94daee05663b0cc443da78300b9fbd522febc36be4b75"
+      },
+      "sha256": "149c3fcc8d91418c18b0646437a9042c3c00872b5f27b02a0626a099621fb07d"
+    },
+    "217": {
+      "archive": "competition-purpose-cp217-voluntary-public-confirmation.zip",
+      "members": {
+        "oracle217.py": "563f1033063c07d8def612338cd2b849002ee08b5b1b0cc8d9d66a577adfdabc",
+        "solve217.py": "b47c19cce7cb567099c8e9ac0baecb6f9605e6269696fb8063b077e9dbee1940"
+      },
+      "sha256": "b4c7aa5ebc43ca101f83c4d607dc286341e4b737aed72746735c90c15917140f"
+    },
+    "218": {
+      "archive": "competition-purpose-cp218-voluntary-confirmation-toll-line.zip",
+      "members": {
+        "MODEL-218.json": "eef7bcac6e21704f02885678ac69a1a184ffff5b8d7e412b2e9fdcd091002df3"
+      },
+      "sha256": "302685955667a3da78f00f7bbea9878c336ade64ebe733ad76d1cdd90a0a6e35"
+    }
+  },
+  "registration_sha256": "43813b201b873d410838bdf6d8f3b357e49a7770339490abaf2c367afcbd0098",
+  "study": 219
+}

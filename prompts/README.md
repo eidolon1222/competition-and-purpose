@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Spend earmarked owner cash to buy confirmation](218-next-research-step.md).
+**Latest:** [Close the cash and price region for confirmation](219-next-research-step.md).
+
+**Completed earmarked owner wallet:** [CP219: equal wealth and different ability to buy](../docs/owner-verification-wallet.md) executes [the CP218 continuation](218-next-research-step.md).
 
 **Completed exact confirmation toll closure:** [CP218: purchase thresholds without an opening reversal](../docs/voluntary-confirmation-toll-line.md) executes [the CP217 continuation](217-next-research-step.md).
 

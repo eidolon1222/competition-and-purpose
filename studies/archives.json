@@ -2073,5 +2073,16 @@
     "sha256": "302685955667a3da78f00f7bbea9878c336ade64ebe733ad76d1cdd90a0a6e35",
     "theorems": 8,
     "title": "voluntary-confirmation-toll-line"
+  },
+  {
+    "archive": "competition-purpose-cp219-owner-verification-wallet.zip",
+    "bytes": 28590,
+    "lean_audit": "OwnerWalletAudit",
+    "lean_source": "OwnerWallet",
+    "prompt_member": "prompts/219-next-research-step.md",
+    "run": "219",
+    "sha256": "a520fb2fc507c440a7b10c6383d24745eafabe7401f24b0ca8b3f99f88942417",
+    "theorems": 8,
+    "title": "owner-verification-wallet"
   }
 ]
