@@ -2150,5 +2150,16 @@
     "sha256": "f6e612ac4a6e58f6c748545461b6a7795f8e270d4547117d472ce229e1fcde76",
     "theorems": 8,
     "title": "occasional-verification-disclosure"
+  },
+  {
+    "archive": "competition-purpose-cp226-strict-material-switch-line.zip",
+    "bytes": 31774,
+    "lean_audit": "SwitchLineAudit",
+    "lean_source": "SwitchLine",
+    "prompt_member": "prompts/226-next-research-step.md",
+    "run": "226",
+    "sha256": "e448ed025c3d0a965ff4769a3161d42dd59b561abcd5fb39ac6f6a60871f4015",
+    "theorems": 8,
+    "title": "strict-material-switch-line"
   }
 ]

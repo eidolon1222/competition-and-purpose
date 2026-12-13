@@ -2311,3 +2311,16 @@ operations. Ten focused Python and eight standalone Lean 4.19.0
 checks pass. No empirical claim; historical validation is unchanged.
 See [results](occasional-verification-disclosure.md) and
 [archive](../studies/archives/competition-purpose-cp225-occasional-verification-disclosure.zip).
+
+## CP226: strict material switch-rate line (13 December 2026)
+
+[Registration](../configs/strict-material-switch-line.json) closes
+the stipulated switch interval at material price 1/12. Exact affine
+construction and independently normalized literal replay agree on
+all 276 endpoint receipt cases, 24 atomic posting attempts, and 16
+rate/policy witnesses including eight CP225 controls. One inherited
+replay uses 4,256 native calls and 1,503,099 counted operations. Ten
+focused Python and eight standalone Lean 4.19.0 checks pass. No
+empirical claim; historical validation is unchanged.
+See [results](strict-material-switch-line.md) and
+[archive](../studies/archives/competition-purpose-cp226-strict-material-switch-line.zip).
