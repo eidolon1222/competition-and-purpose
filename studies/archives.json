@@ -2029,5 +2029,16 @@
     "sha256": "e439bee3c0bcb3c0194c1de6976c5fe2346ae8d329841d7f42600ddd25349ad7",
     "theorems": 8,
     "title": "informative-silence-line"
+  },
+  {
+    "archive": "competition-purpose-cp215-blank-confirmation.zip",
+    "bytes": 22224,
+    "lean_audit": "BlankConfirmAudit",
+    "lean_source": "BlankConfirm",
+    "prompt_member": "prompts/215-next-research-step.md",
+    "run": "215",
+    "sha256": "149c3fcc8d91418c18b0646437a9042c3c00872b5f27b02a0626a099621fb07d",
+    "theorems": 8,
+    "title": "blank-confirmation"
   }
 ]

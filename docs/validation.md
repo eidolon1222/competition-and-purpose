@@ -2144,3 +2144,17 @@ Python and eight standalone Lean 4.19.0 checks pass. No empirical
 claim. See [results](informative-silence-line.md) and
 [archive](../studies/archives/competition-purpose-cp214-informative-silence-line.zip).
 Historical gates are unchanged.
+
+## CP215: truthful confirmation after silence (13 December 2026)
+
+[Registration](../configs/blank-confirmation.json) holds actual
+funding and on-time notices fixed while comparing no extra message,
+an unrelated public draw, and truthful confirmation after a blank.
+Two exact solvers agree on 1,518 L subgames and 270 H3 profile
+evaluations across six arms. Four CP213/CP214 holdout checks and
+the draw's conditional L ties match. One inherited bank uses 4,256
+native calls and 1,499,146 counted operations. Ten focused Python
+and eight standalone Lean 4.19.0 checks pass. No empirical claim.
+See [results](blank-confirmation.md) and
+[archive](../studies/archives/competition-purpose-cp215-blank-confirmation.zip).
+Historical gates are unchanged.

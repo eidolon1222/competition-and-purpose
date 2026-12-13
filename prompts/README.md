@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test public funding confirmation after silence](214-next-research-step.md).
+**Latest:** [Find exact thresholds for partially informative confirmation](215-next-research-step.md).
+
+**Completed truthful confirmation comparison:** [CP215: information versus coordination after a blank](../docs/blank-confirmation.md) executes [the CP214 continuation](214-next-research-step.md).
 
 **Completed informative-silence closure:** [CP214: two distinct response thresholds](../docs/informative-silence-line.md) executes [the CP213 continuation](213-next-research-step.md).
 
