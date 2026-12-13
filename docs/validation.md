@@ -2470,3 +2470,15 @@ The CP238 exact report, 16 focused Python and nine Lean checks
 replayed on the parent. No source refresh or empirical inference.
 [Results](stop-or-skip.md) and
 [archive](../studies/archives/competition-purpose-cp239-stop-or-skip.zip).
+
+## CP240: attempt-presence subsets (13 December 2026)
+
+[Registration](../configs/attempt-presence-subsets.json) pins the CP238
+and CP239 reports. A literal pairwise enumeration independently checks
+every partition across 18 arms and 16 masks, the held CP239 endpoints,
+all 576 single-flag erasures, and exact cross-rule aliases. Fourteen
+focused Python tests and eleven standalone Lean 4.19.0 checks passed.
+CP239's exact report, 15 Python and eight Lean checks replayed on the
+parent. No empirical refresh or physical ledger change.
+[Results](attempt-presence-subsets.md) and
+[archive](../studies/archives/competition-purpose-cp240-attempt-presence-subsets.zip).

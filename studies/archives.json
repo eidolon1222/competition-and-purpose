@@ -2304,5 +2304,16 @@
     "sha256": "9a32a3b48b1cb187807ac9d3f3f844d9494d78d50f57b782beb69825d811ce58",
     "theorems": 8,
     "title": "stop-or-skip"
+  },
+  {
+    "archive": "competition-purpose-cp240-attempt-presence-subsets.zip",
+    "bytes": 22256,
+    "lean_audit": "FlagMaskAudit",
+    "lean_source": "FlagMask",
+    "prompt_member": "prompts/240-next-research-step.md",
+    "run": "240",
+    "sha256": "48b0a7df549006a42ffd0888ee2c1909645190a294c14b51ad3bef46dca081c7",
+    "theorems": 11,
+    "title": "attempt-presence-subsets"
   }
 ]

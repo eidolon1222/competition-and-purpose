@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test which attempt-presence fields matter when some are withheld](239-next-research-step.md).
+**Latest:** [Test whether a missing balance makes earlier flags useful](240-next-research-step.md).
+
+**Completed attempt-flag subsets:** [CP240: partial attempt reporting](../docs/attempt-presence-subsets.md) executes [the CP239 continuation](239-next-research-step.md).
 
 **Completed stop-versus-skip comparison:** [CP239: payment rules and attempt reports](../docs/stop-or-skip.md) executes [the CP238 continuation](238-next-research-step.md).
 
