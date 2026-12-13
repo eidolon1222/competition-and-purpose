@@ -2272,3 +2272,16 @@ focused Python tests and eight standalone Lean 4.19.0 checks pass.
 No empirical claim; historical gates and all four lanes are unchanged.
 See [results](award-conditioned-release.md) and
 [archive](../studies/archives/competition-purpose-cp222-award-conditioned-release.zip).
+
+## CP223: public eligibility disclosure (13 December 2026)
+
+[Registration](../configs/verification-eligibility-disclosure.json)
+holds physical one-slot allocation fixed and compares three public
+messages. Joint-mass calculation and independent normalized replay
+agree on 24 arms, 1,080 opening profiles, 5,496 public labels and
+96 atomic posting checks. All eight named arms match CP222. The
+single inherited replay uses 4,256 native calls and 1,684,057 counted
+operations. Ten focused Python and eight standalone Lean 4.19.0
+checks pass. No empirical claim; historical validation is unchanged.
+See [results](verification-eligibility-disclosure.md) and
+[archive](../studies/archives/competition-purpose-cp223-verification-eligibility-disclosure.zip).

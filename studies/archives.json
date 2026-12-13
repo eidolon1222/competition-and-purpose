@@ -2117,5 +2117,16 @@
     "sha256": "ed5412756093206050440bae55d715c11099e631b0e9877080d0a3d05e839aa2",
     "theorems": 8,
     "title": "award-conditioned-release"
+  },
+  {
+    "archive": "competition-purpose-cp223-verification-eligibility-disclosure.zip",
+    "bytes": 35502,
+    "lean_audit": "ObserveCashAudit",
+    "lean_source": "ObserveCash",
+    "prompt_member": "prompts/223-next-research-step.md",
+    "run": "223",
+    "sha256": "12c143b93000609305e45262dc1aa6cb1bb9d990e8bbb414c434b33c7e3eda29",
+    "theorems": 8,
+    "title": "verification-eligibility-disclosure"
   }
 ]

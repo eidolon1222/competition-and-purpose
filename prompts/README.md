@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Announce eligibility without naming the liquid seat](222-next-research-step.md).
+**Latest:** [Recreate the public choice weights without naming a wallet](223-next-research-step.md).
+
+**Completed release disclosure:** [CP223: public eligibility versus named allocation](../docs/verification-eligibility-disclosure.md) executes [the CP222 continuation](222-next-research-step.md).
 
 **Completed post-award release:** [CP222: random release versus the actual winner](../docs/award-conditioned-release.md) executes [the CP221 continuation](221-next-research-step.md).
 
