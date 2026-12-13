@@ -2379,3 +2379,15 @@ Fourteen focused Python tests and ten standalone Lean 4.19.0 checks pass.
 No new empirical input and no game change.
 [Results](three-claim-bundles.md) and
 [archive](../studies/archives/competition-purpose-cp231-three-claim-bundles.zip).
+
+## CP232: exact purpose-weight thresholds (13 December 2026)
+
+[Registration](../configs/purpose-weight-thresholds.json) fixes the
+12 CP231 frontiers, all six arrival orders and the inclusive rational
+weight interval from 0 to 2. The independent integer-scaled oracle
+matches 96 feasibility rows, 113 feasible bundle orders, 72 full-order
+replays and all 74 cells (444 cell/arrival evaluations). Sixteen focused
+Python and ten standalone Lean 4.19.0 checks pass. No empirical input
+or game change; the archived byte-pinned CP231 report replays unchanged.
+[Results](purpose-weight-thresholds.md) and
+[archive](../studies/archives/competition-purpose-cp232-purpose-weight-thresholds.zip).

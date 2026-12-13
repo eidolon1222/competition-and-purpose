@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find exact priority reversals as the purpose weight changes](231-next-research-step.md).
+**Latest:** [Test what arrears totals can identify about payment order](232-next-research-step.md).
+
+**Completed purpose-weight thresholds:** [CP232: exact breaks and unchanged ranked settlements](../docs/purpose-weight-thresholds.md) executes [the CP231 continuation](231-next-research-step.md).
 
 **Completed three-claim bundles:** [CP231: feasible combinations versus ranked settlements](../docs/three-claim-bundles.md) executes [the CP230 continuation](230-next-research-step.md).
 

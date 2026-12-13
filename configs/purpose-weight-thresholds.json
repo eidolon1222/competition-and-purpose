@@ -1,0 +1,43 @@
+{
+  "arrivals": [
+    "ABC",
+    "ACB",
+    "BAC",
+    "BCA",
+    "CAB",
+    "CBA"
+  ],
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "cash_paths": [
+    "bind70",
+    "bind100",
+    "full140"
+  ],
+  "held_weight": "1",
+  "lower": "0",
+  "menus": [
+    "affordability",
+    "aligned",
+    "pair",
+    "tie"
+  ],
+  "objective": "material + purpose * weight",
+  "parent": "e38c93c53ccaf2278ff5bd44171dddad61acd2de",
+  "parent_archive": "competition-purpose-cp231-three-claim-bundles.zip",
+  "parent_archive_sha256": "775f9b6b6bc2b00566ad1f38c787adad409b07b1c5dcf56aa8abc13b23cf55fa",
+  "parent_registration_sha256": "31e42bab0a455e8b6c7e0470b8f837dcd3e06aaddf2fa621bb4adf3b7023e814",
+  "parent_report_sha256": "2981357ef94487e9420ac4e05f733d84251b86e905b0eb1862c60afd82697d25",
+  "parent_source_sha256": {
+    "parent229.py": "868978af36df606fa4ffc8c7226dd16eed9be16a0747b3c6687001d9511ce4e0",
+    "parent230.py": "9e3750bbe2cb3a7dd213a646ac187cfa74867e819a261225efdf4a3e4b5832ff",
+    "review231.py": "37cbbc8020e6dab94f50d563eb69b4b28341712002f73a879cd38268df7b5f07",
+    "solve231.py": "6c960ec65e1d4ff70a0ceaca78debca13239bc299086a65a5971e8270ebe780e"
+  },
+  "rank_ties": "frozen arrival order",
+  "registration_sha256": "48afb84874814e63021526db094557f08538c4d1ee8772daec5a4a5f10bbf9ae",
+  "study": 232,
+  "upper": "2"
+}
