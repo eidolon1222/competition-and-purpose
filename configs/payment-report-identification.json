@@ -1,0 +1,67 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "model": {
+    "claims": "ABCD",
+    "days": [
+      1,
+      2
+    ],
+    "eligible": "all unpaid on both days",
+    "funding": {
+      "dry": [
+        0,
+        0
+      ],
+      "full_first": [
+        15,
+        0
+      ],
+      "split_3": [
+        3,
+        12
+      ],
+      "split_7": [
+        7,
+        8
+      ]
+    },
+    "menus": {
+      "binary": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "distinct_collision": [
+        1,
+        2,
+        3,
+        9
+      ],
+      "duplicate": [
+        2,
+        2,
+        4,
+        7
+      ]
+    },
+    "observations": [
+      "terminal_totals",
+      "daily_totals",
+      "daily_named"
+    ],
+    "opening_cash": 0,
+    "policy": "post first; continue after unaffordable attempts; retry unpaid next day",
+    "priorities": "all fixed permutations"
+  },
+  "parent": "4828948f4b956749a7d97d8c0701b18576a4b33a",
+  "parent_archive": "competition-purpose-cp233-arrears-order-identification.zip",
+  "parent_archive_sha256": "6cb6f180b06f075aedded036eb4f0a8ea87e5f5f09cdc1cb1dbaff6064853942",
+  "parent_report_sha256": "60502e49cbc43c126a9e437385f79d3f569c8ec44d53c23d5c91ef7ff6340d90",
+  "registered_utc": "2026-12-13T17:18:15.494008+00:00",
+  "registration_sha256": "c416c94666d33e0a903e5dd3b435b8e766a2b433c771226536b014a49c817afa",
+  "study": 234
+}

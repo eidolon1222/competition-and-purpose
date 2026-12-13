@@ -2403,3 +2403,14 @@ checks pass. The optional official-PDF projection replay was checked
 separately. CP232 report bytes replay unchanged; no game recalibration.
 [Results](arrears-order-identification.md) and
 [archive](../studies/archives/competition-purpose-cp233-arrears-order-identification.zip).
+
+## CP234: payment-report identification (13 December 2026)
+
+[Registration](../configs/payment-report-identification.json) freezes
+288 priorities across 12 menu/funding strata. The independent solver
+matches all 2,294 prefix events, 576 snapshots and all 43 classes across
+the three observation treatments. Seventeen focused Python and eleven
+standalone Lean 4.19.0 checks passed. The pinned CP233 report, 16 focused
+Python and eleven Lean checks replayed; no empirical refresh or game change.
+[Results](payment-report-identification.md) and
+[archive](../studies/archives/competition-purpose-cp234-payment-report-identification.zip).

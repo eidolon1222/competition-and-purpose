@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Audit when anonymous payment totals identify the first claim](233-next-research-step.md).
+**Latest:** [Test how much one extra observation reveals about payment timing](234-next-research-step.md).
+
+**Completed payment reporting identification:** [CP234: daily totals, names and hidden sequence](../docs/payment-report-identification.md) executes [the CP233 continuation](233-next-research-step.md).
 
 **Completed arrears order identification:** [CP233: reported sector totals and separate order witness](../docs/arrears-order-identification.md) executes [the CP232 continuation](232-next-research-step.md).
 

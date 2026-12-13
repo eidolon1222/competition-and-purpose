@@ -2238,5 +2238,16 @@
     "sha256": "6cb6f180b06f075aedded036eb4f0a8ea87e5f5f09cdc1cb1dbaff6064853942",
     "theorems": 11,
     "title": "arrears-order-identification"
+  },
+  {
+    "archive": "competition-purpose-cp234-payment-report-identification.zip",
+    "bytes": 23159,
+    "lean_audit": "PayObsAudit",
+    "lean_source": "PayObs",
+    "prompt_member": "prompts/234-next-research-step.md",
+    "run": "234",
+    "sha256": "eb7e8e69aebac136ded1039305753a561c0445150f8a4bb48e5e0319b74e5b86",
+    "theorems": 11,
+    "title": "payment-report-identification"
   }
 ]
