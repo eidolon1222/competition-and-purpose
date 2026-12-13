@@ -1,0 +1,29 @@
+{
+  "limits": {
+    "archive_bytes": 100000,
+    "lane_seconds": 810,
+    "unpacked_bytes": 1200000
+  },
+  "parent": "3bc552d51eb72bbf47ae559ccb2d3fd8ce10acab",
+  "parent_archive_sha256": "e448ed025c3d0a965ff4769a3161d42dd59b561abcd5fb39ac6f6a60871f4015",
+  "parent_tree": "9da64e7c762d06a88a6d2fbad2083b221db4163b",
+  "registration_sha256": "6d828b85b31e74f205cf843363ba286ef7e45d54691f9afbd57f43ac67206cad",
+  "source_scope": {
+    "amount_basis": "net of VAT; exact minor units",
+    "buyer_ppon": "PTYH-4442-XPRH",
+    "contract": "1",
+    "currency": "GBP",
+    "detail_ids": [
+      "e85bfa19-1b0a-44c0-9bb1-9c7319de09c5",
+      "4e968993-bc39-4aa7-8f1f-a0707c5ed95a",
+      "a5e5674f-a6d0-43cb-a7bc-89e7fd0b3bd2",
+      "7dbd31fb-c62b-41d0-b0bc-ef62c5c4581c",
+      "1ce6c1e7-c770-4e2a-ac54-c9c11768a171"
+    ],
+    "not_a_census": true,
+    "ocid": "ocds-h6vhtk-055b82",
+    "register_cutoff": "inclusive end of displayed calendar day",
+    "supplier_company": "12540124"
+  },
+  "study": 227
+}

@@ -2324,3 +2324,14 @@ focused Python and eight standalone Lean 4.19.0 checks pass. No
 empirical claim; historical validation is unchanged.
 See [results](strict-material-switch-line.md) and
 [archive](../studies/archives/competition-purpose-cp226-strict-material-switch-line.zip).
+
+## CP227: observed payment and posting dates (13 December 2026)
+
+[Registration](../configs/public-payment-asof.json) pins a bounded
+official-date fixture. Python replay and independent SQLite cutoff
+queries agree at 19 as-of dates on five scoped payment entries.
+Ten focused Python and eight standalone Lean 4.19.0 checks pass.
+The program distinguishes reported event dates, public versions and
+unobserved receipt; it does not calibrate the game. CP226 replays
+unchanged. See [results](public-payment-asof.md) and
+[archive](../studies/archives/competition-purpose-cp227-public-payment-asof.zip).

@@ -2161,5 +2161,16 @@
     "sha256": "e448ed025c3d0a965ff4769a3161d42dd59b561abcd5fb39ac6f6a60871f4015",
     "theorems": 8,
     "title": "strict-material-switch-line"
+  },
+  {
+    "archive": "competition-purpose-cp227-public-payment-asof.zip",
+    "bytes": 19200,
+    "lean_audit": "PublicDateAudit",
+    "lean_source": "PublicDate",
+    "prompt_member": "prompts/227-next-research-step.md",
+    "run": "227",
+    "sha256": "7b40fd4769e4338e07e78715d7bab1eebfaa67d7b42e9c8732aafd216c56dc4a",
+    "theorems": 8,
+    "title": "public-payment-asof"
   }
 ]

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Distinguish observed payment dates from public record dates](226-next-research-step.md).
+**Latest:** [Separate public record, private notice and spendable cash](227-next-research-step.md).
+
+**Completed official public-payment fixture:** [CP227: payment versus posting dates](../docs/public-payment-asof.md) executes [the CP226 continuation](226-next-research-step.md).
 
 **Completed exact switch-rate line:** [CP226: two exact midpoint rates](../docs/strict-material-switch-line.md) executes [the CP225 continuation](225-next-research-step.md).
 
