@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find minimal mixed sets of balance and attempt fields](241-next-research-step.md).
+**Latest:** [Compare stopping after the second failed claim](242-next-research-step.md).
+
+**Completed mixed disclosure budgets:** [CP242: minimal balance and flag reports](../docs/mixed-report-field-budgets.md) executes [the CP241 continuation](241-next-research-step.md).
 
 **Completed single cash omissions:** [CP241: withholding one balance](../docs/missing-balance-fields.md) executes [the CP240 continuation](240-next-research-step.md).
 

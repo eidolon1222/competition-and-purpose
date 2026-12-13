@@ -2493,3 +2493,15 @@ standalone Lean 4.19.0 checks passed. CP240's exact report, 14 Python
 and eleven Lean checks replayed on the parent. No source refresh or
 changes to a physical ledger. [Results](missing-balance-fields.md)
 and [archive](../studies/archives/competition-purpose-cp241-missing-balance-fields.zip).
+
+## CP242: mixed report field budgets (13 December 2026)
+
+[Registration](../configs/mixed-report-field-budgets.json) pins CP238,
+CP239 and CP241. Independent pairwise replay matches 2,304 partitions,
+1,440 exact held CP241 projections including redundant fourth
+balance cases, and all 8,064 immediate refinement comparisons.
+Sixteen focused Python tests and eight standalone Lean 4.19.0
+checks passed. CP241's exact report, 15 Python and eight Lean checks
+replayed on the parent. No source refresh or physical ledger change.
+[Results](mixed-report-field-budgets.md) and
+[archive](../studies/archives/competition-purpose-cp242-mixed-report-field-budgets.zip).

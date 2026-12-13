@@ -2326,5 +2326,16 @@
     "sha256": "96c152f65f585dea21e4c819fb20a40e8d6222ea6a8c13b6183d90ca61574801",
     "theorems": 8,
     "title": "missing-balance-fields"
+  },
+  {
+    "archive": "competition-purpose-cp242-mixed-report-field-budgets.zip",
+    "bytes": 26277,
+    "lean_audit": "MixedMaskAudit",
+    "lean_source": "MixedMask",
+    "prompt_member": "prompts/242-next-research-step.md",
+    "run": "242",
+    "sha256": "235390a53346d1b138f370db70d37f71ccb5c133872ef0d088e15266e310fd0f",
+    "theorems": 8,
+    "title": "mixed-report-field-budgets"
   }
 ]
