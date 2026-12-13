@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare priority ranking with feasible three-claim bundles](230-next-research-step.md).
+**Latest:** [Find exact priority reversals as the purpose weight changes](231-next-research-step.md).
+
+**Completed three-claim bundles:** [CP231: feasible combinations versus ranked settlements](../docs/three-claim-bundles.md) executes [the CP230 continuation](230-next-research-step.md).
 
 **Completed matched-cash order:** [CP230: same spending, different recipients and values](../docs/matched-cash-payment-order.md) executes [the CP229 continuation](229-next-research-step.md).
 

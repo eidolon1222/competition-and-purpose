@@ -2205,5 +2205,16 @@
     "sha256": "2f103dec24108179be8954333e72aa8ee8c7132448390d2e41f04acb4c1c97f1",
     "theorems": 10,
     "title": "matched-cash-payment-order"
+  },
+  {
+    "archive": "competition-purpose-cp231-three-claim-bundles.zip",
+    "bytes": 23611,
+    "lean_audit": "BundleCashAudit",
+    "lean_source": "BundleCash",
+    "prompt_member": "prompts/231-next-research-step.md",
+    "run": "231",
+    "sha256": "775f9b6b6bc2b00566ad1f38c787adad409b07b1c5dcf56aa8abc13b23cf55fa",
+    "theorems": 10,
+    "title": "three-claim-bundles"
   }
 ]

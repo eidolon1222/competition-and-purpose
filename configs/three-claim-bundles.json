@@ -1,0 +1,142 @@
+{
+  "arrivals": [
+    "ABC",
+    "ACB",
+    "BAC",
+    "BCA",
+    "CAB",
+    "CBA"
+  ],
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "cash": {
+    "bind100": [
+      2,
+      60
+    ],
+    "bind70": [
+      2,
+      30
+    ],
+    "early70": [
+      1,
+      30
+    ],
+    "full140": [
+      2,
+      100
+    ],
+    "late": [
+      3,
+      60
+    ],
+    "unknown_day": [
+      null,
+      60
+    ]
+  },
+  "deadline": 2,
+  "face": 100,
+  "menus": {
+    "affordability": {
+      "A": {
+        "cost": 90,
+        "material": 25,
+        "purpose": 2,
+        "urgency": 3
+      },
+      "B": {
+        "cost": 30,
+        "material": 6,
+        "purpose": 6,
+        "urgency": 2
+      },
+      "C": {
+        "cost": 20,
+        "material": 4,
+        "purpose": 7,
+        "urgency": 1
+      }
+    },
+    "aligned": {
+      "A": {
+        "cost": 60,
+        "material": 10,
+        "purpose": 9,
+        "urgency": 3
+      },
+      "B": {
+        "cost": 40,
+        "material": 6,
+        "purpose": 5,
+        "urgency": 2
+      },
+      "C": {
+        "cost": 40,
+        "material": 5,
+        "purpose": 2,
+        "urgency": 1
+      }
+    },
+    "pair": {
+      "A": {
+        "cost": 70,
+        "material": 12,
+        "purpose": 1,
+        "urgency": 3
+      },
+      "B": {
+        "cost": 35,
+        "material": 5,
+        "purpose": 4,
+        "urgency": 2
+      },
+      "C": {
+        "cost": 35,
+        "material": 5,
+        "purpose": 4,
+        "urgency": 1
+      }
+    },
+    "tie": {
+      "A": {
+        "cost": 70,
+        "material": 16,
+        "purpose": 2,
+        "urgency": 2
+      },
+      "B": {
+        "cost": 35,
+        "material": 5,
+        "purpose": 4,
+        "urgency": 1
+      },
+      "C": {
+        "cost": 35,
+        "material": 4,
+        "purpose": 5,
+        "urgency": 1
+      }
+    }
+  },
+  "opening": 40,
+  "parent": "72b0b21b9c6205d2b302b34271c94aaa07789b67",
+  "parent_archive": "competition-purpose-cp230-matched-cash-payment-order.zip",
+  "parent_archive_sha256": "2f103dec24108179be8954333e72aa8ee8c7132448390d2e41f04acb4c1c97f1",
+  "parent_report_sha256": "e9356bdbb82e174bd5356307e09d4d68144fc2a181caabaab7b407561a2bb26e",
+  "parent_source_sha256": {
+    "parent229.py": "868978af36df606fa4ffc8c7226dd16eed9be16a0747b3c6687001d9511ce4e0",
+    "solve230.py": "9e3750bbe2cb3a7dd213a646ac187cfa74867e819a261225efdf4a3e4b5832ff"
+  },
+  "policies": [
+    "arrival",
+    "urgency",
+    "score"
+  ],
+  "private_notice_day": 1,
+  "public_posting_day": 3,
+  "registration_sha256": "c0aa954a2995d83d7f9805911bfc7d414d18c50db135de424f208566a7ecb709",
+  "study": 231
+}

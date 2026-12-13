@@ -2368,3 +2368,14 @@ ten standalone Lean 4.19.0 checks guard deadline, ordering and exact
 conservation semantics without inferring actual urgency or liquidity.
 [Results](matched-cash-payment-order.md) and
 [archive](../studies/archives/competition-purpose-cp230-matched-cash-payment-order.zip).
+
+## CP231: three-claim bundles (13 December 2026)
+
+[Registration](../configs/three-claim-bundles.json) freezes three claims,
+four menus and six cash paths. Independent enumeration agrees on 192
+subset rows, 158 feasible order replays and 432 ranked evaluations. The
+unchanged ledger accounts for admitted credits and each settled expense.
+Fourteen focused Python tests and ten standalone Lean 4.19.0 checks pass.
+No new empirical input and no game change.
+[Results](three-claim-bundles.md) and
+[archive](../studies/archives/competition-purpose-cp231-three-claim-bundles.zip).
