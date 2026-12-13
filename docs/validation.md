@@ -2089,3 +2089,16 @@ Lean checks pass. No empirical claim. See
 [results](funding-notice-accuracy-line.md) and
 [archive](../studies/archives/competition-purpose-cp210-funding-notice-accuracy-line.zip).
 Historical gates are unchanged.
+
+## CP211: asymmetric notice at equal accuracy (13 December 2026)
+
+[Registration](../configs/asymmetric-funding-notice.json) fixes
+actual grant chance at 17/24 and overall notice correctness at
+3/4. Two exact solvers agree on 966 late subgames and 360 early
+profile evaluations over eight arms; raw physical projection and
+all four CP209 controls match. One inherited bank uses 4,256
+native calls and 1,699,161 counted operations. Ten focused
+Python and eight standalone Lean 4.19.0 checks pass. No empirical
+claim. See [results](asymmetric-funding-notice.md) and
+[archive](../studies/archives/competition-purpose-cp211-asymmetric-funding-notice.zip).
+Historical gates are unchanged.

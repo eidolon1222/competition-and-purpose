@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test asymmetric notice errors at equal overall accuracy](210-next-research-step.md).
+**Latest:** [Find exact error-mix thresholds at fixed overall accuracy](211-next-research-step.md).
+
+**Completed asymmetric notice probes:** [CP211: equal accuracy, unequal errors](../docs/asymmetric-funding-notice.md) executes [the CP210 continuation](210-next-research-step.md).
 
 **Completed symmetric accuracy closure:** [CP210: the exact funding-notice accuracy line](../docs/funding-notice-accuracy-line.md) executes [the CP209 continuation](209-next-research-step.md).
 
