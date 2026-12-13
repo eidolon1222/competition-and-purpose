@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find exact thresholds for partially informative confirmation](215-next-research-step.md).
+**Latest:** [Test voluntary purchase of a public funding confirmation](216-next-research-step.md).
+
+**Completed partial confirmation closure:** [CP216: fixed label frequencies, varying information](../docs/partial-blank-confirmation-line.md) executes [the CP215 continuation](215-next-research-step.md).
 
 **Completed truthful confirmation comparison:** [CP215: information versus coordination after a blank](../docs/blank-confirmation.md) executes [the CP214 continuation](214-next-research-step.md).
 

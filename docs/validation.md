@@ -2158,3 +2158,18 @@ and eight standalone Lean 4.19.0 checks pass. No empirical claim.
 See [results](blank-confirmation.md) and
 [archive](../studies/archives/competition-purpose-cp215-blank-confirmation.zip).
 Historical gates are unchanged.
+
+## CP216: exact partial confirmation line (13 December 2026)
+
+[Registration](../configs/partial-blank-confirmation-line.json)
+holds the four public label frequencies fixed across the full
+partial-confirmation line. Exact affine and independent literal
+methods agree on 14 point/interval strata, 16 audited points
+including six CP215 controls, and paired endpoint checks over all
+six open L intervals. No pure gap or interior H3 cut. The single
+inherited bank uses 4,256 native calls and 1,849,182 counted
+operations. Ten focused Python and eight standalone Lean 4.19.0
+checks pass. No empirical claim. See
+[results](partial-blank-confirmation-line.md) and
+[archive](../studies/archives/competition-purpose-cp216-partial-blank-confirmation-line.zip).
+Historical gates are unchanged.
