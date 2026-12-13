@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test what arrears totals can identify about payment order](232-next-research-step.md).
+**Latest:** [Audit when anonymous payment totals identify the first claim](233-next-research-step.md).
+
+**Completed arrears order identification:** [CP233: reported sector totals and separate order witness](../docs/arrears-order-identification.md) executes [the CP232 continuation](232-next-research-step.md).
 
 **Completed purpose-weight thresholds:** [CP232: exact breaks and unchanged ranked settlements](../docs/purpose-weight-thresholds.md) executes [the CP231 continuation](231-next-research-step.md).
 

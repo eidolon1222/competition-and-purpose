@@ -1,0 +1,68 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "model": {
+    "cash": {
+      "dry": [
+        0,
+        0
+      ],
+      "full_first": [
+        70,
+        0
+      ],
+      "late_first": [
+        0,
+        70
+      ],
+      "split": [
+        35,
+        35
+      ]
+    },
+    "claims": {
+      "A": 35,
+      "B": 35
+    },
+    "days": [
+      1,
+      2
+    ],
+    "opening_cash": 0,
+    "orders": [
+      "AB",
+      "BA"
+    ]
+  },
+  "parent": "e804d6e84051a6fde2c8033ff29dc52641166946",
+  "parent_archive": "competition-purpose-cp232-purpose-weight-thresholds.zip",
+  "parent_archive_sha256": "f9e055a9fd81530c9b541e0887c5aac4d3fff0aa2a6ba778024d53680347c62f",
+  "parent_report_sha256": "2d2fb9ade8cc03bf4ac7b56bf7b5175c0c60c293b9a9d4741d59afe6b5525d6c",
+  "registration_sha256": "2ce6ebb80b04b26ecd77bd947c5598a8d326395a6696373988eaeff89c3826f5",
+  "source": {
+    "asof": "2023-06-30",
+    "bytes": 974188,
+    "currency": "SLE",
+    "historical_pages": {
+      "table4": 14,
+      "table7a": 27
+    },
+    "planning_page": 27,
+    "publication_date": "2023-10-31",
+    "purpose": "government-reported aggregate non-cheque arrears",
+    "sectors": [
+      "security",
+      "social",
+      "agriculture",
+      "roads",
+      "education",
+      "health",
+      "others"
+    ],
+    "sha256": "6a6186ce370632a2856e6c3bf28c713ecd8d5f8c9f708ab9d1f57eeee750bf72",
+    "url": "https://mof.gov.sl/wp-content/uploads/2023/10/SIERRA-LEONE-REVISED-ARREARS-CLEARANCE-STRATEGY-2023-2028-PUBLISHED-31ST-OCTOBER-2023.pdf"
+  },
+  "study": 233
+}

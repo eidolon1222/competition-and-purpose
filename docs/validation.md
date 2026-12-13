@@ -2391,3 +2391,15 @@ Python and ten standalone Lean 4.19.0 checks pass. No empirical input
 or game change; the archived byte-pinned CP231 report replays unchanged.
 [Results](purpose-weight-thresholds.md) and
 [archive](../studies/archives/competition-purpose-cp232-purpose-weight-thresholds.zip).
+
+## CP233: aggregate arrears and order identification (13 December 2026)
+
+[Registration](../configs/arrears-order-identification.json) pins the
+official PDF and a two-day synthetic comparison. Independently checked
+both seven-row source tables, all 21 sector rate comparisons, projected
+payment/financing differences, and eight synthetic traces with 16
+cutoff snapshots. Sixteen focused Python and eleven standalone Lean 4.19.0
+checks pass. The optional official-PDF projection replay was checked
+separately. CP232 report bytes replay unchanged; no game recalibration.
+[Results](arrears-order-identification.md) and
+[archive](../studies/archives/competition-purpose-cp233-arrears-order-identification.zip).

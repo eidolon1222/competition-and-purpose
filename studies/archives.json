@@ -2227,5 +2227,16 @@
     "sha256": "f9e055a9fd81530c9b541e0887c5aac4d3fff0aa2a6ba778024d53680347c62f",
     "theorems": 10,
     "title": "purpose-weight-thresholds"
+  },
+  {
+    "archive": "competition-purpose-cp233-arrears-order-identification.zip",
+    "bytes": 23745,
+    "lean_audit": "ArrearsOrderAudit",
+    "lean_source": "ArrearsOrder",
+    "prompt_member": "prompts/233-next-research-step.md",
+    "run": "233",
+    "sha256": "6cb6f180b06f075aedded036eb4f0a8ea87e5f5f09cdc1cb1dbaff6064853942",
+    "theorems": 11,
+    "title": "arrears-order-identification"
   }
 ]
