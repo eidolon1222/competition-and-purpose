@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Close the cash and price region for confirmation](219-next-research-step.md).
+**Latest:** [Rotate spendable cash across paid winning seats](220-next-research-step.md).
+
+**Completed exact confirmation cash region:** [CP220: affordability and net benefit differ](../docs/confirmation-cash-region.md) executes [the CP219 continuation](219-next-research-step.md).
 
 **Completed earmarked owner wallet:** [CP219: equal wealth and different ability to buy](../docs/owner-verification-wallet.md) executes [the CP218 continuation](218-next-research-step.md).
 

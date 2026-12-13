@@ -2084,5 +2084,16 @@
     "sha256": "a520fb2fc507c440a7b10c6383d24745eafabe7401f24b0ca8b3f99f88942417",
     "theorems": 8,
     "title": "owner-verification-wallet"
+  },
+  {
+    "archive": "competition-purpose-cp220-confirmation-cash-region.zip",
+    "bytes": 34941,
+    "lean_audit": "CashRegionAudit",
+    "lean_source": "CashRegion",
+    "prompt_member": "prompts/220-next-research-step.md",
+    "run": "220",
+    "sha256": "a6a3ed4621e487aaed59bbb8e7c99dda5a91798d304dc4f14a02d54b40ea6c91",
+    "theorems": 8,
+    "title": "confirmation-cash-region"
   }
 ]

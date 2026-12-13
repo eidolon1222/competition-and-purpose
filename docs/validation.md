@@ -2230,3 +2230,17 @@ and eight standalone Lean 4.19.0 checks pass. No empirical claim.
 See [results](owner-verification-wallet.md) and
 [archive](../studies/archives/competition-purpose-cp219-owner-verification-wallet.zip).
 Historical gates are unchanged.
+
+## CP220: exact confirmation cash/price region (13 December 2026)
+
+[Registration](../configs/confirmation-cash-region.json) closes the
+stipulated common owner-cash and report-price rectangle. The exact
+affine conversion and independent literal normalized cash replay
+agree on 92 witness arms including all 20 CP219 controls and 80
+prior atomic postings. All 33 price/cash regions are covered
+at both objectives. The single inherited replay uses
+4,256 native calls and 1,602,122 counted operations. Ten focused
+Python and eight standalone Lean 4.19.0 checks pass. No empirical
+claim; historical gates and all four archive lanes are unchanged.
+See [results](confirmation-cash-region.md) and
+[archive](../studies/archives/competition-purpose-cp220-confirmation-cash-region.zip).
