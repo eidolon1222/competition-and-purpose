@@ -2437,3 +2437,14 @@ Python and nine standalone Lean 4.19.0 checks passed. CP235's exact
 report, 18 Python and ten Lean checks replayed; no empirical refresh.
 [Results](payment-observation-lattice.md) and
 [archive](../studies/archives/competition-purpose-cp236-payment-observation-lattice.zip).
+
+## CP237: delayed first debit (13 December 2026)
+
+[Registration](../configs/delayed-first-payment.json) pins CP234 and CP236.
+Independent implementations match 576 traces, all 408 report/stratum
+projections and 768 one-atom refinements. All 288 held physical traces,
+keys, partitions, minima and witnesses match their pinned reports. Seventeen
+focused Python and nine Lean 4.19.0 checks passed. CP236's exact report,
+17 Python and nine Lean checks replayed; no empirical refresh.
+[Results](delayed-first-payment.md) and
+[archive](../studies/archives/competition-purpose-cp237-delayed-first-payment.zip).

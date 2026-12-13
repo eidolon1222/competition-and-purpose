@@ -2271,5 +2271,16 @@
     "sha256": "6b194286d49ea7b0d28e13263ed189ae2767b7747db591c872188bb77c39e0ab",
     "theorems": 9,
     "title": "payment-observation-lattice"
+  },
+  {
+    "archive": "competition-purpose-cp237-delayed-first-payment.zip",
+    "bytes": 28668,
+    "lean_audit": "LatePayAudit",
+    "lean_source": "LatePay",
+    "prompt_member": "prompts/237-next-research-step.md",
+    "run": "237",
+    "sha256": "680b37f6a5a2121a9d27b030e2950ebb53517b8b1ca3293ae3d8ac0ddbb11256",
+    "theorems": 9,
+    "title": "delayed-first-payment"
   }
 ]

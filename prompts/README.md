@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test the boundary when the first payment moves to day two](236-next-research-step.md).
+**Latest:** [Measure settlement-day balances under partial funding](237-next-research-step.md).
+
+**Completed delayed-first timing:** [CP237: when the first amount adds information](../docs/delayed-first-payment.md) executes [the CP236 continuation](236-next-research-step.md).
 
 **Completed minimal payment reporting:** [CP236: combinations and identification limits](../docs/payment-observation-lattice.md) executes [the CP235 continuation](235-next-research-step.md).
 
