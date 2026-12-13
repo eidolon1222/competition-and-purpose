@@ -2482,3 +2482,14 @@ CP239's exact report, 15 Python and eight Lean checks replayed on the
 parent. No empirical refresh or physical ledger change.
 [Results](attempt-presence-subsets.md) and
 [archive](../studies/archives/competition-purpose-cp240-attempt-presence-subsets.zip).
+
+## CP241: one missing balance field (13 December 2026)
+
+[Registration](../configs/missing-balance-fields.json) pins CP238–240.
+Independent pairwise replay matches 1,440 partitions and the literal
+cross-rule counts and witnesses, including all 288 held CP240
+complete-balance partitions. Fifteen focused Python tests and eight
+standalone Lean 4.19.0 checks passed. CP240's exact report, 14 Python
+and eleven Lean checks replayed on the parent. No source refresh or
+changes to a physical ledger. [Results](missing-balance-fields.md)
+and [archive](../studies/archives/competition-purpose-cp241-missing-balance-fields.zip).

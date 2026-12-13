@@ -1,0 +1,64 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "cash_masks": [
+    15,
+    14,
+    13,
+    11,
+    7
+  ],
+  "flag_masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "inputs": {
+    "238": {
+      "archive": "competition-purpose-cp238-settlement-day-coverage.zip",
+      "archive_sha256": "bdc0f90c657ffd55d58c6b87f25b16e22e98d97af1d95a486301da59f7697dd9",
+      "report_sha256": "4516da7cd01f725a71127a942a20e634e8eb200ca7f3d5121e99d25f7d7ef560"
+    },
+    "239": {
+      "archive": "competition-purpose-cp239-stop-or-skip.zip",
+      "archive_sha256": "9a32a3b48b1cb187807ac9d3f3f844d9494d78d50f57b782beb69825d811ce58",
+      "report_sha256": "ef6383f06caca968af9ed0d34c986ce6dbedb1a36a4b964b6a07ce758fb016d5"
+    },
+    "240": {
+      "archive": "competition-purpose-cp240-attempt-presence-subsets.zip",
+      "archive_sha256": "48b0a7df549006a42ffd0888ee2c1909645190a294c14b51ad3bef46dca081c7",
+      "report_sha256": "c4f618581933edd1bf060d9afd7f4a16b5e0777d066f601663ee3fab263984cb"
+    }
+  },
+  "parent": "90b543127cf61ddb6a8db4fa6b861c78c1925fd7",
+  "population": 864,
+  "registered_utc": "2026-12-13T22:47:44.082634+00:00",
+  "registration_sha256": "aeed185f2f50fff71aa356be193b649b1e0b2a20a3d3aecd7778c753f3516cea",
+  "rules": [
+    "skip",
+    "stop"
+  ],
+  "strata": 18,
+  "study": 241,
+  "targets": [
+    "rule",
+    "first",
+    "terminal",
+    "joint"
+  ]
+}

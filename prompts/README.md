@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test whether a missing balance makes earlier flags useful](240-next-research-step.md).
+**Latest:** [Find minimal mixed sets of balance and attempt fields](241-next-research-step.md).
+
+**Completed single cash omissions:** [CP241: withholding one balance](../docs/missing-balance-fields.md) executes [the CP240 continuation](240-next-research-step.md).
 
 **Completed attempt-flag subsets:** [CP240: partial attempt reporting](../docs/attempt-presence-subsets.md) executes [the CP239 continuation](239-next-research-step.md).
 

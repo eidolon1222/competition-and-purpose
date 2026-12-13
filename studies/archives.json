@@ -2315,5 +2315,16 @@
     "sha256": "48b0a7df549006a42ffd0888ee2c1909645190a294c14b51ad3bef46dca081c7",
     "theorems": 11,
     "title": "attempt-presence-subsets"
+  },
+  {
+    "archive": "competition-purpose-cp241-missing-balance-fields.zip",
+    "bytes": 24222,
+    "lean_audit": "CashOmitAudit",
+    "lean_source": "CashOmit",
+    "prompt_member": "prompts/241-next-research-step.md",
+    "run": "241",
+    "sha256": "96c152f65f585dea21e4c819fb20a40e8d6222ea6a8c13b6183d90ca61574801",
+    "theorems": 8,
+    "title": "missing-balance-fields"
   }
 ]
