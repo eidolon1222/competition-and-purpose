@@ -2139,5 +2139,16 @@
     "sha256": "8b87c7a6ffa4f0bfb3f92e6f94774b1295ed6e4903dc925e921b5bf2e99e17a0",
     "theorems": 8,
     "title": "anonymous-verification-labels"
+  },
+  {
+    "archive": "competition-purpose-cp225-occasional-verification-disclosure.zip",
+    "bytes": 61904,
+    "lean_audit": "SwitchLabelsAudit",
+    "lean_source": "SwitchLabels",
+    "prompt_member": "prompts/225-next-research-step.md",
+    "run": "225",
+    "sha256": "f6e612ac4a6e58f6c748545461b6a7795f8e270d4547117d472ce229e1fcde76",
+    "theorems": 8,
+    "title": "occasional-verification-disclosure"
   }
 ]

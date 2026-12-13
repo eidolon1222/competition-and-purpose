@@ -2298,3 +2298,16 @@ operations. Ten focused Python and eight standalone Lean 4.19.0
 checks pass. No empirical claim; historical validation is unchanged.
 See [results](anonymous-verification-labels.md) and
 [archive](../studies/archives/competition-purpose-cp224-anonymous-verification-labels.zip).
+
+## CP225: occasional verification disclosure (13 December 2026)
+
+[Registration](../configs/occasional-verification-disclosure.json) holds
+cash and payer eligibility fixed across a public binary switch. Exact
+joint-mass calculation and independent normalized replay agree on
+64 arms, 2,880 opening profiles, 7,848 paired public labels and 96
+atomic posting checks. All 32 endpoint controls match CP223 or CP224.
+One inherited replay uses 4,256 native calls and 1,950,005 counted
+operations. Ten focused Python and eight standalone Lean 4.19.0
+checks pass. No empirical claim; historical validation is unchanged.
+See [results](occasional-verification-disclosure.md) and
+[archive](../studies/archives/competition-purpose-cp225-occasional-verification-disclosure.zip).

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Separate occasional name disclosure from its public labels](224-next-research-step.md).
+**Latest:** [Solve the full switch-rate line at the strict material price](225-next-research-step.md).
+
+**Completed occasional disclosure:** [CP225: public announcement rates and linked settlements](../docs/occasional-verification-disclosure.md) executes [the CP224 continuation](224-next-research-step.md).
 
 **Completed anonymous label transport:** [CP224: exact outcome recovery with matching probabilities](../docs/anonymous-verification-labels.md) executes [the CP223 continuation](223-next-research-step.md).
 
