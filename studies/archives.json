@@ -2172,5 +2172,16 @@
     "sha256": "7b40fd4769e4338e07e78715d7bab1eebfaa67d7b42e9c8732aafd216c56dc4a",
     "theorems": 8,
     "title": "public-payment-asof"
+  },
+  {
+    "archive": "competition-purpose-cp228-payment-clock-admission.zip",
+    "bytes": 15948,
+    "lean_audit": "ThreeClockAudit",
+    "lean_source": "ThreeClock",
+    "prompt_member": "prompts/228-next-research-step.md",
+    "run": "228",
+    "sha256": "4d89c204a36fa1a5bf9eb4edb2e7138359c5c4fc1f0671fef811e16bf8dd0b6c",
+    "theorems": 10,
+    "title": "payment-clock-admission"
   }
 ]

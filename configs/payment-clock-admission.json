@@ -1,0 +1,41 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "observed": {
+    "private_notice": null,
+    "record_count": 5,
+    "snapshot_count": 19,
+    "spendability": null
+  },
+  "parent": "1b52b02c79509580be6a70bcc1b30c594327169e",
+  "parent_archive": "competition-purpose-cp227-public-payment-asof.zip",
+  "parent_archive_sha256": "7b40fd4769e4338e07e78715d7bab1eebfaa67d7b42e9c8732aafd216c56dc4a",
+  "registration_sha256": "aa257459164a2d2563f42f3e41d1100babb601395161b1fc574569758eb8165d",
+  "study": 228,
+  "synthetic": {
+    "amount": 100,
+    "audiences": [
+      "public",
+      "owner",
+      "other"
+    ],
+    "cuts": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "dates": [
+      2,
+      3,
+      4,
+      null
+    ],
+    "obligation": 100,
+    "posted_day": 3,
+    "reported_day": 1
+  }
+}

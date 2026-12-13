@@ -2335,3 +2335,15 @@ The program distinguishes reported event dates, public versions and
 unobserved receipt; it does not calibrate the game. CP226 replays
 unchanged. See [results](public-payment-asof.md) and
 [archive](../studies/archives/competition-purpose-cp227-public-payment-asof.zip).
+
+## CP228: payment-clock admission (13 December 2026)
+
+[Registration](../configs/payment-clock-admission.json) pins the CP227
+public fixture and a separate 16-arm synthetic grid. Offline replay
+compares 19 observed-projection cutoffs and verifies all 240 synthetic
+audience/cutoff cases against a literal independent table. Thirteen focused
+Python and ten standalone Lean 4.19.0 checks guard admissible cash,
+scope, unknown and boundary controls. No observed funds or private
+notice values or changes to the game. See
+[results](payment-clock-admission.md) and
+[archive](../studies/archives/competition-purpose-cp228-payment-clock-admission.zip).

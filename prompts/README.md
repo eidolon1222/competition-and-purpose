@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Separate public record, private notice and spendable cash](227-next-research-step.md).
+**Latest:** [Test repeated eligibility without double counting cash](228-next-research-step.md).
+
+**Completed payment-clock admission:** [CP228: public record, private notice and spendable cash](../docs/payment-clock-admission.md) executes [the CP227 continuation](227-next-research-step.md).
 
 **Completed official public-payment fixture:** [CP227: payment versus posting dates](../docs/public-payment-asof.md) executes [the CP226 continuation](226-next-research-step.md).
 
