@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Close the voluntary confirmation toll interval](217-next-research-step.md).
+**Latest:** [Spend earmarked owner cash to buy confirmation](218-next-research-step.md).
+
+**Completed exact confirmation toll closure:** [CP218: purchase thresholds without an opening reversal](../docs/voluntary-confirmation-toll-line.md) executes [the CP217 continuation](217-next-research-step.md).
 
 **Completed voluntary confirmation probes:** [CP217: who buys and who declines](../docs/voluntary-public-confirmation.md) executes [the CP216 continuation](216-next-research-step.md).
 

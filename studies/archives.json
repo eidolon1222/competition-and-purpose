@@ -2062,5 +2062,16 @@
     "sha256": "b4c7aa5ebc43ca101f83c4d607dc286341e4b737aed72746735c90c15917140f",
     "theorems": 8,
     "title": "voluntary-public-confirmation"
+  },
+  {
+    "archive": "competition-purpose-cp218-voluntary-confirmation-toll-line.zip",
+    "bytes": 26045,
+    "lean_audit": "TollLineAudit",
+    "lean_source": "TollLine",
+    "prompt_member": "prompts/218-next-research-step.md",
+    "run": "218",
+    "sha256": "302685955667a3da78f00f7bbea9878c336ade64ebe733ad76d1cdd90a0a6e35",
+    "theorems": 8,
+    "title": "voluntary-confirmation-toll-line"
   }
 ]

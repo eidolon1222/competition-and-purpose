@@ -2201,3 +2201,17 @@ focused Python tests and eight standalone Lean 4.19.0 declarations
 pass. All historical gates are unchanged. See [results](voluntary-public-confirmation.md)
 and [archive](../studies/archives/competition-purpose-cp217-voluntary-public-confirmation.zip).
 No empirical claim.
+
+## CP218: exact confirmation toll line (13 December 2026)
+
+[Registration](../configs/voluntary-confirmation-toll-line.json)
+closes the stipulated score toll interval [0,17/120] while holding
+CP217 notice and cash conditions fixed. Two exact methods agree
+on 12 faces, 13 independent point checks, the complete paired opening
+comparison signs over all five open purchase intervals, and all
+six CP217 controls. The single inherited replay uses 4,256 native
+calls and 1,664,096 counted operations. Ten focused Python and
+eight standalone Lean 4.19.0 checks pass. No empirical claim.
+See [results](voluntary-confirmation-toll-line.md) and
+[archive](../studies/archives/competition-purpose-cp218-voluntary-confirmation-toll-line.zip).
+Historical gates are unchanged.
