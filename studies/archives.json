@@ -2128,5 +2128,16 @@
     "sha256": "12c143b93000609305e45262dc1aa6cb1bb9d990e8bbb414c434b33c7e3eda29",
     "theorems": 8,
     "title": "verification-eligibility-disclosure"
+  },
+  {
+    "archive": "competition-purpose-cp224-anonymous-verification-labels.zip",
+    "bytes": 36772,
+    "lean_audit": "LabelTransportAudit",
+    "lean_source": "LabelTransport",
+    "prompt_member": "prompts/224-next-research-step.md",
+    "run": "224",
+    "sha256": "8b87c7a6ffa4f0bfb3f92e6f94774b1295ed6e4903dc925e921b5bf2e99e17a0",
+    "theorems": 8,
+    "title": "anonymous-verification-labels"
   }
 ]

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Recreate the public choice weights without naming a wallet](223-next-research-step.md).
+**Latest:** [Separate occasional name disclosure from its public labels](224-next-research-step.md).
+
+**Completed anonymous label transport:** [CP224: exact outcome recovery with matching probabilities](../docs/anonymous-verification-labels.md) executes [the CP223 continuation](223-next-research-step.md).
 
 **Completed release disclosure:** [CP223: public eligibility versus named allocation](../docs/verification-eligibility-disclosure.md) executes [the CP222 continuation](222-next-research-step.md).
 

@@ -2285,3 +2285,16 @@ operations. Ten focused Python and eight standalone Lean 4.19.0
 checks pass. No empirical claim; historical validation is unchanged.
 See [results](verification-eligibility-disclosure.md) and
 [archive](../studies/archives/competition-purpose-cp223-verification-eligibility-disclosure.zip).
+
+## CP224: matched anonymous verification labels (13 December 2026)
+
+[Registration](../configs/anonymous-verification-labels.json) holds
+physical cash fixed and matches public message probabilities within
+eligibility classes. Joint-mass calculation and independent normalized
+replay agree on 24 arms, 1,080 opening profiles, 1,656 public label
+pairs and 96 atomic posting checks. Eight named controls match CP223.
+The inherited replay uses 4,256 native calls and 1,684,176 counted
+operations. Ten focused Python and eight standalone Lean 4.19.0
+checks pass. No empirical claim; historical validation is unchanged.
+See [results](anonymous-verification-labels.md) and
+[archive](../studies/archives/competition-purpose-cp224-anonymous-verification-labels.zip).
