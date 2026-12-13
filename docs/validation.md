@@ -2173,3 +2173,16 @@ checks pass. No empirical claim. See
 [results](partial-blank-confirmation-line.md) and
 [archive](../studies/archives/competition-purpose-cp216-partial-blank-confirmation-line.zip).
 Historical gates are unchanged.
+
+### Hosted replay timeout follow-up (13 December 2026)
+
+Both hosted attempts on CP216 stopped at the existing 810-second
+timeout in the CP161-and-newer archive job. The earlier attempts
+did not reach CP216 in that job. Exact local registration, full
+archive lanes, and scoped Lean passed on the research commit.
+The workflow now runs CP161–CP165 and CP166 onward in parallel,
+each with the same time limit. Its combined check requires both
+to succeed, in addition to the unchanged early and late jobs.
+The ordered registry and all replay commands and tests per study
+are unchanged. The local `--archive-shard recent` command still
+replays both portions together. No scientific result changed.

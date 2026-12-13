@@ -2328,19 +2328,21 @@ def lean_checks(item, dst, env):
 
 
 def archive_shards(registry):
-    """Partition the ordered registry without duplicating or omitting any entry."""
+    """Return disjoint CI lanes and the backward-compatible recent aggregate."""
     ids = [row["run"] for row in registry]
-    require(ids.count("062") == ids.count("160") == 1, "Expected CP062 and CP160 shard boundaries")
-    i, j = (ids.index(n) + 1 for n in ("062", "160"))
-    require(1 < i < j < len(ids), "Empty or invalid archive shard")
-    return {"early": registry[:i], "late": registry[i:j], "recent": registry[j:]}
+    bounds = ("062", "160", "165")
+    require(all(ids.count(n) == 1 for n in bounds), "Expected CP062, CP160 and CP165 shard boundaries")
+    i, j, k = (ids.index(n) + 1 for n in bounds)
+    require(1 < i < j < k < len(ids), "Empty or invalid archive shard")
+    return {"early": registry[:i], "late": registry[i:j], "recent-head": registry[j:k],
+            "latest": registry[k:], "recent": registry[j:]}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
-    parser.add_argument("--archive-shard", choices=("early", "late", "recent"),
-                        help="run one exhaustive partition in Python mode only")
+    parser.add_argument("--archive-shard", choices=("early", "late", "recent-head", "latest", "recent"),
+                        help="run one Python lane; recent replays recent-head and latest together")
     args = parser.parse_args()
     mode = args.mode
     if args.archive_shard and mode != "python":

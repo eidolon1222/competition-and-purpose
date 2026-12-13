@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+import textwrap
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -12,41 +13,75 @@ SCRIPT = ROOT / "studies" / "verify.py"
 SPEC = spec_from_file_location("verify_archives", SCRIPT)
 VERIFY = module_from_spec(SPEC)
 SPEC.loader.exec_module(VERIFY)
+WORKFLOW = (ROOT / ".github/workflows/research-checks.yml").read_text()
+LANES = (("python_archives", "early", "EARLY"),
+         ("python_archives_late", "late", "LATE"),
+         ("python_archives_recent", "recent-head", "RECENT"),
+         ("python_archives_latest", "latest", "LATEST"))
 
 
 class ArchiveShardTests(unittest.TestCase):
     def test_real_registry_is_partitioned_exactly_once(self):
         registry = json.loads((SCRIPT.parent / "archives.json").read_bytes())
         by_group = VERIFY.archive_shards(registry)
-        self.assertEqual(tuple(by_group), ("early", "late", "recent"))
-        early, late, recent = by_group.values()
-        self.assertEqual(early + late + recent, registry)
+        self.assertEqual(tuple(by_group), ("early", "late", "recent-head", "latest", "recent"))
+        early, late, head, latest, recent = by_group.values()
+        self.assertEqual(early + late + head + latest, registry)
+        self.assertEqual(recent, head + latest)
         self.assertEqual([x["run"] for x in early], [f"{i:03d}" for i in range(9, 63)])
         self.assertEqual((len(late), late[0]["run"], late[-1]["run"]), (77, "063", "160"))
         self.assertEqual(recent[0]["run"], "161")
-        files = [{row["archive"] for row in shard} for shard in by_group.values()]
+        self.assertEqual([x["run"] for x in head], [f"{i:03d}" for i in range(161, 166)])
+        self.assertEqual(latest[0]["run"], "166")
+        self.assertEqual(latest[-1], registry[-1])
+        files = [{row["archive"] for row in shard} for shard in (early, late, head, latest)]
         for left, right in combinations(files, 2):
             self.assertFalse(left & right)
         self.assertEqual(set.union(*files), {p.name for p in (SCRIPT.parent / "archives").glob("*.zip")})
 
     def test_bad_boundary_fails_closed(self):
-        for runs in ([], ["009", "063"], ["062", "063", "160", "161"],
-                     ["009", "062", "160"], ["009", "062", "063", "161"],
-                     ["009", "062", "062", "160", "161"],
-                     ["009", "062", "160", "160", "161"],
-                     ["009", "160", "062", "161"]):
+        for runs in ([], ["009", "063"], ["062", "063", "160", "161", "165", "166"],
+                     ["009", "062", "160", "165"], ["009", "062", "063", "161", "165", "166"],
+                     ["009", "062", "062", "160", "161", "165", "166"],
+                     ["009", "062", "160", "160", "161", "165", "166"],
+                     ["009", "160", "062", "161", "165", "166"],
+                     ["009", "062", "160", "165", "165", "166"],
+                     ["009", "062", "165", "160", "166"],
+                     ["009", "062", "160", "166"]):
             with self.subTest(runs=runs), self.assertRaises(ValueError):
                 VERIFY.archive_shards([{"run": n} for n in runs])
 
     def test_non_python_modes_never_accept_partial_coverage(self):
         for mode, group in (("manifest", "early"), ("manifest", "recent"), ("lean", "late"),
-                            ("lean", "recent"), ("python", "other")):
+                            ("lean", "recent"), ("manifest", "latest"), ("lean", "recent-head"),
+                            ("python", "other")):
             with self.subTest(mode=mode, group=group):
                 result = subprocess.run([sys.executable, str(SCRIPT), mode, "--archive-shard", group],
                                         cwd=ROOT, capture_output=True, text=True, timeout=5)
                 self.assertEqual(result.returncode, 2)
                 self.assertIn("error:", result.stderr)
                 self.assertEqual(result.stdout, "")
+
+    def test_all_lanes_wired_to_combined(self):
+        self.assertIn("needs: [" + ", ".join(job for job, _, _ in LANES) + "]", WORKFLOW)
+        for job, selection, key in LANES:
+            start = WORKFLOW.index(f"  {job}:\n")
+            self.assertIn(f"--archive-shard {selection}\n", WORKFLOW[start:].split("\n\n")[0] + "\n")
+            self.assertIn(f"ARCHIVE_{key}_RESULT: ${{{{ needs.{job}.result }}}}", WORKFLOW)
+
+    def test_guard_rejects_failure_or_skipping(self):
+        block = WORKFLOW.split("        run: |\n", 1)[1].split("      - uses:", 1)[0]
+        guard = textwrap.dedent(block)
+        names = [f"ARCHIVE_{key}_RESULT" for _, _, key in LANES]
+        success = dict.fromkeys(names, "success")
+        self.assertEqual(subprocess.run(["bash", "-c", guard], env=success, capture_output=True).returncode, 0)
+        for name in names:
+            for status in ("failure", "cancelled", "skipped"):
+                with self.subTest(lane=name, status=status):
+                    result = subprocess.run(["bash", "-c", guard], env=success | {name: status},
+                                            capture_output=True)
+                    self.assertEqual(result.returncode, 1)
+                    self.assertIn(status.encode(), result.stderr)
 
 
 if __name__ == "__main__":
