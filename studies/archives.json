@@ -2106,5 +2106,16 @@
     "sha256": "4a767d573e63cc70e81256677f935e960607909a6d0790977a314ee529a74caf",
     "theorems": 8,
     "title": "seat-confirmation-cash"
+  },
+  {
+    "archive": "competition-purpose-cp222-award-conditioned-release.zip",
+    "bytes": 34778,
+    "lean_audit": "ReleaseCashAudit",
+    "lean_source": "ReleaseCash",
+    "prompt_member": "prompts/222-next-research-step.md",
+    "run": "222",
+    "sha256": "ed5412756093206050440bae55d715c11099e631b0e9877080d0a3d05e839aa2",
+    "theorems": 8,
+    "title": "award-conditioned-release"
   }
 ]

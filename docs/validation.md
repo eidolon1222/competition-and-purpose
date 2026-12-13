@@ -2259,3 +2259,16 @@ standalone Lean 4.19.0 checks pass. No empirical claim; historical
 gates and all four archive lanes are unchanged.
 See [results](seat-confirmation-cash.md) and
 [archive](../studies/archives/competition-purpose-cp221-seat-confirmation-cash.zip).
+
+## CP222: award-conditioned cash release (13 December 2026)
+
+[Registration](../configs/award-conditioned-release.json) fixes total
+spendable owner cash while varying public release rules. Exact joint-mass
+and independent normalized replay agree on 40 arms, 1,800 opening
+profiles, 3,864 public release branches and 96 atomic posting checks.
+All 32 deterministic arms match CP221 controls. The single inherited
+replay uses 4,256 native calls and 1,663,349 counted operations. Ten
+focused Python tests and eight standalone Lean 4.19.0 checks pass.
+No empirical claim; historical gates and all four lanes are unchanged.
+See [results](award-conditioned-release.md) and
+[archive](../studies/archives/competition-purpose-cp222-award-conditioned-release.zip).

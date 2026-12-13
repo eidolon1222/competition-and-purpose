@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Reserve the same cash until the actual award](221-next-research-step.md).
+**Latest:** [Announce eligibility without naming the liquid seat](222-next-research-step.md).
+
+**Completed post-award release:** [CP222: random release versus the actual winner](../docs/award-conditioned-release.md) executes [the CP221 continuation](221-next-research-step.md).
 
 **Completed seat cash rotation:** [CP221: equal group liquidity, different verification options](../docs/seat-confirmation-cash.md) executes [the CP220 continuation](220-next-research-step.md).
 
