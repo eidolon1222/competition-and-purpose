@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test whether payment reports distinguish stopping from skipping](238-next-research-step.md).
+**Latest:** [Test which attempt-presence fields matter when some are withheld](239-next-research-step.md).
+
+**Completed stop-versus-skip comparison:** [CP239: payment rules and attempt reports](../docs/stop-or-skip.md) executes [the CP238 continuation](238-next-research-step.md).
 
 **Completed settlement-day coverage:** [CP238: balance observations under scarce cash](../docs/settlement-day-coverage.md) executes [the CP237 continuation](237-next-research-step.md).
 

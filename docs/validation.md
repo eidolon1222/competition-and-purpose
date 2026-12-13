@@ -2459,3 +2459,14 @@ controls. Sixteen focused Python and nine Lean 4.19.0 checks passed.
 CP237's exact report, 17 Python and nine Lean checks replayed; no empirical
 refresh. [Results](settlement-day-coverage.md) and
 [archive](../studies/archives/competition-purpose-cp238-settlement-day-coverage.zip).
+
+## CP239: stopping versus skipping (13 December 2026)
+
+[Registration](../configs/stop-or-skip.json) pins CP238 and its CP234
+ledger. Independent implementations match all 864 traces and 72
+report projections. The 432 skip traces match the pinned parent
+exactly. Fifteen focused Python and eight Lean 4.19.0 checks passed.
+The CP238 exact report, 16 focused Python and nine Lean checks
+replayed on the parent. No source refresh or empirical inference.
+[Results](stop-or-skip.md) and
+[archive](../studies/archives/competition-purpose-cp239-stop-or-skip.zip).

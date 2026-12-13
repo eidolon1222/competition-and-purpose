@@ -1,0 +1,87 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "inputs": {
+    "234": {
+      "archive": "competition-purpose-cp234-payment-report-identification.zip",
+      "archive_sha256": "eb7e8e69aebac136ded1039305753a561c0445150f8a4bb48e5e0319b74e5b86",
+      "code_sha256": "0d754e94ff35bf63774c2fcc6886e2bc3cca9d1765a1c6dd5817250dbbb34016"
+    },
+    "238": {
+      "archive": "competition-purpose-cp238-settlement-day-coverage.zip",
+      "archive_sha256": "bdc0f90c657ffd55d58c6b87f25b16e22e98d97af1d95a486301da59f7697dd9",
+      "report_sha256": "4516da7cd01f725a71127a942a20e634e8eb200ca7f3d5121e99d25f7d7ef560"
+    }
+  },
+  "model": {
+    "claims": "ABCD",
+    "days": [
+      1,
+      2
+    ],
+    "different_rule_day": 2,
+    "funding": {
+      "dry": [
+        0,
+        0
+      ],
+      "grant_one": [
+        0,
+        1
+      ],
+      "grant_seven": [
+        0,
+        7
+      ],
+      "grant_three": [
+        0,
+        3
+      ],
+      "grant_two": [
+        0,
+        2
+      ],
+      "late_zero": [
+        0,
+        15
+      ]
+    },
+    "menus": {
+      "binary": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "distinct_collision": [
+        1,
+        2,
+        3,
+        9
+      ],
+      "duplicate": [
+        2,
+        2,
+        4,
+        7
+      ]
+    },
+    "opening_cash": 0,
+    "rules": [
+      "skip",
+      "stop"
+    ]
+  },
+  "parent": "78d1c6336ee993ebf1d38a623c32bf07eb4c193f",
+  "registered_utc": "2026-12-13T21:17:54.331979+00:00",
+  "registration_sha256": "db46874361a253993e0d995200b459052a3a6b7739c024fd0ec202898f96e68f",
+  "reports": [
+    "daily",
+    "named",
+    "padded",
+    "presence"
+  ],
+  "study": 239
+}

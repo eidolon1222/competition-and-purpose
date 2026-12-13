@@ -2293,5 +2293,16 @@
     "sha256": "bdc0f90c657ffd55d58c6b87f25b16e22e98d97af1d95a486301da59f7697dd9",
     "theorems": 9,
     "title": "settlement-day-coverage"
+  },
+  {
+    "archive": "competition-purpose-cp239-stop-or-skip.zip",
+    "bytes": 36377,
+    "lean_audit": "SkipStopAudit",
+    "lean_source": "SkipStop",
+    "prompt_member": "prompts/239-next-research-step.md",
+    "run": "239",
+    "sha256": "9a32a3b48b1cb187807ac9d3f3f844d9494d78d50f57b782beb69825d811ce58",
+    "theorems": 8,
+    "title": "stop-or-skip"
   }
 ]
