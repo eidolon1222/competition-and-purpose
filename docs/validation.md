@@ -2244,3 +2244,18 @@ Python and eight standalone Lean 4.19.0 checks pass. No empirical
 claim; historical gates and all four archive lanes are unchanged.
 See [results](confirmation-cash-region.md) and
 [archive](../studies/archives/competition-purpose-cp220-confirmation-cash-region.zip).
+
+## CP221: seat-specific confirmation cash (13 December 2026)
+
+[Registration](../configs/seat-confirmation-cash.json) fixes total
+owner wealth and compares all eight labelled liquid allocations
+over three stipulated prices plus two zero-price controls. Exact
+joint-mass calculation and normalized literal replay agree on
+50 arms, 2,250 opening profiles, 36 equal-aggregate comparisons,
+and 200 atomic posting or rejection rows. All 14 common-cash
+arms match CP220. The inherited replay uses 4,256 native calls
+and 1,618,928 counted operations. Ten focused Python and eight
+standalone Lean 4.19.0 checks pass. No empirical claim; historical
+gates and all four archive lanes are unchanged.
+See [results](seat-confirmation-cash.md) and
+[archive](../studies/archives/competition-purpose-cp221-seat-confirmation-cash.zip).

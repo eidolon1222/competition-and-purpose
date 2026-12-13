@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Rotate spendable cash across paid winning seats](220-next-research-step.md).
+**Latest:** [Reserve the same cash until the actual award](221-next-research-step.md).
+
+**Completed seat cash rotation:** [CP221: equal group liquidity, different verification options](../docs/seat-confirmation-cash.md) executes [the CP220 continuation](220-next-research-step.md).
 
 **Completed exact confirmation cash region:** [CP220: affordability and net benefit differ](../docs/confirmation-cash-region.md) executes [the CP219 continuation](219-next-research-step.md).
 

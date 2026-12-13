@@ -2095,5 +2095,16 @@
     "sha256": "a6a3ed4621e487aaed59bbb8e7c99dda5a91798d304dc4f14a02d54b40ea6c91",
     "theorems": 8,
     "title": "confirmation-cash-region"
+  },
+  {
+    "archive": "competition-purpose-cp221-seat-confirmation-cash.zip",
+    "bytes": 33383,
+    "lean_audit": "SeatCashAudit",
+    "lean_source": "SeatCash",
+    "prompt_member": "prompts/221-next-research-step.md",
+    "run": "221",
+    "sha256": "4a767d573e63cc70e81256677f935e960607909a6d0790977a314ee529a74caf",
+    "theorems": 8,
+    "title": "seat-confirmation-cash"
   }
 ]
