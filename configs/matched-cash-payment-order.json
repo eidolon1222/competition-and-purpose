@@ -1,0 +1,119 @@
+{
+  "arrivals": [
+    "AB",
+    "BA"
+  ],
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "cash": {
+    "early": [
+      1,
+      60
+    ],
+    "full": [
+      2,
+      80
+    ],
+    "late": [
+      3,
+      60
+    ],
+    "middle": [
+      2,
+      60
+    ],
+    "none": [
+      null,
+      null
+    ],
+    "tight": [
+      2,
+      20
+    ],
+    "unknown_amount": [
+      2,
+      null
+    ],
+    "unknown_day": [
+      null,
+      60
+    ]
+  },
+  "deadline": 2,
+  "face": 80,
+  "menus": {
+    "affordability": {
+      "A": {
+        "cost": 80,
+        "material": 12,
+        "purpose": 10,
+        "urgency": 2
+      },
+      "B": {
+        "cost": 40,
+        "material": 6,
+        "purpose": 3,
+        "urgency": 1
+      }
+    },
+    "aligned": {
+      "A": {
+        "cost": 60,
+        "material": 8,
+        "purpose": 7,
+        "urgency": 2
+      },
+      "B": {
+        "cost": 60,
+        "material": 4,
+        "purpose": 3,
+        "urgency": 1
+      }
+    },
+    "cross": {
+      "A": {
+        "cost": 60,
+        "material": 9,
+        "purpose": 2,
+        "urgency": 2
+      },
+      "B": {
+        "cost": 60,
+        "material": 5,
+        "purpose": 11,
+        "urgency": 1
+      }
+    },
+    "tied": {
+      "A": {
+        "cost": 70,
+        "material": 7,
+        "purpose": 3,
+        "urgency": 1
+      },
+      "B": {
+        "cost": 50,
+        "material": 5,
+        "purpose": 5,
+        "urgency": 1
+      }
+    }
+  },
+  "opening": 40,
+  "parent": "53ad7f2aae7db240afa780f31068870ae121f1fd",
+  "parent_archive": "competition-purpose-cp229-prefix-cash-ledger.zip",
+  "parent_archive_sha256": "adc90b34b54360d655cd02f9cb61af95a525e3fc98e10604c5c21ea8834c6c07",
+  "parent_report_sha256": "acf96d86d79afe195b1429bc524e42cf9ba47a83eb90d6d66224d7c7ab01f8ed",
+  "parent_solver_sha256": "868978af36df606fa4ffc8c7226dd16eed9be16a0747b3c6687001d9511ce4e0",
+  "policies": [
+    "arrival",
+    "urgency",
+    "score"
+  ],
+  "private_notice_day": 1,
+  "public_posting_day": 3,
+  "registration_sha256": "e6b9642756c3a905ec739fb4aacba66a1e2f552e37c97005d10e154c5924f008",
+  "study": 230
+}

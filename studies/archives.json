@@ -2194,5 +2194,16 @@
     "sha256": "adc90b34b54360d655cd02f9cb61af95a525e3fc98e10604c5c21ea8834c6c07",
     "theorems": 10,
     "title": "prefix-cash-ledger"
+  },
+  {
+    "archive": "competition-purpose-cp230-matched-cash-payment-order.zip",
+    "bytes": 17708,
+    "lean_audit": "OrderCashAudit",
+    "lean_source": "OrderCash",
+    "prompt_member": "prompts/230-next-research-step.md",
+    "run": "230",
+    "sha256": "2f103dec24108179be8954333e72aa8ee8c7132448390d2e41f04acb4c1c97f1",
+    "theorems": 10,
+    "title": "matched-cash-payment-order"
   }
 ]

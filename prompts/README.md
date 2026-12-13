@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare payment priorities under identical admitted funds](229-next-research-step.md).
+**Latest:** [Compare priority ranking with feasible three-claim bundles](230-next-research-step.md).
+
+**Completed matched-cash order:** [CP230: same spending, different recipients and values](../docs/matched-cash-payment-order.md) executes [the CP229 continuation](229-next-research-step.md).
 
 **Completed prefix cash ledger:** [CP229: running balance and duplicate protection](../docs/prefix-cash-ledger.md) executes [the CP228 continuation](228-next-research-step.md).
 

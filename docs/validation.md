@@ -2357,3 +2357,14 @@ Lean 4.19.0 declarations cover conservation, idempotency, rejection and
 admission boundaries. No new empirical fill or change to the game.
 [Results](prefix-cash-ledger.md) and
 [archive](../studies/archives/competition-purpose-cp229-prefix-cash-ledger.zip).
+
+## CP230: matched-cash payment order (13 December 2026)
+
+[Registration](../configs/matched-cash-payment-order.json) holds liquidity
+and signals fixed across three priorities in 64 matched settings. The
+unchanged CP229 ledger and a separate literal oracle agree on all 192
+policy evaluations and 504 prefix events. Fourteen focused Python tests and
+ten standalone Lean 4.19.0 checks guard deadline, ordering and exact
+conservation semantics without inferring actual urgency or liquidity.
+[Results](matched-cash-payment-order.md) and
+[archive](../studies/archives/competition-purpose-cp230-matched-cash-payment-order.zip).
