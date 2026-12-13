@@ -2007,5 +2007,16 @@
     "sha256": "192378ba2dfa6844c2de932df1d3b42f6c978e2a23206e05cb0c354acc7dbcf5",
     "theorems": 8,
     "title": "funding-notice-error-mix-line"
+  },
+  {
+    "archive": "competition-purpose-cp213-missing-funding-notice.zip",
+    "bytes": 22863,
+    "lean_audit": "MissingNoticeAudit",
+    "lean_source": "MissingNotice",
+    "prompt_member": "prompts/213-next-research-step.md",
+    "run": "213",
+    "sha256": "4c6719fdd7b21d4b87c200617a8e40767048f8cfc78a6d6a1d83a07ab7a0e376",
+    "theorems": 8,
+    "title": "missing-funding-notice"
   }
 ]

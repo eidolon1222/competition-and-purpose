@@ -2116,3 +2116,17 @@ standalone Lean 4.19.0 checks pass. No empirical claim. See
 [results](funding-notice-error-mix-line.md) and
 [archive](../studies/archives/competition-purpose-cp212-funding-notice-error-mix-line.zip).
 Historical gates are unchanged.
+
+## CP213: missing funding notice at matched delay (13 December 2026)
+
+[Registration](../configs/missing-funding-notice.json) holds actual
+funding fixed, timely accuracy at 3/4 and total delay at 1/4 across
+three laws. Exact joint-mass and literal normalized solvers agree
+across 1,518 L subgames, 360 H3 profile evaluations, and eight arms.
+Both CP211 no-delay controls and all raw compatible settlement
+bundles match. One inherited bank uses 4,256 native calls and
+1,492,762 counted operations. Ten focused Python and eight standalone
+Lean 4.19.0 checks pass. No empirical claim. See
+[results](missing-funding-notice.md) and
+[archive](../studies/archives/competition-purpose-cp213-missing-funding-notice.zip).
+Historical gates are unchanged.
