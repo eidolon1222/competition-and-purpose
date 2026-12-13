@@ -2130,3 +2130,17 @@ Lean 4.19.0 checks pass. No empirical claim. See
 [results](missing-funding-notice.md) and
 [archive](../studies/archives/competition-purpose-cp213-missing-funding-notice.zip).
 Historical gates are unchanged.
+
+## CP214: exact informative silence line (13 December 2026)
+
+[Registration](../configs/informative-silence-line.json) closes the
+whole range of dry versus funded silence at fixed delay 1/4 and
+on-time correctness 3/4. Exact affine and independent literal
+methods agree on 22 strata, 25 audited points including eight
+CP213 controls, and paired comparisons across ten open L intervals.
+No pure gap or interior H3 cut. One inherited bank replays
+4,256 native calls; 1,951,687 counted operations. Ten focused
+Python and eight standalone Lean 4.19.0 checks pass. No empirical
+claim. See [results](informative-silence-line.md) and
+[archive](../studies/archives/competition-purpose-cp214-informative-silence-line.zip).
+Historical gates are unchanged.

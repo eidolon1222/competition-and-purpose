@@ -2018,5 +2018,16 @@
     "sha256": "4c6719fdd7b21d4b87c200617a8e40767048f8cfc78a6d6a1d83a07ab7a0e376",
     "theorems": 8,
     "title": "missing-funding-notice"
+  },
+  {
+    "archive": "competition-purpose-cp214-informative-silence-line.zip",
+    "bytes": 23017,
+    "lean_audit": "SilenceLineAudit",
+    "lean_source": "SilenceLine",
+    "prompt_member": "prompts/214-next-research-step.md",
+    "run": "214",
+    "sha256": "e439bee3c0bcb3c0194c1de6976c5fe2346ae8d329841d7f42600ddd25349ad7",
+    "theorems": 8,
+    "title": "informative-silence-line"
   }
 ]
