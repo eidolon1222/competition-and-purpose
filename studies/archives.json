@@ -2282,5 +2282,16 @@
     "sha256": "680b37f6a5a2121a9d27b030e2950ebb53517b8b1ca3293ae3d8ac0ddbb11256",
     "theorems": 9,
     "title": "delayed-first-payment"
+  },
+  {
+    "archive": "competition-purpose-cp238-settlement-day-coverage.zip",
+    "bytes": 38412,
+    "lean_audit": "SettleObsAudit",
+    "lean_source": "SettleObs",
+    "prompt_member": "prompts/238-next-research-step.md",
+    "run": "238",
+    "sha256": "bdc0f90c657ffd55d58c6b87f25b16e22e98d97af1d95a486301da59f7697dd9",
+    "theorems": 9,
+    "title": "settlement-day-coverage"
   }
 ]

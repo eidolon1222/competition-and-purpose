@@ -2448,3 +2448,14 @@ focused Python and nine Lean 4.19.0 checks passed. CP236's exact report,
 17 Python and nine Lean checks replayed; no empirical refresh.
 [Results](delayed-first-payment.md) and
 [archive](../studies/archives/competition-purpose-cp237-delayed-first-payment.zip).
+
+## CP238: settlement-day coverage under scarce cash (13 December 2026)
+
+[Registration](../configs/settlement-day-coverage.json) pins CP234 and CP237.
+Independent implementations match 432 traces, 306 report projections,
+576 one-atom refinements and the exact minima and witnesses. The 144
+held physical traces and 57 original-clock partitions match pinned
+controls. Sixteen focused Python and nine Lean 4.19.0 checks passed.
+CP237's exact report, 17 Python and nine Lean checks replayed; no empirical
+refresh. [Results](settlement-day-coverage.md) and
+[archive](../studies/archives/competition-purpose-cp238-settlement-day-coverage.zip).
