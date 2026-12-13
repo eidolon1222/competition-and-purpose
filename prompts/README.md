@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare stopping after the second failed claim](242-next-research-step.md).
+**Latest:** [Find minimal disclosures under three stopping rules](243-next-research-step.md).
+
+**Completed second-failure stopping:** [CP243: the third policy](../docs/second-failure-stop.md) executes [the CP242 continuation](242-next-research-step.md).
 
 **Completed mixed disclosure budgets:** [CP242: minimal balance and flag reports](../docs/mixed-report-field-budgets.md) executes [the CP241 continuation](241-next-research-step.md).
 

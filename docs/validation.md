@@ -2505,3 +2505,14 @@ checks passed. CP241's exact report, 15 Python and eight Lean checks
 replayed on the parent. No source refresh or physical ledger change.
 [Results](mixed-report-field-budgets.md) and
 [archive](../studies/archives/competition-purpose-cp242-mixed-report-field-budgets.zip).
+
+## CP243: stop after the second failed claim (13 December 2026)
+
+[Registration](../configs/second-failure-stop.json) pins CP238,
+CP239 and CP242. Independent literal execution and pairwise
+report replay agree on all 1,296 paths, 90 pooled partitions and
+90 held conditional two-rule controls. Fifteen focused Python
+tests and eight standalone Lean 4.19.0 checks passed. CP242's
+exact report, 16 Python and eight Lean checks replayed on the
+parent. No empirical source refresh. [Results](second-failure-stop.md)
+and [archive](../studies/archives/competition-purpose-cp243-second-failure-stop.zip).

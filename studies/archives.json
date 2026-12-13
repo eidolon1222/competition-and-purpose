@@ -2337,5 +2337,16 @@
     "sha256": "235390a53346d1b138f370db70d37f71ccb5c133872ef0d088e15266e310fd0f",
     "theorems": 8,
     "title": "mixed-report-field-budgets"
+  },
+  {
+    "archive": "competition-purpose-cp243-second-failure-stop.zip",
+    "bytes": 54477,
+    "lean_audit": "FailBudgetAudit",
+    "lean_source": "FailBudget",
+    "prompt_member": "prompts/243-next-research-step.md",
+    "run": "243",
+    "sha256": "b74fb98d626bfde159f01bb4c2015a77f4d16de18f25c8bd3c7dd9e6abc3c4b7",
+    "theorems": 8,
+    "title": "second-failure-stop"
   }
 ]
