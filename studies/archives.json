@@ -2359,5 +2359,16 @@
     "sha256": "d8cb71b90093c80962c000743208e4873e415fa5734bdf9e42b0dd0202bacc6e",
     "theorems": 7,
     "title": "three-rule-disclosure-budgets"
+  },
+  {
+    "archive": "competition-purpose-cp245-hidden-price-menu.zip",
+    "bytes": 29852,
+    "lean_audit": "MenuScopeAudit",
+    "lean_source": "MenuScope",
+    "prompt_member": "prompts/245-next-research-step.md",
+    "run": "245",
+    "sha256": "f65f1b2adebcb2939af02843fb55be6e7da15714ad008beaa545c8a96ce30cec",
+    "theorems": 7,
+    "title": "hidden-price-menu"
   }
 ]

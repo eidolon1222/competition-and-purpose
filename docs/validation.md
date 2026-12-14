@@ -2528,3 +2528,14 @@ seven standalone Lean 4.19.0 checks passed. CP243's exact report,
 15 Python and eight Lean checks replayed on the parent. No source
 refresh or physical ledger change. [Results](three-rule-disclosure-budgets.md)
 and [archive](../studies/archives/competition-purpose-cp244-three-rule-disclosure-budgets.zip).
+
+## CP245: hidden claim-price menus (14 December 2026)
+
+[Registration](../configs/hidden-price-menu.json) pins CP238, CP239,
+CP243 and CP244. Independent literal replay agrees on all 36 pooled
+projections and 108 exact known-menu controls under reconditioning.
+Fifteen focused Python tests and seven Lean 4.19.0 checks passed.
+CP244's exact report, 15 Python and seven Lean checks replayed on
+the parent. No source refresh or physical ledger change.
+[Results](hidden-price-menu.md) and
+[archive](../studies/archives/competition-purpose-cp245-hidden-price-menu.zip).

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test reports when the claim-price menu is hidden](244-next-research-step.md).
+**Latest:** [Test which quoted prices restore lost information](245-next-research-step.md).
+
+**Completed hidden-menu comparison:** [CP245: scope and payment attribution](../docs/hidden-price-menu.md) executes [the CP244 continuation](244-next-research-step.md).
 
 **Completed three-rule field budgets:** [CP244: rule-set and history recovery](../docs/three-rule-disclosure-budgets.md) executes [the CP243 continuation](243-next-research-step.md).
 
