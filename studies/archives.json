@@ -2447,5 +2447,16 @@
     "sha256": "ac513cc73823b59ec13f5f54b1a5752087e79ef1a6e79717babf6b8bb41d057c",
     "theorems": 8,
     "title": "joint-settlement-buckets"
+  },
+  {
+    "archive": "competition-purpose-cp253-unnamed-payment-count.zip",
+    "bytes": 44976,
+    "lean_audit": "PaidCountAudit",
+    "lean_source": "PaidCount",
+    "prompt_member": "prompts/253-next-research-step.md",
+    "run": "253",
+    "sha256": "5eb8f5c809d927582bdd4d93139cc834f4580d05eba153e4ec348cb3595421d5",
+    "theorems": 8,
+    "title": "unnamed-payment-count"
   }
 ]

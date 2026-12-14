@@ -2629,3 +2629,16 @@ passed. CP251's exact report, 16 Python and eight Lean checks
 replayed on the parent. No source refresh or physical ledger change.
 [Results](joint-settlement-buckets.md) and
 [archive](../studies/archives/competition-purpose-cp252-joint-settlement-buckets.zip).
+
+## CP253: occurrence bit and unnamed paid count (14 December 2026)
+
+[Registration](../configs/unnamed-payment-count.json) pins
+CP238, CP239, CP243 and CP248–252. Independent literal physical
+and compatible-set replay matches 1,296 rows across 360 exact
+partitions; all 90 CP252 no-new-field anchors match exact
+digests and held membership bits.
+Sixteen focused Python and eight standalone Lean 4.19.0 checks
+passed. CP252's exact report, 16 Python and eight Lean checks
+replayed on the parent. No source refresh or physical ledger change.
+[Results](unnamed-payment-count.md) and
+[archive](../studies/archives/competition-purpose-cp253-unnamed-payment-count.zip).

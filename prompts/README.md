@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test a payment-occurrence bit and an unnamed paid count](252-next-research-step.md).
+**Latest:** [Test an unordered list of unnamed paid amounts](253-next-research-step.md).
+
+**Completed unnamed payment count:** [CP253: occurrence bit versus count](../docs/unnamed-payment-count.md) executes [the CP252 continuation](252-next-research-step.md).
 
 **Completed joint settlement buckets:** [CP252: paid and close bucketing](../docs/joint-settlement-buckets.md) executes [the CP251 continuation](251-next-research-step.md).
 
