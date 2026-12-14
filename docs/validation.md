@@ -2786,3 +2786,15 @@ family-edge checks pass. Sixteen Python tests and eight Lean
 the enumerator by formal proof.
 [Results](partial-band-transfer.md) and
 [archive](../studies/archives/competition-purpose-cp265-partial-band-transfer.zip).
+
+## CP266: fixed portfolio and adaptive repair (14 December 2026)
+
+[Registration](../configs/fixed-transfer-portfolio.json) pins
+CP261 through CP265. CP265 focused replay passed. Two independent
+implementations agree for 650 slots and four objectives with all
+ties (69 distinct raw clause inputs); 640 inherited adaptive sizes
+and ties match. Sixteen Python tests and eight Lean 4.19.0 checks
+verify exact replay and fixed/adaptive and recruitment lemmas, not
+the enumerator by formal proof.
+[Results](fixed-transfer-portfolio.md) and
+[archive](../studies/archives/competition-purpose-cp266-fixed-transfer-portfolio.zip).

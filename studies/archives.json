@@ -2590,5 +2590,16 @@
     "sha256": "61b4f689bd236a2f168f97a1f10b716382b84a921dcaec72bcee7d6a20d607c7",
     "theorems": 8,
     "title": "partial-band-transfer"
+  },
+  {
+    "archive": "competition-purpose-cp266-fixed-transfer-portfolio.zip",
+    "bytes": 21264,
+    "lean_audit": "FixedPlanAudit",
+    "lean_source": "FixedPlan",
+    "prompt_member": "prompts/266-next-research-step.md",
+    "run": "266",
+    "sha256": "0979629587f287506ba68082056d3c46fc58d451232878a1dd23d2b62771ef89",
+    "theorems": 8,
+    "title": "fixed-transfer-portfolio"
   }
 ]

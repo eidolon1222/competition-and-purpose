@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare a fixed portfolio with adaptive repair across all transfers](265-next-research-step.md).
+**Latest:** [Find which observable transfer labels let a planner use fewer menus](266-next-research-step.md).
+
+**Completed fixed and adaptive planning:** [CP266: exact commitment premium and repair](../docs/fixed-transfer-portfolio.md) executes [the CP265 continuation](265-next-research-step.md).
 
 **Completed partial transfers:** [CP265: isolate the extra-menu trigger](../docs/partial-band-transfer.md) executes [the CP264 continuation](264-next-research-step.md).
 
