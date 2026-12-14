@@ -2458,5 +2458,16 @@
     "sha256": "5eb8f5c809d927582bdd4d93139cc834f4580d05eba153e4ec348cb3595421d5",
     "theorems": 8,
     "title": "unnamed-payment-count"
+  },
+  {
+    "archive": "competition-purpose-cp254-unnamed-payment-composition.zip",
+    "bytes": 36049,
+    "lean_audit": "PaidMixAudit",
+    "lean_source": "PaidMix",
+    "prompt_member": "prompts/254-next-research-step.md",
+    "run": "254",
+    "sha256": "c8e32398de4e05f69135456f84066a317d22628a22538ae934a642807e032252",
+    "theorems": 8,
+    "title": "unnamed-payment-composition"
   }
 ]

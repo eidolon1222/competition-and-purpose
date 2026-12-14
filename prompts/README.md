@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test an unordered list of unnamed paid amounts](253-next-research-step.md).
+**Latest:** [Test coarser unnamed signals against the paid-amount list](254-next-research-step.md).
+
+**Completed unnamed amounts:** [CP254: composition versus total and count](../docs/unnamed-payment-composition.md) executes [the CP253 continuation](253-next-research-step.md).
 
 **Completed unnamed payment count:** [CP253: occurrence bit versus count](../docs/unnamed-payment-count.md) executes [the CP252 continuation](252-next-research-step.md).
 

@@ -2642,3 +2642,15 @@ passed. CP252's exact report, 16 Python and eight Lean checks
 replayed on the parent. No source refresh or physical ledger change.
 [Results](unnamed-payment-count.md) and
 [archive](../studies/archives/competition-purpose-cp253-unnamed-payment-count.zip).
+
+## CP254: unnamed paid-amount composition (14 December 2026)
+
+[Registration](../configs/unnamed-payment-composition.json) pins the
+CP253 parent and transitive raw inputs. Independent settlement and
+compatible-set replay matches 1,296 rows across 324 partitions, and
+108 CP253 profiles match exact digests and membership bits.
+Sixteen focused Python and eight standalone Lean 4.19.0 checks passed.
+CP253's exact report, 16 Python and eight Lean checks replayed on the
+parent. No empirical source refresh or physical ledger change.
+[Results](unnamed-payment-composition.md) and
+[archive](../studies/archives/competition-purpose-cp254-unnamed-payment-composition.zip).
