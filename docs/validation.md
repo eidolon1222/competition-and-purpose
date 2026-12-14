@@ -2868,3 +2868,13 @@ Python and seven Lean 4.19.0 checks verify the finite replay and generic
 repair lemmas separately.
 [Results](activation-repair-frontier.md) and
 [archive](../studies/archives/competition-purpose-cp272-activation-repair-frontier.zip).
+
+## CP273: simultaneous activation loads (14 December 2026)
+
+[Registration](../configs/simultaneous-activation-load.json) pins CP272,
+whose focused Python and Lean replay passed. Two implementations compare
+270 arms, 486 reserve cases and 264 equal-cap stock minimum comparisons.
+Nine focused Python and seven Lean 4.19.0 checks verify the finite replay
+and conditional generic bounds separately.
+[Results](simultaneous-activation-load.md) and
+[archive](../studies/archives/competition-purpose-cp273-simultaneous-activation-load.zip).

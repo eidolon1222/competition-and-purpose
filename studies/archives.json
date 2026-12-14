@@ -2667,5 +2667,16 @@
     "sha256": "22665144932617467076615375be2becbb656eb7f9fd87292473298b66568c0f",
     "theorems": 7,
     "title": "activation-repair-frontier"
+  },
+  {
+    "archive": "competition-purpose-cp273-simultaneous-activation-load.zip",
+    "bytes": 17401,
+    "lean_audit": "DualLoadAudit",
+    "lean_source": "DualLoad",
+    "prompt_member": "prompts/273-next-research-step.md",
+    "run": "273",
+    "sha256": "4014f398d232a56f8ddff8370f802a66572a8df0df1b5f051a351c6bc2d459aa",
+    "theorems": 7,
+    "title": "simultaneous-activation-load"
   }
 ]

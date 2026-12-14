@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Stress simultaneous activation bumps](272-next-research-step.md).
+**Latest:** [Screen all two-menu pairs](273-next-research-step.md).
+
+**Completed simultaneous loads:** [CP273: simultaneous loads raise the capacity floor](../docs/simultaneous-activation-load.md) executes [the CP272 continuation](272-next-research-step.md).
 
 **Completed activation repairs:** [CP272: one additional menu repairs each blocked reserve](../docs/activation-repair-frontier.md) executes [the CP271 continuation](271-next-research-step.md).
 

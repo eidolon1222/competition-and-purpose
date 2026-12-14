@@ -1,0 +1,61 @@
+{
+  "archive": "competition-purpose-cp272-activation-repair-frontier.zip",
+  "archive_sha256": "22665144932617467076615375be2becbb656eb7f9fd87292473298b66568c0f",
+  "arms": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "labels": [
+    9,
+    10
+  ],
+  "max_increase": 4,
+  "members": {
+    "REGISTRATION-272.json": "2af50a65e5be48c9fce14ae97ef52a6b4d83df6c4a5fa5543c8b1e7dc7ea5a03",
+    "REGISTRATION-272.md": "ea579a76fe35482afb2a18937ca457bb7dc2717229e9eec5d600701e6dd1337d",
+    "REPORT-272.json": "b86e0f65019282c75613cf58aa5812744a607ef498cc6bb1ac5499db6af01223",
+    "oracle272.py": "729eaceeb5634ec3c7b4ebce7f42f413c224161b48e9cf5408b585d2b8abf963",
+    "solve272.py": "1f4a6e24cd29e71672a08428a0f755494ad48bd8f08b0e557240b804f91bcd65"
+  },
+  "pair_cap": 4194304,
+  "parent": "02dab63aa4b6f2192aa3b00befb4e4d712dafa15",
+  "registered": "2026-12-14T21:46:19.654544+00:00",
+  "registration_sha256": "de8e9b62052813bea20088ac880cd92d6f16c762687f5a26ff2ca27b636a17d0",
+  "scopes": 30,
+  "study": 273,
+  "subset_cap": 16777216
+}
