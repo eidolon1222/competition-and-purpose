@@ -2513,5 +2513,16 @@
     "sha256": "94706d74633cc8b08b3b314cc19716a824dbaa7631be5c42815cc0c9c6ee878e",
     "theorems": 8,
     "title": "minimum-outsider-portfolios"
+  },
+  {
+    "archive": "competition-purpose-cp259-one-menu-removal.zip",
+    "bytes": 22279,
+    "lean_audit": "MenuSurviveAudit",
+    "lean_source": "MenuSurvive",
+    "prompt_member": "prompts/259-next-research-step.md",
+    "run": "259",
+    "sha256": "3b51656e2d7774ea2140293b0aaa9b5c60ece66724f53a3398794467ef65f791",
+    "theorems": 8,
+    "title": "one-menu-removal"
   }
 ]

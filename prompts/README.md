@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test portfolio robustness to losing one added menu](258-next-research-step.md).
+**Latest:** [Measure tolerance across zero to three outsider omissions](259-next-research-step.md).
+
+**Completed one-menu robustness:** [CP259: one-menu deletion and exact multicover](../docs/one-menu-removal.md) executes [the CP258 continuation](258-next-research-step.md).
 
 **Completed minimum outsider portfolios:** [CP258: smallest sets covering first-payee losses](../docs/minimum-outsider-portfolios.md) executes [the CP257 continuation](257-next-research-step.md).
 

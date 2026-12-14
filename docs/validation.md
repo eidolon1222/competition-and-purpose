@@ -2702,3 +2702,15 @@ Sixteen focused Python and eight standalone Lean 4.19.0 checks passed.
 CP257's exact report, 16 Python and eight Lean checks replayed on parent.
 [Results](minimum-outsider-portfolios.md) and
 [archive](../studies/archives/competition-purpose-cp258-minimum-outsider-portfolios.zip).
+
+## CP259: one-menu deletion robustness (14 December 2026)
+
+[Registration](../configs/one-menu-removal.json) pins CP258, CP257
+loss masks and CP256 physical and exact partition receipts.
+Independent enumeration agrees on five distinct demand instances
+and all tied optima. In 36 arms the local and joint common portfolios
+match exact row loss memberships on 912 literal deletion/restriction
+checks. Sixteen focused Python and eight standalone Lean 4.19.0
+checks passed. CP258 exact report, Python and Lean replayed on parent.
+[Results](one-menu-removal.md) and
+[archive](../studies/archives/competition-purpose-cp259-one-menu-removal.zip).
