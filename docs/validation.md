@@ -2888,3 +2888,12 @@ controls agree. Eight focused Python and seven Lean 4.19.0 checks verify
 the finite replay and generic scope separately.
 [Results](all-pair-activation-screen.md) and
 [archive](../studies/archives/competition-purpose-cp274-all-pair-activation-screen.zip).
+
+## CP275: activation gap diagnosis (14 December 2026)
+
+[Registration](../configs/activation-gap-diagnosis.json) pins CP274.
+All 30 CP274 scope digests reproduced. Two implementations compare the
+1,064 gap-case fibers. Eight focused Python and seven Lean 4.19.0 checks
+verify finite replay and generic overload facts separately.
+[Results](activation-gap-diagnosis.md) and
+[archive](../studies/archives/competition-purpose-cp275-activation-gap-diagnosis.zip).

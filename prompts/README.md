@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Diagnose which fibers impose the stock gap](274-next-research-step.md).
+**Latest:** [Separate clause necessity from capacity-induced necessity](275-next-research-step.md).
+
+**Completed gap diagnosis:** [CP275: the tested stock gaps are shared-plan overloads](../docs/activation-gap-diagnosis.md) executes [the CP274 continuation](274-next-research-step.md).
 
 **Completed all-pair screen:** [CP274: the two-menu match does not generalize](../docs/all-pair-activation-screen.md) executes [the CP273 continuation](273-next-research-step.md).
 

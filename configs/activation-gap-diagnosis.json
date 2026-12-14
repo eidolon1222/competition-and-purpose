@@ -1,0 +1,20 @@
+{
+  "archive": "competition-purpose-cp274-all-pair-activation-screen.zip",
+  "archive_sha256": "2aca5ef83b0cb8e3c03b545a0a0cf5e398f8341f53a8cb4bcc3618507a74f5ef",
+  "labels": 24,
+  "members": {
+    "REGISTRATION-274.json": "9b0c44da50a77a8dcaeba2340468ede803b04d95135ea1f61c959ac93de4ffa4",
+    "REGISTRATION-274.md": "433934c8c6b1ae3996a24e257fe25d2a1aeeb589816ef68c2cef56d959ea9824",
+    "REPORT-274.json": "a773808dacfc98882a39f8ddf292d9692b9575a88494c52e2aac205ae1e535b4",
+    "oracle274.py": "8ac000c91469b14076ca79ddee0a73f9ce345d98fdaf6b009a4e69a17b63d0b0",
+    "solve274.py": "f962c9cf2f0620e276cc609f9523dc9d9ae0ba3366c871ef812bb07dbb998418"
+  },
+  "pair_cap": 4194304,
+  "pairs": 276,
+  "parent": "fd1c731ada25b4eb0dc8f0b1dd26f5066cc575df",
+  "registered": "2026-12-14T22:47:03.185271+00:00",
+  "registration_sha256": "e79fe31015d10ece7d38bd09730eba14102241c6c30e4ff5c820558428689497",
+  "scopes": 30,
+  "study": 275,
+  "subset_cap": 16777216
+}

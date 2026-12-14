@@ -2689,5 +2689,16 @@
     "sha256": "2aca5ef83b0cb8e3c03b545a0a0cf5e398f8341f53a8cb4bcc3618507a74f5ef",
     "theorems": 7,
     "title": "all-pair-activation-screen"
+  },
+  {
+    "archive": "competition-purpose-cp275-activation-gap-diagnosis.zip",
+    "bytes": 13821,
+    "lean_audit": "FiberGapAudit",
+    "lean_source": "FiberGap",
+    "prompt_member": "prompts/275-next-research-step.md",
+    "run": "275",
+    "sha256": "446527c685294437a9de902d7ce4689d37c88e06cd5701727394fc06c03cbb1e",
+    "theorems": 7,
+    "title": "activation-gap-diagnosis"
   }
 ]
