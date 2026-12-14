@@ -1,0 +1,57 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "fields": [
+    "B1",
+    "B2",
+    "B3",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "inputs": {
+    "238": {
+      "archive": "competition-purpose-cp238-settlement-day-coverage.zip",
+      "archive_sha256": "bdc0f90c657ffd55d58c6b87f25b16e22e98d97af1d95a486301da59f7697dd9",
+      "report_sha256": "4516da7cd01f725a71127a942a20e634e8eb200ca7f3d5121e99d25f7d7ef560"
+    },
+    "239": {
+      "archive": "competition-purpose-cp239-stop-or-skip.zip",
+      "archive_sha256": "9a32a3b48b1cb187807ac9d3f3f844d9494d78d50f57b782beb69825d811ce58",
+      "report_sha256": "ef6383f06caca968af9ed0d34c986ce6dbedb1a36a4b964b6a07ce758fb016d5"
+    },
+    "242": {
+      "archive": "competition-purpose-cp242-mixed-report-field-budgets.zip",
+      "archive_sha256": "235390a53346d1b138f370db70d37f71ccb5c133872ef0d088e15266e310fd0f",
+      "report_sha256": "f1b6d4af00adf4d7b93f22599b99b66d3bad6d15a231a603f0114eb1834e5aed"
+    },
+    "243": {
+      "archive": "competition-purpose-cp243-second-failure-stop.zip",
+      "archive_sha256": "b74fb98d626bfde159f01bb4c2015a77f4d16de18f25c8bd3c7dd9e6abc3c4b7",
+      "report_sha256": "ea3ea98c4c09202596a34a72d2e50b00716c25fc47d35b26892ad5c2cafb92fa"
+    }
+  },
+  "masks": 128,
+  "parent": "82137ab2a380944fead3b2b91237b85157336ee1",
+  "population": 1296,
+  "registered_utc": "2026-12-14T00:15:09.671810+00:00",
+  "registration_sha256": "c2cb8da6f35e439308549fe18e780f85198eacd3f3e5c5a39ac8cd63626b0d8e",
+  "rules": [
+    "skip",
+    "stop",
+    "stop2"
+  ],
+  "strata": 18,
+  "study": 244,
+  "targets": [
+    "rule",
+    "first",
+    "terminal",
+    "joint",
+    "class",
+    "rule_set"
+  ]
+}

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find minimal disclosures under three stopping rules](243-next-research-step.md).
+**Latest:** [Test reports when the claim-price menu is hidden](244-next-research-step.md).
+
+**Completed three-rule field budgets:** [CP244: rule-set and history recovery](../docs/three-rule-disclosure-budgets.md) executes [the CP243 continuation](243-next-research-step.md).
 
 **Completed second-failure stopping:** [CP243: the third policy](../docs/second-failure-stop.md) executes [the CP242 continuation](242-next-research-step.md).
 

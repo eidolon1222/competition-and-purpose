@@ -2348,5 +2348,16 @@
     "sha256": "b74fb98d626bfde159f01bb4c2015a77f4d16de18f25c8bd3c7dd9e6abc3c4b7",
     "theorems": 8,
     "title": "second-failure-stop"
+  },
+  {
+    "archive": "competition-purpose-cp244-three-rule-disclosure-budgets.zip",
+    "bytes": 40882,
+    "lean_audit": "RuleSetAudit",
+    "lean_source": "RuleSet",
+    "prompt_member": "prompts/244-next-research-step.md",
+    "run": "244",
+    "sha256": "d8cb71b90093c80962c000743208e4873e415fa5734bdf9e42b0dd0202bacc6e",
+    "theorems": 7,
+    "title": "three-rule-disclosure-budgets"
   }
 ]

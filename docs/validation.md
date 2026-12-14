@@ -2516,3 +2516,15 @@ tests and eight standalone Lean 4.19.0 checks passed. CP242's
 exact report, 16 Python and eight Lean checks replayed on the
 parent. No empirical source refresh. [Results](second-failure-stop.md)
 and [archive](../studies/archives/competition-purpose-cp243-second-failure-stop.zip).
+
+## CP244: three-rule disclosure budgets (14 December 2026)
+
+[Registration](../configs/three-rule-disclosure-budgets.json) pins
+CP238, CP239, CP242 and CP243. Independent pairwise replay matches
+all 2,304 pooled partitions, the 90 held CP243 projections, the
+2,304 conditional CP242 groups and exact target memberships, and
+8,064 one-field refinements. Fifteen focused Python tests and
+seven standalone Lean 4.19.0 checks passed. CP243's exact report,
+15 Python and eight Lean checks replayed on the parent. No source
+refresh or physical ledger change. [Results](three-rule-disclosure-budgets.md)
+and [archive](../studies/archives/competition-purpose-cp244-three-rule-disclosure-budgets.zip).
