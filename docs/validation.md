@@ -2616,3 +2616,16 @@ passed. CP250's exact report, 16 Python and eight Lean checks
 replayed on the parent. No source refresh or physical ledger change.
 [Results](grant-scope-cash-buckets.md) and
 [archive](../studies/archives/competition-purpose-cp251-grant-scope-cash-buckets.zip).
+
+## CP252: joint paid-total and closing-cash buckets (14 December 2026)
+
+[Registration](../configs/joint-settlement-buckets.json) pins
+CP238, CP239, CP243 and CP248–251. Independent literal physical
+and compatible-set replay matches 1,296 rows across 162 main
+and 108 exact-unpaid control partitions; all 54 paid-width-one
+CP251 controls match exact memberships.
+Sixteen focused Python and eight standalone Lean 4.19.0 checks
+passed. CP251's exact report, 16 Python and eight Lean checks
+replayed on the parent. No source refresh or physical ledger change.
+[Results](joint-settlement-buckets.md) and
+[archive](../studies/archives/competition-purpose-cp252-joint-settlement-buckets.zip).

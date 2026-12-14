@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test paid totals and closing cash as joint buckets](251-next-research-step.md).
+**Latest:** [Test a payment-occurrence bit and an unnamed paid count](252-next-research-step.md).
+
+**Completed joint settlement buckets:** [CP252: paid and close bucketing](../docs/joint-settlement-buckets.md) executes [the CP251 continuation](251-next-research-step.md).
 
 **Completed grant-scope comparison:** [CP251: closing cash buckets and grant metadata](../docs/grant-scope-cash-buckets.md) executes [the CP250 continuation](250-next-research-step.md).
 

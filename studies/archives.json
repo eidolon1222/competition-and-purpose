@@ -2436,5 +2436,16 @@
     "sha256": "51fe88098e30257372d188271e2bb46c74f577c427ab5d41d2cdab1bb58756c0",
     "theorems": 8,
     "title": "grant-scope-cash-buckets"
+  },
+  {
+    "archive": "competition-purpose-cp252-joint-settlement-buckets.zip",
+    "bytes": 45768,
+    "lean_audit": "PaidBucketsAudit",
+    "lean_source": "PaidBuckets",
+    "prompt_member": "prompts/252-next-research-step.md",
+    "run": "252",
+    "sha256": "ac513cc73823b59ec13f5f54b1a5752087e79ef1a6e79717babf6b8bb41d057c",
+    "theorems": 8,
+    "title": "joint-settlement-buckets"
   }
 ]

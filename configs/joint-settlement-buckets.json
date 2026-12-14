@@ -1,0 +1,175 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "close_widths": [
+    1,
+    2,
+    4
+  ],
+  "compare_targets": [
+    "rule",
+    "first",
+    "terminal",
+    "joint",
+    "rule_set",
+    "class"
+  ],
+  "fields": [
+    "B1",
+    "B2",
+    "B3",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "grants": 6,
+  "inputs": {
+    "238": {
+      "archive": "competition-purpose-cp238-settlement-day-coverage.zip",
+      "archive_sha256": "bdc0f90c657ffd55d58c6b87f25b16e22e98d97af1d95a486301da59f7697dd9",
+      "report_sha256": "4516da7cd01f725a71127a942a20e634e8eb200ca7f3d5121e99d25f7d7ef560"
+    },
+    "239": {
+      "archive": "competition-purpose-cp239-stop-or-skip.zip",
+      "archive_sha256": "9a32a3b48b1cb187807ac9d3f3f844d9494d78d50f57b782beb69825d811ce58",
+      "report_sha256": "ef6383f06caca968af9ed0d34c986ce6dbedb1a36a4b964b6a07ce758fb016d5"
+    },
+    "243": {
+      "archive": "competition-purpose-cp243-second-failure-stop.zip",
+      "archive_sha256": "b74fb98d626bfde159f01bb4c2015a77f4d16de18f25c8bd3c7dd9e6abc3c4b7",
+      "report_sha256": "ea3ea98c4c09202596a34a72d2e50b00716c25fc47d35b26892ad5c2cafb92fa"
+    },
+    "248": {
+      "archive": "competition-purpose-cp248-bounded-quote-error.zip",
+      "archive_sha256": "189f098eda67d0e9cdf7fd5870dbd8a60b89c55bd919cd42a1d6acbd61e298ed",
+      "report_sha256": "d41f6367d1e2490a34585f9ca7a7e082b810ef873a5bdaf7cd17acc15768d1e1",
+      "solver_sha256": "f92c09b09612b7793192ea7d755a735ee173f708693245d89a716f71bc3f0617"
+    },
+    "249": {
+      "archive": "competition-purpose-cp249-paired-quote-error.zip",
+      "archive_sha256": "0926dbd741fd74fcfc7cc6a88e56a5979b1a22cfa27c7f37af09a4fc9e044e13",
+      "report_sha256": "cc71626e4581bf83d733913de75712be2cc97d414d402bc70091867745ca48be",
+      "solver_sha256": "8628bda86c41223fcbca543c642fea546c8efa2585c1acf7a7c694547a76c96c"
+    },
+    "250": {
+      "archive": "competition-purpose-cp250-certified-scheduled-quote.zip",
+      "archive_sha256": "c3f458e34e364e46b67a475c192d2e886f8c7f1c7e60f6fcee3b9748e02e9bda",
+      "report_sha256": "c777b50432455407e875f83eb4130b5a7a2162294318a21977686e7607fdff51",
+      "solver_sha256": "3139b974e2ed1289c2f29b16848a3071d068515cd4bbfa5724a409881bb1a733"
+    },
+    "251": {
+      "archive": "competition-purpose-cp251-grant-scope-cash-buckets.zip",
+      "archive_sha256": "51fe88098e30257372d188271e2bb46c74f577c427ab5d41d2cdab1bb58756c0",
+      "report_sha256": "1dba82a34f1b5828c1ebd6e978a456f97dd4e7b8eb3fa9328b354915a8267ce0",
+      "solver_sha256": "d93bade38d37dc25597cb6300ac3ed693c7846ddfd0c55ada7cc9bca0ee1d813"
+    }
+  },
+  "leakage_paid_widths": [
+    2,
+    4
+  ],
+  "masks": [
+    3,
+    7,
+    119
+  ],
+  "model": {
+    "claims": "ABCD",
+    "days": [
+      1,
+      2
+    ],
+    "different_rule_day": 2,
+    "funding": {
+      "dry": [
+        0,
+        0
+      ],
+      "grant_one": [
+        0,
+        1
+      ],
+      "grant_seven": [
+        0,
+        7
+      ],
+      "grant_three": [
+        0,
+        3
+      ],
+      "grant_two": [
+        0,
+        2
+      ],
+      "late_zero": [
+        0,
+        15
+      ]
+    },
+    "menus": {
+      "binary": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "distinct_collision": [
+        1,
+        2,
+        3,
+        9
+      ],
+      "duplicate": [
+        2,
+        2,
+        4,
+        7
+      ]
+    },
+    "opening_cash": 0,
+    "rules": [
+      "skip",
+      "stop"
+    ]
+  },
+  "paid_widths": [
+    1,
+    2,
+    4
+  ],
+  "parent": "c36de15fd53b0fec5c04b8191eea9a134a89e05b",
+  "population": 1296,
+  "quote_fields": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "quotes": [
+    "none",
+    "A",
+    "D"
+  ],
+  "registered_utc": "2026-12-14T05:15:43.258236+00:00",
+  "registration_sha256": "fb40007b71cd502b3058de7e1e1965ee0d9478a24815b142979ad9c2efcdbf0f",
+  "rules": [
+    "skip",
+    "stop",
+    "stop2"
+  ],
+  "strata": 18,
+  "study": 252,
+  "targets": [
+    "rule",
+    "first",
+    "terminal",
+    "joint"
+  ],
+  "visibility": [
+    "known",
+    "hidden"
+  ]
+}
