@@ -2878,3 +2878,13 @@ Nine focused Python and seven Lean 4.19.0 checks verify the finite replay
 and conditional generic bounds separately.
 [Results](simultaneous-activation-load.md) and
 [archive](../studies/archives/competition-purpose-cp273-simultaneous-activation-load.zip).
+
+## CP274: all-pair activation screen (14 December 2026)
+
+[Registration](../configs/all-pair-activation-screen.json) pins CP273,
+whose focused Python and Lean replay passed. Two implementations compare
+8,280 pair arms and 14,904 equal-cap reserve cases; 120 pinned CP273 arm
+controls agree. Eight focused Python and seven Lean 4.19.0 checks verify
+the finite replay and generic scope separately.
+[Results](all-pair-activation-screen.md) and
+[archive](../studies/archives/competition-purpose-cp274-all-pair-activation-screen.zip).

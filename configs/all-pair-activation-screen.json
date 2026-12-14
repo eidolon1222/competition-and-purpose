@@ -1,0 +1,20 @@
+{
+  "archive": "competition-purpose-cp273-simultaneous-activation-load.zip",
+  "archive_sha256": "4014f398d232a56f8ddff8370f802a66572a8df0df1b5f051a351c6bc2d459aa",
+  "labels": 24,
+  "members": {
+    "REGISTRATION-273.json": "1fcb3c8efddcd836bd6a7dd83dab01124123bdcf5481201fe10a8a2b7ff84ecd",
+    "REGISTRATION-273.md": "de8e9b62052813bea20088ac880cd92d6f16c762687f5a26ff2ca27b636a17d0",
+    "REPORT-273.json": "8b0c058e390572ce0e8b141da1d0b2a0b923fc7512d99987491600c6a2cdac64",
+    "oracle273.py": "a39d28ce5f6c618167cb75b2bc7b9d23e7431ff4c5f0ed5df7d5d225a8269526",
+    "solve273.py": "4a509e87876d64071f52c8ecd7affcbe84715b8c208de6d87b2838dbfeaab117"
+  },
+  "pair_cap": 4194304,
+  "pairs": 276,
+  "parent": "d1fe8f865395cea8c71210ab9db8d6badf5bdd60",
+  "registered": "2026-12-14T22:17:25.595427+00:00",
+  "registration_sha256": "433934c8c6b1ae3996a24e257fe25d2a1aeeb589816ef68c2cef56d959ea9824",
+  "scopes": 30,
+  "study": 274,
+  "subset_cap": 16777216
+}

@@ -2678,5 +2678,16 @@
     "sha256": "4014f398d232a56f8ddff8370f802a66572a8df0df1b5f051a351c6bc2d459aa",
     "theorems": 7,
     "title": "simultaneous-activation-load"
+  },
+  {
+    "archive": "competition-purpose-cp274-all-pair-activation-screen.zip",
+    "bytes": 13304,
+    "lean_audit": "PairScreenAudit",
+    "lean_source": "PairScreen",
+    "prompt_member": "prompts/274-next-research-step.md",
+    "run": "274",
+    "sha256": "2aca5ef83b0cb8e3c03b545a0a0cf5e398f8341f53a8cb4bcc3618507a74f5ef",
+    "theorems": 7,
+    "title": "all-pair-activation-screen"
   }
 ]

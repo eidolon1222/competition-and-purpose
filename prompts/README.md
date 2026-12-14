@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Screen all two-menu pairs](273-next-research-step.md).
+**Latest:** [Diagnose which fibers impose the stock gap](274-next-research-step.md).
+
+**Completed all-pair screen:** [CP274: the two-menu match does not generalize](../docs/all-pair-activation-screen.md) executes [the CP273 continuation](273-next-research-step.md).
 
 **Completed simultaneous loads:** [CP273: simultaneous loads raise the capacity floor](../docs/simultaneous-activation-load.md) executes [the CP272 continuation](272-next-research-step.md).
 
