@@ -1,0 +1,22 @@
+{
+  "archive": "competition-purpose-cp271-uneven-activation-load.zip",
+  "archive_sha256": "0abdbb8b2b2206fd76c775d77d947319b027913ba28dd8b27d9dbe2f6919d88b",
+  "arms": 49,
+  "conditions": 2646,
+  "labels": 24,
+  "max_increase": 2,
+  "members": {
+    "REGISTRATION-271.json": "59b8f0305ef221fd8b017425dc3c8036bca0169279d35b45f8bdd2099e5e383e",
+    "REGISTRATION-271.md": "c05906ebbda95a28b74576e19f218ea5b31bb71d8509493780baec7d79a34a13",
+    "REPORT-271.json": "ed004ca9ae5420ebdb7f2486c1f37f295d798fc6d8112999fbddfe21ab4b40dc",
+    "oracle271.py": "fbb3055fdade8c74d2525a88458bb88a01c1911e98f4bf4f15e8bef4313f926e",
+    "solve271.py": "5a6aea49bc8dde28b2894cabdc3b878733f232c8952b4d76800f746212930262"
+  },
+  "pair_cap": 4194304,
+  "parent": "750c0381feab7c6394354746bd711f70d1c526dc",
+  "registered": "2026-12-14T21:16:06.440327+00:00",
+  "registration_sha256": "ea579a76fe35482afb2a18937ca457bb7dc2717229e9eec5d600701e6dd1337d",
+  "scopes": 30,
+  "study": 272,
+  "subset_cap": 16777216
+}

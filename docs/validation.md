@@ -2858,3 +2858,13 @@ infeasible. Nine focused Python tests and seven generic Lean 4.19.0
 checks do not establish numerical enumerator correctness in Lean.
 [Results](uneven-activation-load.md) and
 [archive](../studies/archives/competition-purpose-cp271-uneven-activation-load.zip).
+
+## CP272: activation repair frontiers (14 December 2026)
+
+[Registration](../configs/activation-repair-frontier.json) pins CP271,
+whose focused Python and Lean replay passed. Two implementations compare
+2,646 reserve tests and 144 shared-repair budget slots. Eleven focused
+Python and seven Lean 4.19.0 checks verify the finite replay and generic
+repair lemmas separately.
+[Results](activation-repair-frontier.md) and
+[archive](../studies/archives/competition-purpose-cp272-activation-repair-frontier.zip).

@@ -2656,5 +2656,16 @@
     "sha256": "0abdbb8b2b2206fd76c775d77d947319b027913ba28dd8b27d9dbe2f6919d88b",
     "theorems": 7,
     "title": "uneven-activation-load"
+  },
+  {
+    "archive": "competition-purpose-cp272-activation-repair-frontier.zip",
+    "bytes": 13016,
+    "lean_audit": "RepairCoreAudit",
+    "lean_source": "RepairCore",
+    "prompt_member": "prompts/272-next-research-step.md",
+    "run": "272",
+    "sha256": "22665144932617467076615375be2becbb656eb7f9fd87292473298b66568c0f",
+    "theorems": 7,
+    "title": "activation-repair-frontier"
   }
 ]
