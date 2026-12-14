@@ -2403,5 +2403,16 @@
     "sha256": "189f098eda67d0e9cdf7fd5870dbd8a60b89c55bd919cd42a1d6acbd61e298ed",
     "theorems": 8,
     "title": "bounded-quote-error"
+  },
+  {
+    "archive": "competition-purpose-cp249-paired-quote-error.zip",
+    "bytes": 37402,
+    "lean_audit": "PairErrorAudit",
+    "lean_source": "PairError",
+    "prompt_member": "prompts/249-next-research-step.md",
+    "run": "249",
+    "sha256": "0926dbd741fd74fcfc7cc6a88e56a5979b1a22cfa27c7f37af09a4fc9e044e13",
+    "theorems": 8,
+    "title": "paired-quote-error"
   }
 ]

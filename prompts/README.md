@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test two scheduled quotes with a shared error budget](248-next-research-step.md).
+**Latest:** [Test exact certification of one scheduled quote](249-next-research-step.md).
+
+**Completed paired quote errors:** [CP249: shared versus per-quote error bounds](../docs/paired-quote-error.md) executes [the CP248 continuation](248-next-research-step.md).
 
 **Completed bounded quote error:** [CP248: guaranteed versus possible identification](../docs/bounded-quote-error.md) executes [the CP247 continuation](247-next-research-step.md).
 

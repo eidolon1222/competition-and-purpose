@@ -2578,3 +2578,16 @@ CP247's exact report, 16 Python and eight Lean checks replayed
 on the parent. No source refresh or physical ledger change.
 [Results](bounded-quote-error.md) and
 [archive](../studies/archives/competition-purpose-cp248-bounded-quote-error.zip).
+
+## CP249: paired scheduled quote errors (14 December 2026)
+
+[Registration](../configs/paired-quote-error.json) pins CP238,
+CP239, CP243 and CP248. Independent literal physical and
+compatible-set replay matches 151,632 reporting cases across
+198 scopes. All 90 CP248 control profiles match exact membership
+bitsets, digests and per-signal counts. Sixteen focused Python
+and eight standalone Lean 4.19.0 checks passed. CP248's exact
+report, 16 Python and eight Lean checks replayed on the parent.
+No source refresh or physical ledger change.
+[Results](paired-quote-error.md) and
+[archive](../studies/archives/competition-purpose-cp249-paired-quote-error.zip).
