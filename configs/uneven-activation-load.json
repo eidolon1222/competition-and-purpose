@@ -1,0 +1,33 @@
+{
+  "archive": "competition-purpose-cp270-minimal-reserve-coverage.zip",
+  "archive_sha256": "874df80e0b5d4ca9dff7ddfa105dbad354e3486a7c211b8671b1caaf330809b5",
+  "arms": 49,
+  "bumps": [
+    1,
+    2
+  ],
+  "labels": 24,
+  "masks": [
+    0,
+    2,
+    4
+  ],
+  "members": {
+    "REGISTRATION-270.json": "c5f5a4737a430084fc27e079d37184c3989b03cccc042dda09cdce13deb84cac",
+    "REGISTRATION-270.md": "a7fc74a70774d615dc84886c7041e43260cfcb1c2d8f0cce4439044722bbb03e",
+    "REPORT-270.json": "074adca7d75f57a9c0b87c08d079920daf15d4aa6b4a828bbdaf069b4e10acd2",
+    "oracle270.py": "3aa5edab1f0b10a8833ab7c86b3f4b1227ba7aafef53e2c042d2cdcbc519b58d",
+    "solve270.py": "84e03e2a68118bcbbd4082832f162c8d1ded747d7e7c7a38c99a764f2eb68478"
+  },
+  "modes": [
+    "separate",
+    "paired"
+  ],
+  "pair_cap": 4194304,
+  "parent": "e2d5d9b450d576f87343dc87dedc009777353139",
+  "registered": "2026-12-14T20:46:10.678372+00:00",
+  "registration_sha256": "c05906ebbda95a28b74576e19f218ea5b31bb71d8509493780baec7d79a34a13",
+  "scopes": 30,
+  "study": 271,
+  "subset_cap": 16777216
+}

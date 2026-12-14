@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test menu-specific penalties on simultaneous activation](270-next-research-step.md).
+**Latest:** [Compare capacity and reserve repairs](271-next-research-step.md).
+
+**Completed uneven activation:** [CP271: uneven loads can rule out a minimal reserve](../docs/uneven-activation-load.md) executes [the CP270 continuation](270-next-research-step.md).
 
 **Completed structural reserve coverage:** [CP270: every minimal fixed reserve supports the cap](../docs/minimal-reserve-coverage.md) executes [the CP269 continuation](269-next-research-step.md).
 

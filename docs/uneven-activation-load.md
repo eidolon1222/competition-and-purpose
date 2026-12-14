@@ -1,0 +1,14 @@
+# CP271: Uneven activation loads can rule out a minimal reserve
+[Registration](../configs/uneven-activation-load.json) · [Replay archive](../studies/archives/competition-purpose-cp271-uneven-activation-load.zip)
+
+**Finite model result.** CP270 found every inclusion-minimal fixed reserve supported the globally minimal simultaneous cap with unit activation loads. Reweighting one menu at a time breaks that result. Of 1,470 conditions, the minimum global cap stayed unchanged in 774 (including 30 unit controls), rose by one in 348, and rose by two in 348. Across 2,646 reserve tests, 96 excluded a formerly implementable reserve. All 96 exclusions occurred without any rise in the global cap; this does not prove that exclusion requires an unchanged cap. Every exclusion had a feasible alternative and an exact synthetic stock-price separation; gaps were 13, 14, 15, and 16, each in 24 cases. All one-below caps failed.
+
+**Example.** In the common paired condition at observation mask 2, charging one extra active unit for menu [1,3,3,8] leaves the global cap at 15. Reserve 5962335 still meets the demands as stock, but its best no-move plan now scores 16. Reserve 5962847 still works at 15. Under the separating stock prices (1 per label inside 5962335; 17 elsewhere), the excluded reserve costs 16. The least-cost feasible contingent union costs 32, attained by two policies; the first takes plans 1768543 and 5960799. The added activation charge is not a purchase price.
+
+**How checked.** Same five demand families, separate and paired modes, observation masks 0/2/4, one unit control and 48 registered bumps per scope. Complete global unweighted rosters through the old common cap plus two suffice: every fiber has a previous plan scoring at most that bound and weighted scores cannot be below cardinality. A second implementation scans by cardinality and checks weighted minima and cap-valid rosters. Within-reserve minima and ties include all feasible subset sizes; 1,080 ordered pairs were priced across exclusion certificates. The report records per-arm fiber minima, cap, complete-roster digests and sizes, number of policies, and per-reserve obstruction or pricing receipts. Numeric results are replayed, not Lean-verified.
+
+**Formal scope.** Seven Lean declarations prove generic score bounds, monotonicity, implications for feasible caps and least-cap shift, and conditional exclusion and cost facts. They do not prove the implementation or that these particular price gaps hold outside the enumerated model.
+
+**Strongest limitation.** This is a fixed synthetic portfolio and sparse positive activation perturbation. Separating stock prices are deliberately tailored to the excluded reserve; they are not observed prices or a claim that typical stock prices produce a premium. No new empirical observations, behavior, equilibrium, or causal claims.
+
+[Next study: compare capacity and reserve repairs](../prompts/271-next-research-step.md).

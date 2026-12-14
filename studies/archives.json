@@ -2645,5 +2645,16 @@
     "sha256": "874df80e0b5d4ca9dff7ddfa105dbad354e3486a7c211b8671b1caaf330809b5",
     "theorems": 8,
     "title": "minimal-reserve-coverage"
+  },
+  {
+    "archive": "competition-purpose-cp271-uneven-activation-load.zip",
+    "bytes": 22986,
+    "lean_audit": "ActiveLoadAudit",
+    "lean_source": "ActiveLoad",
+    "prompt_member": "prompts/271-next-research-step.md",
+    "run": "271",
+    "sha256": "0abdbb8b2b2206fd76c775d77d947319b027913ba28dd8b27d9dbe2f6919d88b",
+    "theorems": 7,
+    "title": "uneven-activation-load"
   }
 ]

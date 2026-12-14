@@ -2848,3 +2848,13 @@ generic feasibility equivalence conditional on complete minimal
 coverage, not formal correctness of the enumerator.
 [Results](minimal-reserve-coverage.md) and
 [archive](../studies/archives/competition-purpose-cp270-minimal-reserve-coverage.zip).
+
+## CP271: uneven activation loads (14 December 2026)
+
+[Registration](../configs/uneven-activation-load.json) pins CP270.
+CP270 focused replay passed. Two exact implementations compare 1,470
+weighted conditions and 2,646 reserve cases with all one-below caps
+infeasible. Nine focused Python tests and seven generic Lean 4.19.0
+checks do not establish numerical enumerator correctness in Lean.
+[Results](uneven-activation-load.md) and
+[archive](../studies/archives/competition-purpose-cp271-uneven-activation-load.zip).
