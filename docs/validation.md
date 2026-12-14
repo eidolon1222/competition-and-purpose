@@ -2761,3 +2761,15 @@ tests and eight Lean 4.19.0 declarations audit exact replay and the
 subset characterization, not Python correctness by formal proof.
 [Results](menu-clause-certificates.md) and
 [archive](../studies/archives/competition-purpose-cp263-menu-clause-certificates.zip).
+
+## CP264: neighboring price-band cuts (14 December 2026)
+
+[Registration](../configs/price-band-edge-sensitivity.json) pins
+CP261 through CP263. CP263 focused replay passed. Two independent
+implementations agree in 25 cut-by-mask cases and 50 optimal sets
+including complete ties. The 486 distinct literal outsider-menu
+restrictions match the fixed-parent trace masks. Sixteen Python tests
+and eight Lean 4.19.0 declarations verify exact replay and local
+support lemmas, not the numerical search by formal proof.
+[Results](price-band-edge-sensitivity.md) and
+[archive](../studies/archives/competition-purpose-cp264-price-band-edge-sensitivity.zip).

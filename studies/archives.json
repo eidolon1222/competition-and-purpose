@@ -2568,5 +2568,16 @@
     "sha256": "dede13a7587b4387f6f18812bf63333f5a38dcbd9912da8ca8f4116587c42248",
     "theorems": 8,
     "title": "menu-clause-certificates"
+  },
+  {
+    "archive": "competition-purpose-cp264-price-band-edge-sensitivity.zip",
+    "bytes": 45432,
+    "lean_audit": "BandEdgeAudit",
+    "lean_source": "BandEdge",
+    "prompt_member": "prompts/264-next-research-step.md",
+    "run": "264",
+    "sha256": "fb0236f6ac4cffb343c4628048db460a8a95e0f6ddfe80811109c6e4f474dd53",
+    "theorems": 8,
+    "title": "price-band-edge-sensitivity"
   }
 ]

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Move a price-band edge while holding reports fixed](263-next-research-step.md).
+**Latest:** [Find which maximum-six menu transfers trigger paired constraints](264-next-research-step.md).
+
+**Completed band edges:** [CP264: move one cut, keep reports fixed](../docs/price-band-edge-sensitivity.md) executes [the CP263 continuation](263-next-research-step.md).
 
 **Completed clause certificates:** [CP263: exact implication and mask ablations](../docs/menu-clause-certificates.md) executes [the CP262 continuation](262-next-research-step.md).
 
