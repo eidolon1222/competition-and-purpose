@@ -1,0 +1,58 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "common_cases": 3,
+  "example_arm": [
+    3,
+    "none",
+    1,
+    1,
+    "known",
+    "multiset"
+  ],
+  "expanded": 11664,
+  "fields": [
+    "base",
+    "max",
+    "multiset"
+  ],
+  "held": 1296,
+  "independent_subset_cap": 16777216,
+  "input": {
+    "archive": "competition-purpose-cp260-menu-omission-capacity.zip",
+    "archive_sha256": "0ff87081f6b987c1e09471d2f2f964ab91038a26bd76ad9993e42f8c92cbe91a",
+    "report_sha256": "4df445fba289ffa0b51fe025aa893a68e6fe21d403cfc8ac27643fa1c5c7020a",
+    "solver_sha256": "bf81ef91d047b307ae14230e81e4d7632f17c1fa6c36bd47b1024c28b8f27570"
+  },
+  "literal_cap": 2000,
+  "local_cases": 108,
+  "max_bands": [
+    [
+      4,
+      6
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      10,
+      12
+    ]
+  ],
+  "menus": 24,
+  "node_cap": 1000000,
+  "parent": "fd8fdecbb56abbea142af4a74aa9b806d60abef9",
+  "registered_utc": "2026-12-14T11:47:58.170812+00:00",
+  "registration_sha256": "bbbc932d548df0a7fe4eb99adf7c9e270630c3f751ac332eb20d1c23ed598936",
+  "schemes": [
+    "min_and_multiplicity",
+    "max_band",
+    "joint_separate"
+  ],
+  "scopes": 12,
+  "study": 261,
+  "target": "first"
+}

@@ -2535,5 +2535,16 @@
     "sha256": "0ff87081f6b987c1e09471d2f2f964ab91038a26bd76ad9993e42f8c92cbe91a",
     "theorems": 8,
     "title": "menu-omission-capacity"
+  },
+  {
+    "archive": "competition-purpose-cp261-correlated-menu-omissions.zip",
+    "bytes": 25767,
+    "lean_audit": "GroupOmitAudit",
+    "lean_source": "GroupOmit",
+    "prompt_member": "prompts/261-next-research-step.md",
+    "run": "261",
+    "sha256": "889e19cee117a2f9888c1a51f64b142c34830e144eb0f02425539ee4ec874f4f",
+    "theorems": 8,
+    "title": "correlated-menu-omissions"
   }
 ]

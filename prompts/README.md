@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test correlated omissions of whole menu families](260-next-research-step.md).
+**Latest:** [Test simultaneous cross-family loss](261-next-research-step.md).
+
+**Completed whole-family loss:** [CP261: separate price-family omission tests](../docs/correlated-menu-omissions.md) executes [the CP260 continuation](260-next-research-step.md).
 
 **Completed omission capacity:** [CP260: exact tolerance across zero to three outsider omissions](../docs/menu-omission-capacity.md) executes [the CP259 continuation](259-next-research-step.md).
 

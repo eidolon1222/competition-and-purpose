@@ -2726,3 +2726,15 @@ Python and eight Lean 4.19.0 checks verify the archive. Lean proves
 finite witness counting and capacity bounds, not Python optima.
 [Results](menu-omission-capacity.md) and
 [archive](../studies/archives/competition-purpose-cp260-menu-omission-capacity.zip).
+
+## CP261: whole price-family omissions (14 December 2026)
+
+[Registration](../configs/correlated-menu-omissions.json) pins CP260.
+Two exact solvers agree on all 111 minima and ties (15 raw instances).
+The 36 individual-removal membership anchors match CP260; nine known
+exact-width cases verify 197 distinct literal report restrictions.
+Sixteen Python and eight Lean 4.19.0 checks replay. Lean establishes
+distinct group witnesses and separates single-family from simultaneous
+loss, rather than proving the Python search.
+[Results](correlated-menu-omissions.md) and
+[archive](../studies/archives/competition-purpose-cp261-correlated-menu-omissions.zip).
