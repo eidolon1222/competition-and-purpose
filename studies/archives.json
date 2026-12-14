@@ -2634,5 +2634,16 @@
     "sha256": "14cb649c94d5ba1804f3b6f768536f26fe4823cd7854f6924fadb381d5bb3ae0",
     "theorems": 8,
     "title": "weighted-reserve-cost"
+  },
+  {
+    "archive": "competition-purpose-cp270-minimal-reserve-coverage.zip",
+    "bytes": 20640,
+    "lean_audit": "ReserveCoreAudit",
+    "lean_source": "ReserveCore",
+    "prompt_member": "prompts/270-next-research-step.md",
+    "run": "270",
+    "sha256": "874df80e0b5d4ca9dff7ddfa105dbad354e3486a7c211b8671b1caaf330809b5",
+    "theorems": 8,
+    "title": "minimal-reserve-coverage"
   }
 ]

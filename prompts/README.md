@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Check precisely which fixed reserves support recourse](269-next-research-step.md).
+**Latest:** [Test menu-specific penalties on simultaneous activation](270-next-research-step.md).
+
+**Completed structural reserve coverage:** [CP270: every minimal fixed reserve supports the cap](../docs/minimal-reserve-coverage.md) executes [the CP269 continuation](269-next-research-step.md).
 
 **Completed weighted reserves:** [CP269: single-label surcharges and reserve gaps](../docs/weighted-reserve-cost.md) executes [the CP268 continuation](268-next-research-step.md).
 

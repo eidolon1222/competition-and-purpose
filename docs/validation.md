@@ -2835,3 +2835,16 @@ reserve lower bounds and one-label comparisons, not formal
 correctness of the enumerator.
 [Results](weighted-reserve-cost.md) and
 [archive](../studies/archives/competition-purpose-cp269-weighted-reserve-cost.zip).
+
+## CP270: inclusion-minimal reserve coverage (14 December 2026)
+
+[Registration](../configs/minimal-reserve-coverage.json) pins
+CP269 and its ancestor loaders. CP269 focused replay passed.
+Independent exact methods agree in five fixed antichain inputs,
+66 within-reserve roster inputs, and 108 reserve-level tests
+across 60 conditions. Unit global rosters match CP268. Sixteen
+Python tests and eight Lean 4.19.0 checks verify replay and
+generic feasibility equivalence conditional on complete minimal
+coverage, not formal correctness of the enumerator.
+[Results](minimal-reserve-coverage.md) and
+[archive](../studies/archives/competition-purpose-cp270-minimal-reserve-coverage.zip).

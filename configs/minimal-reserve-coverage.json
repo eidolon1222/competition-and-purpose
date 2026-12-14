@@ -1,0 +1,35 @@
+{
+  "archive": "competition-purpose-cp269-weighted-reserve-cost.zip",
+  "archive_sha256": "14cb649c94d5ba1804f3b6f768536f26fe4823cd7854f6924fadb381d5bb3ae0",
+  "arms": 36,
+  "cap_offsets": [
+    -1,
+    0
+  ],
+  "families": 5,
+  "masks": [
+    0,
+    2,
+    4
+  ],
+  "menus": 24,
+  "modes": [
+    "separate",
+    "paired"
+  ],
+  "pair_cap": 4194304,
+  "parent": "94e5aac95728adce3ea7ff7a91877078dc831cb4",
+  "parent_members": {
+    "REGISTRATION-269.json": "d4b22f674eccfe06b9de9eaab08cb74ab4a50fa3dca7e2d0788bbae2acde15f8",
+    "REGISTRATION-269.md": "642b2d7dc6d94a26b1dc9e91f37f91ca41705ade4f28d36e68ee35b1aac8fb34",
+    "REPORT-269.json": "ac49ff135c6ad949b55a23153324ea5c8e1cd8cecb099721f0b059855f93620e",
+    "oracle269.py": "da646301eb365c65905eec7b8487aedab1053e5b4b3a56bfc3441e45748d7f30",
+    "solve269.py": "3f69d1b05b18e97b02000fa5e4a269b52d7cd5cc3d93ac9c3aac114845ed9328"
+  },
+  "primary_cap": 4194304,
+  "recorded_utc": "2026-12-14T19:46:53.806967+00:00",
+  "registration_sha256": "a7fc74a70774d615dc84886c7041e43260cfcb1c2d8f0cce4439044722bbb03e",
+  "study": 270,
+  "subset_cap": 16777216,
+  "transfers": 64
+}
