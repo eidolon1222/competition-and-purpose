@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test which quoted prices restore lost information](245-next-research-step.md).
+**Latest:** [Test tradeoffs between ledger fields and scheduled quotes](246-next-research-step.md).
+
+**Completed partial quote disclosure:** [CP246: restoring payment attribution](../docs/partial-price-disclosure.md) executes [the CP245 continuation](245-next-research-step.md).
 
 **Completed hidden-menu comparison:** [CP245: scope and payment attribution](../docs/hidden-price-menu.md) executes [the CP244 continuation](244-next-research-step.md).
 

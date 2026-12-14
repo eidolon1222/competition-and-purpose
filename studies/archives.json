@@ -2370,5 +2370,16 @@
     "sha256": "f65f1b2adebcb2939af02843fb55be6e7da15714ad008beaa545c8a96ce30cec",
     "theorems": 7,
     "title": "hidden-price-menu"
+  },
+  {
+    "archive": "competition-purpose-cp246-partial-price-disclosure.zip",
+    "bytes": 27893,
+    "lean_audit": "QuoteScopeAudit",
+    "lean_source": "QuoteScope",
+    "prompt_member": "prompts/246-next-research-step.md",
+    "run": "246",
+    "sha256": "9df273126578bc4c0625e6ed4c50d9c2dcd2e14799c651c44aadc1379fafe1b7",
+    "theorems": 8,
+    "title": "partial-price-disclosure"
   }
 ]

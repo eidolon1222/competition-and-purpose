@@ -2539,3 +2539,15 @@ CP244's exact report, 15 Python and seven Lean checks replayed on
 the parent. No source refresh or physical ledger change.
 [Results](hidden-price-menu.md) and
 [archive](../studies/archives/competition-purpose-cp245-hidden-price-menu.zip).
+
+## CP246: partial scheduled price disclosure (14 December 2026)
+
+[Registration](../configs/partial-price-disclosure.json) pins CP238,
+CP239, CP243 and CP245. Independent physical replay and pairwise
+report grouping match all 192 partitions; CP245 hidden and known
+endpoints match exact membership and target identities. Sixteen
+focused Python tests and eight Lean 4.19.0 checks passed. CP245's
+exact report, 15 Python and seven Lean checks replayed on the parent.
+No source refresh or physical ledger change.
+[Results](partial-price-disclosure.md) and
+[archive](../studies/archives/competition-purpose-cp246-partial-price-disclosure.zip).
