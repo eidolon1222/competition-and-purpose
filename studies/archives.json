@@ -2601,5 +2601,16 @@
     "sha256": "0979629587f287506ba68082056d3c46fc58d451232878a1dd23d2b62771ef89",
     "theorems": 8,
     "title": "fixed-transfer-portfolio"
+  },
+  {
+    "archive": "competition-purpose-cp267-partial-transfer-disclosure.zip",
+    "bytes": 23918,
+    "lean_audit": "SignalPlanAudit",
+    "lean_source": "SignalPlan",
+    "prompt_member": "prompts/267-next-research-step.md",
+    "run": "267",
+    "sha256": "56a0ddcfb39a77eb6a5f7dd22371b94894d0639dc13684158a6d6fa3b1b25559",
+    "theorems": 8,
+    "title": "partial-transfer-disclosure"
   }
 ]

@@ -2798,3 +2798,15 @@ verify exact replay and fixed/adaptive and recruitment lemmas, not
 the enumerator by formal proof.
 [Results](fixed-transfer-portfolio.md) and
 [archive](../studies/archives/competition-purpose-cp266-fixed-transfer-portfolio.zip).
+
+## CP267: partial transfer disclosure (14 December 2026)
+
+[Registration](../configs/partial-transfer-disclosure.json) pins
+CP266 and its ancestor loaders. CP266 focused replay passed.
+Independent exact methods agree in 7,290 labeled fibers (217
+clause unions), with both CP266 endpoints and all tied minima;
+1,920 cover-edge checks passed. Sixteen Python tests and eight
+Lean 4.19.0 checks verify replay and generic information-refinement
+and endpoint claims, not formal correctness of the enumerator.
+[Results](partial-transfer-disclosure.md) and
+[archive](../studies/archives/competition-purpose-cp267-partial-transfer-disclosure.zip).

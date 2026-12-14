@@ -1,0 +1,28 @@
+{
+  "archive": "competition-purpose-cp266-fixed-transfer-portfolio.zip",
+  "archive_sha256": "0979629587f287506ba68082056d3c46fc58d451232878a1dd23d2b62771ef89",
+  "arms": 36,
+  "cover_edges_per_case": 192,
+  "families": 5,
+  "fibers_per_case": 729,
+  "menus": 24,
+  "modes": [
+    "separate",
+    "paired"
+  ],
+  "node_cap": 1000000,
+  "observation_masks": 64,
+  "parent": "6ffaa846d9b143fac8b1c24e4915c911ae9b9cfa",
+  "parent_members": {
+    "REGISTRATION-266.json": "1e91e6591bc46c1aad1b39158ea91fb73b0a99e31627af8bae0f0da4a854d1d7",
+    "REGISTRATION-266.md": "94104459a8910d55198a50e5e640ec72c39f73d2c0a356d7659c9904ddddec2e",
+    "REPORT-266.json": "450b6247c58b1a70bc7f08f36e013be3ef1be397e40f25e94572d09f5e5ae35a",
+    "oracle266.py": "49139e31912af7d48dd2999aa4b231aaee109fc97050ae320aaa66c26371baac",
+    "solve266.py": "fb77a69795b427cb5201829d8fd02ebd7a11f7ab70befd7136a752686d594369"
+  },
+  "recorded_utc": "2026-12-14T17:47:09.006805+00:00",
+  "registration_sha256": "8303e953ed41e1fd8e01783a1d2739fbd104adcb80f7654cf50cee30a77f86dc",
+  "study": 267,
+  "subset_cap": 16777216,
+  "transfers": 64
+}

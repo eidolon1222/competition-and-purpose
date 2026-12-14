@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find which observable transfer labels let a planner use fewer menus](266-next-research-step.md).
+**Latest:** [Separate active size, reserve size, and switching](267-next-research-step.md).
+
+**Completed transfer disclosure:** [CP267: one indicator recovers the worst-case saving](../docs/partial-transfer-disclosure.md) executes [the CP266 continuation](266-next-research-step.md).
 
 **Completed fixed and adaptive planning:** [CP266: exact commitment premium and repair](../docs/fixed-transfer-portfolio.md) executes [the CP265 continuation](265-next-research-step.md).
 
