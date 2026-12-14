@@ -2897,3 +2897,13 @@ All 30 CP274 scope digests reproduced. Two implementations compare the
 verify finite replay and generic overload facts separately.
 [Results](activation-gap-diagnosis.md) and
 [archive](../studies/archives/competition-purpose-cp275-activation-gap-diagnosis.zip).
+
+## CP276: activation clause necessity (14 December 2026)
+
+[Registration](../configs/activation-clause-necessity.json) pins CP275,
+whose focused Python and Lean replay passed. Two implementations compare
+34,048 uncapped minima or dead clauses across 1,064 fibers. Eight focused
+Python and seven Lean 4.19.0 checks verify the finite replay and generic
+clause properties separately.
+[Results](activation-clause-necessity.md) and
+[archive](../studies/archives/competition-purpose-cp276-activation-clause-necessity.zip).

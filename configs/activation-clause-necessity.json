@@ -1,0 +1,20 @@
+{
+  "archive": "competition-purpose-cp275-activation-gap-diagnosis.zip",
+  "archive_sha256": "446527c685294437a9de902d7ce4689d37c88e06cd5701727394fc06c03cbb1e",
+  "blocked": 640,
+  "fibers": 1064,
+  "members": {
+    "REGISTRATION-275.json": "d8f89ca285d4e37c5103a5a641183d706dd0a8845bc81637c40df30a95ccb9cc",
+    "REGISTRATION-275.md": "e79fe31015d10ece7d38bd09730eba14102241c6c30e4ff5c820558428689497",
+    "REPORT-275.json": "1c8253f216802eb7e6eacf19792a192794e7c21968a2ca1bfeafa3d10b48aeee",
+    "oracle275.py": "7f119d151acd2be10795acf116439514bb2b113d660847de1c678f758b23fbf0",
+    "solve275.py": "50ef0964b0a43226302dfc03f8be591862bec8947410ae8f30527b18c85a19c0"
+  },
+  "pair_cap": 4194304,
+  "parent": "3dc1abe3542766c9bef6c7fdb83a77d8e8550094",
+  "registered": "2026-12-14T23:17:21.992403+00:00",
+  "registration_sha256": "fcbffbbf1448be319fdd78400830e69786c8933eb60c4124ed08cc67328e27e9",
+  "scopes": 30,
+  "study": 276,
+  "subset_cap": 16777216
+}

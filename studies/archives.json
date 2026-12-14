@@ -2700,5 +2700,16 @@
     "sha256": "446527c685294437a9de902d7ce4689d37c88e06cd5701727394fc06c03cbb1e",
     "theorems": 7,
     "title": "activation-gap-diagnosis"
+  },
+  {
+    "archive": "competition-purpose-cp276-activation-clause-necessity.zip",
+    "bytes": 14777,
+    "lean_audit": "ClauseNeedAudit",
+    "lean_source": "ClauseNeed",
+    "prompt_member": "prompts/276-next-research-step.md",
+    "run": "276",
+    "sha256": "3e403d65bd9cd5698d2665c1f07aba7aebb49cc6021be67738036212fc70c7af",
+    "theorems": 7,
+    "title": "activation-clause-necessity"
   }
 ]

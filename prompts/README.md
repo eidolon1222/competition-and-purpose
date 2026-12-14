@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Separate clause necessity from capacity-induced necessity](275-next-research-step.md).
+**Latest:** [Compare permanent swaps with stock additions](276-next-research-step.md).
+
+**Completed clause necessity:** [CP276: original stock forces both labels by demand](../docs/activation-clause-necessity.md) executes [the CP275 continuation](275-next-research-step.md).
 
 **Completed gap diagnosis:** [CP275: the tested stock gaps are shared-plan overloads](../docs/activation-gap-diagnosis.md) executes [the CP274 continuation](274-next-research-step.md).
 
