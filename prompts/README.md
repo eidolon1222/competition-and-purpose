@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test coarser unnamed signals against the paid-amount list](254-next-research-step.md).
+**Latest:** [Stress-test largest-payment sufficiency under expanded prices](255-next-research-step.md).
+
+**Completed coarse unnamed signals:** [CP255: thresholds versus the full payment list](../docs/coarse-payment-signals.md) executes [the CP254 continuation](254-next-research-step.md).
 
 **Completed unnamed amounts:** [CP254: composition versus total and count](../docs/unnamed-payment-composition.md) executes [the CP253 continuation](253-next-research-step.md).
 

@@ -2654,3 +2654,15 @@ CP253's exact report, 16 Python and eight Lean checks replayed on the
 parent. No empirical source refresh or physical ledger change.
 [Results](unnamed-payment-composition.md) and
 [archive](../studies/archives/competition-purpose-cp254-unnamed-payment-composition.zip).
+
+## CP255: coarse unnamed payment signals (14 December 2026)
+
+[Registration](../configs/coarse-payment-signals.json) pins CP254 and
+transitive raw inputs. Independent settlement and report replay matches
+1,296 records across 1,134 partitions; 162 CP254 anchor profiles match
+full exact digests and membership bits. Sixteen focused Python and
+eight standalone Lean 4.19.0 checks passed. CP254's exact report, 16
+Python and eight Lean checks replayed on the parent. No source refresh
+or physical ledger change.
+[Results](coarse-payment-signals.md) and
+[archive](../studies/archives/competition-purpose-cp255-coarse-payment-signals.zip).

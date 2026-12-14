@@ -2469,5 +2469,16 @@
     "sha256": "c8e32398de4e05f69135456f84066a317d22628a22538ae934a642807e032252",
     "theorems": 8,
     "title": "unnamed-payment-composition"
+  },
+  {
+    "archive": "competition-purpose-cp255-coarse-payment-signals.zip",
+    "bytes": 24661,
+    "lean_audit": "PaidThresholdAudit",
+    "lean_source": "PaidThreshold",
+    "prompt_member": "prompts/255-next-research-step.md",
+    "run": "255",
+    "sha256": "d4106539dfd97f7141132cb56454674785076db715657e33372bf6e6a710ffcf",
+    "theorems": 8,
+    "title": "coarse-payment-signals"
   }
 ]
