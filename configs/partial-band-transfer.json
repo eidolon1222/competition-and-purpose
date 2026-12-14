@@ -1,0 +1,91 @@
+{
+  "baseline_cuts": [
+    6,
+    9
+  ],
+  "edges": 192,
+  "event_counts": [
+    1,
+    9,
+    3,
+    27
+  ],
+  "held": 1296,
+  "instances": 37,
+  "literal_arms": [
+    [
+      3,
+      "none",
+      1,
+      1,
+      "known",
+      "multiset"
+    ],
+    [
+      119,
+      "none",
+      1,
+      1,
+      "known",
+      "multiset"
+    ],
+    [
+      3,
+      "D",
+      1,
+      1,
+      "known",
+      "multiset"
+    ]
+  ],
+  "literal_cap": 1920,
+  "literal_transfers": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    63
+  ],
+  "mask_families": 5,
+  "menus": 24,
+  "moving_max": 6,
+  "node_cap": 1000000,
+  "parents": {
+    "261": {
+      "archive": "competition-purpose-cp261-correlated-menu-omissions.zip",
+      "archive_sha256": "889e19cee117a2f9888c1a51f64b142c34830e144eb0f02425539ee4ec874f4f",
+      "commit": "1a96cc4f3f453b99ed79cc0540a040136ec51028",
+      "report_sha256": "a76645752ea6473acbef2f3f53878474080461382b2be5f5c62b5225338367b0",
+      "solver_sha256": "3ca12a7fbe68d86a0e3f2c6bd71b49296c7b4d0105b60c54095ce3e1c066e76d"
+    },
+    "262": {
+      "archive": "competition-purpose-cp262-paired-menu-omissions.zip",
+      "archive_sha256": "f280e37e95ed11c7d225fdd0bfe49ee4e81b22fcaa1edc373e7d5b8ceef1f7e4",
+      "commit": "1c700b1adeaeffcdad30f4a34764f1b4b707fb71",
+      "report_sha256": "9b3a303a6696b305c3ef24372ff7ece7a4c953784b51e92bfb7a798e470010cd",
+      "solver_sha256": "10bd82f42e6272f235146d81a1936baff9855cc8b837935985ec0d73fea51074"
+    },
+    "263": {
+      "archive": "competition-purpose-cp263-menu-clause-certificates.zip",
+      "archive_sha256": "dede13a7587b4387f6f18812bf63333f5a38dcbd9912da8ca8f4116587c42248",
+      "commit": "d8ca4ec5ac634b0fb453155fcd3ec13d5864fcba",
+      "report_sha256": "a6554a68be1cb7f9afcc6322491b73064d42c4b64d2b904443a2e31d4cb17761",
+      "solver_sha256": "e93fb356f67e87a926e5d3d78b307de2fdd309da4c64ab7530df9c7f5e9a10c6"
+    },
+    "264": {
+      "archive": "competition-purpose-cp264-price-band-edge-sensitivity.zip",
+      "archive_sha256": "fb0236f6ac4cffb343c4628048db460a8a95e0f6ddfe80811109c6e4f474dd53",
+      "commit": "48911a90df01e823ac0824f15023f7ba4a1842d7",
+      "report_sha256": "a976e9dd43a8920433f038b5e930ccfc57a436aa55c031fd74dfaca176802610",
+      "solver_sha256": "0b00eab9e0ca403af8b154a34dc4416f6dbd8b6b86b748a8712dc225c93d82ca"
+    }
+  },
+  "registration_sha256": "ce4d666f4fac82ab7203567d021b6e2d70cc0d4378e9e7aa0ab543053c0c5015",
+  "study": 265,
+  "subset_cap": 16777216,
+  "target": "first",
+  "transfers": 64
+}

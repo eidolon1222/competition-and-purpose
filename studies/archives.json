@@ -2579,5 +2579,16 @@
     "sha256": "fb0236f6ac4cffb343c4628048db460a8a95e0f6ddfe80811109c6e4f474dd53",
     "theorems": 8,
     "title": "price-band-edge-sensitivity"
+  },
+  {
+    "archive": "competition-purpose-cp265-partial-band-transfer.zip",
+    "bytes": 55841,
+    "lean_audit": "TransferCohortAudit",
+    "lean_source": "TransferCohort",
+    "prompt_member": "prompts/265-next-research-step.md",
+    "run": "265",
+    "sha256": "61b4f689bd236a2f168f97a1f10b716382b84a921dcaec72bcee7d6a20d607c7",
+    "theorems": 8,
+    "title": "partial-band-transfer"
   }
 ]

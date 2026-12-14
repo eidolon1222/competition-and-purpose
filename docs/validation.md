@@ -2773,3 +2773,16 @@ and eight Lean 4.19.0 declarations verify exact replay and local
 support lemmas, not the numerical search by formal proof.
 [Results](price-band-edge-sensitivity.md) and
 [archive](../studies/archives/competition-purpose-cp264-price-band-edge-sensitivity.zip).
+
+## CP265: partial maximum-six transfer (14 December 2026)
+
+[Registration](../configs/partial-band-transfer.json) pins
+CP261 through CP264. CP264 focused replay passed; each endpoint
+reproduces all 36 physical arms. Two independent implementations
+agree in 320 family-by-transfer cases and 640 complete exact
+optimal sets. The 588 distinct literal restrictions and 960
+family-edge checks pass. Sixteen Python tests and eight Lean
+4.19.0 declarations verify replay and support/chain lemmas, not
+the enumerator by formal proof.
+[Results](partial-band-transfer.md) and
+[archive](../studies/archives/competition-purpose-cp265-partial-band-transfer.zip).

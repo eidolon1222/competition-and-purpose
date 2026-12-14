@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find which maximum-six menu transfers trigger paired constraints](264-next-research-step.md).
+**Latest:** [Compare a fixed portfolio with adaptive repair across all transfers](265-next-research-step.md).
+
+**Completed partial transfers:** [CP265: isolate the extra-menu trigger](../docs/partial-band-transfer.md) executes [the CP264 continuation](264-next-research-step.md).
 
 **Completed band edges:** [CP264: move one cut, keep reports fixed](../docs/price-band-edge-sensitivity.md) executes [the CP263 continuation](263-next-research-step.md).
 
