@@ -2604,3 +2604,15 @@ report, 16 Python and eight Lean checks replayed on the parent.
 No source refresh or physical ledger change.
 [Results](certified-scheduled-quote.md) and
 [archive](../studies/archives/competition-purpose-cp250-certified-scheduled-quote.zip).
+
+## CP251: grant scope and closing cash buckets (14 December 2026)
+
+[Registration](../configs/grant-scope-cash-buckets.json) pins
+CP238, CP239, CP243, CP248, CP249 and CP250. Independent physical
+and compatible-set replay matches 1,296 rows across 54 exact
+partitions; 54 CP250 scope controls match exact memberships.
+Sixteen focused Python and eight standalone Lean 4.19.0 checks
+passed. CP250's exact report, 16 Python and eight Lean checks
+replayed on the parent. No source refresh or physical ledger change.
+[Results](grant-scope-cash-buckets.md) and
+[archive](../studies/archives/competition-purpose-cp251-grant-scope-cash-buckets.zip).

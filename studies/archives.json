@@ -2425,5 +2425,16 @@
     "sha256": "c3f458e34e364e46b67a475c192d2e886f8c7f1c7e60f6fcee3b9748e02e9bda",
     "theorems": 8,
     "title": "certified-scheduled-quote"
+  },
+  {
+    "archive": "competition-purpose-cp251-grant-scope-cash-buckets.zip",
+    "bytes": 28543,
+    "lean_audit": "GrantBucketAudit",
+    "lean_source": "GrantBucket",
+    "prompt_member": "prompts/251-next-research-step.md",
+    "run": "251",
+    "sha256": "51fe88098e30257372d188271e2bb46c74f577c427ab5d41d2cdab1bb58756c0",
+    "theorems": 8,
+    "title": "grant-scope-cash-buckets"
   }
 ]

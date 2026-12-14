@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test whether the disclosed grant is needed](250-next-research-step.md).
+**Latest:** [Test paid totals and closing cash as joint buckets](251-next-research-step.md).
+
+**Completed grant-scope comparison:** [CP251: closing cash buckets and grant metadata](../docs/grant-scope-cash-buckets.md) executes [the CP250 continuation](250-next-research-step.md).
 
 **Completed scheduled quote certification:** [CP250: exact certificate and noisy companion fields](../docs/certified-scheduled-quote.md) executes [the CP249 continuation](249-next-research-step.md).
 
