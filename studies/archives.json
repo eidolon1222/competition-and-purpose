@@ -2392,5 +2392,16 @@
     "sha256": "4931d20824379822a650a8d694eec2a4388b5260e14997d886aafe8e7ff42883",
     "theorems": 8,
     "title": "cross-field-disclosure"
+  },
+  {
+    "archive": "competition-purpose-cp248-bounded-quote-error.zip",
+    "bytes": 27689,
+    "lean_audit": "QuoteErrorAudit",
+    "lean_source": "QuoteError",
+    "prompt_member": "prompts/248-next-research-step.md",
+    "run": "248",
+    "sha256": "189f098eda67d0e9cdf7fd5870dbd8a60b89c55bd919cd42a1d6acbd61e298ed",
+    "theorems": 8,
+    "title": "bounded-quote-error"
   }
 ]

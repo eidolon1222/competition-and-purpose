@@ -2565,3 +2565,16 @@ passed. CP246's exact report, 16 Python and eight Lean checks
 replayed on the parent. No source refresh or physical ledger change.
 [Results](cross-field-disclosure.md) and
 [archive](../studies/archives/competition-purpose-cp247-cross-field-disclosure.zip).
+
+## CP248: bounded error in a scheduled quote (14 December 2026)
+
+[Registration](../configs/bounded-quote-error.json) pins CP238,
+CP239, CP243 and CP247. Independent literal physical and
+compatible-set replay matches all 34,992 signal cases in 90
+scopes. All 54 no-quote or radius-zero membership endpoints
+match CP247's pinned oracle and exact count vectors. Sixteen
+focused Python and eight standalone Lean 4.19.0 checks passed.
+CP247's exact report, 16 Python and eight Lean checks replayed
+on the parent. No source refresh or physical ledger change.
+[Results](bounded-quote-error.md) and
+[archive](../studies/archives/competition-purpose-cp248-bounded-quote-error.zip).
