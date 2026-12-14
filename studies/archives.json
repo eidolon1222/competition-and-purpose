@@ -2711,5 +2711,16 @@
     "sha256": "3e403d65bd9cd5698d2665c1f07aba7aebb49cc6021be67738036212fc70c7af",
     "theorems": 7,
     "title": "activation-clause-necessity"
+  },
+  {
+    "archive": "competition-purpose-cp277-permanent-stock-swaps.zip",
+    "bytes": 13246,
+    "lean_audit": "StockSwapAudit",
+    "lean_source": "StockSwap",
+    "prompt_member": "prompts/277-next-research-step.md",
+    "run": "277",
+    "sha256": "5e3b5e3ea70ae1fd2785280a77519055c88855f31c58dfb0456be6fce9034b2d",
+    "theorems": 7,
+    "title": "permanent-stock-swaps"
   }
 ]

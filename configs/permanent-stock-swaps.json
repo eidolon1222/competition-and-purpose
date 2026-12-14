@@ -1,0 +1,19 @@
+{
+  "archive": "competition-purpose-cp276-activation-clause-necessity.zip",
+  "archive_sha256": "3e403d65bd9cd5698d2665c1f07aba7aebb49cc6021be67738036212fc70c7af",
+  "cases": 640,
+  "members": {
+    "REGISTRATION-276.json": "35b54ddad9ed5ef6f264f44162d608d4d3e92e9f121a92d0ee4141695a17ea4e",
+    "REGISTRATION-276.md": "fcbffbbf1448be319fdd78400830e69786c8933eb60c4124ed08cc67328e27e9",
+    "REPORT-276.json": "8884ee575e94b9576705fe0209cdfa2cf66a76e23dae6ddcbb44604652289038",
+    "oracle276.py": "f2dd99ef749be68cd48b2ca09b684fdc4c671e890cff69580041bdde9a6849b7",
+    "solve276.py": "7108c5effa21028400157dab70354a81b6d7452a6bb5a300c2d3b5a2463698a2"
+  },
+  "pair_cap": 4194304,
+  "parent": "52c458fdd97326bf632df5deed79a77cd58b3e6c",
+  "registered": "2026-12-14T23:44:39.169604+00:00",
+  "registration_sha256": "20149ced928f76937ec5f3f062314376e07ef213bf94be9081fc056b2ac987d2",
+  "scopes": 30,
+  "study": 277,
+  "subset_cap": 16777216
+}

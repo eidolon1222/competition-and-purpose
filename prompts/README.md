@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare permanent swaps with stock additions](276-next-research-step.md).
+**Latest:** [Screen alternative additions after a capacity increase](277-next-research-step.md).
+
+**Completed permanent swaps:** [CP277: each stock gap admits one permanent equal-size swap](../docs/permanent-stock-swaps.md) executes [the CP276 continuation](276-next-research-step.md).
 
 **Completed clause necessity:** [CP276: original stock forces both labels by demand](../docs/activation-clause-necessity.md) executes [the CP275 continuation](275-next-research-step.md).
 

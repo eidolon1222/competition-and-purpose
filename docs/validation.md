@@ -2907,3 +2907,12 @@ Python and seven Lean 4.19.0 checks verify the finite replay and generic
 clause properties separately.
 [Results](activation-clause-necessity.md) and
 [archive](../studies/archives/competition-purpose-cp276-activation-clause-necessity.zip).
+
+## CP277: permanent stock swaps (14 December 2026)
+
+[Registration](../configs/permanent-stock-swaps.json) pins and fully replays
+CP276. Two implementations compare 9,336 swap candidates at two caps
+across the same 640 gap cases. Eight focused Python and seven Lean 4.19.0
+checks verify the finite replay and generic feasibility separately.
+[Results](permanent-stock-swaps.md) and
+[archive](../studies/archives/competition-purpose-cp277-permanent-stock-swaps.zip).
