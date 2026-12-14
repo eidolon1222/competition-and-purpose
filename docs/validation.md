@@ -2822,3 +2822,16 @@ Python tests and eight Lean 4.19.0 checks verify replay and
 reserve/zero-switch lemmas, not formal validity of the enumerator.
 [Results](active-reserve-switching.md) and
 [archive](../studies/archives/competition-purpose-cp268-active-reserve-switching.zip).
+
+## CP269: single-label reserve weight perturbations (14 December 2026)
+
+[Registration](../configs/weighted-reserve-cost.json) pins CP268
+and its ancestor loaders. CP268 focused replay passed. Two exact
+methods agree across 64 cap scopes times 49 weight arms, 43
+bounded roster inputs and 172,774 weighted pair evaluations.
+All physical unit census anchors match CP268. Sixteen Python tests
+and eight Lean 4.19.0 checks verify replay and generic weighted
+reserve lower bounds and one-label comparisons, not formal
+correctness of the enumerator.
+[Results](weighted-reserve-cost.md) and
+[archive](../studies/archives/competition-purpose-cp269-weighted-reserve-cost.zip).

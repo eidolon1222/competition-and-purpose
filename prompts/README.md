@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test the cost of stocked labels, not just their number](268-next-research-step.md).
+**Latest:** [Check precisely which fixed reserves support recourse](269-next-research-step.md).
+
+**Completed weighted reserves:** [CP269: single-label surcharges and reserve gaps](../docs/weighted-reserve-cost.md) executes [the CP268 continuation](268-next-research-step.md).
 
 **Completed reserve and switching:** [CP268: active savings need not reduce reserve](../docs/active-reserve-switching.md) executes [the CP267 continuation](267-next-research-step.md).
 

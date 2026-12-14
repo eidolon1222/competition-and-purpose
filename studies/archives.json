@@ -2623,5 +2623,16 @@
     "sha256": "666ff6e96d4249a314eda50611e0f048bb52c9e22b6b4e923f3dc8ca6c5882c0",
     "theorems": 8,
     "title": "active-reserve-switching"
+  },
+  {
+    "archive": "competition-purpose-cp269-weighted-reserve-cost.zip",
+    "bytes": 20481,
+    "lean_audit": "WeightedReserveAudit",
+    "lean_source": "WeightedReserve",
+    "prompt_member": "prompts/269-next-research-step.md",
+    "run": "269",
+    "sha256": "14cb649c94d5ba1804f3b6f768536f26fe4823cd7854f6924fadb381d5bb3ae0",
+    "theorems": 8,
+    "title": "weighted-reserve-cost"
   }
 ]

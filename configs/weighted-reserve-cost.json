@@ -1,0 +1,35 @@
+{
+  "archive": "competition-purpose-cp268-active-reserve-switching.zip",
+  "archive_sha256": "666ff6e96d4249a314eda50611e0f048bb52c9e22b6b4e923f3dc8ca6c5882c0",
+  "arms": 36,
+  "families": 5,
+  "masks": [
+    0,
+    2,
+    4
+  ],
+  "menus": 24,
+  "modes": [
+    "separate",
+    "paired"
+  ],
+  "pair_cap": 4194304,
+  "parent": "1d39fea8ed8f5f127372a5e67efd336fc99fd0e3",
+  "parent_members": {
+    "REGISTRATION-268.json": "214ad2bfdee46c7905046a63bc577bd1037bfc9484a44f0e8f1274e6f0044e54",
+    "REGISTRATION-268.md": "633b6d9e382066bdca2b73e0e1a3c68090c86da3039fb43bd2de1792e72e7bb9",
+    "REPORT-268.json": "a1f3eaa9ab033135d933e00ae3492d826eb4f0a8ebddd7d39828e5c88e10ffc6",
+    "oracle268.py": "8ade1b8e41327bbaa2242b44e7d78e39167480ac81bcda3f292a4e1673847f3a",
+    "solve268.py": "5d644218411ac4331ce710200edcd9483d1ea8ac03916dc6873abf7214d08044"
+  },
+  "premia": [
+    1,
+    2
+  ],
+  "recorded_utc": "2026-12-14T19:16:38.045753+00:00",
+  "registration_sha256": "642b2d7dc6d94a26b1dc9e91f37f91ca41705ade4f28d36e68ee35b1aac8fb34",
+  "roster_cap": 16777216,
+  "study": 269,
+  "transfers": 64,
+  "weights": 49
+}
