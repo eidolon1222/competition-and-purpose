@@ -2502,5 +2502,16 @@
     "sha256": "c038314bb7f21ebea5af9359ac0f1e7ca66bae9f23e20aae4db1b643858853cb",
     "theorems": 8,
     "title": "outsider-menu-coverage"
+  },
+  {
+    "archive": "competition-purpose-cp258-minimum-outsider-portfolios.zip",
+    "bytes": 20848,
+    "lean_audit": "MenuCoverAudit",
+    "lean_source": "MenuCover",
+    "prompt_member": "prompts/258-next-research-step.md",
+    "run": "258",
+    "sha256": "94706d74633cc8b08b3b314cc19716a824dbaa7631be5c42815cc0c9c6ee878e",
+    "theorems": 8,
+    "title": "minimum-outsider-portfolios"
   }
 ]

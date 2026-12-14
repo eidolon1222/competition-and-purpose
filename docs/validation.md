@@ -2690,3 +2690,15 @@ vectors replay. Sixteen focused Python and eight standalone Lean
 checks replayed on the parent. No source refresh or physical change.
 [Results](outsider-menu-coverage.md) and
 [archive](../studies/archives/competition-purpose-cp257-outsider-menu-coverage.zip).
+
+## CP258: minimum outsider portfolios (14 December 2026)
+
+[Registration](../configs/minimum-outsider-portfolios.json) pins CP257
+loss masks and CP256 physical and exact partition receipts. Independent
+cardinality enumeration and disjoint-group certificates agree with
+branch search in all four instances across 36 blocks. Exact loss
+memberships and literal lexical portfolio/necessity checks pass.
+Sixteen focused Python and eight standalone Lean 4.19.0 checks passed.
+CP257's exact report, 16 Python and eight Lean checks replayed on parent.
+[Results](minimum-outsider-portfolios.md) and
+[archive](../studies/archives/competition-purpose-cp258-minimum-outsider-portfolios.zip).

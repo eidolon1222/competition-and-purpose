@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find minimum portfolios that cover all first-payee losses](257-next-research-step.md).
+**Latest:** [Test portfolio robustness to losing one added menu](258-next-research-step.md).
+
+**Completed minimum outsider portfolios:** [CP258: smallest sets covering first-payee losses](../docs/minimum-outsider-portfolios.md) executes [the CP257 continuation](257-next-research-step.md).
 
 **Completed outsider-menu coverage:** [CP257: which outsiders break attribution](../docs/outsider-menu-coverage.md) executes [the CP256 continuation](256-next-research-step.md).
 
