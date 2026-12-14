@@ -2750,3 +2750,14 @@ Python and eight Lean 4.19.0 checks replay. Lean proves logical
 union and conditional witness results, not numeric optimization.
 [Results](paired-menu-omissions.md) and
 [archive](../studies/archives/competition-purpose-cp262-paired-menu-omissions.zip).
+
+## CP263: clause certificates for paired omissions (14 December 2026)
+
+[Registration](../configs/menu-clause-certificates.json) pins both
+parent reports and implementations. CP262's 16 Python and eight Lean
+checks replayed. Two CP263 implementations agree in 97 conditions and
+both synthetic eight-selection truth tables. Sixteen focused Python
+tests and eight Lean 4.19.0 declarations audit exact replay and the
+subset characterization, not Python correctness by formal proof.
+[Results](menu-clause-certificates.md) and
+[archive](../studies/archives/competition-purpose-cp263-menu-clause-certificates.zip).

@@ -1,0 +1,45 @@
+{
+  "ablations": [
+    "mask",
+    "sham",
+    "A",
+    "B",
+    "pair"
+  ],
+  "event_counts": [
+    1,
+    9,
+    3,
+    27
+  ],
+  "fields": [
+    "base",
+    "max",
+    "multiset"
+  ],
+  "held": 1296,
+  "instances": 37,
+  "max_conditions": 50000,
+  "max_masks": 1296,
+  "menus": 24,
+  "parents": {
+    "261": {
+      "archive": "competition-purpose-cp261-correlated-menu-omissions.zip",
+      "archive_sha256": "889e19cee117a2f9888c1a51f64b142c34830e144eb0f02425539ee4ec874f4f",
+      "commit": "1a96cc4f3f453b99ed79cc0540a040136ec51028",
+      "report_sha256": "a76645752ea6473acbef2f3f53878474080461382b2be5f5c62b5225338367b0",
+      "solver_sha256": "3ca12a7fbe68d86a0e3f2c6bd71b49296c7b4d0105b60c54095ce3e1c066e76d"
+    },
+    "262": {
+      "archive": "competition-purpose-cp262-paired-menu-omissions.zip",
+      "archive_sha256": "f280e37e95ed11c7d225fdd0bfe49ee4e81b22fcaa1edc373e7d5b8ceef1f7e4",
+      "commit": "1c700b1adeaeffcdad30f4a34764f1b4b707fb71",
+      "report_sha256": "9b3a303a6696b305c3ef24372ff7ece7a4c953784b51e92bfb7a798e470010cd",
+      "solver_sha256": "10bd82f42e6272f235146d81a1936baff9855cc8b837935985ec0d73fea51074"
+    }
+  },
+  "registration_sha256": "cc2a8761430691f4cec1e394a3292aedd746e754712cbb748e30d2f1aa428089",
+  "scopes": 12,
+  "study": 263,
+  "target": "first"
+}

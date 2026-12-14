@@ -2557,5 +2557,16 @@
     "sha256": "f280e37e95ed11c7d225fdd0bfe49ee4e81b22fcaa1edc373e7d5b8ceef1f7e4",
     "theorems": 8,
     "title": "paired-menu-omissions"
+  },
+  {
+    "archive": "competition-purpose-cp263-menu-clause-certificates.zip",
+    "bytes": 21095,
+    "lean_audit": "ClauseCoverAudit",
+    "lean_source": "ClauseCover",
+    "prompt_member": "prompts/263-next-research-step.md",
+    "run": "263",
+    "sha256": "dede13a7587b4387f6f18812bf63333f5a38dcbd9912da8ca8f4116587c42248",
+    "theorems": 8,
+    "title": "menu-clause-certificates"
   }
 ]

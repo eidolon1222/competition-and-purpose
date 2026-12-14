@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Explain the redundant paired demands, and test the boundary](262-next-research-step.md).
+**Latest:** [Move a price-band edge while holding reports fixed](263-next-research-step.md).
+
+**Completed clause certificates:** [CP263: exact implication and mask ablations](../docs/menu-clause-certificates.md) executes [the CP262 continuation](262-next-research-step.md).
 
 **Completed paired family loss:** [CP262: simultaneous price-family losses](../docs/paired-menu-omissions.md) executes [the CP261 continuation](261-next-research-step.md).
 
