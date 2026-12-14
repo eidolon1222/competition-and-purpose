@@ -1,0 +1,281 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "compare_targets": [
+    "rule",
+    "first",
+    "terminal",
+    "joint",
+    "rule_set",
+    "class"
+  ],
+  "fields": [
+    "B1",
+    "B2",
+    "B3",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "grants": 6,
+  "inputs": {
+    "238": {
+      "archive": "competition-purpose-cp238-settlement-day-coverage.zip",
+      "archive_sha256": "bdc0f90c657ffd55d58c6b87f25b16e22e98d97af1d95a486301da59f7697dd9",
+      "report_sha256": "4516da7cd01f725a71127a942a20e634e8eb200ca7f3d5121e99d25f7d7ef560"
+    },
+    "239": {
+      "archive": "competition-purpose-cp239-stop-or-skip.zip",
+      "archive_sha256": "9a32a3b48b1cb187807ac9d3f3f844d9494d78d50f57b782beb69825d811ce58",
+      "report_sha256": "ef6383f06caca968af9ed0d34c986ce6dbedb1a36a4b964b6a07ce758fb016d5"
+    },
+    "243": {
+      "archive": "competition-purpose-cp243-second-failure-stop.zip",
+      "archive_sha256": "b74fb98d626bfde159f01bb4c2015a77f4d16de18f25c8bd3c7dd9e6abc3c4b7",
+      "report_sha256": "ea3ea98c4c09202596a34a72d2e50b00716c25fc47d35b26892ad5c2cafb92fa"
+    },
+    "244": {
+      "archive": "competition-purpose-cp244-three-rule-disclosure-budgets.zip",
+      "archive_sha256": "d8cb71b90093c80962c000743208e4873e415fa5734bdf9e42b0dd0202bacc6e",
+      "report_sha256": "cc27408074c75abc2e3e4ede69d7006e08220a9b313ce267d23a83b28750f0f2"
+    },
+    "246": {
+      "archive": "competition-purpose-cp246-partial-price-disclosure.zip",
+      "archive_sha256": "9df273126578bc4c0625e6ed4c50d9c2dcd2e14799c651c44aadc1379fafe1b7",
+      "report_sha256": "233640e7a18fabf469f1229fce525f08a8a7c629ac9ffbc9a57758c7b41e2696"
+    }
+  },
+  "masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "model": {
+    "claims": "ABCD",
+    "days": [
+      1,
+      2
+    ],
+    "different_rule_day": 2,
+    "funding": {
+      "dry": [
+        0,
+        0
+      ],
+      "grant_one": [
+        0,
+        1
+      ],
+      "grant_seven": [
+        0,
+        7
+      ],
+      "grant_three": [
+        0,
+        3
+      ],
+      "grant_two": [
+        0,
+        2
+      ],
+      "late_zero": [
+        0,
+        15
+      ]
+    },
+    "menus": {
+      "binary": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "distinct_collision": [
+        1,
+        2,
+        3,
+        9
+      ],
+      "duplicate": [
+        2,
+        2,
+        4,
+        7
+      ]
+    },
+    "opening_cash": 0,
+    "rules": [
+      "skip",
+      "stop"
+    ]
+  },
+  "parent": "702ae75d05b6424fda2bedbbb3e24ffcd44f9df9",
+  "population": 1296,
+  "quote_fields": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "quote_masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "registered_utc": "2026-12-14T02:16:26.565116+00:00",
+  "registration_sha256": "739570d3a903bb4f2877cbbc483ccc1e1b82f037f37479bb3d19496f5c93b059",
+  "rules": [
+    "skip",
+    "stop",
+    "stop2"
+  ],
+  "strata": 18,
+  "study": 247,
+  "targets": [
+    "rule",
+    "first",
+    "terminal",
+    "joint"
+  ]
+}

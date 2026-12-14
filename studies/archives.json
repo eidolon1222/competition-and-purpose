@@ -2381,5 +2381,16 @@
     "sha256": "9df273126578bc4c0625e6ed4c50d9c2dcd2e14799c651c44aadc1379fafe1b7",
     "theorems": 8,
     "title": "partial-price-disclosure"
+  },
+  {
+    "archive": "competition-purpose-cp247-cross-field-disclosure.zip",
+    "bytes": 32290,
+    "lean_audit": "CrossFieldsAudit",
+    "lean_source": "CrossFields",
+    "prompt_member": "prompts/247-next-research-step.md",
+    "run": "247",
+    "sha256": "4931d20824379822a650a8d694eec2a4388b5260e14997d886aafe8e7ff42883",
+    "theorems": 8,
+    "title": "cross-field-disclosure"
   }
 ]

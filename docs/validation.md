@@ -2551,3 +2551,17 @@ exact report, 15 Python and seven Lean checks replayed on the parent.
 No source refresh or physical ledger change.
 [Results](partial-price-disclosure.md) and
 [archive](../studies/archives/competition-purpose-cp246-partial-price-disclosure.zip).
+
+## CP247: quote and ledger field tradeoffs (14 December 2026)
+
+[Registration](../configs/cross-field-disclosure.json) pins CP238,
+CP239, CP243, CP244 and CP246. Exact independent physical and
+pairwise projection replay agrees on 12,288 partitions; 2,304
+CP244 and 192 CP246 pinned class and target anchors pass. An
+independent attainment and substitution solve matches the
+minimum masks, frontiers and matched counterfactual counts.
+Sixteen focused Python and eight standalone Lean 4.19.0 checks
+passed. CP246's exact report, 16 Python and eight Lean checks
+replayed on the parent. No source refresh or physical ledger change.
+[Results](cross-field-disclosure.md) and
+[archive](../studies/archives/competition-purpose-cp247-cross-field-disclosure.zip).

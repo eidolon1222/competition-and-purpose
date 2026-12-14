@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test tradeoffs between ledger fields and scheduled quotes](246-next-research-step.md).
+**Latest:** [Test scheduled quote measurement error](247-next-research-step.md).
+
+**Completed cross-field disclosure:** [CP247: compare quote and ledger observations](../docs/cross-field-disclosure.md) executes [the CP246 continuation](246-next-research-step.md).
 
 **Completed partial quote disclosure:** [CP246: restoring payment attribution](../docs/partial-price-disclosure.md) executes [the CP245 continuation](245-next-research-step.md).
 
