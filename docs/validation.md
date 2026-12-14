@@ -2666,3 +2666,15 @@ Python and eight Lean checks replayed on the parent. No source refresh
 or physical ledger change.
 [Results](coarse-payment-signals.md) and
 [archive](../studies/archives/competition-purpose-cp255-coarse-payment-signals.zip).
+
+## CP256: expanded price support and largest payment (14 December 2026)
+
+[Registration](../configs/expanded-menu-payment-support.json) pins
+CP255, transitive traces and all 27 sorted menus. Independent settlement
+and report replay matches 11,664 expanded and 1,296 held histories in
+144 partitions; 72 exact CP255 membership anchors and 72 restriction
+checks pass. Sixteen focused Python and eight standalone Lean 4.19.0
+checks passed. CP255's exact report, 16 Python and eight Lean checks
+replayed on the parent. No source refresh or held ledger change.
+[Results](expanded-menu-payment-support.md) and
+[archive](../studies/archives/competition-purpose-cp256-expanded-menu-payment-support.zip).

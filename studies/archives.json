@@ -2480,5 +2480,16 @@
     "sha256": "d4106539dfd97f7141132cb56454674785076db715657e33372bf6e6a710ffcf",
     "theorems": 8,
     "title": "coarse-payment-signals"
+  },
+  {
+    "archive": "competition-purpose-cp256-expanded-menu-payment-support.zip",
+    "bytes": 44384,
+    "lean_audit": "MenuSupportAudit",
+    "lean_source": "MenuSupport",
+    "prompt_member": "prompts/256-next-research-step.md",
+    "run": "256",
+    "sha256": "1ec7f30e4927b8424294a88c83869474b4789bc897e5c9a9515bec5d08c03a2f",
+    "theorems": 8,
+    "title": "expanded-menu-payment-support"
   }
 ]

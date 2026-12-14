@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Stress-test largest-payment sufficiency under expanded prices](255-next-research-step.md).
+**Latest:** [Find which outsider menus break attribution](256-next-research-step.md).
+
+**Completed expanded menu comparison:** [CP256: when largest-payment sufficiency fails](../docs/expanded-menu-payment-support.md) executes [the CP255 continuation](255-next-research-step.md).
 
 **Completed coarse unnamed signals:** [CP255: thresholds versus the full payment list](../docs/coarse-payment-signals.md) executes [the CP254 continuation](254-next-research-step.md).
 
