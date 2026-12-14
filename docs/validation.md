@@ -2810,3 +2810,15 @@ Lean 4.19.0 checks verify replay and generic information-refinement
 and endpoint claims, not formal correctness of the enumerator.
 [Results](partial-transfer-disclosure.md) and
 [archive](../studies/archives/competition-purpose-cp267-partial-transfer-disclosure.zip).
+
+## CP268: active, reserve and switching frontiers (14 December 2026)
+
+[Registration](../configs/active-reserve-switching.json) pins
+CP267 and its ancestor loaders. CP267 focused replay passed.
+Independent exact methods agree in 144 slots (74 feasible and
+70 infeasible), 70 bounded roster inputs and 3,774 feasible
+ordered pairs with exact point counts and tie digests. Sixteen
+Python tests and eight Lean 4.19.0 checks verify replay and
+reserve/zero-switch lemmas, not formal validity of the enumerator.
+[Results](active-reserve-switching.md) and
+[archive](../studies/archives/competition-purpose-cp268-active-reserve-switching.zip).

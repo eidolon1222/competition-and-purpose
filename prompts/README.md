@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Separate active size, reserve size, and switching](267-next-research-step.md).
+**Latest:** [Test the cost of stocked labels, not just their number](268-next-research-step.md).
+
+**Completed reserve and switching:** [CP268: active savings need not reduce reserve](../docs/active-reserve-switching.md) executes [the CP267 continuation](267-next-research-step.md).
 
 **Completed transfer disclosure:** [CP267: one indicator recovers the worst-case saving](../docs/partial-transfer-disclosure.md) executes [the CP266 continuation](266-next-research-step.md).
 

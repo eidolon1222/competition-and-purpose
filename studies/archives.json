@@ -2612,5 +2612,16 @@
     "sha256": "56a0ddcfb39a77eb6a5f7dd22371b94894d0639dc13684158a6d6fa3b1b25559",
     "theorems": 8,
     "title": "partial-transfer-disclosure"
+  },
+  {
+    "archive": "competition-purpose-cp268-active-reserve-switching.zip",
+    "bytes": 22485,
+    "lean_audit": "ReservePlanAudit",
+    "lean_source": "ReservePlan",
+    "prompt_member": "prompts/268-next-research-step.md",
+    "run": "268",
+    "sha256": "666ff6e96d4249a314eda50611e0f048bb52c9e22b6b4e923f3dc8ca6c5882c0",
+    "theorems": 8,
+    "title": "active-reserve-switching"
   }
 ]
