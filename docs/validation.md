@@ -2591,3 +2591,16 @@ report, 16 Python and eight Lean checks replayed on the parent.
 No source refresh or physical ledger change.
 [Results](paired-quote-error.md) and
 [archive](../studies/archives/competition-purpose-cp249-paired-quote-error.zip).
+
+## CP250: certifying a scheduled quote (14 December 2026)
+
+[Registration](../configs/certified-scheduled-quote.json) pins
+CP238, CP239, CP243, CP248 and CP249. Independent literal physical
+and compatible-set replay matches 416,016 reporting cases across
+378 scopes; all 198 CP249 exact target and signal profiles and
+90 CP248 signal-profile controls match. Sixteen focused Python
+and eight standalone Lean 4.19.0 checks passed. CP249's exact
+report, 16 Python and eight Lean checks replayed on the parent.
+No source refresh or physical ledger change.
+[Results](certified-scheduled-quote.md) and
+[archive](../studies/archives/competition-purpose-cp250-certified-scheduled-quote.zip).

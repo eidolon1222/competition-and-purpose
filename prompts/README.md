@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test exact certification of one scheduled quote](249-next-research-step.md).
+**Latest:** [Test whether the disclosed grant is needed](250-next-research-step.md).
+
+**Completed scheduled quote certification:** [CP250: exact certificate and noisy companion fields](../docs/certified-scheduled-quote.md) executes [the CP249 continuation](249-next-research-step.md).
 
 **Completed paired quote errors:** [CP249: shared versus per-quote error bounds](../docs/paired-quote-error.md) executes [the CP248 continuation](248-next-research-step.md).
 

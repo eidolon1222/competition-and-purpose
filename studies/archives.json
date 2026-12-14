@@ -2414,5 +2414,16 @@
     "sha256": "0926dbd741fd74fcfc7cc6a88e56a5979b1a22cfa27c7f37af09a4fc9e044e13",
     "theorems": 8,
     "title": "paired-quote-error"
+  },
+  {
+    "archive": "competition-purpose-cp250-certified-scheduled-quote.zip",
+    "bytes": 54507,
+    "lean_audit": "CertQuoteAudit",
+    "lean_source": "CertQuote",
+    "prompt_member": "prompts/250-next-research-step.md",
+    "run": "250",
+    "sha256": "c3f458e34e364e46b67a475c192d2e886f8c7f1c7e60f6fcee3b9748e02e9bda",
+    "theorems": 8,
+    "title": "certified-scheduled-quote"
   }
 ]
