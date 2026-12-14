@@ -2491,5 +2491,16 @@
     "sha256": "1ec7f30e4927b8424294a88c83869474b4789bc897e5c9a9515bec5d08c03a2f",
     "theorems": 8,
     "title": "expanded-menu-payment-support"
+  },
+  {
+    "archive": "competition-purpose-cp257-outsider-menu-coverage.zip",
+    "bytes": 31760,
+    "lean_audit": "OutsiderMaskAudit",
+    "lean_source": "OutsiderMask",
+    "prompt_member": "prompts/257-next-research-step.md",
+    "run": "257",
+    "sha256": "c038314bb7f21ebea5af9359ac0f1e7ca66bae9f23e20aae4db1b643858853cb",
+    "theorems": 8,
+    "title": "outsider-menu-coverage"
   }
 ]

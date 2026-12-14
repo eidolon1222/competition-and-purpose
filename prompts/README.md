@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find which outsider menus break attribution](256-next-research-step.md).
+**Latest:** [Find minimum portfolios that cover all first-payee losses](257-next-research-step.md).
+
+**Completed outsider-menu coverage:** [CP257: which outsiders break attribution](../docs/outsider-menu-coverage.md) executes [the CP256 continuation](256-next-research-step.md).
 
 **Completed expanded menu comparison:** [CP256: when largest-payment sufficiency fails](../docs/expanded-menu-payment-support.md) executes [the CP255 continuation](255-next-research-step.md).
 

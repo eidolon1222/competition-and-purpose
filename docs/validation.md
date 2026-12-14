@@ -2678,3 +2678,15 @@ checks passed. CP255's exact report, 16 Python and eight Lean checks
 replayed on the parent. No source refresh or held ledger change.
 [Results](expanded-menu-payment-support.md) and
 [archive](../studies/archives/competition-purpose-cp256-expanded-menu-payment-support.zip).
+
+## CP257: outsider-menu coverage (14 December 2026)
+
+[Registration](../configs/outsider-menu-coverage.json) pins CP256 and
+all 24 added menus. Independent literal restrictions and membership
+loss columns match 10,872 block/subset checks across 36 blocks. Exact
+held/expanded parent partitions and 36 full-support loss membership
+vectors replay. Sixteen focused Python and eight standalone Lean
+4.19.0 checks passed. CP256's exact report, 16 Python and eight Lean
+checks replayed on the parent. No source refresh or physical change.
+[Results](outsider-menu-coverage.md) and
+[archive](../studies/archives/competition-purpose-cp257-outsider-menu-coverage.zip).
