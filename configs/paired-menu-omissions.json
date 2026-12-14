@@ -1,0 +1,51 @@
+{
+  "anchors": [
+    "cp261_local",
+    "cp261_common",
+    "cp262_local",
+    "cp262_common"
+  ],
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "common_cases": 1,
+  "event_counts": [
+    1,
+    9,
+    3,
+    27
+  ],
+  "example_arm": [
+    3,
+    "none",
+    1,
+    1,
+    "known",
+    "multiset"
+  ],
+  "expanded": 11664,
+  "fields": [
+    "base",
+    "max",
+    "multiset"
+  ],
+  "held": 1296,
+  "independent_subset_cap": 16777216,
+  "input": {
+    "archive": "competition-purpose-cp261-correlated-menu-omissions.zip",
+    "archive_sha256": "889e19cee117a2f9888c1a51f64b142c34830e144eb0f02425539ee4ec874f4f",
+    "report_sha256": "a76645752ea6473acbef2f3f53878474080461382b2be5f5c62b5225338367b0",
+    "solver_sha256": "3ca12a7fbe68d86a0e3f2c6bd71b49296c7b4d0105b60c54095ce3e1c066e76d"
+  },
+  "literal_cap": 2000,
+  "local_cases": 36,
+  "menus": 24,
+  "node_cap": 1000000,
+  "parent": "1a96cc4f3f453b99ed79cc0540a040136ec51028",
+  "registered_utc": "2026-12-14T12:48:03.855366+00:00",
+  "registration_sha256": "4dd33f6ae51bb3edf684785ca291bc3fd3caab2a16c2729c29e9bb8ea005280b",
+  "scopes": 12,
+  "study": 262,
+  "target": "first"
+}

@@ -2546,5 +2546,16 @@
     "sha256": "889e19cee117a2f9888c1a51f64b142c34830e144eb0f02425539ee4ec874f4f",
     "theorems": 8,
     "title": "correlated-menu-omissions"
+  },
+  {
+    "archive": "competition-purpose-cp262-paired-menu-omissions.zip",
+    "bytes": 31812,
+    "lean_audit": "PairOmitAudit",
+    "lean_source": "PairOmit",
+    "prompt_member": "prompts/262-next-research-step.md",
+    "run": "262",
+    "sha256": "f280e37e95ed11c7d225fdd0bfe49ee4e81b22fcaa1edc373e7d5b8ceef1f7e4",
+    "theorems": 8,
+    "title": "paired-menu-omissions"
   }
 ]

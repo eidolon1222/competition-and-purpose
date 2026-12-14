@@ -2738,3 +2738,15 @@ distinct group witnesses and separates single-family from simultaneous
 loss, rather than proving the Python search.
 [Results](correlated-menu-omissions.md) and
 [archive](../studies/archives/competition-purpose-cp261-correlated-menu-omissions.zip).
+
+## CP262: simultaneous price-family omissions (14 December 2026)
+
+[Registration](../configs/paired-menu-omissions.json) pins CP261.
+Two exact solvers agree across 37 optima and all their ties, with
+five distinct raw instances. The 72 CP261 portfolio anchors match
+and nine known exact-width cases verify 312 distinct literal
+restrictions over sham, single and paired omissions. Sixteen
+Python and eight Lean 4.19.0 checks replay. Lean proves logical
+union and conditional witness results, not numeric optimization.
+[Results](paired-menu-omissions.md) and
+[archive](../studies/archives/competition-purpose-cp262-paired-menu-omissions.zip).
