@@ -1,0 +1,46 @@
+{
+  "caps": {
+    "compressed": 100000,
+    "unpacked": 1200000
+  },
+  "common_cases": 4,
+  "deletions": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "example_arm": [
+    3,
+    "none",
+    1,
+    1,
+    "known",
+    "multiset"
+  ],
+  "expanded": 11664,
+  "fields": [
+    "base",
+    "max",
+    "multiset"
+  ],
+  "held": 1296,
+  "independent_subset_cap": 16777216,
+  "input": {
+    "archive": "competition-purpose-cp259-one-menu-removal.zip",
+    "archive_sha256": "3b51656e2d7774ea2140293b0aaa9b5c60ece66724f53a3398794467ef65f791",
+    "report_sha256": "c2cac347949631d1765f7419a6f6a3e4c4518de6499836f7b0de9c720790a3dc",
+    "solver_sha256": "b2b7bbd568e7071bb633bbbe426c7d8304dae676e3954ccd9212599479d43fa4"
+  },
+  "literal_cap": 20000,
+  "literal_width": 4,
+  "local_cases": 144,
+  "menus": 24,
+  "node_cap": 1000000,
+  "parent": "524d094160c790f8f9e758f96f14e0a4c5fb883d",
+  "registered_utc": "2026-12-14T10:48:36.820410+00:00",
+  "registration_sha256": "2265e59df78f92f704e8899f8abfa35f87b124dbeb9f4eefd5ac865e1068ec14",
+  "scopes": 12,
+  "study": 260,
+  "target": "first"
+}

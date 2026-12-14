@@ -2714,3 +2714,15 @@ checks. Sixteen focused Python and eight standalone Lean 4.19.0
 checks passed. CP258 exact report, Python and Lean replayed on parent.
 [Results](one-menu-removal.md) and
 [archive](../studies/archives/competition-purpose-cp259-one-menu-removal.zip).
+
+## CP260: outsider-menu omission capacity (14 December 2026)
+
+[Registration](../configs/menu-omission-capacity.json) pins CP259
+first-payee ambiguity. Two exact solvers agree on all minima and ties
+in 148 cases (17 distinct demand sets), including 72 local and one
+common parent anchor. The nine known/exact-width cases independently
+replay 486 distinct literal physical restrictions. Sixteen focused
+Python and eight Lean 4.19.0 checks verify the archive. Lean proves
+finite witness counting and capacity bounds, not Python optima.
+[Results](menu-omission-capacity.md) and
+[archive](../studies/archives/competition-purpose-cp260-menu-omission-capacity.zip).

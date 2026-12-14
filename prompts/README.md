@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Measure tolerance across zero to three outsider omissions](259-next-research-step.md).
+**Latest:** [Test correlated omissions of whole menu families](260-next-research-step.md).
+
+**Completed omission capacity:** [CP260: exact tolerance across zero to three outsider omissions](../docs/menu-omission-capacity.md) executes [the CP259 continuation](259-next-research-step.md).
 
 **Completed one-menu robustness:** [CP259: one-menu deletion and exact multicover](../docs/one-menu-removal.md) executes [the CP258 continuation](258-next-research-step.md).
 

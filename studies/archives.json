@@ -2524,5 +2524,16 @@
     "sha256": "3b51656e2d7774ea2140293b0aaa9b5c60ece66724f53a3398794467ef65f791",
     "theorems": 8,
     "title": "one-menu-removal"
+  },
+  {
+    "archive": "competition-purpose-cp260-menu-omission-capacity.zip",
+    "bytes": 23799,
+    "lean_audit": "MenuCapacityAudit",
+    "lean_source": "MenuCapacity",
+    "prompt_member": "prompts/260-next-research-step.md",
+    "run": "260",
+    "sha256": "0ff87081f6b987c1e09471d2f2f964ab91038a26bd76ad9993e42f8c92cbe91a",
+    "theorems": 8,
+    "title": "menu-omission-capacity"
   }
 ]
