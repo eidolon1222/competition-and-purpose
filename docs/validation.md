@@ -3190,3 +3190,17 @@ contention. Keep a required lane for CP293–294 and add a separate
 CP295+ required lane, both under the same cap. Preserve the
 `latest-screen` and older aggregate selectors, all archive pins and
 the combined success guard.
+
+## CP296: sequential report selection (15 December 2026)
+
+[Registration](../configs/sequential-disclosure.json) fixes the three
+policies, two cap-information tiers, budgets and operation ceilings.
+CP295 exact Python and Lean preflight passed. The main replay completed
+in about 170 seconds, reproduced all CP295 result bytes and checked
+63,840 pairs. Independent literal selection and interval arithmetic
+checked 2,880 predetermined pair-tier inputs. Eight focused Python
+controls and eight Lean 4.19.0 declarations separate conditional
+soundness and charging from finite policy comparisons. The
+workflow retains all existing archive lanes and limits.
+[Results](sequential-disclosure.md) and
+[archive](../studies/archives/competition-purpose-cp296-sequential-disclosure.zip).

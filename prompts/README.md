@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Choose reports that can still change either bound](295-next-research-step.md).
+**Latest:** [Isolate feedback from a better starting score](296-next-research-step.md).
+
+**Completed sequential disclosure:** [CP296: choose reports that can change bounds](../docs/sequential-disclosure.md) executes [the CP295 continuation](295-next-research-step.md).
 
 **Completed shared report disclosure:** [CP295: fixed observation budgets](../docs/frozen-disclosure.md) executes [the CP294 continuation](294-next-research-step.md).
 

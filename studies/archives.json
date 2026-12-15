@@ -2920,5 +2920,16 @@
     "sha256": "9634f059a6ce6ff651e774a98151b97a9dcd85e09005e46ed48e0d2d3f6ef4bf",
     "theorems": 8,
     "title": "frozen-disclosure"
+  },
+  {
+    "archive": "competition-purpose-cp296-sequential-disclosure.zip",
+    "bytes": 16681,
+    "lean_audit": "SequentialAudit",
+    "lean_source": "Sequential",
+    "prompt_member": "prompts/296-next-research-step.md",
+    "run": "296",
+    "sha256": "5aee0b1b9d5e43427e01f0f3f746558e4cb4728bc18736e07b581ba9828ad13a",
+    "theorems": 8,
+    "title": "sequential-disclosure"
   }
 ]
