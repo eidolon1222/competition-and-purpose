@@ -2865,5 +2865,16 @@
     "sha256": "a0e51f4ff7803f37ad8ee4270c1aebbdd748638a78c087712dbb914bff14df7f",
     "theorems": 8,
     "title": "paired-delta"
+  },
+  {
+    "archive": "competition-purpose-cp291-worst-support.zip",
+    "bytes": 20492,
+    "lean_audit": "WorstSetAudit",
+    "lean_source": "WorstSet",
+    "prompt_member": "prompts/291-next-research-step.md",
+    "run": "291",
+    "sha256": "ab1ef322856e84c5f1ee41399217aa291e9b9df6447d785892cec63c063dd210",
+    "theorems": 8,
+    "title": "worst-support"
   }
 ]

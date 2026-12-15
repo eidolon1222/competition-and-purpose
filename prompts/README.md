@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Find why worst-report effects diverge](290-next-research-step.md).
+**Latest:** [Test sparse audit certificates for worst-case loss](291-next-research-step.md).
+
+**Completed worst-report sets:** [CP291: shared worst reports do not guarantee equal changes](../docs/worst-support.md) executes [the CP290 continuation](290-next-research-step.md).
 
 **Completed paired deltas:** [CP290: report equality can fail under a worst-case summary](../docs/paired-delta.md) executes [the CP289 continuation](289-next-research-step.md).
 

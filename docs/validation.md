@@ -3097,3 +3097,25 @@ transport. Eight focused Python tests and eight audited Lean 4.19.0
 checks separate finite outcomes from arithmetic and bound facts.
 [Results](paired-delta.md) and
 [archive](../studies/archives/competition-purpose-cp290-paired-delta.zip).
+
+## CP291: complete worst-report sets (15 December 2026)
+
+[Registration](../configs/worst-support.json) fixes the three complementary
+schedule pairs, same report universe, and common rational grid before
+evaluation. Focused CP290 preflight passed. Independent exact ranking
+and worst-set checks verify 638,400 ranks, 2,015,048 strata and
+3,192,000 grid decisions, matching all CP290 paired signed deltas and
+the transport control. Eight focused Python tests and eight audited
+Lean 4.19.0 checks distinguish finite support checks from the general
+bracket and range statements. [Results](worst-support.md) and
+[archive](../studies/archives/competition-purpose-cp291-worst-support.zip).
+
+### CP291 split after the local aggregate replay timeout
+
+The prior newest replay lane completed CP290, then hit the 810-second
+command limit locally (exit 124). The targeted complete CP291 replay
+had already passed. CI now runs CP287–289 and CP290 onward in separate
+required jobs at the same limits, with no archive or checks removed.
+The existing job name covers the first portion. The combined guard
+requires both. The `latest-new-inc`, `latest-tail-new`, `latest-tail`,
+`latest`, `recent` and `late` CLI aggregates are retained.
