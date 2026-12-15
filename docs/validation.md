@@ -3154,3 +3154,16 @@ That leaves less than 16 seconds under the 810-second limit.
 Keep the existing job for CP290–292 and require a separate CP293+
 job with the same cap. Preserve the `latest-current` and earlier
 aggregate CLI selectors, all archive pins and the combined guard.
+
+## CP294: tighter floors and equal-budget cap worklists (15 December 2026)
+
+[Registration](../configs/floor-frontier.json) fixes the same cohort,
+exact controls, repair order, sample and query ledgers. CP293 focused
+preflight passed. The full replay checked 638,400 ranks, 3,192,000
+grid decisions and 63,840 paired comparisons. Independent literal
+scoring audited 72,000 predetermined decisions. Coarse controls
+reconcile exactly; neither sharper caps nor the matched-budget
+worklist altered any final interval. Eight focused Python tests and
+eight standalone Lean 4.19.0 declarations verify distinct pieces.
+[Results](floor-frontier.md) and
+[archive](../studies/archives/competition-purpose-cp294-floor-frontier.zip).

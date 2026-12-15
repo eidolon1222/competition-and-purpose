@@ -2898,5 +2898,16 @@
     "sha256": "b6130944f58a4d6c096721c4c375b16e01235b6a98152c1d413018c63d1c6b82",
     "theorems": 8,
     "title": "plan-screen"
+  },
+  {
+    "archive": "competition-purpose-cp294-floor-frontier.zip",
+    "bytes": 18599,
+    "lean_audit": "FloorFrontierAudit",
+    "lean_source": "FloorFrontier",
+    "prompt_member": "prompts/294-next-research-step.md",
+    "run": "294",
+    "sha256": "f6dd51317aff39b99a5f219e619518d0a971b1dbcc663a123ee08658d77371ce",
+    "theorems": 8,
+    "title": "floor-frontier"
   }
 ]
