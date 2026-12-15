@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Isolate live clauses before simplifying demand](280-next-research-step.md).
+**Latest:** [Cross-score optimizer regret under tight caps](281-next-research-step.md).
+
+**Completed conditional demand:** [CP281: simplify demand after stock loss](../docs/conditional-live-demand.md) executes [the CP280 continuation](280-next-research-step.md).
 
 **Completed waiver counts:** [CP280: counting unmet clauses depends on how demand is written](../docs/forced-loss-waiver-counts.md) executes [the CP279 continuation](279-next-research-step.md).
 

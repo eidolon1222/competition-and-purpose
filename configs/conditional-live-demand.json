@@ -1,0 +1,26 @@
+{
+  "archive": "competition-purpose-cp280-forced-loss-waiver-counts.zip",
+  "archive_sha256": "9dac0ea3e6f28d58ac2d32938a6a6c8e53133b9d771ce57f38237cc0fb55829c",
+  "cases": 640,
+  "fibers": 2128,
+  "members": {
+    "REGISTRATION-280.json": "21ee5fcbaaa3701d091e374d11fbd2703cd6cd3089bbe7031c207d7fd4ad559f",
+    "REGISTRATION-280.md": "45656a6df678b349bd60170ff7b9105c7ab254b633cc9959e6bbe96d9aaecac7",
+    "REPORT-280.json": "520951f54e9be452e71ea499c1ed48257c8172a3d72c99134567fd61b61b2495",
+    "oracle280.py": "1e02479419bea8a4149e0c0e419cfd78f6721bd3333439a976137fe45c9c44c6",
+    "solve280.py": "dc336c97d87309c4f56bd780eb76c9d709afe2c303c76bcce730b6cb11779a17"
+  },
+  "offsets": [
+    -2,
+    -1,
+    0,
+    1
+  ],
+  "pair_cap": 4194304,
+  "parent": "1b96093b452e2f47a10125139ddf80b05dd8a689",
+  "registered": "2026-12-15T02:16:07.016867+00:00",
+  "registration_sha256": "f6578f285961cfca4ffcb82574feaed793bdcb5220993ee9e464a7968afdfcdb",
+  "scopes": 30,
+  "study": 281,
+  "subset_cap": 16777216
+}

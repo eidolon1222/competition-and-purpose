@@ -2945,3 +2945,12 @@ forced losses at both caps on two clause bases. Eight focused Python and
 seven Lean 4.19.0 checks verify the finite replay and generic scope.
 [Results](forced-loss-waiver-counts.md) and
 [archive](../studies/archives/competition-purpose-cp280-forced-loss-waiver-counts.zip).
+
+## CP281: conditional live demand (15 December 2026)
+
+[Registration](../configs/conditional-live-demand.json) pins and fully
+replays CP280. Two enumerations compare 25,536 minima at four caps
+and three clause bases. Eight focused Python and seven Lean 4.19.0
+checks verify the finite replay and generic scope.
+[Results](conditional-live-demand.md) and
+[archive](../studies/archives/competition-purpose-cp281-conditional-live-demand.zip).

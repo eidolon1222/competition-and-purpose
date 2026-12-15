@@ -2755,5 +2755,16 @@
     "sha256": "9dac0ea3e6f28d58ac2d32938a6a6c8e53133b9d771ce57f38237cc0fb55829c",
     "theorems": 7,
     "title": "forced-loss-waiver-counts"
+  },
+  {
+    "archive": "competition-purpose-cp281-conditional-live-demand.zip",
+    "bytes": 14133,
+    "lean_audit": "LiveBasisAudit",
+    "lean_source": "LiveBasis",
+    "prompt_member": "prompts/281-next-research-step.md",
+    "run": "281",
+    "sha256": "cf865ae8dd9b284dc61c7733aa1ab085a41121d89b77195f3dcc58b0febdd298",
+    "theorems": 7,
+    "title": "conditional-live-demand"
   }
 ]
