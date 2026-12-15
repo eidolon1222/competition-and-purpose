@@ -2744,5 +2744,16 @@
     "sha256": "9e991e94d4bd707287641c913df6f1f28b8d95f9854f78c2ae3fae22c06f7a10",
     "theorems": 7,
     "title": "forced-removal-coverage"
+  },
+  {
+    "archive": "competition-purpose-cp280-forced-loss-waiver-counts.zip",
+    "bytes": 14350,
+    "lean_audit": "WaiverCoreAudit",
+    "lean_source": "WaiverCore",
+    "prompt_member": "prompts/280-next-research-step.md",
+    "run": "280",
+    "sha256": "9dac0ea3e6f28d58ac2d32938a6a6c8e53133b9d771ce57f38237cc0fb55829c",
+    "theorems": 7,
+    "title": "forced-loss-waiver-counts"
   }
 ]

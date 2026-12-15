@@ -1,0 +1,19 @@
+{
+  "archive": "competition-purpose-cp279-forced-removal-coverage.zip",
+  "archive_sha256": "9e991e94d4bd707287641c913df6f1f28b8d95f9854f78c2ae3fae22c06f7a10",
+  "cases": 640,
+  "members": {
+    "REGISTRATION-279.json": "8c8a35ebb35f53ef1d115f5e33dad726e08d23c7ea8dd5843f21a30f13615c42",
+    "REGISTRATION-279.md": "c55919db126734532ae8b79a730752bcd83f7586ecd3c216a6f5d782e0477550",
+    "REPORT-279.json": "528e9aea546efa64af719576de316282908c697e797e4044d8856440acb6cdf8",
+    "oracle279.py": "d63cfa168a2f838ec88c6d588ff03c44a8cbf87567cbbeaf6e7ae5b9eda949e7",
+    "solve279.py": "27a2fc903e0311af7f66b204d75c6d743a6eefa103ea3aed7dfbe8c158c38220"
+  },
+  "pair_cap": 4194304,
+  "parent": "507482153f2dd375b39781e22e1e794342a5ef9c",
+  "registered": "2026-12-15T01:46:51.699484+00:00",
+  "registration_sha256": "45656a6df678b349bd60170ff7b9105c7ab254b633cc9959e6bbe96d9aaecac7",
+  "scopes": 30,
+  "study": 280,
+  "subset_cap": 16777216
+}

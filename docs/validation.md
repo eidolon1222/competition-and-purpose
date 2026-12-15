@@ -2936,3 +2936,12 @@ Python and seven Lean 4.19.0 checks verify finite replay and generic
 coverage separately.
 [Results](forced-removal-coverage.md) and
 [archive](../studies/archives/competition-purpose-cp279-forced-removal-coverage.zip).
+
+## CP280: forced-loss waiver counts (15 December 2026)
+
+[Registration](../configs/forced-loss-waiver-counts.json) pins and fully
+replays CP279. Independent enumerations compare 8,512 minima after both
+forced losses at both caps on two clause bases. Eight focused Python and
+seven Lean 4.19.0 checks verify the finite replay and generic scope.
+[Results](forced-loss-waiver-counts.md) and
+[archive](../studies/archives/competition-purpose-cp280-forced-loss-waiver-counts.zip).
