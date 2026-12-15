@@ -3167,3 +3167,26 @@ worklist altered any final interval. Eight focused Python tests and
 eight standalone Lean 4.19.0 declarations verify distinct pieces.
 [Results](floor-frontier.md) and
 [archive](../studies/archives/competition-purpose-cp294-floor-frontier.zip).
+
+## CP295: equal-budget extra report disclosures (15 December 2026)
+
+[Registration](../configs/frozen-disclosure.json) freezes the matched
+roster, baseline and three equal budgets before recording results.
+Exact CP294 Python and Lean preflight passed. The full model replay
+took about 158 seconds and preserved 63,840 matched control comparisons.
+A literal oracle checked 1,440 fixed-sample pairs, eight focused Python
+controls test selection and intervals, and eight Lean 4.19.0 declarations
+cover generic soundness and nested disclosure. The full-census
+nonzero effects remain uncertified in both sparse policies.
+[Results](frozen-disclosure.md) and
+[archive](../studies/archives/competition-purpose-cp295-frozen-disclosure.zip).
+
+### Bound the newest Python replay lanes
+
+The previous CP293–294 combined lane took 636.30 seconds in the
+local exact-tree run. Appending CP295's roughly 158-second focused
+replay leaves about 16 seconds under the 810-second limit before
+contention. Keep a required lane for CP293–294 and add a separate
+CP295+ required lane, both under the same cap. Preserve the
+`latest-screen` and older aggregate selectors, all archive pins and
+the combined success guard.

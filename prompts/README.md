@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Spend extra observations on the reports pinning the audit](294-next-research-step.md).
+**Latest:** [Choose reports that can still change either bound](295-next-research-step.md).
+
+**Completed shared report disclosure:** [CP295: fixed observation budgets](../docs/frozen-disclosure.md) executes [the CP294 continuation](294-next-research-step.md).
 
 **Completed sharper floors and worklists:** [CP294: matched-budget report screens](../docs/floor-frontier.md) executes [the CP293 continuation](293-next-research-step.md).
 

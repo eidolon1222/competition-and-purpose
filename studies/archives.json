@@ -2909,5 +2909,16 @@
     "sha256": "f6dd51317aff39b99a5f219e619518d0a971b1dbcc663a123ee08658d77371ce",
     "theorems": 8,
     "title": "floor-frontier"
+  },
+  {
+    "archive": "competition-purpose-cp295-frozen-disclosure.zip",
+    "bytes": 18647,
+    "lean_audit": "DisclosureAudit",
+    "lean_source": "Disclosure",
+    "prompt_member": "prompts/295-next-research-step.md",
+    "run": "295",
+    "sha256": "9634f059a6ce6ff651e774a98151b97a9dcd85e09005e46ed48e0d2d3f6ef4bf",
+    "theorems": 8,
+    "title": "frozen-disclosure"
   }
 ]

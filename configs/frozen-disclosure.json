@@ -1,0 +1,49 @@
+{
+  "budgets": [
+    1,
+    3,
+    5
+  ],
+  "caps": {
+    "arms": 383040,
+    "decisions": 3192000,
+    "fibers": 2128,
+    "pairs": 63840,
+    "plans": 64,
+    "ranks": 638400,
+    "repairs": 24,
+    "seconds": 300
+  },
+  "grid": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "offset": -2,
+  "parent": "28c5e5b4bbddb1f1a92425f9bddb18c54b4b1c5f",
+  "parents": {
+    "competition-purpose-cp286-activation-regret.zip": "1669f3e52da9788bc15796f8128de5f313e5211e3df309d33ea0b4daa40fca7a",
+    "competition-purpose-cp291-worst-support.zip": "ab1ef322856e84c5f1ee41399217aa291e9b9df6447d785892cec63c063dd210",
+    "competition-purpose-cp292-sparse-audit.zip": "05aa7864cab5f7fb646eeec7353bd9bda7476d7f68275b550db0426c33ec6893",
+    "competition-purpose-cp294-floor-frontier.zip": "f6dd51317aff39b99a5f219e619518d0a971b1dbcc663a123ee08658d77371ce"
+  },
+  "study": 295,
+  "text_sha256": "43bc72fb0f7a28aa08eb91120ca4c3609275ba562b282639059eec37f08383f7"
+}
