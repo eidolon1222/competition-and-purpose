@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare case-level gains across complementary weights](289-next-research-step.md).
+**Latest:** [Find why worst-report effects diverge](290-next-research-step.md).
+
+**Completed paired deltas:** [CP290: report equality can fail under a worst-case summary](../docs/paired-delta.md) executes [the CP289 continuation](289-next-research-step.md).
 
 **Completed label assignment:** [CP289: equal weight counts are not interchangeable](../docs/label-weight.md) executes [the CP288 continuation](288-next-research-step.md).
 

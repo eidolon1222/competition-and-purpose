@@ -3085,3 +3085,15 @@ transport cases replay and all 240 transported picks agree. Eight
 focused Python tests and eight audited Lean 4.19.0 declarations are
 separate from the finite results. [Results](label-weight.md) and
 [archive](../studies/archives/competition-purpose-cp289-label-weight.zip).
+
+## CP290: report and fiber loss changes (15 December 2026)
+
+[Registration](../configs/paired-delta.json) pins six controls, a held-out
+two-arm complementary pair and the common grid. Focused CP289 preflight
+passed. The two exact implementations agree on 851,200 ranks, 2,661,488
+strata and 4,256,000 common-grid evaluations. Paired signed-change tables
+reconcile to exact marginals and the CP289 controls match, including
+transport. Eight focused Python tests and eight audited Lean 4.19.0
+checks separate finite outcomes from arithmetic and bound facts.
+[Results](paired-delta.md) and
+[archive](../studies/archives/competition-purpose-cp290-paired-delta.zip).
