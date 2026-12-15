@@ -1,0 +1,19 @@
+{
+  "archive": "competition-purpose-cp277-permanent-stock-swaps.zip",
+  "archive_sha256": "5e3b5e3ea70ae1fd2785280a77519055c88855f31c58dfb0456be6fce9034b2d",
+  "cases": 640,
+  "members": {
+    "REGISTRATION-277.json": "3da5b5a1a4caa786c4d23657b3ec43f493dcf02eeaecd6b0b83bb3a3c33d518a",
+    "REGISTRATION-277.md": "20149ced928f76937ec5f3f062314376e07ef213bf94be9081fc056b2ac987d2",
+    "REPORT-277.json": "3c5983b6b802bb6bd7cc47dd6688bb37cc41a2fead0fd260449be92122f48fbb",
+    "oracle277.py": "de614a4cf3b40f6707da308caabbfb75454fbdccaa58cf272c06081507ab7af4",
+    "solve277.py": "c687b494df4febe33d4f11285b1d86c10b71b0ecc8c77f99f651189ddbc46b0a"
+  },
+  "pair_cap": 4194304,
+  "parent": "9b5148c523b7e9fe0bc4e49c651f4a4a953e6395",
+  "registered": "2026-12-15T00:16:18.839632+00:00",
+  "registration_sha256": "ba2c4d91eb5cd07b3587deb88f9984e25540be50a97c60563fb0ccd0ba3f3948",
+  "scopes": 30,
+  "study": 278,
+  "subset_cap": 16777216
+}

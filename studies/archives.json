@@ -2722,5 +2722,16 @@
     "sha256": "5e3b5e3ea70ae1fd2785280a77519055c88855f31c58dfb0456be6fce9034b2d",
     "theorems": 7,
     "title": "permanent-stock-swaps"
+  },
+  {
+    "archive": "competition-purpose-cp278-alternative-stock-swaps.zip",
+    "bytes": 12552,
+    "lean_audit": "SwapFrontAudit",
+    "lean_source": "SwapFront",
+    "prompt_member": "prompts/278-next-research-step.md",
+    "run": "278",
+    "sha256": "4fd375fe240cc5a41e1b443fbea26dc41c69eaa07e9a7d6c7f1e114a60149043",
+    "theorems": 7,
+    "title": "alternative-stock-swaps"
   }
 ]

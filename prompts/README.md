@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Screen alternative additions after a capacity increase](277-next-research-step.md).
+**Latest:** [Audit coverage certificates and forced removals](278-next-research-step.md).
+
+**Completed alternative swaps:** [CP278: higher capacity does not open a second permanent swap](../docs/alternative-stock-swaps.md) executes [the CP277 continuation](277-next-research-step.md).
 
 **Completed permanent swaps:** [CP277: each stock gap admits one permanent equal-size swap](../docs/permanent-stock-swaps.md) executes [the CP276 continuation](276-next-research-step.md).
 

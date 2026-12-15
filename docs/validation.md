@@ -2916,3 +2916,13 @@ across the same 640 gap cases. Eight focused Python and seven Lean 4.19.0
 checks verify the finite replay and generic feasibility separately.
 [Results](permanent-stock-swaps.md) and
 [archive](../studies/archives/competition-purpose-cp277-permanent-stock-swaps.zip).
+
+## CP278: alternative equal-size swaps (15 December 2026)
+
+[Registration](../configs/alternative-stock-swaps.json) pins and fully
+replays CP277. Two implementations compare 87,080 swaps and 6,024
+additions at two caps across the same 640 gap cases. Eight focused Python
+and seven Lean 4.19.0 checks verify the finite replay and generic
+feasibility separately.
+[Results](alternative-stock-swaps.md) and
+[archive](../studies/archives/competition-purpose-cp278-alternative-stock-swaps.zip).
