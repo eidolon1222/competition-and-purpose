@@ -2974,3 +2974,14 @@ changing the archives, required tests, or per-job time limits. The
 `latest` and `recent` command-line aggregates remain available. The
 combined core job checks that both lanes (and the other three Python
 archive lanes) succeeded before running core tests.
+
+## CP283: score-blind tiebreakers (15 December 2026)
+
+[Registration](../configs/score-blind-tiebreaks.json) fixes all five
+selectors before replay. Both CP281 and CP282 ordered scope hashes match
+across 8,512 rows. The independent selector and streaming receipt audit
+check 57,400 optimizer memberships and 85,120 decisions. Eight focused
+Python and seven Lean 4.19.0 checks separate exact model output from
+generic feasibility and regret lemmas.
+[Results](score-blind-tiebreaks.md) and
+[archive](../studies/archives/competition-purpose-cp283-score-blind-tiebreaks.zip).

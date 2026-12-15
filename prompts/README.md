@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test tiebreakers without the alternate score](282-next-research-step.md).
+**Latest:** [Stress-test mistaken marked-label inputs](283-next-research-step.md).
+
+**Completed score-blind tiebreaking:** [CP283: observable priorities help but can regress](../docs/score-blind-tiebreaks.md) executes [the CP282 continuation](282-next-research-step.md).
 
 **Completed cross-basis regret:** [CP282: most disagreements can be resolved by a tiebreak](../docs/cross-basis-regret.md) executes [the CP281 continuation](281-next-research-step.md).
 

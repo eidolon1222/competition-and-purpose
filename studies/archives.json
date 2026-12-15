@@ -2777,5 +2777,16 @@
     "sha256": "21802684bfc72cab4e537f110d40cf3264f73eb7b0095c78c7dbdf6d3a780a98",
     "theorems": 7,
     "title": "cross-basis-regret"
+  },
+  {
+    "archive": "competition-purpose-cp283-score-blind-tiebreaks.zip",
+    "bytes": 18064,
+    "lean_audit": "BlindTieAudit",
+    "lean_source": "BlindTie",
+    "prompt_member": "prompts/283-next-research-step.md",
+    "run": "283",
+    "sha256": "fbbd8c8268ed1ba87393789ac4dd41c062b906d9db8be89e305236200f5ca13b",
+    "theorems": 7,
+    "title": "score-blind-tiebreaks"
   }
 ]
