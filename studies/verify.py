@@ -4148,20 +4148,22 @@ def lean_checks(item, dst, env):
 def archive_shards(registry):
     """Return disjoint CI lanes and the backward-compatible aggregate commands."""
     ids = [row["run"] for row in registry]
-    bounds = ("062", "140", "160", "165", "270")
+    bounds = ("062", "140", "160", "165", "270", "282")
     require(all(ids.count(n) == 1 for n in bounds), "Missing or duplicate archive shard boundary")
-    i, j, k, l, m = (ids.index(n) + 1 for n in bounds)
-    require(1 < i < j < k < l < m < len(ids), "Empty or invalid archive shard")
+    i, j, k, l, m, n = (ids.index(n) + 1 for n in bounds)
+    require(1 < i < j < k < l < m < n < len(ids), "Empty or invalid archive shard")
     return {"early": registry[:i], "late-head": registry[i:j], "late-tail": registry[j:k],
-            "recent-head": registry[k:l], "latest-head": registry[l:m], "latest-tail": registry[m:],
+            "recent-head": registry[k:l], "latest-head": registry[l:m],
+            "latest-tail-head": registry[m:n], "latest-tail-new": registry[n:],
+            "latest-tail": registry[m:],
             "late": registry[i:k], "latest": registry[l:], "recent": registry[k:]}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
-    parser.add_argument("--archive-shard", choices=("early", "late-head", "late-tail", "recent-head", "latest-head", "latest-tail", "late", "latest", "recent"),
-                        help="run one Python lane; late, latest and recent remain backward-compatible aggregates")
+    parser.add_argument("--archive-shard", choices=("early", "late-head", "late-tail", "recent-head", "latest-head", "latest-tail-head", "latest-tail-new", "latest-tail", "late", "latest", "recent"),
+                        help="run one Python lane; late, latest, latest-tail and recent remain backward-compatible aggregates")
     args = parser.parse_args()
     mode = args.mode
     if args.archive_shard and mode != "python":

@@ -3040,3 +3040,14 @@ Eight focused Python tests and eight audited Lean 4.19.0 declarations
 separate finite results from generic affine order.
 [Results](partial-floor.md) and
 [archive](../studies/archives/competition-purpose-cp287-partial-floor.zip).
+
+### CP287 hosted newest replay split (15 December 2026)
+
+The first CP287 hosted newest lane printed CP286 then reached its
+810-second replay limit (exit 124). The exact local lane ran all 17
+archives successfully. CI now runs CP271–282 and CP283 onward in
+separate required jobs with the same limits and no archived bytes or
+verification removed. The prior newest check name remains on the
+first lane; the combined core guard also requires the new lane.
+The `latest-tail`, `latest`, `recent` and `late` CLI aggregates are
+preserved.
