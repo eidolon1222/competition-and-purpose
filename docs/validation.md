@@ -3255,3 +3255,17 @@ and the combined job fails closed on either lane. The original
 `latest-observe` aggregate selector and all prior pins are retained.
 [Results](shared-prefix.md) and
 [archive](../studies/archives/competition-purpose-cp299-shared-prefix.zip).
+
+## CP300: reserved cap widening (15 December 2026)
+
+[Registration](../configs/cap-margin.json) fixes the hash reserve,
+literal subsample, cap shifts, histories and budgets before recording.
+Exact CP299 Python and Lean preflight passed. The main isolated replay
+took about 214 seconds and reproduced CP299's exact result. The
+independent literal checker matched 2,160 history-arm evaluations.
+Eight focused Python tests and the independent synthetic controls
+exercise exact caps and outcomes, and eight Lean declarations and
+three Lean examples document fixed-panel limitations. No workflows,
+historical pins, timeouts or shard selectors changed.
+[Results](cap-margin.md) and
+[archive](../studies/archives/competition-purpose-cp300-cap-margin.zip).

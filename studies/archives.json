@@ -2964,5 +2964,16 @@
     "sha256": "3a1c1f128e2702746ad11b3792b703b14eba15ae8e0f74cdf64f112f2dd5216f",
     "theorems": 8,
     "title": "shared-prefix"
+  },
+  {
+    "archive": "competition-purpose-cp300-cap-margin.zip",
+    "bytes": 19480,
+    "lean_audit": "CapMarginAudit",
+    "lean_source": "CapMargin",
+    "prompt_member": "prompts/300-next-research-step.md",
+    "run": "300",
+    "sha256": "31598798b3b4fb1d1a93b1370ef73c622d6efd037de08ba3db84a0490bbb2ac2",
+    "theorems": 8,
+    "title": "cap-margin"
   }
 ]

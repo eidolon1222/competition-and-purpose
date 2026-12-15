@@ -1,0 +1,18 @@
+{
+  "arm_max": 120000,
+  "case_max": 20000,
+  "history_max": 40000,
+  "margin": 2,
+  "oracle_max": 5000,
+  "parent": "99baba36c1aea382e6e7b98a71077fed98efff5e",
+  "parent_archive": "competition-purpose-cp299-shared-prefix.zip",
+  "parent_digest": "3a1c1f128e2702746ad11b3792b703b14eba15ae8e0f74cdf64f112f2dd5216f",
+  "prefixes": [
+    0,
+    2,
+    4
+  ],
+  "run": 300,
+  "seconds": 300,
+  "text_digest": "e92ab58488f6879634acce35f6adb9d14565e9639dbea1edf354c80d51522d4b"
+}

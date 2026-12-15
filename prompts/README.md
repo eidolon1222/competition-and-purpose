@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Stress-test the one-step ranking rule with reserved report caps](299-next-research-step.md).
+**Latest:** [Distinguish loosened caps from their report-index pattern](300-next-research-step.md).
+
+**Completed cap-margin sensitivity:** [CP300: widen caps at fixed histories](../docs/cap-margin.md) executes [the CP299 continuation](299-next-research-step.md).
 
 **Completed shared-prefix comparison:** [CP299: compare recommendations on the same history](../docs/shared-prefix.md) executes [the CP298 continuation](298-next-research-step.md).
 
