@@ -2954,3 +2954,13 @@ and three clause bases. Eight focused Python and seven Lean 4.19.0
 checks verify the finite replay and generic scope.
 [Results](conditional-live-demand.md) and
 [archive](../studies/archives/competition-purpose-cp281-conditional-live-demand.zip).
+
+## CP282: cross-basis regret (15 December 2026)
+
+[Registration](../configs/cross-basis-regret.json) pins CP281 and verifies
+every CP281 scope digest. Exact cross-scores and optimizer intersections
+cover 8,512 rows; the 24 positive minimax cases receive full independent
+subset enumeration. Eight focused Python and seven Lean 4.19.0 checks
+verify finite replay and generic scope.
+[Results](cross-basis-regret.md) and
+[archive](../studies/archives/competition-purpose-cp282-cross-basis-regret.zip).

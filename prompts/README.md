@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Cross-score optimizer regret under tight caps](281-next-research-step.md).
+**Latest:** [Test tiebreakers without the alternate score](282-next-research-step.md).
+
+**Completed cross-basis regret:** [CP282: most disagreements can be resolved by a tiebreak](../docs/cross-basis-regret.md) executes [the CP281 continuation](281-next-research-step.md).
 
 **Completed conditional demand:** [CP281: simplify demand after stock loss](../docs/conditional-live-demand.md) executes [the CP280 continuation](280-next-research-step.md).
 

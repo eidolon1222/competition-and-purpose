@@ -2766,5 +2766,16 @@
     "sha256": "cf865ae8dd9b284dc61c7733aa1ab085a41121d89b77195f3dcc58b0febdd298",
     "theorems": 7,
     "title": "conditional-live-demand"
+  },
+  {
+    "archive": "competition-purpose-cp282-cross-basis-regret.zip",
+    "bytes": 15311,
+    "lean_audit": "RegretCoreAudit",
+    "lean_source": "RegretCore",
+    "prompt_member": "prompts/282-next-research-step.md",
+    "run": "282",
+    "sha256": "21802684bfc72cab4e537f110d40cf3264f73eb7b0095c78c7dbdf6d3a780a98",
+    "theorems": 7,
+    "title": "cross-basis-regret"
   }
 ]

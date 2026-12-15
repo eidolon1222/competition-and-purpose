@@ -1,0 +1,26 @@
+{
+  "archive": "competition-purpose-cp281-conditional-live-demand.zip",
+  "archive_sha256": "cf865ae8dd9b284dc61c7733aa1ab085a41121d89b77195f3dcc58b0febdd298",
+  "cases": 640,
+  "fibers": 2128,
+  "members": {
+    "REGISTRATION-281.json": "9095e9f7b448be5e4a34f569789492ce663c5a73f6cc6982352e0be0c52f5431",
+    "REGISTRATION-281.md": "f6578f285961cfca4ffcb82574feaed793bdcb5220993ee9e464a7968afdfcdb",
+    "REPORT-281.json": "e9da0ddee1985fd8ae78818e916ebb0a7d878513f1388932d6e1f95e0ee8c94b",
+    "oracle281.py": "276c19286db12a58ece1ae2a62ffdfbdfe6c05f87c1a659200eb42e9a990badd",
+    "solve281.py": "a015d5f6452e14e547c515459b2363fe04fb0ac34b352ea51974cd5e56f2c489"
+  },
+  "offsets": [
+    -2,
+    -1,
+    0,
+    1
+  ],
+  "pair_cap": 4194304,
+  "parent": "8333b115bf9d392d6a3501488e30ca5883ed56af",
+  "registered": "2026-12-15T02:48:15.863370+00:00",
+  "registration_sha256": "e2561d777a1091ee8bfc55dc58e79385b473217ed0ef40cea8b471fc25e8ba60",
+  "scopes": 30,
+  "study": 282,
+  "subset_cap": 16777216
+}
