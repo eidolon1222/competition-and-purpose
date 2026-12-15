@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Stress-test mistaken marked-label inputs](283-next-research-step.md).
+**Latest:** [Test if a two-mark consistency check protects the tiebreak](284-next-research-step.md).
+
+**Completed mistaken-mark stress test:** [CP284: one priority error can raise worst regret](../docs/mistaken-marks.md) executes [the CP283 continuation](283-next-research-step.md).
 
 **Completed score-blind tiebreaking:** [CP283: observable priorities help but can regress](../docs/score-blind-tiebreaks.md) executes [the CP282 continuation](282-next-research-step.md).
 

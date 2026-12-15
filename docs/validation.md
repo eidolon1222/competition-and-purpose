@@ -2985,3 +2985,13 @@ Python and seven Lean 4.19.0 checks separate exact model output from
 generic feasibility and regret lemmas.
 [Results](score-blind-tiebreaks.md) and
 [archive](../studies/archives/competition-purpose-cp283-score-blind-tiebreaks.zip).
+
+## CP284: mistaken marked-label inputs (15 December 2026)
+
+[Registration](../configs/mistaken-marks.json) freezes true feasibility and
+CP283 optimization envelopes. Exact upstream bytes reproduce; a separate
+literal receipt audit verifies 2,128,000 decisions across 8,512 rows.
+Eight focused Python and seven Lean 4.19.0 checks verify the finite result
+and generic bounds separately.
+[Results](mistaken-marks.md) and
+[archive](../studies/archives/competition-purpose-cp284-mistaken-marks.zip).

@@ -1,0 +1,34 @@
+{
+  "archive": "competition-purpose-cp283-score-blind-tiebreaks.zip",
+  "archive_sha256": "fbbd8c8268ed1ba87393789ac4dd41c062b906d9db8be89e305236200f5ca13b",
+  "cases": 640,
+  "decision_cap": 4194304,
+  "fibers": 2128,
+  "labels": 24,
+  "members": {
+    "REGISTRATION-283.json": "78028828e5cca4d1fce656fb80ac783662b7b78fbf1aca1b68c0ea52e0142dd7",
+    "REGISTRATION-283.md": "771b87c68e3bf83f9b6b1adfcba4e9144a319e60a50d078ee504a4c1b9b6b175",
+    "REPORT-283.json": "5367eb6c54650a73821a1c753e5dd1671fcdd6672f80b40e88dfb8e425afd3f6",
+    "oracle283.py": "2d71e0727c7bc6fa1b21e22501459061d3d089fcb776c58efce6189e8af6d5a7",
+    "solve283.py": "1ec4d4c06ec5a7a7a78aa5b20f2f2283168c95d09377167d4ddd9928af56c78b"
+  },
+  "offsets": [
+    -2,
+    -1,
+    0,
+    1
+  ],
+  "parent": "7f46612e24e1bea6df9c686d83281cbd72198572",
+  "policies": [
+    "mask",
+    "activation",
+    "cardinality",
+    "marked_min",
+    "marked_max"
+  ],
+  "registered": "2026-12-15T05:17:46.929419+00:00",
+  "registration_sha256": "f66c952eb5c609bc887ca8d2737b452d92464ba0a4a1558570f2821d5107bbba",
+  "rows": 8512,
+  "scopes": 30,
+  "study": 284
+}

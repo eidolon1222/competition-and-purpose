@@ -2788,5 +2788,16 @@
     "sha256": "fbbd8c8268ed1ba87393789ac4dd41c062b906d9db8be89e305236200f5ca13b",
     "theorems": 7,
     "title": "score-blind-tiebreaks"
+  },
+  {
+    "archive": "competition-purpose-cp284-mistaken-marks.zip",
+    "bytes": 18662,
+    "lean_audit": "MarkNoiseAudit",
+    "lean_source": "MarkNoise",
+    "prompt_member": "prompts/284-next-research-step.md",
+    "run": "284",
+    "sha256": "dbed3ded5444a27ac327659163b5728eb060580a34876156755c03164ea120e5",
+    "theorems": 7,
+    "title": "mistaken-marks"
   }
 ]
