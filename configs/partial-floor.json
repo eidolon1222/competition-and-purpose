@@ -1,0 +1,25 @@
+{
+  "cases": 640,
+  "fibers": 2128,
+  "line_cap": 64,
+  "parent": "bd681151011bce822b31e10cb210aee4d6ae89c1",
+  "parent_archive": "competition-purpose-cp286-activation-regret.zip",
+  "parent_archive_sha256": "1669f3e52da9788bc15796f8128de5f313e5211e3df309d33ea0b4daa40fca7a",
+  "parent_members": {
+    "REGISTRATION-286.json": "6847a8ee246326decf73c6f8e5cc20b99bf111aafebea078d8db3c8192089836",
+    "REGISTRATION-286.md": "b0315c1eafedf617bd060550fad061589815cfef75ce4e0bd0865c3c0f5d9ada",
+    "REPORT-286.json": "911c6273c586955117d0bfe85acfc27a251516329df095925513f408080d3687",
+    "oracle286.py": "2890a1b9cc2064ae45eb4b1472ff4818a022a8a65b6d3181b4ca165810a19e9d",
+    "solve286.py": "b55ebe4173404486ab5808bd3679a7e4ad26f812349aac5a17cb939edc5d6648"
+  },
+  "plan_cap": 64,
+  "rank_strata_cap": 2097152,
+  "ranks": 425600,
+  "repair_cap": 24,
+  "reports": 212800,
+  "rows": 8512,
+  "scopes": 30,
+  "strata_cap": 2048,
+  "study": 287,
+  "text_sha256": "6a3b23cd2d304b0e5cadd7b88dae89ed7064fd18c23c55a16b0d35c47702aa8b"
+}

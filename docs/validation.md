@@ -3029,3 +3029,14 @@ time limits. The existing historical job name remains assigned to the
 first lane; the new lane is also required by the combined guard.
 The old `late`, `recent` and `latest` CLI aggregates are unchanged.
 No archived bytes, study results, or replay tests were removed.
+
+## CP287: partial activation-floor subtraction (15 December 2026)
+
+[Registration](../configs/partial-floor.json) fixes the exact rational
+interval and all CP286 rosters. CP286 preflight passed. Independent
+rational ranking and the integer evaluator match all 425,600 ranked
+reports on 1,276,800 strata, including both endpoint minimizing sets.
+Eight focused Python tests and eight audited Lean 4.19.0 declarations
+separate finite results from generic affine order.
+[Results](partial-floor.md) and
+[archive](../studies/archives/competition-purpose-cp287-partial-floor.zip).

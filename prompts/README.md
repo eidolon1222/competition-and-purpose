@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Trace exact thresholds in partial floor subtraction](286-next-research-step.md).
+**Latest:** [Test whether unequal activation weights create interior transitions](287-next-research-step.md).
+
+**Completed partial subtraction:** [CP287: exact open-weight cell and endpoint comparisons](../docs/partial-floor.md) executes [the CP286 continuation](286-next-research-step.md).
 
 **Completed activation-regret ranking:** [CP286: subtraction changes the minimizing sets and the tradeoff](../docs/activation-regret.md) executes [the CP285 continuation](285-next-research-step.md).
 
