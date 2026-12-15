@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test sparse audit certificates for worst-case loss](291-next-research-step.md).
+**Latest:** [Screen eligible plans for tighter sparse audits](292-next-research-step.md).
+
+**Completed sparse report audits:** [CP292: what five reports can certify](../docs/sparse-audit.md) executes [the CP291 continuation](291-next-research-step.md).
 
 **Completed worst-report sets:** [CP291: shared worst reports do not guarantee equal changes](../docs/worst-support.md) executes [the CP290 continuation](290-next-research-step.md).
 

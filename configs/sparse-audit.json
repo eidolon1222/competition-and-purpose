@@ -1,0 +1,71 @@
+{
+  "baseline_budget": 5,
+  "caps": {
+    "fibers": 2128,
+    "grid": 3192000,
+    "pairs": 63840,
+    "ranks": 638400,
+    "seconds": 240
+  },
+  "digests": [
+    "1669f3e52da9788bc15796f8128de5f313e5211e3df309d33ea0b4daa40fca7a",
+    "ab1ef322856e84c5f1ee41399217aa291e9b9df6447d785892cec63c063dd210"
+  ],
+  "fixed": [
+    0,
+    1,
+    7,
+    13,
+    19
+  ],
+  "grid": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "members": {
+    "competition-purpose-cp286-activation-regret.zip": {
+      "REGISTRATION-286.json": "6847a8ee246326decf73c6f8e5cc20b99bf111aafebea078d8db3c8192089836",
+      "REGISTRATION-286.md": "b0315c1eafedf617bd060550fad061589815cfef75ce4e0bd0865c3c0f5d9ada",
+      "REPORT-286.json": "911c6273c586955117d0bfe85acfc27a251516329df095925513f408080d3687",
+      "oracle286.py": "2890a1b9cc2064ae45eb4b1472ff4818a022a8a65b6d3181b4ca165810a19e9d",
+      "solve286.py": "b55ebe4173404486ab5808bd3679a7e4ad26f812349aac5a17cb939edc5d6648"
+    },
+    "competition-purpose-cp291-worst-support.zip": {
+      "REGISTRATION-291.json": "5c38b7ff7057290c75b2d06fe76561c0e80f0245469c98047653eecd2b3c1a13",
+      "REPORT-291.json": "b505d98edfa847f0a49fa3f239138fa29603d705d056a309d86645142d2418b8",
+      "oracle291.py": "94a9ffe568d335ae6c037bc6a92a79e5c076d11ada8bed295a97d021cff02be4",
+      "solve291.py": "1ac523344f83aa46145b81df8e3bfdcad72bd7e0f5ff255b1923bc04670fda45"
+    }
+  },
+  "offset": -2,
+  "pairs": [
+    "odd_even",
+    "lower_upper",
+    "block_complement"
+  ],
+  "parent": "5386e0c5363c866ddcdc754fb5a5bc736ad37918",
+  "parents": [
+    "competition-purpose-cp286-activation-regret.zip",
+    "competition-purpose-cp291-worst-support.zip"
+  ],
+  "study": 292,
+  "text_sha256": "a3eddd952507a1664405be4cb01b7ecf0c86c41d5cae97502792611ea748814d"
+}

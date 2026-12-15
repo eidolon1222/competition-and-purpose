@@ -2876,5 +2876,16 @@
     "sha256": "ab1ef322856e84c5f1ee41399217aa291e9b9df6447d785892cec63c063dd210",
     "theorems": 8,
     "title": "worst-support"
+  },
+  {
+    "archive": "competition-purpose-cp292-sparse-audit.zip",
+    "bytes": 18143,
+    "lean_audit": "SparseAuditAudit",
+    "lean_source": "SparseAudit",
+    "prompt_member": "prompts/292-next-research-step.md",
+    "run": "292",
+    "sha256": "05aa7864cab5f7fb646eeec7353bd9bda7476d7f68275b550db0426c33ec6893",
+    "theorems": 8,
+    "title": "sparse-audit"
   }
 ]

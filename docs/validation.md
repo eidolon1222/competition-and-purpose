@@ -3119,3 +3119,16 @@ required jobs at the same limits, with no archive or checks removed.
 The existing job name covers the first portion. The combined guard
 requires both. The `latest-new-inc`, `latest-tail-new`, `latest-tail`,
 `latest`, `recent` and `late` CLI aggregates are retained.
+
+## CP292: sparse report audit certificates (15 December 2026)
+
+[Registration](../configs/sparse-audit.json) fixes the same paired
+score arrays, report support, five-report budgets, positive control
+and omitted-loss cap before the main replay. CP291 focused preflight
+passed. The two exact computations reconcile 638,400 ranks,
+3,192,000 grid decisions and 63,840 paired comparisons. Six audit
+arms per comparison preserve interval coverage in all 383,040 cases.
+Eight focused Python tests and eight audited Lean 4.19.0 declarations
+verify finite controls and conditional arithmetic separately.
+[Results](sparse-audit.md) and
+[archive](../studies/archives/competition-purpose-cp292-sparse-audit.zip).
