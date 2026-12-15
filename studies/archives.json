@@ -2799,5 +2799,16 @@
     "sha256": "dbed3ded5444a27ac327659163b5728eb060580a34876156755c03164ea120e5",
     "theorems": 7,
     "title": "mistaken-marks"
+  },
+  {
+    "archive": "competition-purpose-cp285-two-mark-repair.zip",
+    "bytes": 18246,
+    "lean_audit": "TwoMarkAudit",
+    "lean_source": "TwoMark",
+    "prompt_member": "prompts/285-next-research-step.md",
+    "run": "285",
+    "sha256": "9664cdd86a46cbcbf8be5cb01255c03181ebfe96abe7278eccde055b65861724",
+    "theorems": 8,
+    "title": "two-mark-repair"
   }
 ]

@@ -1,0 +1,32 @@
+{
+  "archive": "competition-purpose-cp284-mistaken-marks.zip",
+  "archive_sha256": "dbed3ded5444a27ac327659163b5728eb060580a34876156755c03164ea120e5",
+  "cases": 640,
+  "decision_cap": 2097152,
+  "fibers": 2128,
+  "labels": 24,
+  "members": {
+    "REGISTRATION-284.json": "985b5717fd8db1f1219743737331f5e8b3e297037a65288fd6a0e67400f61d3d",
+    "REGISTRATION-284.md": "f66c952eb5c609bc887ca8d2737b452d92464ba0a4a1558570f2821d5107bbba",
+    "REPORT-284.json": "cd7e1ece5603e4533960a6fae5e011f4ed4410be097d0e736a2ec2489ac56eaf",
+    "oracle284.py": "2235f6526f243a692bf2cec1cbfbf6121f1baaa5292aa860d1352437facd4ba9",
+    "solve284.py": "3711be5ba2a5c7e597fc74ad69b52a80ed8f469ac9e345b2b98a418bdaf5de9e"
+  },
+  "offsets": [
+    -2,
+    -1,
+    0,
+    1
+  ],
+  "parent": "e5a6449ed7a1d2e36a07b951232eed20d4bc5202",
+  "policies": [
+    "trust",
+    "worst_repair",
+    "numeric"
+  ],
+  "registered": "2026-12-15T06:17:52.700710+00:00",
+  "registration_sha256": "9c3c38fc743ece7aeff2ff489b9710c218ec5b457ae6618e1482f627e6bbabfb",
+  "rows": 8512,
+  "scopes": 30,
+  "study": 285
+}

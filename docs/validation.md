@@ -2995,3 +2995,14 @@ Eight focused Python and seven Lean 4.19.0 checks verify the finite result
 and generic bounds separately.
 [Results](mistaken-marks.md) and
 [archive](../studies/archives/competition-purpose-cp284-mistaken-marks.zip).
+
+## CP285: two-mark consistency and ranking (15 December 2026)
+
+[Registration](../configs/two-mark-repair.json) fixes the three
+selectors and the CP284 candidate rosters. Both activation rules choose
+the same plan in every 425,600 matched selections. The exact upstream
+report, all-pair repair oracle, and 1,276,800 decisions audit the finite
+result; eight focused Python tests and eight Lean 4.19.0 declarations
+separate finite checks and generic reasoning.
+[Results](two-mark-repair.md) and
+[archive](../studies/archives/competition-purpose-cp285-two-mark-repair.zip).

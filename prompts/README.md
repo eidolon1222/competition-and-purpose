@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test if a two-mark consistency check protects the tiebreak](284-next-research-step.md).
+**Latest:** [Compare worst activation levels with worst activation regrets](285-next-research-step.md).
+
+**Completed two-mark repairs:** [CP285: the consistency rule never changes the pick](../docs/two-mark-repair.md) executes [the CP284 continuation](284-next-research-step.md).
 
 **Completed mistaken-mark stress test:** [CP284: one priority error can raise worst regret](../docs/mistaken-marks.md) executes [the CP283 continuation](283-next-research-step.md).
 
