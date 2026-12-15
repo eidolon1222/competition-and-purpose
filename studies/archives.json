@@ -2832,5 +2832,16 @@
     "sha256": "24aaea89b4e096f659bfd679b6510540ddde9aead766f0e500ccf1d5fb5effb7",
     "theorems": 8,
     "title": "partial-floor"
+  },
+  {
+    "archive": "competition-purpose-cp288-weighted-floor.zip",
+    "bytes": 19390,
+    "lean_audit": "WeightFloorAudit",
+    "lean_source": "WeightFloor",
+    "prompt_member": "prompts/288-next-research-step.md",
+    "run": "288",
+    "sha256": "9243eae992c0a96e846d125a01015c8d2bd6b4ecf07fb4fd3e5d260dfdbc2dc5",
+    "theorems": 8,
+    "title": "weighted-floor"
   }
 ]

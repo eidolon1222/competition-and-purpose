@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test whether unequal activation weights create interior transitions](287-next-research-step.md).
+**Latest:** [Test whether half-weight effects survive relabeling](288-next-research-step.md).
+
+**Completed weighted subtraction:** [CP288: public mark weights and exact interior transitions](../docs/weighted-floor.md) executes [the CP287 continuation](287-next-research-step.md).
 
 **Completed partial subtraction:** [CP287: exact open-weight cell and endpoint comparisons](../docs/partial-floor.md) executes [the CP286 continuation](286-next-research-step.md).
 

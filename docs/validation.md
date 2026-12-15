@@ -3051,3 +3051,15 @@ verification removed. The prior newest check name remains on the
 first lane; the combined core guard also requires the new lane.
 The `latest-tail`, `latest`, `recent` and `late` CLI aggregates are
 preserved.
+
+## CP288: public mark weights (15 December 2026)
+
+[Registration](../configs/weighted-floor.json) fixes the three schedules,
+matched rosters, and common rational grid before computation. CP287
+preflight passed. The integer and independent Fraction evaluators
+agree on 638,400 ranks, 2,051,944 arrangement strata and 3,192,000
+common-grid selections, with no transition at the 68,372 strict
+interior crossing occurrences. Eight focused Python tests and eight
+audited Lean 4.19.0 checks verify finite controls and generic bounds
+respectively. [Results](weighted-floor.md) and
+[archive](../studies/archives/competition-purpose-cp288-weighted-floor.zip).
