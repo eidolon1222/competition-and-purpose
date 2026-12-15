@@ -2931,5 +2931,16 @@
     "sha256": "5aee0b1b9d5e43427e01f0f3f746558e4cb4728bc18736e07b581ba9828ad13a",
     "theorems": 8,
     "title": "sequential-disclosure"
+  },
+  {
+    "archive": "competition-purpose-cp297-feedback-isolation.zip",
+    "bytes": 17079,
+    "lean_audit": "FreezeAudit",
+    "lean_source": "Freeze",
+    "prompt_member": "prompts/297-next-research-step.md",
+    "run": "297",
+    "sha256": "23d3dedf10905bd39151a25cacb181008d9ce3a9100450eb8d9f78ad5450234d",
+    "theorems": 8,
+    "title": "feedback-isolation"
   }
 ]

@@ -1,0 +1,18 @@
+{
+  "budgets": [
+    1,
+    3,
+    5
+  ],
+  "oracle": 2880,
+  "pairs": 63840,
+  "parent": "c713b9f50c7e7c7b5a5a38aaf5ee7e869dd99994",
+  "parent_archive": "competition-purpose-cp296-sequential-disclosure.zip",
+  "parent_digest": "5aee0b1b9d5e43427e01f0f3f746558e4cb4728bc18736e07b581ba9828ad13a",
+  "per_contrast": 383040,
+  "run": 297,
+  "seconds": 300,
+  "stage0_scores": 2553600,
+  "text_digest": "386ee8037a0b6b4736646208d0cbfe4375614457ff8ac0e438f99647ebe98b59",
+  "tiers": 127680
+}

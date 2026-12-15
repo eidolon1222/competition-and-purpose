@@ -3204,3 +3204,17 @@ soundness and charging from finite policy comparisons. The
 workflow retains all existing archive lanes and limits.
 [Results](sequential-disclosure.md) and
 [archive](../studies/archives/competition-purpose-cp296-sequential-disclosure.zip).
+
+## CP297: freeze the same starting score (15 December 2026)
+
+[Registration](../configs/feedback-isolation.json) fixes the matched
+policies, two cap-information tiers, budgets and operation ceilings.
+CP296 exact Python and Lean preflight passed. The main replay completed
+in about 175 seconds, reproduced all CP296 result bytes and checked
+63,840 pairs. Independent literal selection and interval arithmetic
+checked 2,880 predetermined pair-tier inputs. Eight focused Python
+controls and eight Lean 4.19.0 declarations distinguish conditional
+first-draw parity, nonanticipation and counterexamples from the
+finite findings. Archive shard boundaries and limits are unchanged.
+[Results](feedback-isolation.md) and
+[archive](../studies/archives/competition-purpose-cp297-feedback-isolation.zip).

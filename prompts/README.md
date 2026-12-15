@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Isolate feedback from a better starting score](296-next-research-step.md).
+**Latest:** [Separate pool removal from revealed-loss feedback](297-next-research-step.md).
+
+**Completed feedback isolation:** [CP297: freeze the same starting score](../docs/feedback-isolation.md) executes [the CP296 continuation](296-next-research-step.md).
 
 **Completed sequential disclosure:** [CP296: choose reports that can change bounds](../docs/sequential-disclosure.md) executes [the CP295 continuation](295-next-research-step.md).
 
