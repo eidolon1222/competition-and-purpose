@@ -1,0 +1,98 @@
+# CP299: ask the two ranking rules about the same history
+
+An observed difference between two sequential policies can come from
+the rule used now, or from the fact that the policies have already
+bought different reports. CP299 removes the second difference at each
+comparison: both recommendations see the same acquired reports and
+can choose from exactly the same remaining set.
+
+## Fixed design
+
+Take the actual ordered prefixes of length 0, 2 and 4 from the
+frozen, pool-only and full policies in [CP298](pool-feedback.md).
+The five original reports are shared and are not counted in these
+prefix lengths. Within each paired case, cap tier and prefix length,
+evaluate identical tuples only once, then attribute that evaluation
+to each policy that supplied the history. Count identical purchased
+sets separately, since their order may differ. All reports present in
+one prefix are available to both arms, never a report unique to another
+history.
+
+Both arms score each remaining candidate with the same cap-drop and
+excess formula and ascending-index tie break. The held-floor arm
+retains the maxima of the original five reports for ranking; the
+updated-floor arm uses actual maxima from the five and the prefix.
+Both commit to one new shared report pair and pay one charge. Each
+certificate then uses the actual observed losses, regardless of which
+ranking rule selected the new report. A common starting interval or a
+different score vector does not imply a different recommendation.
+Winning-score equality here compares the four score components of the
+two chosen reports, excluding the index tie breaker.
+
+The report keeps the conditioned-cap screen and uniform-support
+control separate. The former still uses modeled information to build
+caps. The census is used to audit containment and missed peaks, not
+to supply outcomes to the selector.
+
+## Exact finite results
+
+All 63,840 pairs ran under both cap tiers, contributing 1,149,120
+policy-origin records across the three prefix depths and three
+supplier paths. The two ranking rules agreed on every recommendation
+and resulting interval across 383,072 distinct ordered prefixes.
+There were also 383,072 distinct purchased sets: no distinct ordered
+histories were merely permutations of one another in this roster. The
+conditional invariance to permutation is checked on synthetic inputs
+and by Lean, not inferred from that equality of counts.
+
+| Extra reports already bought | Screen prefixes | Support prefixes | Changed winner score vectors (screen / support) | Changed recommendations |
+|---|---:|---:|---:|---:|
+| 0 | 63,840 | 63,840 | 0 / 0 | 0 |
+| 2 | 63,840 | 63,840 | 32 / 32 | 0 |
+| 4 | 63,872 | 63,840 | 32 / 32 | 0 |
+
+All 128 comparisons with changed sampled maxima changed the winning
+score vector, not the winner. This counts prefix comparison events,
+not different pairs. At depth four, the screen tier has 32 extra
+distinct histories because its conditioned-basis frozen path sometimes
+bought a different set from the two reranking paths. The matched
+recommendations still tied on each of those histories. The full census
+has 624 negative, 460 positive and 62,756 zero effects, but neither
+ranking rule added a nonzero certification. At depth four, after the
+hypothetical fifth purchase both intervals remained unknown for 9,780
+screen histories and 10,272 support histories. These are counts of
+histories, not CP298's case counts.
+
+### Worked case
+
+For conditioned odd/even weight arm 4, key
+`[[0,"paired",2],16896,5962335,16,512,0,-2]`, the shared initial
+reports are 0, 12, 14, 18 and 20. Both arms are offered their next
+purchase after reports 1 and 2. The sampled maxima change from
+(9, 0) to (9, 1). The winning score vector moves from (0, 0, 9, 9)
+to (0, 0, 8, 8), but both choose report 3, giving [−8, 0] around
+the true zero. This is not a theorem that rankings always match. In
+a separate ten-report synthetic control, the held arm chooses 7 and
+returns [3, 7], while the updated arm chooses 8 and returns [7, 7].
+
+## Lean, model results, evidence
+
+Eight Lean 4.19 statements verify shared inputs, fresh equal charges,
+maxima on equal sets, and equal certificates under a common choice
+and common valuation. Three Lean examples exercise those premises.
+Lean does not prove that the two rules choose the same report when
+floors differ. That negative result is specific to the tested
+histories, caps and fixed tie-break; it is not a claim that feedback
+cannot matter. The literal oracle matched all 8,640 distinct prefixes
+in the fixed 2,880 case-tier sample. That sample did not include any
+of the 32 distinct extra histories; their equality results come from
+the exhaustive primary replay. The preregistered synthetic checks
+test both differing and identical choices, as well as permuting a
+prefix.
+
+The strongest limitation is still information: screen caps use
+modeled losses, and histories are generated by the three existing
+policies. The common-prefix contrast is one hypothetical additional
+choice, not a feasible policy path assembled by combining histories.
+There is no new empirical evidence, participant data, or claim about
+the economic prospects of any group.

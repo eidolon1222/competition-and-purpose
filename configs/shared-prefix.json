@@ -1,0 +1,20 @@
+{
+  "max_oracle": 20160,
+  "max_prefixes": 893760,
+  "max_scores_per_arm": 15576960,
+  "oracle_tiers": 2880,
+  "origin": 1149120,
+  "pairs": 63840,
+  "parent": "83e5ccda219453d5379464ff028537d0c3fa304d",
+  "parent_archive": "competition-purpose-cp298-pool-feedback.zip",
+  "parent_digest": "a69215ded5a3fb40ce7e36788159b2ce1033de2f99c484f7cec70a1e919fe476",
+  "prefixes": [
+    0,
+    2,
+    4
+  ],
+  "run": 299,
+  "seconds": 300,
+  "text_digest": "1e91ce3e4e650684ab6f28aa7c146fa020b4a35f4430fbf15e30952de3aace5b",
+  "tiers": 127680
+}

@@ -2953,5 +2953,16 @@
     "sha256": "a69215ded5a3fb40ce7e36788159b2ce1033de2f99c484f7cec70a1e919fe476",
     "theorems": 8,
     "title": "pool-feedback"
+  },
+  {
+    "archive": "competition-purpose-cp299-shared-prefix.zip",
+    "bytes": 20044,
+    "lean_audit": "SharedPrefixAudit",
+    "lean_source": "SharedPrefix",
+    "prompt_member": "prompts/299-next-research-step.md",
+    "run": "299",
+    "sha256": "3a1c1f128e2702746ad11b3792b703b14eba15ae8e0f74cdf64f112f2dd5216f",
+    "theorems": 8,
+    "title": "shared-prefix"
   }
 ]

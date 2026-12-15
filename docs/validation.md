@@ -3234,3 +3234,24 @@ three Lean examples document conditional claims. No archive shards,
 caps or workflow requirements were changed.
 [Results](pool-feedback.md) and
 [archive](../studies/archives/competition-purpose-cp298-pool-feedback.zip).
+
+## CP299: compare recommendations at shared prefixes (15 December 2026)
+
+[Registration](../configs/shared-prefix.json) fixes the prefix depths,
+initial information, cap tiers, protected operation ceilings and
+literal-sample rule. CP298 exact focused Python and Lean preflight
+passed. The main isolated replay took about 227 seconds (under 300),
+reproduced CP298 result bytes, and matched independent literal checks
+on 8,640 distinct prefixes in 2,880 case-tier inputs. Eight focused
+Python tests, four independent synthetic controls, eight Lean
+conditional declarations and three examples cover acquisition scope
+and input/charging invariants.
+
+CP298's final exact CP295–298 lane took 724.281 seconds locally.
+Appending CP299's approximately 227-second replay would exceed the
+810-second lane cap. Keep CP295–298 as a required head lane, and
+add a separate required CP299+ lane. Both keep the 810-second cap,
+and the combined job fails closed on either lane. The original
+`latest-observe` aggregate selector and all prior pins are retained.
+[Results](shared-prefix.md) and
+[archive](../studies/archives/competition-purpose-cp299-shared-prefix.zip).

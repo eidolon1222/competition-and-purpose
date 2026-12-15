@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare revealed-loss feedback at shared prefixes](298-next-research-step.md).
+**Latest:** [Stress-test the one-step ranking rule with reserved report caps](299-next-research-step.md).
+
+**Completed shared-prefix comparison:** [CP299: compare recommendations on the same history](../docs/shared-prefix.md) executes [the CP298 continuation](298-next-research-step.md).
 
 **Completed pool isolation:** [CP298: remove bought reports before rescoring](../docs/pool-feedback.md) executes [the CP297 continuation](297-next-research-step.md).
 
