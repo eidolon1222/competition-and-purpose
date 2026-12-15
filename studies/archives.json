@@ -2733,5 +2733,16 @@
     "sha256": "4fd375fe240cc5a41e1b443fbea26dc41c69eaa07e9a7d6c7f1e114a60149043",
     "theorems": 7,
     "title": "alternative-stock-swaps"
+  },
+  {
+    "archive": "competition-purpose-cp279-forced-removal-coverage.zip",
+    "bytes": 13084,
+    "lean_audit": "ExposedCoverAudit",
+    "lean_source": "ExposedCover",
+    "prompt_member": "prompts/279-next-research-step.md",
+    "run": "279",
+    "sha256": "9e991e94d4bd707287641c913df6f1f28b8d95f9854f78c2ae3fae22c06f7a10",
+    "theorems": 7,
+    "title": "forced-removal-coverage"
   }
 ]

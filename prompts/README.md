@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Audit coverage certificates and forced removals](278-next-research-step.md).
+**Latest:** [Separate forced demand waivers from capacity waivers](279-next-research-step.md).
+
+**Completed forced removals:** [CP279: most removals cannot be repaired with available additions](../docs/forced-removal-coverage.md) executes [the CP278 continuation](278-next-research-step.md).
 
 **Completed alternative swaps:** [CP278: higher capacity does not open a second permanent swap](../docs/alternative-stock-swaps.md) executes [the CP277 continuation](277-next-research-step.md).
 

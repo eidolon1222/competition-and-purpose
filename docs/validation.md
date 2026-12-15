@@ -2926,3 +2926,13 @@ and seven Lean 4.19.0 checks verify the finite replay and generic
 feasibility separately.
 [Results](alternative-stock-swaps.md) and
 [archive](../studies/archives/competition-purpose-cp278-alternative-stock-swaps.zip).
+
+## CP279: forced removal coverage (15 December 2026)
+
+[Registration](../configs/forced-removal-coverage.json) pins and fully
+replays CP278. Independent structural checks compare 9,336 removals;
+1,280 forced marked-label cases receive two cap checks. Eight focused
+Python and seven Lean 4.19.0 checks verify finite replay and generic
+coverage separately.
+[Results](forced-removal-coverage.md) and
+[archive](../studies/archives/competition-purpose-cp279-forced-removal-coverage.zip).

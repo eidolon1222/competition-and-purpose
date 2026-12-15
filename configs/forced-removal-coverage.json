@@ -1,0 +1,19 @@
+{
+  "archive": "competition-purpose-cp278-alternative-stock-swaps.zip",
+  "archive_sha256": "4fd375fe240cc5a41e1b443fbea26dc41c69eaa07e9a7d6c7f1e114a60149043",
+  "cases": 640,
+  "members": {
+    "REGISTRATION-278.json": "7e3fb26c2e86c4fba7961d8001e7be3c877caf7e1b2eee8839aa1c86b9f5a9bd",
+    "REGISTRATION-278.md": "ba2c4d91eb5cd07b3587deb88f9984e25540be50a97c60563fb0ccd0ba3f3948",
+    "REPORT-278.json": "8fbbddb9761b516915fa4373041ca9bc4c7d2f0b86b2550aa91d55ddb45b7d30",
+    "oracle278.py": "138a4f608e850f2c7e0d0458dda7fb6dc4cbd769db20e61c2f2d2954fd0487d5",
+    "solve278.py": "b69a2ad138b994f2157614129dcf04132bc5d54bdc35893d8e300615090243b4"
+  },
+  "pair_cap": 4194304,
+  "parent": "d54825e33421f4f511aada8f48220c1cdcdd4993",
+  "registered": "2026-12-15T00:57:43.410923+00:00",
+  "registration_sha256": "c55919db126734532ae8b79a730752bcd83f7586ecd3c216a6f5d782e0477550",
+  "scopes": 30,
+  "study": 279,
+  "subset_cap": 16777216
+}
