@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Separate pool removal from revealed-loss feedback](297-next-research-step.md).
+**Latest:** [Compare revealed-loss feedback at shared prefixes](298-next-research-step.md).
+
+**Completed pool isolation:** [CP298: remove bought reports before rescoring](../docs/pool-feedback.md) executes [the CP297 continuation](297-next-research-step.md).
 
 **Completed feedback isolation:** [CP297: freeze the same starting score](../docs/feedback-isolation.md) executes [the CP296 continuation](296-next-research-step.md).
 

@@ -3218,3 +3218,19 @@ first-draw parity, nonanticipation and counterexamples from the
 finite findings. Archive shard boundaries and limits are unchanged.
 [Results](feedback-isolation.md) and
 [archive](../studies/archives/competition-purpose-cp297-feedback-isolation.zip).
+
+## CP298: pool removal versus revealed-loss feedback (15 December 2026)
+
+[Registration](../configs/pool-feedback.json) locks policy inputs,
+equal budgets, matched cap tiers and exact operation ceilings before
+recording. CP297 exact Python and Lean preflight passed. The main
+isolated replay took about 198 seconds (under 300), reproduced the
+exact CP297 result and agreed with a literal scorer and interval
+corner evaluator on 2,880 predetermined case-tier inputs. Reconciled
+all 180 reported strata against CP297 for retained arms and combined
+contrasts. Eight focused Python tests and 600 separate deterministic
+oracle cases check the implementation; eight Lean declarations and
+three Lean examples document conditional claims. No archive shards,
+caps or workflow requirements were changed.
+[Results](pool-feedback.md) and
+[archive](../studies/archives/competition-purpose-cp298-pool-feedback.zip).

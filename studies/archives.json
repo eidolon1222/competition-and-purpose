@@ -2942,5 +2942,16 @@
     "sha256": "23d3dedf10905bd39151a25cacb181008d9ce3a9100450eb8d9f78ad5450234d",
     "theorems": 8,
     "title": "feedback-isolation"
+  },
+  {
+    "archive": "competition-purpose-cp298-pool-feedback.zip",
+    "bytes": 19998,
+    "lean_audit": "PoolFeedbackAudit",
+    "lean_source": "PoolFeedback",
+    "prompt_member": "prompts/298-next-research-step.md",
+    "run": "298",
+    "sha256": "a69215ded5a3fb40ce7e36788159b2ce1033de2f99c484f7cec70a1e919fe476",
+    "theorems": 8,
+    "title": "pool-feedback"
   }
 ]

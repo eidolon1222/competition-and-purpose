@@ -1,0 +1,19 @@
+{
+  "budgets": [
+    1,
+    3,
+    5
+  ],
+  "draws": 638400,
+  "oracle": 2880,
+  "pairs": 63840,
+  "parent": "17f06412e7585be430ed22847de0e93e9ce15730",
+  "parent_archive": "competition-purpose-cp297-feedback-isolation.zip",
+  "parent_digest": "23d3dedf10905bd39151a25cacb181008d9ce3a9100450eb8d9f78ad5450234d",
+  "per_contrast": 383040,
+  "run": 298,
+  "scores": 11491200,
+  "seconds": 300,
+  "text_digest": "bc8b19a342c91eb8bb38147cc8fb4e5f5a410f54a5df69503ef220ed36845042",
+  "tiers": 127680
+}
