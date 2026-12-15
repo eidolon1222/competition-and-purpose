@@ -2810,5 +2810,16 @@
     "sha256": "9664cdd86a46cbcbf8be5cb01255c03181ebfe96abe7278eccde055b65861724",
     "theorems": 8,
     "title": "two-mark-repair"
+  },
+  {
+    "archive": "competition-purpose-cp286-activation-regret.zip",
+    "bytes": 20360,
+    "lean_audit": "ActRegretAudit",
+    "lean_source": "ActRegret",
+    "prompt_member": "prompts/286-next-research-step.md",
+    "run": "286",
+    "sha256": "1669f3e52da9788bc15796f8128de5f313e5211e3df309d33ea0b4daa40fca7a",
+    "theorems": 8,
+    "title": "activation-regret"
   }
 ]

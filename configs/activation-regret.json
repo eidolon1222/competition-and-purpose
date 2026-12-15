@@ -1,0 +1,33 @@
+{
+  "archive": "competition-purpose-cp285-two-mark-repair.zip",
+  "archive_sha256": "9664cdd86a46cbcbf8be5cb01255c03181ebfe96abe7278eccde055b65861724",
+  "cases": 640,
+  "decision_cap": 2097152,
+  "fibers": 2128,
+  "labels": 24,
+  "members": {
+    "REGISTRATION-285.json": "ddb7c5e93471fa0d402ceb639e225780a762b1abe95fdfb1c05b96a0904f213a",
+    "REGISTRATION-285.md": "9c3c38fc743ece7aeff2ff489b9710c218ec5b457ae6618e1482f627e6bbabfb",
+    "REPORT-285.json": "363685dce39b989c479a1d767f788222043467f3676efd6553c0f1d9de07e2e4",
+    "oracle285.py": "227265492ee833d569d76aad3f6eb272c0035a432f5924c25729c8ce77156258",
+    "solve285.py": "3dfe0ab3b248970067b7032e72df4184f65fefcd164cad046a808bcf53a063c7"
+  },
+  "offsets": [
+    -2,
+    -1,
+    0,
+    1
+  ],
+  "parent": "3a7d246550a532ccc2a691fb8e8263b6cb88d7c6",
+  "policies": [
+    "trust",
+    "worst_level",
+    "worst_regret",
+    "numeric"
+  ],
+  "registered": "2026-12-15T07:18:17.366020+00:00",
+  "registration_sha256": "b0315c1eafedf617bd060550fad061589815cfef75ce4e0bd0865c3c0f5d9ada",
+  "rows": 8512,
+  "scopes": 30,
+  "study": 286
+}

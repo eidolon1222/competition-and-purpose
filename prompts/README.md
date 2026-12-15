@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare worst activation levels with worst activation regrets](285-next-research-step.md).
+**Latest:** [Trace exact thresholds in partial floor subtraction](286-next-research-step.md).
+
+**Completed activation-regret ranking:** [CP286: subtraction changes the minimizing sets and the tradeoff](../docs/activation-regret.md) executes [the CP285 continuation](285-next-research-step.md).
 
 **Completed two-mark repairs:** [CP285: the consistency rule never changes the pick](../docs/two-mark-repair.md) executes [the CP284 continuation](284-next-research-step.md).
 

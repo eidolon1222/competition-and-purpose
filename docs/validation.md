@@ -3006,3 +3006,14 @@ result; eight focused Python tests and eight Lean 4.19.0 declarations
 separate finite checks and generic reasoning.
 [Results](two-mark-repair.md) and
 [archive](../studies/archives/competition-purpose-cp285-two-mark-repair.zip).
+
+## CP286: worst activation regret (15 December 2026)
+
+[Registration](../configs/activation-regret.json) fixes level and regret
+rankings within exact CP285 rosters. Both ordered digest chains and the
+upstream report match. Literal oracle and independent receipts verify
+1,702,400 decisions, including full optimizer-set relations, and eight
+focused Python tests and eight Lean 4.19.0 declarations check the finite
+result and generic bounds separately.
+[Results](activation-regret.md) and
+[archive](../studies/archives/competition-purpose-cp286-activation-regret.zip).
