@@ -2964,3 +2964,13 @@ subset enumeration. Eight focused Python and seven Lean 4.19.0 checks
 verify finite replay and generic scope.
 [Results](cross-basis-regret.md) and
 [archive](../studies/archives/competition-purpose-cp282-cross-basis-regret.zip).
+
+### CP282 hosted replay split (15 December 2026)
+
+On the first CP282 push the combined CP166+ lane reached its 810-second
+command limit after completing CP281. The exact local replay passed.
+CI now independently requires CP166–270 and CP271 onward, without
+changing the archives, required tests, or per-job time limits. The
+`latest` and `recent` command-line aggregates remain available. The
+combined core job checks that both lanes (and the other three Python
+archive lanes) succeeded before running core tests.

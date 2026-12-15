@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   python:
-    needs: [python_archives, python_archives_late, python_archives_recent, python_archives_latest]
+    needs: [python_archives, python_archives_late, python_archives_recent, python_archives_latest, python_archives_latest_tail]
     # A failed or skipped archive replay must not become a skipped combined check.
     if: ${{ always() }}
     runs-on: ubuntu-latest
@@ -22,11 +22,13 @@ jobs:
           ARCHIVE_LATE_RESULT: ${{ needs.python_archives_late.result }}
           ARCHIVE_RECENT_RESULT: ${{ needs.python_archives_recent.result }}
           ARCHIVE_LATEST_RESULT: ${{ needs.python_archives_latest.result }}
+          ARCHIVE_LATEST_TAIL_RESULT: ${{ needs.python_archives_latest_tail.result }}
         run: |
           if [ "$ARCHIVE_EARLY_RESULT" != success ] || [ "$ARCHIVE_LATE_RESULT" != success ] ||
-             [ "$ARCHIVE_RECENT_RESULT" != success ] || [ "$ARCHIVE_LATEST_RESULT" != success ]; then
-            printf 'All archived Python replays must succeed (early: %s; late: %s; recent-head: %s; latest: %s).\n' \
-              "$ARCHIVE_EARLY_RESULT" "$ARCHIVE_LATE_RESULT" "$ARCHIVE_RECENT_RESULT" "$ARCHIVE_LATEST_RESULT" >&2
+             [ "$ARCHIVE_RECENT_RESULT" != success ] || [ "$ARCHIVE_LATEST_RESULT" != success ] ||
+             [ "$ARCHIVE_LATEST_TAIL_RESULT" != success ]; then
+            printf 'All archived Python replays must succeed (early: %s; late: %s; recent-head: %s; latest-head: %s; latest-tail: %s).\n' \
+              "$ARCHIVE_EARLY_RESULT" "$ARCHIVE_LATE_RESULT" "$ARCHIVE_RECENT_RESULT" "$ARCHIVE_LATEST_RESULT" "$ARCHIVE_LATEST_TAIL_RESULT" >&2
             exit 1
           fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -108,7 +110,7 @@ jobs:
 
   python_archives_latest:
     runs-on: ubuntu-latest
-    # CP166 onward; the registry appends all future studies here.
+    # Retain the established job name for integrations tracking this check.
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -117,8 +119,22 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.11'
-      - name: Reproduce CP166 and newer exact Python results
-        run: timeout 810s python studies/verify.py python --archive-shard latest
+      - name: Reproduce CP166 through CP270 exact Python results
+        run: timeout 810s python studies/verify.py python --archive-shard latest-head
+
+  python_archives_latest_tail:
+    runs-on: ubuntu-latest
+    # CP271 onward; future studies append to this lane.
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
+      - name: Reproduce CP271 and newer exact Python results
+        run: timeout 810s python studies/verify.py python --archive-shard latest-tail
 
   lean:
     runs-on: ubuntu-latest

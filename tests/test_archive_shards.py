@@ -17,16 +17,20 @@ WORKFLOW = (ROOT / ".github/workflows/research-checks.yml").read_text()
 LANES = (("python_archives", "early", "EARLY"),
          ("python_archives_late", "late", "LATE"),
          ("python_archives_recent", "recent-head", "RECENT"),
-         ("python_archives_latest", "latest", "LATEST"))
+         ("python_archives_latest", "latest-head", "LATEST"),
+         ("python_archives_latest_tail", "latest-tail", "LATEST_TAIL"))
 
 
 class ArchiveShardTests(unittest.TestCase):
     def test_real_registry_is_partitioned_exactly_once(self):
         registry = json.loads((SCRIPT.parent / "archives.json").read_bytes())
         by_group = VERIFY.archive_shards(registry)
-        self.assertEqual(tuple(by_group), ("early", "late", "recent-head", "latest", "recent"))
-        early, late, head, latest, recent = by_group.values()
-        self.assertEqual(early + late + head + latest, registry)
+        self.assertEqual(tuple(by_group), ("early", "late", "recent-head", "latest-head",
+                                           "latest-tail", "latest", "recent"))
+        early, late, head, latest_head, latest_tail, latest, recent = by_group.values()
+        self.assertEqual(early + late + head + latest_head + latest_tail, registry)
+        self.assertEqual(latest, latest_head + latest_tail)
+        self.assertEqual((latest_head[-1]["run"], latest_tail[0]["run"]), ("270", "271"))
         self.assertEqual(recent, head + latest)
         self.assertEqual([x["run"] for x in early], [f"{i:03d}" for i in range(9, 63)])
         self.assertEqual((len(late), late[0]["run"], late[-1]["run"]), (77, "063", "160"))
@@ -34,7 +38,7 @@ class ArchiveShardTests(unittest.TestCase):
         self.assertEqual([x["run"] for x in head], [f"{i:03d}" for i in range(161, 166)])
         self.assertEqual(latest[0]["run"], "166")
         self.assertEqual(latest[-1], registry[-1])
-        files = [{row["archive"] for row in shard} for shard in (early, late, head, latest)]
+        files = [{row["archive"] for row in shard} for shard in (early, late, head, latest_head, latest_tail)]
         for left, right in combinations(files, 2):
             self.assertFalse(left & right)
         self.assertEqual(set.union(*files), {p.name for p in (SCRIPT.parent / "archives").glob("*.zip")})
@@ -47,14 +51,16 @@ class ArchiveShardTests(unittest.TestCase):
                      ["009", "160", "062", "161", "165", "166"],
                      ["009", "062", "160", "165", "165", "166"],
                      ["009", "062", "165", "160", "166"],
-                     ["009", "062", "160", "166"]):
+                     ["009", "062", "160", "166"],
+                     ["009", "062", "160", "165", "270"],
+                     ["009", "062", "160", "165", "270", "270", "271"]):
             with self.subTest(runs=runs), self.assertRaises(ValueError):
                 VERIFY.archive_shards([{"run": n} for n in runs])
 
     def test_non_python_modes_never_accept_partial_coverage(self):
         for mode, group in (("manifest", "early"), ("manifest", "recent"), ("lean", "late"),
                             ("lean", "recent"), ("manifest", "latest"), ("lean", "recent-head"),
-                            ("python", "other")):
+                            ("manifest", "latest-head"), ("lean", "latest-tail"), ("python", "other")):
             with self.subTest(mode=mode, group=group):
                 result = subprocess.run([sys.executable, str(SCRIPT), mode, "--archive-shard", group],
                                         cwd=ROOT, capture_output=True, text=True, timeout=5)
