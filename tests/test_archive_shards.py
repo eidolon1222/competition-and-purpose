@@ -24,7 +24,8 @@ LANES = (("python_archives", "early", "EARLY"),
          ("python_archives_latest_inc", "latest-inc-head", "LATEST_INC"),
          ("python_archives_latest_current", "latest-current-head", "LATEST_CURRENT"),
          ("python_archives_latest_screen", "latest-screen-head", "LATEST_SCREEN"),
-         ("python_archives_latest_observe", "latest-observe-head", "LATEST_OBSERVE"),
+         ("python_archives_latest_observe", "latest-observe-early", "LATEST_OBSERVE"),
+         ("python_archives_latest_observe_tail", "latest-observe-tail", "LATEST_OBSERVE_TAIL"),
          ("python_archives_latest_prefix", "latest-prefix", "LATEST_PREFIX"))
 
 
@@ -33,11 +34,11 @@ class ArchiveShardTests(unittest.TestCase):
         registry = json.loads((SCRIPT.parent / "archives.json").read_bytes())
         by_group = VERIFY.archive_shards(registry)
         self.assertEqual(tuple(by_group), ("early", "late-head", "late-tail", "recent-head", "latest-head",
-                                           "latest-tail-head", "latest-new-head", "latest-inc-head", "latest-current-head", "latest-screen-head", "latest-observe-head", "latest-prefix", "latest-observe", "latest-screen", "latest-current",
+                                           "latest-tail-head", "latest-new-head", "latest-inc-head", "latest-current-head", "latest-screen-head", "latest-observe-early", "latest-observe-tail", "latest-observe-head", "latest-prefix", "latest-observe", "latest-screen", "latest-current",
                                            "latest-new-inc", "latest-tail-new",
                                            "latest-tail", "late", "latest", "recent"))
-        early, late_head, late_tail, head, latest_head, tail_head, new_head, inc_head, current_head, screen_head, observe_head, prefix, observe, screen, current, new_inc, tail_new, latest_tail, late, latest, recent = by_group.values()
-        self.assertEqual(early + late_head + late_tail + head + latest_head + tail_head + new_head + inc_head + current_head + screen_head + observe_head + prefix, registry)
+        early, late_head, late_tail, head, latest_head, tail_head, new_head, inc_head, current_head, screen_head, observe_early, observe_tail, observe_head, prefix, observe, screen, current, new_inc, tail_new, latest_tail, late, latest, recent = by_group.values()
+        self.assertEqual(early + late_head + late_tail + head + latest_head + tail_head + new_head + inc_head + current_head + screen_head + observe_early + observe_tail + prefix, registry)
         self.assertEqual(late, late_head + late_tail)
         self.assertEqual((late_head[-1]["run"], late_tail[0]["run"]), ("140", "141"))
         self.assertEqual(latest, latest_head + latest_tail)
@@ -47,6 +48,8 @@ class ArchiveShardTests(unittest.TestCase):
         self.assertEqual(current, current_head + screen)
         self.assertEqual(screen, screen_head + observe)
         self.assertEqual(observe, observe_head + prefix)
+        self.assertEqual(observe_head, observe_early + observe_tail)
+        self.assertEqual((observe_early[-1]["run"], observe_tail[0]["run"]), ("297", "298"))
         self.assertEqual((observe_head[-1]["run"], prefix[0]["run"]), ("298", "299"))
         self.assertEqual((screen_head[-1]["run"], observe[0]["run"]), ("294", "295"))
         self.assertEqual((current_head[-1]["run"], screen[0]["run"]), ("292", "293"))
@@ -61,7 +64,7 @@ class ArchiveShardTests(unittest.TestCase):
         self.assertEqual([x["run"] for x in head], [f"{i:03d}" for i in range(161, 166)])
         self.assertEqual(latest[0]["run"], "166")
         self.assertEqual(latest[-1], registry[-1])
-        files = [{row["archive"] for row in shard} for shard in (early, late_head, late_tail, head, latest_head, tail_head, new_head, inc_head, current_head, screen_head, observe_head, prefix)]
+        files = [{row["archive"] for row in shard} for shard in (early, late_head, late_tail, head, latest_head, tail_head, new_head, inc_head, current_head, screen_head, observe_early, observe_tail, prefix)]
         for left, right in combinations(files, 2):
             self.assertFalse(left & right)
         self.assertEqual(set.union(*files), {p.name for p in (SCRIPT.parent / "archives").glob("*.zip")})
@@ -81,7 +84,7 @@ class ArchiveShardTests(unittest.TestCase):
                             ("manifest", "latest-head"), ("lean", "latest-tail"), ("manifest", "latest-tail-head"),
                             ("lean", "latest-tail-new"), ("manifest", "latest-new-head"),
                             ("lean", "latest-new-inc"), ("manifest", "latest-inc-head"),
-                            ("lean", "latest-current-head"), ("manifest", "latest-screen"), ("lean", "latest-screen-head"), ("manifest", "latest-observe"), ("lean", "latest-observe-head"), ("manifest", "latest-prefix"), ("lean", "latest-current"), ("python", "other")):
+                            ("lean", "latest-current-head"), ("manifest", "latest-screen"), ("lean", "latest-screen-head"), ("manifest", "latest-observe"), ("lean", "latest-observe-head"), ("manifest", "latest-observe-early"), ("lean", "latest-observe-tail"), ("manifest", "latest-prefix"), ("lean", "latest-current"), ("python", "other")):
             with self.subTest(mode=mode, group=group):
                 result = subprocess.run([sys.executable, str(SCRIPT), mode, "--archive-shard", group],
                                         cwd=ROOT, capture_output=True, text=True, timeout=5)

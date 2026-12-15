@@ -3269,3 +3269,13 @@ three Lean examples document fixed-panel limitations. No workflows,
 historical pins, timeouts or shard selectors changed.
 [Results](cap-margin.md) and
 [archive](../studies/archives/competition-purpose-cp300-cap-margin.zip).
+
+### CP300 hosted replay lane follow-up
+
+The exact CP300 push passed its new CP299–300 replay and the Lean
+job. GitHub Actions run 49673108821 recorded exit 124 in the
+historical CP295–298 lane after CP295–297 replayed successfully; the
+combined job correctly failed closed. Split that historical job into
+CP295–297 and CP298, both required and both with the original 810-second
+limit. Preserve the old `latest-observe-head` and `latest-observe`
+aggregate commands. Study files, archive pins and caps are unchanged.
