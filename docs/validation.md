@@ -3017,3 +3017,15 @@ focused Python tests and eight Lean 4.19.0 declarations check the finite
 result and generic bounds separately.
 [Results](activation-regret.md) and
 [archive](../studies/archives/competition-purpose-cp286-activation-regret.zip).
+
+### CP286 historical Python lane split (15 December 2026)
+
+The first CP286 push completed the newest Python archive lane and Lean,
+but GitHub cancelled the historical CP063–160 lane at its 15-minute limit.
+CP160 had printed its result, but the job did not finish, and the combined
+gate correctly rejected it. The exact local historical replay passed.
+CI now independently requires CP063–140 and CP141–160 with the same
+time limits. The existing historical job name remains assigned to the
+first lane; the new lane is also required by the combined guard.
+The old `late`, `recent` and `latest` CLI aggregates are unchanged.
+No archived bytes, study results, or replay tests were removed.

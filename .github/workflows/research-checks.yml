@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   python:
-    needs: [python_archives, python_archives_late, python_archives_recent, python_archives_latest, python_archives_latest_tail]
+    needs: [python_archives, python_archives_late, python_archives_late_tail, python_archives_recent, python_archives_latest, python_archives_latest_tail]
     # A failed or skipped archive replay must not become a skipped combined check.
     if: ${{ always() }}
     runs-on: ubuntu-latest
@@ -20,15 +20,16 @@ jobs:
         env:
           ARCHIVE_EARLY_RESULT: ${{ needs.python_archives.result }}
           ARCHIVE_LATE_RESULT: ${{ needs.python_archives_late.result }}
+          ARCHIVE_LATE_TAIL_RESULT: ${{ needs.python_archives_late_tail.result }}
           ARCHIVE_RECENT_RESULT: ${{ needs.python_archives_recent.result }}
           ARCHIVE_LATEST_RESULT: ${{ needs.python_archives_latest.result }}
           ARCHIVE_LATEST_TAIL_RESULT: ${{ needs.python_archives_latest_tail.result }}
         run: |
           if [ "$ARCHIVE_EARLY_RESULT" != success ] || [ "$ARCHIVE_LATE_RESULT" != success ] ||
-             [ "$ARCHIVE_RECENT_RESULT" != success ] || [ "$ARCHIVE_LATEST_RESULT" != success ] ||
+             [ "$ARCHIVE_LATE_TAIL_RESULT" != success ] || [ "$ARCHIVE_RECENT_RESULT" != success ] || [ "$ARCHIVE_LATEST_RESULT" != success ] ||
              [ "$ARCHIVE_LATEST_TAIL_RESULT" != success ]; then
-            printf 'All archived Python replays must succeed (early: %s; late: %s; recent-head: %s; latest-head: %s; latest-tail: %s).\n' \
-              "$ARCHIVE_EARLY_RESULT" "$ARCHIVE_LATE_RESULT" "$ARCHIVE_RECENT_RESULT" "$ARCHIVE_LATEST_RESULT" "$ARCHIVE_LATEST_TAIL_RESULT" >&2
+            printf 'All archived Python replays must succeed (early: %s; late-head: %s; late-tail: %s; recent-head: %s; latest-head: %s; latest-tail: %s).\n' \
+              "$ARCHIVE_EARLY_RESULT" "$ARCHIVE_LATE_RESULT" "$ARCHIVE_LATE_TAIL_RESULT" "$ARCHIVE_RECENT_RESULT" "$ARCHIVE_LATEST_RESULT" "$ARCHIVE_LATEST_TAIL_RESULT" >&2
             exit 1
           fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -82,7 +83,7 @@ jobs:
 
   python_archives_late:
     runs-on: ubuntu-latest
-    # The historical remainder through CP160.
+    # CP063–CP140; retain the established check name.
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -92,7 +93,21 @@ jobs:
         with:
           python-version: '3.11'
       - name: Check published study archive integrity and reproduce exact Python results
-        run: python studies/verify.py python --archive-shard late
+        run: python studies/verify.py python --archive-shard late-head
+
+  python_archives_late_tail:
+    runs-on: ubuntu-latest
+    # CP141–CP160; independently required by the combined check.
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
+      - name: Check published study archive integrity and reproduce exact Python results
+        run: python studies/verify.py python --archive-shard late-tail
 
   python_archives_recent:
     runs-on: ubuntu-latest

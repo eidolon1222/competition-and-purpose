@@ -15,7 +15,8 @@ VERIFY = module_from_spec(SPEC)
 SPEC.loader.exec_module(VERIFY)
 WORKFLOW = (ROOT / ".github/workflows/research-checks.yml").read_text()
 LANES = (("python_archives", "early", "EARLY"),
-         ("python_archives_late", "late", "LATE"),
+         ("python_archives_late", "late-head", "LATE"),
+         ("python_archives_late_tail", "late-tail", "LATE_TAIL"),
          ("python_archives_recent", "recent-head", "RECENT"),
          ("python_archives_latest", "latest-head", "LATEST"),
          ("python_archives_latest_tail", "latest-tail", "LATEST_TAIL"))
@@ -25,10 +26,12 @@ class ArchiveShardTests(unittest.TestCase):
     def test_real_registry_is_partitioned_exactly_once(self):
         registry = json.loads((SCRIPT.parent / "archives.json").read_bytes())
         by_group = VERIFY.archive_shards(registry)
-        self.assertEqual(tuple(by_group), ("early", "late", "recent-head", "latest-head",
-                                           "latest-tail", "latest", "recent"))
-        early, late, head, latest_head, latest_tail, latest, recent = by_group.values()
-        self.assertEqual(early + late + head + latest_head + latest_tail, registry)
+        self.assertEqual(tuple(by_group), ("early", "late-head", "late-tail", "recent-head", "latest-head",
+                                           "latest-tail", "late", "latest", "recent"))
+        early, late_head, late_tail, head, latest_head, latest_tail, late, latest, recent = by_group.values()
+        self.assertEqual(early + late_head + late_tail + head + latest_head + latest_tail, registry)
+        self.assertEqual(late, late_head + late_tail)
+        self.assertEqual((late_head[-1]["run"], late_tail[0]["run"]), ("140", "141"))
         self.assertEqual(latest, latest_head + latest_tail)
         self.assertEqual((latest_head[-1]["run"], latest_tail[0]["run"]), ("270", "271"))
         self.assertEqual(recent, head + latest)
@@ -38,27 +41,22 @@ class ArchiveShardTests(unittest.TestCase):
         self.assertEqual([x["run"] for x in head], [f"{i:03d}" for i in range(161, 166)])
         self.assertEqual(latest[0]["run"], "166")
         self.assertEqual(latest[-1], registry[-1])
-        files = [{row["archive"] for row in shard} for shard in (early, late, head, latest_head, latest_tail)]
+        files = [{row["archive"] for row in shard} for shard in (early, late_head, late_tail, head, latest_head, latest_tail)]
         for left, right in combinations(files, 2):
             self.assertFalse(left & right)
         self.assertEqual(set.union(*files), {p.name for p in (SCRIPT.parent / "archives").glob("*.zip")})
 
     def test_bad_boundary_fails_closed(self):
-        for runs in ([], ["009", "063"], ["062", "063", "160", "161", "165", "166"],
-                     ["009", "062", "160", "165"], ["009", "062", "063", "161", "165", "166"],
-                     ["009", "062", "062", "160", "161", "165", "166"],
-                     ["009", "062", "160", "160", "161", "165", "166"],
-                     ["009", "160", "062", "161", "165", "166"],
-                     ["009", "062", "160", "165", "165", "166"],
-                     ["009", "062", "165", "160", "166"],
-                     ["009", "062", "160", "166"],
-                     ["009", "062", "160", "165", "270"],
-                     ["009", "062", "160", "165", "270", "270", "271"]):
+        valid = ["009", "062", "063", "140", "141", "160", "161", "165", "166", "270", "271"]
+        boundaries = (1, 3, 5, 7, 9)
+        for runs in ([], *([*valid[:i], *valid[i+1:]] for i in boundaries),
+                     *([*valid[:i], valid[i], *valid[i:]] for i in boundaries),
+                     [*valid[:3], "160", "141", "140", *valid[6:]], valid[:-1]):
             with self.subTest(runs=runs), self.assertRaises(ValueError):
                 VERIFY.archive_shards([{"run": n} for n in runs])
 
     def test_non_python_modes_never_accept_partial_coverage(self):
-        for mode, group in (("manifest", "early"), ("manifest", "recent"), ("lean", "late"),
+        for mode, group in (("manifest", "early"), ("manifest", "recent"), ("lean", "late"), ("lean", "late-head"), ("manifest", "late-tail"),
                             ("lean", "recent"), ("manifest", "latest"), ("lean", "recent-head"),
                             ("manifest", "latest-head"), ("lean", "latest-tail"), ("python", "other")):
             with self.subTest(mode=mode, group=group):
