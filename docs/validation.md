@@ -3132,3 +3132,25 @@ Eight focused Python tests and eight audited Lean 4.19.0 declarations
 verify finite controls and conditional arithmetic separately.
 [Results](sparse-audit.md) and
 [archive](../studies/archives/competition-purpose-cp292-sparse-audit.zip).
+
+## CP293: report-specific plan screens (15 December 2026)
+
+[Registration](../configs/plan-screen.json) fixes the information,
+repair subsets, budget and stop ceiling. CP292 focused preflight
+passed. The initial Fraction-heavy oracle timed out without emitting
+a report; equivalent cross-products of separately computed literal
+gross cells passed within the original time limit. Every inherited
+optimizer survived; all three interval arms agree casewise with the
+unmodified CP292 audit. Eight focused Python tests and eight audited
+Lean 4.19.0 declarations verify controls and conditionals separately.
+[Results](plan-screen.md) and
+[archive](../studies/archives/competition-purpose-cp293-plan-screen.zip).
+
+### CP293 preventive split of the newest Python lane
+
+The CP292 exact aggregate lane took 573.9 seconds locally; the
+CP293 stand-alone replay takes about 220 seconds before contention.
+That leaves less than 16 seconds under the 810-second limit.
+Keep the existing job for CP290–292 and require a separate CP293+
+job with the same cap. Preserve the `latest-current` and earlier
+aggregate CLI selectors, all archive pins and the combined guard.

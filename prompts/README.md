@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Screen eligible plans for tighter sparse audits](292-next-research-step.md).
+**Latest:** [Screen the plans that can still pin an audit cap](293-next-research-step.md).
+
+**Completed report-specific plan screen:** [CP293: screen outcomes and audit bounds](../docs/plan-screen.md) executes [the CP292 continuation](292-next-research-step.md).
 
 **Completed sparse report audits:** [CP292: what five reports can certify](../docs/sparse-audit.md) executes [the CP291 continuation](291-next-research-step.md).
 

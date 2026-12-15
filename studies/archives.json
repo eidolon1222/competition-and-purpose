@@ -2887,5 +2887,16 @@
     "sha256": "05aa7864cab5f7fb646eeec7353bd9bda7476d7f68275b550db0426c33ec6893",
     "theorems": 8,
     "title": "sparse-audit"
+  },
+  {
+    "archive": "competition-purpose-cp293-plan-screen.zip",
+    "bytes": 17219,
+    "lean_audit": "PlanScreenAudit",
+    "lean_source": "PlanScreen",
+    "prompt_member": "prompts/293-next-research-step.md",
+    "run": "293",
+    "sha256": "b6130944f58a4d6c096721c4c375b16e01235b6a98152c1d413018c63d1c6b82",
+    "theorems": 8,
+    "title": "plan-screen"
   }
 ]
