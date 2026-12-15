@@ -1,0 +1,61 @@
+{
+  "caps": {
+    "grid": 3192000,
+    "lines": 64,
+    "plans": 64,
+    "rank_strata": 3192000,
+    "ranks": 638400,
+    "repairs": 24,
+    "seconds": 240,
+    "strata": 2048
+  },
+  "digests": [
+    "1669f3e52da9788bc15796f8128de5f313e5211e3df309d33ea0b4daa40fca7a",
+    "9243eae992c0a96e846d125a01015c8d2bd6b4ecf07fb4fd3e5d260dfdbc2dc5"
+  ],
+  "grid": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "members": {
+    "REGISTRATION-286.json": "6847a8ee246326decf73c6f8e5cc20b99bf111aafebea078d8db3c8192089836",
+    "REGISTRATION-286.md": "b0315c1eafedf617bd060550fad061589815cfef75ce4e0bd0865c3c0f5d9ada",
+    "REPORT-286.json": "911c6273c586955117d0bfe85acfc27a251516329df095925513f408080d3687",
+    "oracle286.py": "2890a1b9cc2064ae45eb4b1472ff4818a022a8a65b6d3181b4ca165810a19e9d",
+    "solve286.py": "b55ebe4173404486ab5808bd3679a7e4ad26f812349aac5a17cb939edc5d6648"
+  },
+  "offset": -2,
+  "parent": "672d8f92466e4bab9edf9711ab7473051009f933",
+  "parents": [
+    "competition-purpose-cp286-activation-regret.zip",
+    "competition-purpose-cp288-weighted-floor.zip"
+  ],
+  "study": 289,
+  "text_sha256": "108326074f09b5ab19322e80338300385f82b34da2f3e3c695f1aae19b9d9221",
+  "weights": [
+    "unit",
+    "double",
+    "odd",
+    "even",
+    "lower",
+    "upper"
+  ]
+}

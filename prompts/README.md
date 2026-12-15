@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test whether half-weight effects survive relabeling](288-next-research-step.md).
+**Latest:** [Compare case-level gains across complementary weights](289-next-research-step.md).
+
+**Completed label assignment:** [CP289: equal weight counts are not interchangeable](../docs/label-weight.md) executes [the CP288 continuation](288-next-research-step.md).
 
 **Completed weighted subtraction:** [CP288: public mark weights and exact interior transitions](../docs/weighted-floor.md) executes [the CP287 continuation](287-next-research-step.md).
 

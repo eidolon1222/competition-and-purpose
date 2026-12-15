@@ -2843,5 +2843,16 @@
     "sha256": "9243eae992c0a96e846d125a01015c8d2bd6b4ecf07fb4fd3e5d260dfdbc2dc5",
     "theorems": 8,
     "title": "weighted-floor"
+  },
+  {
+    "archive": "competition-purpose-cp289-label-weight.zip",
+    "bytes": 20162,
+    "lean_audit": "LabelWeightAudit",
+    "lean_source": "LabelWeight",
+    "prompt_member": "prompts/289-next-research-step.md",
+    "run": "289",
+    "sha256": "57b1ca85ec6d25ab14d1f710137a477d2cd9e83af8b24ed674fa035566620ec2",
+    "theorems": 8,
+    "title": "label-weight"
   }
 ]

@@ -3063,3 +3063,25 @@ interior crossing occurrences. Eight focused Python tests and eight
 audited Lean 4.19.0 checks verify finite controls and generic bounds
 respectively. [Results](weighted-floor.md) and
 [archive](../studies/archives/competition-purpose-cp288-weighted-floor.zip).
+
+### CP289 preventive split of the newest Python lane
+
+CP288's verified hosted newest Python step took 745 seconds of its
+810-second replay limit (job 152457628077, exact CP288 push). CP289
+adds another full replay. CI now runs CP283–286 and CP287 onward
+as separate required jobs at the same limits, with no archive or
+verification removed. The existing job name covers the first portion.
+The combined guard requires both. The `latest-tail-new`,
+`latest-tail`, `latest`, `recent` and `late` CLI aggregates remain.
+
+## CP289: same histogram, reassigned labels (15 December 2026)
+
+[Registration](../configs/label-weight.json) fixes matched −2 rosters,
+equal weight histograms, transport control and common weight grid.
+CP288 focused preflight passed. The integer and independent Fraction
+rankers agree on 638,400 ranks, 1,990,928 exact strata and 3,192,000
+grid decisions. All 37,864 half crossings are inactive. Forty-eight
+transport cases replay and all 240 transported picks agree. Eight
+focused Python tests and eight audited Lean 4.19.0 declarations are
+separate from the finite results. [Results](label-weight.md) and
+[archive](../studies/archives/competition-purpose-cp289-label-weight.zip).
