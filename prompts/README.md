@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test a single common sparse placement library](303-next-research-step.md).
+**Latest:** [Test transfer across structural groups](304-next-research-step.md).
+
+**Completed sparse library:** [CP304: fit one common library per budget](../docs/sparse-library.md) executes [the CP303 continuation](303-next-research-step.md).
 
 **Completed placement covers:** [CP303: compare fixed subsets and hindsight minima](../docs/placement-cover.md) executes [the CP302 continuation](302-next-research-step.md).
 

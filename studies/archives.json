@@ -3008,5 +3008,16 @@
     "sha256": "8469469b876ae408d864445a8b17b0f86d3c8f38979b3c6481496f0766bec329",
     "theorems": 8,
     "title": "placement-cover"
+  },
+  {
+    "archive": "competition-purpose-cp304-sparse-library.zip",
+    "bytes": 18350,
+    "lean_audit": "LibraryAudit",
+    "lean_source": "Library",
+    "prompt_member": "prompts/304-next-research-step.md",
+    "run": "304",
+    "sha256": "a9d17ee84b42d5af863672204f6625f281e12c196d333769bfba30161ef24c1d",
+    "theorems": 8,
+    "title": "sparse-library"
   }
 ]

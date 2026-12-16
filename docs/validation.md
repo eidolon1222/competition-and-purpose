@@ -3355,3 +3355,19 @@ examples passed. All workflow jobs, previous pins and caps are
 unchanged.
 [Results](placement-cover.md) and
 [archive](../studies/archives/competition-purpose-cp303-placement-cover.zip).
+
+## CP304: a shared sparse library on held-out case keys (16 December 2026)
+
+[Registration](../configs/sparse-library.json) freezes the case split,
+positions, objective and comparisons. Exact focused CP303 Python and
+Lean preflight passed. The first main replay completed in 177.015
+seconds with the unchanged CP303 report and independently reconstructed
+training scores for all 957 candidate libraries. The inherited audit
+has zero held-out histories; no held-out hindsight result is reported.
+Eight focused Python tests and independent fixture checks include a
+post-result literal reconstruction of all seven recorded held-out
+witnesses. Eight Lean declarations and three additional examples
+passed with warnings treated as errors. Existing archive pins, CI
+shards and limits are unchanged.
+[Results](sparse-library.md) and
+[archive](../studies/archives/competition-purpose-cp304-sparse-library.zip).
