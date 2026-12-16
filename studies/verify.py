@@ -2482,6 +2482,63 @@ def unpack(item, dst):
 
 
 
+EXTENSION_TAIL = ("307", "308", "309")
+EXTENSION_FILES = {
+    "307": ("one-offset-repair", "test_extension307.py"),
+    "308": ("two-offset-repair", "test_pair308.py"),
+    "309": ("priced-offset-repair", "test_price309.py"),
+}
+
+
+def extension_member_tests(n, dst, env):
+    slug, focus = EXTENSION_FILES[n]
+    doc = f"docs/{slug}.md"
+    require((dst/doc).read_bytes() == (ROOT/doc).read_bytes(), f"CP{n} result document drift")
+    require((dst/f"REGISTRATION-{n}.json").read_bytes() ==
+            (ROOT/f"configs/{slug}.json").read_bytes(), f"CP{n} registration drift")
+    run([PY, f"test_oracle{n}.py"], dst, env)
+    run([PY, focus], dst, env)
+    tests = run([PY, "-m", "unittest", "-v"], dst, env)
+    count = re.search(rb"Ran [0-9]+ tests?", tests)
+    require(count is not None, f"CP{n} missing test census")
+    return count[0].decode()
+
+
+def extension_replay(n, dst, env):
+    replay = run([PY, f"solve{n}.py", str(ROOT)], dst, env, timeout=300)
+    require(replay == (dst/f"REPORT-{n}.json").read_bytes(), f"CP{n} extension observations drift")
+
+
+def extension_chain(work, selected):
+    """CP309 completely replays and byte-compares CP308, which does so for CP307.
+
+    Keep each archive's pin, extraction, independent and focused tests.
+    A single timeout bounds the entire nested computation; no success is
+    printed before the root solver (including both ancestor checks) passes.
+    """
+    require(tuple(item["run"] for item in selected) == EXTENSION_TAIL,
+            "Unexpected nested extension archive roster")
+    env = os.environ | {"PYTHONPATH": str(ROOT)}
+    roots = {}
+    counts = {}
+    for item in selected:
+        n = item["run"]
+        dst = work / n
+        dst.mkdir()
+        unpack(item, dst)
+        roots[n] = dst
+        counts[n] = extension_member_tests(n, dst, env)
+    for lower, upper in (("307", "308"), ("308", "309")):
+        old = selected[EXTENSION_TAIL.index(lower)]
+        receipt = json.loads((roots[upper]/f"REGISTRATION-{upper}.json").read_bytes())
+        require(receipt["parent_digest"] == old["sha256"] and
+                receipt["parent_report"] == sha((roots[lower]/f"REPORT-{lower}.json").read_bytes()),
+                f"CP{upper} nested extension no longer binds CP{lower}")
+    extension_replay("309", roots["309"], env)
+    for n in EXTENSION_TAIL:
+        print(f"CP{n}: {counts[n]}, independent replay passed", flush=True)
+
+
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
     if n == "311":
@@ -2506,33 +2563,11 @@ def python_checks(n, dst):
         require(replay == (dst/"REPORT-310.json").read_bytes(), "CP310 protected-offset-repair observations drift")
         print(f"CP310: {re.search(rb'Ran [0-9]+ tests?', test_run)[0].decode()}, independent replay passed", flush=True)
         return
-    elif n == "309":
-        name = "docs/priced-offset-repair.md"
-        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP309 result document drift")
-        require((dst/"REGISTRATION-309.json").read_bytes() ==
-                (ROOT/"configs/priced-offset-repair.json").read_bytes(), "CP309 registration drift")
-        run([PY, "test_oracle309.py"], dst, env)
-        run([PY, "test_price309.py"], dst, env)
-        replay = run([PY, "solve309.py", str(ROOT)], dst, env, timeout=300)
-        require(replay == (dst/"REPORT-309.json").read_bytes(), "CP309 priced-offset-repair observations drift")
-    elif n == "308":
-        name = "docs/two-offset-repair.md"
-        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP308 result document drift")
-        require((dst/"REGISTRATION-308.json").read_bytes() ==
-                (ROOT/"configs/two-offset-repair.json").read_bytes(), "CP308 registration drift")
-        run([PY, "test_oracle308.py"], dst, env)
-        run([PY, "test_pair308.py"], dst, env)
-        replay = run([PY, "solve308.py", str(ROOT)], dst, env, timeout=300)
-        require(replay == (dst/"REPORT-308.json").read_bytes(), "CP308 two-offset-repair observations drift")
-    elif n == "307":
-        name = "docs/one-offset-repair.md"
-        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP307 result document drift")
-        require((dst/"REGISTRATION-307.json").read_bytes() ==
-                (ROOT/"configs/one-offset-repair.json").read_bytes(), "CP307 registration drift")
-        run([PY, "test_oracle307.py"], dst, env)
-        run([PY, "test_extension307.py"], dst, env)
-        replay = run([PY, "solve307.py", str(ROOT)], dst, env, timeout=300)
-        require(replay == (dst/"REPORT-307.json").read_bytes(), "CP307 one-offset-repair observations drift")
+    elif n in EXTENSION_FILES:
+        count = extension_member_tests(n, dst, env)
+        extension_replay(n, dst, env)
+        print(f"CP{n}: {count}, independent replay passed", flush=True)
+        return
     elif n == "306":
         name = "docs/budget-misses.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP306 result document drift")
@@ -4872,6 +4907,10 @@ def main():
         lean_env = os.environ | {"ELAN_TOOLCHAIN": LEAN_TOOLCHAIN.read_text().strip()}
         require(b"version 4.19.0," in run(["lean", "--version"], ROOT, lean_env), "Lean 4.19.0 required")
     with tempfile.TemporaryDirectory() as work:
+        if mode == "python" and args.archive_shard == "latest-extension-head":
+            extension_chain(Path(work), selected)
+            print(f"All {len(selected)} exact archive pins and registered {mode} checks passed.")
+            return
         for item in selected:
             n = item["run"]
             dst = Path(work) / n

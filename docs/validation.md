@@ -3500,3 +3500,28 @@ under the 810-second cap. Use the existing required CP310+ lane
 without changing any shard, required job or limit.
 [Results](offset-loss-allowance.md) and
 [archive](../studies/archives/competition-purpose-cp311-offset-loss-allowance.zip).
+
+### CP311 branch: reuse the verified CP307–309 replay ancestry
+
+The CP311 archive replay passed in
+[the first hosted attempt](https://github.com/eidolon1222/competition-and-purpose/actions/runs/49874715824/job/153694099866).
+The historical extension lane timed out twice in the unchanged
+standalone CP308 solver
+([first attempt](https://github.com/eidolon1222/competition-and-purpose/actions/runs/49874715824/job/153694099165),
+[failed-jobs retry](https://github.com/eidolon1222/competition-and-purpose/actions/runs/49874715824/job/153702627872)).
+The dependent gate correctly blocked the combined job. Instrumented
+local execution reproduced CP308's exact report at 321.096 seconds;
+most sampled work was in earlier inherited scans and observers.
+
+The same required `latest-extension-head` lane now runs the
+unmodified CP309 solver once. CP309 re-executes CP308 and checks its
+exact report, and CP308 re-executes and checks CP307. The verifier
+checks all three archive and member hashes, prompts, registrations,
+result documents, and test suites separately; it checks the two
+nested archive/report links before replay and emits all three success
+receipts only after the full computation passes. Tests reject
+missing members, mismatched ancestor reports and a timed-out chain.
+The 300-second solver and 810-second lane ceilings, standalone and
+aggregate interfaces, archive bytes, Lean checks, and required job
+topology do not change. This repairs replay scheduling, not the
+historic synthetic results.

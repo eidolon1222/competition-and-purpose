@@ -1,12 +1,16 @@
 """The bounded archive lanes must cover, not replace, the original replay."""
+from contextlib import redirect_stdout
 from importlib.util import module_from_spec, spec_from_file_location
+import io
 from itertools import combinations
 import json
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
 import textwrap
 import unittest
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "studies" / "verify.py"
@@ -83,6 +87,50 @@ class ArchiveShardTests(unittest.TestCase):
         for left, right in combinations(files, 2):
             self.assertFalse(left & right)
         self.assertEqual(set.union(*files), {p.name for p in (SCRIPT.parent / "archives").glob("*.zip")})
+
+    def test_extension_chain_requires_every_exact_member_before_success(self):
+        registry = json.loads((SCRIPT.parent / "archives.json").read_bytes())
+        lane = VERIFY.archive_shards(registry)["latest-extension-head"]
+        calls = []
+        def check(n, dst, env):
+            self.assertTrue((dst / f"REPORT-{n}.json").is_file())
+            calls.append(("tests", n))
+            return "Ran 1 test"
+        def replay(n, dst, env):
+            calls.append(("replay", n))
+            self.assertTrue((dst / f"solve{n}.py").is_file())
+        with tempfile.TemporaryDirectory() as work, mock.patch.object(
+            VERIFY, "extension_member_tests", side_effect=check
+        ), mock.patch.object(VERIFY, "extension_replay", side_effect=replay), redirect_stdout(io.StringIO()) as out:
+            VERIFY.extension_chain(Path(work), lane)
+        self.assertEqual(calls, [("tests", "307"), ("tests", "308"), ("tests", "309"), ("replay", "309")])
+        self.assertEqual(out.getvalue().splitlines(), [
+            f"CP{n}: Ran 1 test, independent replay passed" for n in ("307", "308", "309")])
+
+    def test_extension_chain_does_not_certify_an_incomplete_or_failed_chain(self):
+        registry = json.loads((SCRIPT.parent / "archives.json").read_bytes())
+        lane = VERIFY.archive_shards(registry)["latest-extension-head"]
+        with tempfile.TemporaryDirectory() as work, self.assertRaisesRegex(ValueError, "roster"):
+            VERIFY.extension_chain(Path(work), lane[1:])
+        unpack = VERIFY.unpack
+        def drift(item, dst):
+            unpack(item, dst)
+            if item["run"] == "307":
+                (dst / "REPORT-307.json").write_text("wrong ancestor bytes")
+        with tempfile.TemporaryDirectory() as work, mock.patch.object(
+            VERIFY, "unpack", side_effect=drift
+        ), mock.patch.object(VERIFY, "extension_member_tests", return_value="Ran 1 test"), mock.patch.object(
+            VERIFY, "extension_replay"
+        ) as replay, redirect_stdout(io.StringIO()) as out, self.assertRaisesRegex(ValueError, "no longer binds"):
+            VERIFY.extension_chain(Path(work), lane)
+        replay.assert_not_called()
+        self.assertEqual(out.getvalue(), "")
+        with tempfile.TemporaryDirectory() as work, mock.patch.object(
+            VERIFY, "extension_member_tests", return_value="Ran 1 test"
+        ), mock.patch.object(VERIFY, "extension_replay", side_effect=TimeoutError), redirect_stdout(
+            io.StringIO()) as out, self.assertRaises(TimeoutError):
+            VERIFY.extension_chain(Path(work), lane)
+        self.assertEqual(out.getvalue(), "")
 
     def test_bad_boundary_fails_closed(self):
         valid = ["009", "062", "063", "140", "141", "160", "161", "165", "166", "270", "271", "282", "283", "286", "287", "289", "290", "292", "293", "294", "295", "297", "298", "300", "301", "304", "305", "306", "307", "309", "310"]
