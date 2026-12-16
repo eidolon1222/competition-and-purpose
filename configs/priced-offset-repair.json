@@ -1,0 +1,91 @@
+{
+  "audit_max": 384,
+  "bases": {
+    "paired": [
+      0,
+      15,
+      18,
+      24
+    ],
+    "separate": [
+      12,
+      15,
+      18,
+      21
+    ]
+  },
+  "caps": [
+    2,
+    3
+  ],
+  "case_max": 128,
+  "cell_salt": "CP309/cell/v1\u0000",
+  "cells": [
+    [
+      "screen",
+      0
+    ],
+    [
+      "screen",
+      2
+    ],
+    [
+      "support",
+      2
+    ],
+    [
+      "support",
+      4
+    ]
+  ],
+  "compressed_max": 100000,
+  "diagnostic_max": 8,
+  "diagnostic_per_mode_price": 2,
+  "fifths": {
+    "paired": 6,
+    "separate": 6
+  },
+  "key_salt": "CP309/key/v1\u0000",
+  "keys_per_stratum": 4,
+  "midpoint": 12,
+  "modes": [
+    "paired",
+    "separate"
+  ],
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "pair_checks_max": 8232,
+  "parent": "0c05218969311ecfda2df02b32ded78a9792b477",
+  "parent_digest": "df2a1f38625080e59c283b0cae20a563764b0c9d5db901ef85fdedfb1cbaf234",
+  "parent_report": "8da7ad873e0a0b0e602914e7e58d4c84af5e8372af08ac7122b28081c505dae3",
+  "price_checks_max": 49392,
+  "prices": {
+    "surcharge6": 6,
+    "surcharge9": 9,
+    "uniform": null
+  },
+  "reference": [
+    6,
+    9
+  ],
+  "run": 309,
+  "selector_max": 46084,
+  "selectors": [
+    "held",
+    "updated"
+  ],
+  "text_digest": "d37d18e37dcdc1e0e73d4ec342a649cdd916b58644f4a31cc60e367c9de00f2a",
+  "timeout": 300,
+  "unpacked_max": 1200000
+}

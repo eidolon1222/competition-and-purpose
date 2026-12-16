@@ -3063,5 +3063,16 @@
     "sha256": "df2a1f38625080e59c283b0cae20a563764b0c9d5db901ef85fdedfb1cbaf234",
     "theorems": 8,
     "title": "two-offset-repair"
+  },
+  {
+    "archive": "competition-purpose-cp309-priced-offset-repair.zip",
+    "bytes": 23857,
+    "lean_audit": "PriceAudit",
+    "lean_source": "Price",
+    "prompt_member": "prompts/309-next-research-step.md",
+    "run": "309",
+    "sha256": "b055191b045910d08386d994691d0a42f706497a9a0e9b670e260698079e089f",
+    "theorems": 8,
+    "title": "priced-offset-repair"
   }
 ]

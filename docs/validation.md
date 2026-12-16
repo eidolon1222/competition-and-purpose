@@ -3446,3 +3446,21 @@ room under the observed runner variation. All previous jobs and selectors
 are retained unchanged.
 [Results](two-offset-repair.md) and
 [archive](../studies/archives/competition-purpose-cp308-two-offset-repair.zip).
+
+## CP309: price two fixed-base measurements (16 December 2026)
+
+[Registration](../configs/priced-offset-repair.json) freezes the two
+held modes, three cost functions, two caps, policy constraints and
+independent audit before the observations. Exact CP308 focused Python
+and Lean preflight passed. The first replay took 260.340 seconds. The
+audited representation-only follow-up took 240.829 seconds and matched
+the entire original report except for the new counters. Both reproduced
+CP308's exact report. The focused run checked all 42 training scores,
+8,232 independently implemented pair views, 49,392 price gates, ten
+focused Python checks, independent controls, eight Lean declarations and
+three examples. Exact CP308 extension took 375 seconds hosted and
+450.486 seconds locally. Adding measured CP309 runtime to that local
+predecessor leaves more than 99 seconds under the 810-second cap, so
+required jobs, aggregate selectors and limits remain unchanged.
+[Results](priced-offset-repair.md) and
+[archive](../studies/archives/competition-purpose-cp309-priced-offset-repair.zip).

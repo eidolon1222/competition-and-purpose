@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Price the two added measurements](308-next-research-step.md).
+**Latest:** [Test protected coverage under a larger cap](309-next-research-step.md).
+
+**Completed priced repair:** [CP309: price the two added measurements](../docs/priced-offset-repair.md) executes [the CP308 continuation](308-next-research-step.md).
 
 **Completed two-offset repair:** [CP308: joint versus sequential extension](../docs/two-offset-repair.md) executes [the CP307 continuation](307-next-research-step.md).
 
