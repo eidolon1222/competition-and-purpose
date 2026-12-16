@@ -30,7 +30,8 @@ LANES = (("python_archives", "early", "EARLY"),
          ("python_archives_latest_prefix_tail", "latest-prefix-tail", "LATEST_PREFIX_TAIL"),
          ("python_archives_latest_placement", "latest-placement-head", "LATEST_PLACEMENT"),
          ("python_archives_latest_transfer", "latest-transfer-head", "LATEST_TRANSFER"),
-         ("python_archives_latest_extension", "latest-extension", "LATEST_EXTENSION"))
+         ("python_archives_latest_extension", "latest-extension-head", "LATEST_EXTENSION"),
+         ("python_archives_latest_protected", "latest-protected", "LATEST_PROTECTED"))
 
 
 class ArchiveShardTests(unittest.TestCase):
@@ -38,11 +39,11 @@ class ArchiveShardTests(unittest.TestCase):
         registry = json.loads((SCRIPT.parent / "archives.json").read_bytes())
         by_group = VERIFY.archive_shards(registry)
         self.assertEqual(tuple(by_group), ("early", "late-head", "late-tail", "recent-head", "latest-head",
-                                           "latest-tail-head", "latest-new-head", "latest-inc-head", "latest-current-head", "latest-screen-head", "latest-observe-early", "latest-observe-tail", "latest-observe-head", "latest-prefix-early", "latest-prefix-tail", "latest-prefix-head", "latest-placement-head", "latest-transfer-head", "latest-extension", "latest-transfer", "latest-placement", "latest-prefix", "latest-observe", "latest-screen", "latest-current",
+                                           "latest-tail-head", "latest-new-head", "latest-inc-head", "latest-current-head", "latest-screen-head", "latest-observe-early", "latest-observe-tail", "latest-observe-head", "latest-prefix-early", "latest-prefix-tail", "latest-prefix-head", "latest-placement-head", "latest-transfer-head", "latest-extension-head", "latest-protected", "latest-extension", "latest-transfer", "latest-placement", "latest-prefix", "latest-observe", "latest-screen", "latest-current",
                                            "latest-new-inc", "latest-tail-new",
                                            "latest-tail", "late", "latest", "recent"))
-        early, late_head, late_tail, head, latest_head, tail_head, new_head, inc_head, current_head, screen_head, observe_early, observe_tail, observe_head, prefix_early, prefix_tail, prefix_head, placement_head, transfer_head, extension, transfer, placement, prefix, observe, screen, current, new_inc, tail_new, latest_tail, late, latest, recent = by_group.values()
-        self.assertEqual(early + late_head + late_tail + head + latest_head + tail_head + new_head + inc_head + current_head + screen_head + observe_early + observe_tail + prefix_early + prefix_tail + placement_head + transfer_head + extension, registry)
+        early, late_head, late_tail, head, latest_head, tail_head, new_head, inc_head, current_head, screen_head, observe_early, observe_tail, observe_head, prefix_early, prefix_tail, prefix_head, placement_head, transfer_head, extension_head, protected, extension, transfer, placement, prefix, observe, screen, current, new_inc, tail_new, latest_tail, late, latest, recent = by_group.values()
+        self.assertEqual(early + late_head + late_tail + head + latest_head + tail_head + new_head + inc_head + current_head + screen_head + observe_early + observe_tail + prefix_early + prefix_tail + placement_head + transfer_head + extension_head + protected, registry)
         self.assertEqual(late, late_head + late_tail)
         self.assertEqual((late_head[-1]["run"], late_tail[0]["run"]), ("140", "141"))
         self.assertEqual(latest, latest_head + latest_tail)
@@ -55,6 +56,8 @@ class ArchiveShardTests(unittest.TestCase):
         self.assertEqual(prefix, prefix_head + placement)
         self.assertEqual(placement, placement_head + transfer)
         self.assertEqual(transfer, transfer_head + extension)
+        self.assertEqual(extension, extension_head + protected)
+        self.assertEqual((extension_head[-1]["run"], protected[0]["run"]), ("309", "310"))
         self.assertEqual((transfer_head[-1]["run"], extension[0]["run"]), ("306", "307"))
         self.assertEqual((placement_head[-1]["run"], transfer[0]["run"]), ("304", "305"))
         self.assertEqual(prefix_head, prefix_early + prefix_tail)
@@ -76,14 +79,14 @@ class ArchiveShardTests(unittest.TestCase):
         self.assertEqual([x["run"] for x in head], [f"{i:03d}" for i in range(161, 166)])
         self.assertEqual(latest[0]["run"], "166")
         self.assertEqual(latest[-1], registry[-1])
-        files = [{row["archive"] for row in shard} for shard in (early, late_head, late_tail, head, latest_head, tail_head, new_head, inc_head, current_head, screen_head, observe_early, observe_tail, prefix_early, prefix_tail, placement_head, transfer_head, extension)]
+        files = [{row["archive"] for row in shard} for shard in (early, late_head, late_tail, head, latest_head, tail_head, new_head, inc_head, current_head, screen_head, observe_early, observe_tail, prefix_early, prefix_tail, placement_head, transfer_head, extension_head, protected)]
         for left, right in combinations(files, 2):
             self.assertFalse(left & right)
         self.assertEqual(set.union(*files), {p.name for p in (SCRIPT.parent / "archives").glob("*.zip")})
 
     def test_bad_boundary_fails_closed(self):
-        valid = ["009", "062", "063", "140", "141", "160", "161", "165", "166", "270", "271", "282", "283", "286", "287", "289", "290", "292", "293", "294", "295", "297", "298", "300", "301", "304", "305", "306", "307"]
-        boundaries = (1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 22, 23, 24, 25, 27)
+        valid = ["009", "062", "063", "140", "141", "160", "161", "165", "166", "270", "271", "282", "283", "286", "287", "289", "290", "292", "293", "294", "295", "297", "298", "300", "301", "304", "305", "306", "307", "309", "310"]
+        boundaries = (1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 22, 23, 24, 25, 27, 29)
         for runs in ([], *([*valid[:i], *valid[i+1:]] for i in boundaries),
                      *([*valid[:i], valid[i], *valid[i:]] for i in boundaries),
                      [*valid[:3], "160", "141", "140", *valid[6:]], valid[:-1]):
@@ -96,7 +99,7 @@ class ArchiveShardTests(unittest.TestCase):
                             ("manifest", "latest-head"), ("lean", "latest-tail"), ("manifest", "latest-tail-head"),
                             ("lean", "latest-tail-new"), ("manifest", "latest-new-head"),
                             ("lean", "latest-new-inc"), ("manifest", "latest-inc-head"),
-                            ("lean", "latest-current-head"), ("manifest", "latest-screen"), ("lean", "latest-screen-head"), ("manifest", "latest-observe"), ("lean", "latest-observe-head"), ("manifest", "latest-observe-early"), ("lean", "latest-observe-tail"), ("manifest", "latest-prefix"), ("lean", "latest-prefix-head"), ("manifest", "latest-prefix-early"), ("lean", "latest-prefix-tail"), ("manifest", "latest-placement"), ("lean", "latest-placement-head"), ("manifest", "latest-transfer"), ("lean", "latest-transfer-head"), ("manifest", "latest-extension"), ("lean", "latest-current"), ("python", "other")):
+                            ("lean", "latest-current-head"), ("manifest", "latest-screen"), ("lean", "latest-screen-head"), ("manifest", "latest-observe"), ("lean", "latest-observe-head"), ("manifest", "latest-observe-early"), ("lean", "latest-observe-tail"), ("manifest", "latest-prefix"), ("lean", "latest-prefix-head"), ("manifest", "latest-prefix-early"), ("lean", "latest-prefix-tail"), ("manifest", "latest-placement"), ("lean", "latest-placement-head"), ("manifest", "latest-transfer"), ("lean", "latest-transfer-head"), ("manifest", "latest-extension"), ("lean", "latest-extension-head"), ("manifest", "latest-protected"), ("lean", "latest-current"), ("python", "other")):
             with self.subTest(mode=mode, group=group):
                 result = subprocess.run([sys.executable, str(SCRIPT), mode, "--archive-shard", group],
                                         cwd=ROOT, capture_output=True, text=True, timeout=5)

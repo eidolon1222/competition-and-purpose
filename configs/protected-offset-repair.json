@@ -1,0 +1,79 @@
+{
+  "audit_max": 384,
+  "bases": {
+    "paired": [
+      0,
+      15,
+      18,
+      24
+    ],
+    "separate": [
+      12,
+      15,
+      18,
+      21
+    ]
+  },
+  "cap": 3,
+  "case_max": 128,
+  "cell_salt": "CP310/cell/v1\u0000",
+  "cells": [
+    [
+      "screen",
+      0
+    ],
+    [
+      "screen",
+      2
+    ],
+    [
+      "support",
+      2
+    ],
+    [
+      "support",
+      4
+    ]
+  ],
+  "compressed_max": 100000,
+  "diagnostic_max": 12,
+  "diagnostic_per_mode_price": 2,
+  "key_salt": "CP310/key/v1\u0000",
+  "keys_per_stratum": 4,
+  "modes": [
+    "paired",
+    "separate"
+  ],
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "pair_checks_max": 8316,
+  "parent": "8379c26623b4331d2b680971e2a3044dd7c23c7a",
+  "parent_digest": "b055191b045910d08386d994691d0a42f706497a9a0e9b670e260698079e089f",
+  "parent_report": "052aef723f0ea61b0dadd184b180f992bed1898b8809e42cef2739aeab809852",
+  "prices": {
+    "surcharge6": 6,
+    "surcharge9": 9,
+    "uniform": null
+  },
+  "run": 310,
+  "selector_max": 46084,
+  "selectors": [
+    "held",
+    "updated"
+  ],
+  "text_digest": "028955b9dbd5151b8e6f5cb7b6be5618f585d4fb0e19a9a8f1e175c5b7a97375",
+  "timeout": 300,
+  "training_checks_max": 126,
+  "unpacked_max": 1200000
+}

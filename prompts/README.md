@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test protected coverage under a larger cap](309-next-research-step.md).
+**Latest:** [Sweep the incumbent loss allowance](310-next-research-step.md).
+
+**Completed protected refit:** [CP310: preserve every incumbent training hit](../docs/protected-offset-repair.md) executes [the CP309 continuation](309-next-research-step.md).
 
 **Completed priced repair:** [CP309: price the two added measurements](../docs/priced-offset-repair.md) executes [the CP308 continuation](308-next-research-step.md).
 

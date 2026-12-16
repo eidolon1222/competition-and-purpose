@@ -3464,3 +3464,22 @@ predecessor leaves more than 99 seconds under the 810-second cap, so
 required jobs, aggregate selectors and limits remain unchanged.
 [Results](priced-offset-repair.md) and
 [archive](../studies/archives/competition-purpose-cp309-priced-offset-repair.zip).
+
+## CP310: refit under incumbent protection (16 December 2026)
+
+[Registration](../configs/protected-offset-repair.json) freezes both
+structure folds, cap and prices, two added slots, training protection,
+tie-break and dual-basis audit. Exact CP309 focused Python and Lean
+preflight passed. The CP310 replay took 229.579 seconds and reproduced
+the entire CP309 report. The independent computation checked all 126
+training candidate-cell outcomes, 8,064 literal held pair views and
+8,064 opposite-base training mask bits. Eight focused Python tests and
+the independent controls passed along with eight Lean declarations and
+three examples. The previous CP307–309 extension took 698.765 seconds
+locally and 655 seconds in hosted Actions. Adding the measured CP310
+replay exceeds the 810-second cap at either baseline. Retain the named
+extension check for CP307–309, keep its original aggregate selector,
+and add one required disjoint CP310+ lane. No limit is raised; skip
+and failure guard tests cover the added lane.
+[Results](protected-offset-repair.md) and
+[archive](../studies/archives/competition-purpose-cp310-protected-offset-repair.zip).
