@@ -4538,16 +4538,17 @@ def lean_checks(item, dst, env):
 def archive_shards(registry):
     """Return disjoint CI lanes and the backward-compatible aggregate commands."""
     ids = [row["run"] for row in registry]
-    bounds = ("062", "140", "160", "165", "270", "282", "286", "289", "292", "294", "297", "298", "301")
+    bounds = ("062", "140", "160", "165", "270", "282", "286", "289", "292", "294", "297", "298", "300", "301")
     require(all(ids.count(n) == 1 for n in bounds), "Missing or duplicate archive shard boundary")
-    i, j, k, l, m, n, o, q, r, s, v, t, z = (ids.index(n) + 1 for n in bounds)
-    require(1 < i < j < k < l < m < n < o < q < r < s < v < t < z < len(ids), "Empty or invalid archive shard")
+    i, j, k, l, m, n, o, q, r, s, v, t, y, z = (ids.index(n) + 1 for n in bounds)
+    require(1 < i < j < k < l < m < n < o < q < r < s < v < t < y < z < len(ids), "Empty or invalid archive shard")
     return {"early": registry[:i], "late-head": registry[i:j], "late-tail": registry[j:k],
             "recent-head": registry[k:l], "latest-head": registry[l:m],
             "latest-tail-head": registry[m:n], "latest-new-head": registry[n:o],
             "latest-inc-head": registry[o:q], "latest-current-head": registry[q:r],
             "latest-screen-head": registry[r:s], "latest-observe-early": registry[s:v],
             "latest-observe-tail": registry[v:t], "latest-observe-head": registry[s:t],
+            "latest-prefix-early": registry[t:y], "latest-prefix-tail": registry[y:z],
             "latest-prefix-head": registry[t:z], "latest-placement": registry[z:],
             "latest-prefix": registry[t:], "latest-observe": registry[s:],
             "latest-screen": registry[r:], "latest-current": registry[q:],
@@ -4559,8 +4560,8 @@ def archive_shards(registry):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
-    parser.add_argument("--archive-shard", choices=("early", "late-head", "late-tail", "recent-head", "latest-head", "latest-tail-head", "latest-new-head", "latest-inc-head", "latest-current-head", "latest-screen-head", "latest-observe-early", "latest-observe-tail", "latest-observe-head", "latest-prefix-head", "latest-placement", "latest-prefix", "latest-observe", "latest-screen", "latest-current", "latest-new-inc", "latest-tail-new", "latest-tail", "late", "latest", "recent"),
-                        help="run one Python lane; late, latest, latest-tail, latest-tail-new, latest-new-inc, latest-current, latest-screen, latest-observe-head, latest-observe, latest-prefix and recent remain backward-compatible aggregates")
+    parser.add_argument("--archive-shard", choices=("early", "late-head", "late-tail", "recent-head", "latest-head", "latest-tail-head", "latest-new-head", "latest-inc-head", "latest-current-head", "latest-screen-head", "latest-observe-early", "latest-observe-tail", "latest-observe-head", "latest-prefix-early", "latest-prefix-tail", "latest-prefix-head", "latest-placement", "latest-prefix", "latest-observe", "latest-screen", "latest-current", "latest-new-inc", "latest-tail-new", "latest-tail", "late", "latest", "recent"),
+                        help="run one Python lane; late, latest, latest-tail, latest-tail-new, latest-new-inc, latest-current, latest-screen, latest-observe-head, latest-observe, latest-prefix-head, latest-prefix and recent remain backward-compatible aggregates")
     args = parser.parse_args()
     mode = args.mode
     if args.archive_shard and mode != "python":

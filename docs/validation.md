@@ -3313,3 +3313,13 @@ aggregate selectors. Both jobs have the original limit, and the
 combined job fails closed on either lane.
 [Results](placement-family.md) and
 [archive](../studies/archives/competition-purpose-cp302-placement-family.zip).
+
+### CP302 hosted historical-lane follow-up
+
+The exact CP302 push passed its placement replay and Lean job.
+GitHub Actions run 49702750674 recorded exit 124 in the CP299–301
+historical lane after CP299 and CP300 passed. The combined job
+correctly failed closed. Split the historical lane into CP299–300
+and CP301, both required and both with the original 810-second
+limit. Preserve `latest-prefix-head` and `latest-prefix` as aggregate
+commands. Study, archive and proof pins are unchanged.
