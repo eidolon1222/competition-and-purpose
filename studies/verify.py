@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "302": [],  # replay exact placement-family strata
     "301": [],  # replay exact cap-rotation strata
     "300": [],  # replay exact cap-margin strata
     "299": [],  # replay exact shared-prefix strata
@@ -352,9 +353,9 @@ def unpack(item, dst):
         if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
-        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301"}:
+        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302"}:
             require(sum(i.file_size for i in infos) <= 1_200_000, f"CP{item['run']} archive size budget exceeded")
-        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301"}:
+        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302"}:
             require(path.stat().st_size <= 100_000, f"CP{item['run']} compressed archive budget exceeded")
         if item["run"] == "104":
             require(sum(i.file_size for i in infos) <= 1_600_000,
@@ -368,6 +369,24 @@ def unpack(item, dst):
                     and p not in seen, f"Unsafe or repeated archive entry: {i.filename}")
             seen.add(p)
         z.extractall(dst)
+    if item["run"] == "302":
+        require({p.as_posix() for p in seen} == {
+            "EXECUTION-302.md",
+            "LEAN-AUDIT.txt",
+            "Placement.lean",
+            "PlacementAudit.lean",
+            "REGISTRATION-302.json",
+            "REGISTRATION-302.md",
+            "REPORT-302.json",
+            "SHA256SUMS",
+            "docs/placement-family.md",
+            "oracle302.py",
+            "prompts/302-next-research-step.md",
+            "solve302.py",
+            "test_oracle302.py",
+            "test_placement.lean",
+            "test_placement302.py",
+        }, "Unexpected CP302 archive contents")
     if item["run"] == "301":
         require({p.as_posix() for p in seen} == {
             "EXECUTION-301.md",
@@ -2292,7 +2311,15 @@ def unpack(item, dst):
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
-    if n == "301":
+    if n == "302":
+        name = "docs/placement-family.md"
+        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP302 result document drift")
+        require((dst/"REGISTRATION-302.json").read_bytes() ==
+                (ROOT/"configs/placement-family.json").read_bytes(), "CP302 registration drift")
+        run([PY, "test_oracle302.py"], dst, env)
+        replay = run([PY, "solve302.py", str(ROOT)], dst, env, timeout=300)
+        require(replay == (dst/"REPORT-302.json").read_bytes(), "CP302 placement-family observations drift")
+    elif n == "301":
         name = "docs/cap-rotation.md"
         require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP301 result document drift")
         require((dst/"REGISTRATION-301.json").read_bytes() ==
@@ -4481,6 +4508,9 @@ def lean_checks(item, dst, env):
              f"{source}.lean"], dst, env)
         text = run(["lean", "-DwarningAsError=true", f"{audit}.lean"], dst,
                    env | {"LEAN_PATH": output})
+        if item["run"] == "302":
+            run(["lean", "-DwarningAsError=true", "test_placement.lean"], dst,
+                env | {"LEAN_PATH": output})
         if item["run"] == "301":
             run(["lean", "-DwarningAsError=true", "test_rotation.lean"], dst,
                 env | {"LEAN_PATH": output})
@@ -4508,16 +4538,17 @@ def lean_checks(item, dst, env):
 def archive_shards(registry):
     """Return disjoint CI lanes and the backward-compatible aggregate commands."""
     ids = [row["run"] for row in registry]
-    bounds = ("062", "140", "160", "165", "270", "282", "286", "289", "292", "294", "297", "298")
+    bounds = ("062", "140", "160", "165", "270", "282", "286", "289", "292", "294", "297", "298", "301")
     require(all(ids.count(n) == 1 for n in bounds), "Missing or duplicate archive shard boundary")
-    i, j, k, l, m, n, o, q, r, s, v, t = (ids.index(n) + 1 for n in bounds)
-    require(1 < i < j < k < l < m < n < o < q < r < s < v < t < len(ids), "Empty or invalid archive shard")
+    i, j, k, l, m, n, o, q, r, s, v, t, z = (ids.index(n) + 1 for n in bounds)
+    require(1 < i < j < k < l < m < n < o < q < r < s < v < t < z < len(ids), "Empty or invalid archive shard")
     return {"early": registry[:i], "late-head": registry[i:j], "late-tail": registry[j:k],
             "recent-head": registry[k:l], "latest-head": registry[l:m],
             "latest-tail-head": registry[m:n], "latest-new-head": registry[n:o],
             "latest-inc-head": registry[o:q], "latest-current-head": registry[q:r],
             "latest-screen-head": registry[r:s], "latest-observe-early": registry[s:v],
             "latest-observe-tail": registry[v:t], "latest-observe-head": registry[s:t],
+            "latest-prefix-head": registry[t:z], "latest-placement": registry[z:],
             "latest-prefix": registry[t:], "latest-observe": registry[s:],
             "latest-screen": registry[r:], "latest-current": registry[q:],
             "latest-new-inc": registry[o:], "latest-tail-new": registry[n:],
@@ -4528,14 +4559,14 @@ def archive_shards(registry):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("manifest", "python", "lean"))
-    parser.add_argument("--archive-shard", choices=("early", "late-head", "late-tail", "recent-head", "latest-head", "latest-tail-head", "latest-new-head", "latest-inc-head", "latest-current-head", "latest-screen-head", "latest-observe-early", "latest-observe-tail", "latest-observe-head", "latest-prefix", "latest-observe", "latest-screen", "latest-current", "latest-new-inc", "latest-tail-new", "latest-tail", "late", "latest", "recent"),
-                        help="run one Python lane; late, latest, latest-tail, latest-tail-new, latest-new-inc, latest-current, latest-screen, latest-observe-head, latest-observe and recent remain backward-compatible aggregates")
+    parser.add_argument("--archive-shard", choices=("early", "late-head", "late-tail", "recent-head", "latest-head", "latest-tail-head", "latest-new-head", "latest-inc-head", "latest-current-head", "latest-screen-head", "latest-observe-early", "latest-observe-tail", "latest-observe-head", "latest-prefix-head", "latest-placement", "latest-prefix", "latest-observe", "latest-screen", "latest-current", "latest-new-inc", "latest-tail-new", "latest-tail", "late", "latest", "recent"),
+                        help="run one Python lane; late, latest, latest-tail, latest-tail-new, latest-new-inc, latest-current, latest-screen, latest-observe-head, latest-observe, latest-prefix and recent remain backward-compatible aggregates")
     args = parser.parse_args()
     mode = args.mode
     if args.archive_shard and mode != "python":
         parser.error("--archive-shard requires python mode")
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301"],
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302"],
             "Unexpected ordered study archive roster; design-only runs are omitted")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")

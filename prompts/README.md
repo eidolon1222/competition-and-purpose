@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Predefine allowed cap placements and test what survives](301-next-research-step.md).
+**Latest:** [Test whether a smaller placement set preserves joint support](302-next-research-step.md).
+
+**Completed placement correspondence:** [CP302: retain attainable report–interval pairs](../docs/placement-family.md) executes [the CP301 continuation](301-next-research-step.md).
 
 **Completed fixed-size cap rotations:** [CP301: test placement sensitivity](../docs/cap-rotation.md) executes [the CP300 continuation](300-next-research-step.md).
 

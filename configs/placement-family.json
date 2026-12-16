@@ -1,0 +1,29 @@
+{
+  "arm_max": 560000,
+  "history_max": 40000,
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "oracle_max": 12000,
+  "parent": "948cafd0de6a0ab41de38218eb63c7307ed62300",
+  "parent_archive": "competition-purpose-cp301-cap-rotation.zip",
+  "parent_digest": "a559d72c1f0548e41e16da0bd18aca5df2bbb4042320bea4b19bcd7fb86f19bf",
+  "prefixes": [
+    0,
+    2,
+    4
+  ],
+  "run": 302,
+  "seconds": 300,
+  "text_digest": "f07b7106114dbfa36ad6f1cb6a7e8898ea83de1848715e7ae3f249829ccec532"
+}

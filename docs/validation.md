@@ -3293,3 +3293,23 @@ three Lean examples validate the stated scopes. Existing workflows,
 caps and shard selectors are unchanged.
 [Results](cap-rotation.md) and
 [archive](../studies/archives/competition-purpose-cp301-cap-rotation.zip).
+
+## CP302: joint support across a fixed placement family (16 December 2026)
+
+[Registration](../configs/placement-family.json) fixes the eleven
+placements, three controls, CP301 reserve and literal subsample.
+Exact CP301 Python and Lean preflight passed. The isolated main
+replay took about 236 seconds and reproduced CP301 bytes exactly;
+10,080 literal arm checks and the inherited correspondence audit
+matched. Eight focused Python tests and independent controls,
+eight Lean declarations and three examples cover joint support,
+hull attainment, and the difference between some and all.
+
+CP299–301 took 660.074 seconds in the prior exact local lane.
+Adding CP302 would exceed the 810-second bound. Keep CP299–301
+as a required head lane, place CP302+ in its own required lane,
+and preserve the original `latest-prefix` and all earlier
+aggregate selectors. Both jobs have the original limit, and the
+combined job fails closed on either lane.
+[Results](placement-family.md) and
+[archive](../studies/archives/competition-purpose-cp302-placement-family.zip).
