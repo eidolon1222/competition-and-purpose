@@ -2997,5 +2997,16 @@
     "sha256": "ab648424f7ec0385df88952d87625ce63b05e3b175086b2b19d7357bb9aaba51",
     "theorems": 8,
     "title": "placement-family"
+  },
+  {
+    "archive": "competition-purpose-cp303-placement-cover.zip",
+    "bytes": 20715,
+    "lean_audit": "CoverAudit",
+    "lean_source": "Cover",
+    "prompt_member": "prompts/303-next-research-step.md",
+    "run": "303",
+    "sha256": "8469469b876ae408d864445a8b17b0f86d3c8f38979b3c6481496f0766bec329",
+    "theorems": 8,
+    "title": "placement-cover"
   }
 ]

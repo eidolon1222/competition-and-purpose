@@ -3338,3 +3338,20 @@ or coverage change. The local optimized replay produced the
 identical CP302 report in about 159 seconds (the original local
 replay took about 236). Added tests for scope, eviction, SHA
 mismatch, exceptions and corrupted parent input.
+
+## CP303: fixed placement subsets and hindsight witnesses (16 December 2026)
+
+[Registration](../configs/placement-cover.json) fixes four subsets,
+the CP302 full placement family and inherited literal sample before
+main recording. The runtime-fixed CP302 focused Python and Lean
+preflight passed. The first CP303 invocation failed closed at its
+observational hook before any numerical results; matching the
+complete anchor line corrected it without changing registration.
+The resulting isolated replay took about 170 seconds, matched CP302
+report bytes, and agreed with 7,200 literal view checks and all
+1,440 hindsight comparator evaluations. Eight focused Python tests
+and independent controls, eight Lean declarations and three Lean
+examples passed. All workflow jobs, previous pins and caps are
+unchanged.
+[Results](placement-cover.md) and
+[archive](../studies/archives/competition-purpose-cp303-placement-cover.zip).

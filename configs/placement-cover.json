@@ -1,0 +1,55 @@
+{
+  "fixed_max": 320000,
+  "hindsight_max": 2000,
+  "history_max": 40000,
+  "literal_max": 12000,
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "parent": "e24e144501ca8d792070d3bbb6dcfbf558fe3c23",
+  "parent_archive": "competition-purpose-cp302-placement-family.zip",
+  "parent_digest": "ab648424f7ec0385df88952d87625ce63b05e3b175086b2b19d7357bb9aaba51",
+  "run": 303,
+  "seconds": 300,
+  "selector_max": 80000,
+  "subsets": {
+    "old4": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "spaced5": [
+      0,
+      6,
+      12,
+      18,
+      24
+    ],
+    "spaced7": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      18,
+      24
+    ],
+    "triangle": [
+      0,
+      9,
+      18
+    ]
+  },
+  "text_digest": "6773ba49ba3827db043b0e66e2b7bb3a92c960581d5679a7ff9f3e1915885736"
+}

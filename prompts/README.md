@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test whether a smaller placement set preserves joint support](302-next-research-step.md).
+**Latest:** [Test a single common sparse placement library](303-next-research-step.md).
+
+**Completed placement covers:** [CP303: compare fixed subsets and hindsight minima](../docs/placement-cover.md) executes [the CP302 continuation](302-next-research-step.md).
 
 **Completed placement correspondence:** [CP302: retain attainable report–interval pairs](../docs/placement-family.md) executes [the CP301 continuation](301-next-research-step.md).
 
