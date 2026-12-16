@@ -3483,3 +3483,20 @@ and add one required disjoint CP310+ lane. No limit is raised; skip
 and failure guard tests cover the added lane.
 [Results](protected-offset-repair.md) and
 [archive](../studies/archives/competition-purpose-cp310-protected-offset-repair.zip).
+
+## CP311: sweep the pooled incumbent loss allowance (16 December 2026)
+
+[Registration](../configs/offset-loss-allowance.json) freezes the
+room for training loss, selection tie-break, three anchors and
+independent checks. Exact CP310 focused Python and Lean preflight
+passed. CP311 replayed in 243.792 seconds, reproduced CP310's full
+report, and matched independent calculations across all 126 candidate
+scores/losses, 2,230 cell-allowance choices, 8,064 literal held pair
+views and 8,064 opposite-base training mask bits. Eight focused
+Python tests, independent controls, eight Lean declarations and
+three examples passed. The previous CP310 job took 236 seconds on
+GitHub; adding measured CP311 runtime leaves over five minutes
+under the 810-second cap. Use the existing required CP310+ lane
+without changing any shard, required job or limit.
+[Results](offset-loss-allowance.md) and
+[archive](../studies/archives/competition-purpose-cp311-offset-loss-allowance.zip).

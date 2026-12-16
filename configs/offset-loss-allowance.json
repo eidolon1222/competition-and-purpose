@@ -1,0 +1,76 @@
+{
+  "audit_max": 384,
+  "audit_pair_max": 8064,
+  "bases": {
+    "paired": [
+      0,
+      15,
+      18,
+      24
+    ],
+    "separate": [
+      12,
+      15,
+      18,
+      21
+    ]
+  },
+  "cap": 3,
+  "case_max": 128,
+  "cells": [
+    [
+      "screen",
+      0
+    ],
+    [
+      "screen",
+      2
+    ],
+    [
+      "support",
+      2
+    ],
+    [
+      "support",
+      4
+    ]
+  ],
+  "compressed_max": 100000,
+  "keys_per_stratum": 4,
+  "modes": [
+    "paired",
+    "separate"
+  ],
+  "no_held_fit": true,
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "parent": "a524c8c6d6f3b0ee95d0fc94276fd415988ae0f6",
+  "parent_digest": "f071d9f56c0c3b361de649fabc746bafa23bc61b7d4dc2a7e3d83420947a1e2a",
+  "parent_report": "3a3c61f85f63f02e7e796580915179d815b819832abed3432c6108b02fe3bbec",
+  "prices": {
+    "surcharge6": 6,
+    "surcharge9": 9,
+    "uniform": null
+  },
+  "run": 311,
+  "selector_max": 46084,
+  "selectors": [
+    "held",
+    "updated"
+  ],
+  "text_digest": "157cde199bb73398c779a2fbc78f4bb09784059913b942ad847224767bab5e96",
+  "timeout": 300,
+  "training_checks_max": 126,
+  "unpacked_max": 1200000
+}

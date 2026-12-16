@@ -3085,5 +3085,16 @@
     "sha256": "f071d9f56c0c3b361de649fabc746bafa23bc61b7d4dc2a7e3d83420947a1e2a",
     "theorems": 8,
     "title": "protected-offset-repair"
+  },
+  {
+    "archive": "competition-purpose-cp311-offset-loss-allowance.zip",
+    "bytes": 21343,
+    "lean_audit": "AllowAudit",
+    "lean_source": "Allow",
+    "prompt_member": "prompts/311-next-research-step.md",
+    "run": "311",
+    "sha256": "3234c7d4f6d3b7fe84a87dfdce17e8e87f493402dfcf7bddb5e945f304234906",
+    "theorems": 8,
+    "title": "offset-loss-allowance"
   }
 ]
