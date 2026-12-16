@@ -1,0 +1,23 @@
+{
+  "arm_max": 280000,
+  "history_max": 40000,
+  "margin": 2,
+  "oracle_max": 12000,
+  "parent": "2127b3545c7beef0d439b0be78622ed7aeaae566",
+  "parent_archive": "competition-purpose-cp300-cap-margin.zip",
+  "parent_digest": "31598798b3b4fb1d1a93b1370ef73c622d6efd037de08ba3db84a0490bbb2ac2",
+  "prefixes": [
+    0,
+    2,
+    4
+  ],
+  "rotations": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "run": 301,
+  "seconds": 300,
+  "text_digest": "7bcad357a426f0a9d927d113c137c9dad0383bcfb8337ca681733f05bac18db2"
+}

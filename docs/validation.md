@@ -3279,3 +3279,17 @@ combined job correctly failed closed. Split that historical job into
 CP295–297 and CP298, both required and both with the original 810-second
 limit. Preserve the old `latest-observe-head` and `latest-observe`
 aggregate commands. Study files, archive pins and caps are unchanged.
+
+## CP301: fixed-size cap rotations (16 December 2026)
+
+[Registration](../configs/cap-rotation.json) fixes the inherited
+reserve, seven arms, circular translation, matched histories,
+literal audit and operation ceilings before the main replay. CP300
+exact focused Python and Lean preflight passed. The main isolated
+replay took about 225 seconds, reproduced CP300's exact output and
+matched the literal oracle on 5,040 evaluations. Eight focused
+Python tests, independent controls, eight Lean declarations and
+three Lean examples validate the stated scopes. Existing workflows,
+caps and shard selectors are unchanged.
+[Results](cap-rotation.md) and
+[archive](../studies/archives/competition-purpose-cp301-cap-rotation.zip).

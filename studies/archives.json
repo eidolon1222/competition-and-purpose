@@ -2975,5 +2975,16 @@
     "sha256": "31598798b3b4fb1d1a93b1370ef73c622d6efd037de08ba3db84a0490bbb2ac2",
     "theorems": 8,
     "title": "cap-margin"
+  },
+  {
+    "archive": "competition-purpose-cp301-cap-rotation.zip",
+    "bytes": 25068,
+    "lean_audit": "RotationAudit",
+    "lean_source": "Rotation",
+    "prompt_member": "prompts/301-next-research-step.md",
+    "run": "301",
+    "sha256": "a559d72c1f0548e41e16da0bd18aca5df2bbb4042320bea4b19bcd7fb86f19bf",
+    "theorems": 8,
+    "title": "cap-rotation"
   }
 ]

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Distinguish loosened caps from their report-index pattern](300-next-research-step.md).
+**Latest:** [Predefine allowed cap placements and test what survives](301-next-research-step.md).
+
+**Completed fixed-size cap rotations:** [CP301: test placement sensitivity](../docs/cap-rotation.md) executes [the CP300 continuation](300-next-research-step.md).
 
 **Completed cap-margin sensitivity:** [CP300: widen caps at fixed histories](../docs/cap-margin.md) executes [the CP299 continuation](299-next-research-step.md).
 
