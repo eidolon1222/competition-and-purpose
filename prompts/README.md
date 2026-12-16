@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test transfer across structural groups](304-next-research-step.md).
+**Latest:** [Distinguish budget infeasibility from library misses](305-next-research-step.md).
+
+**Completed structural transfer:** [CP305: hold out entire omission structures](../docs/structure-transfer.md) executes [the CP304 continuation](304-next-research-step.md).
 
 **Completed sparse library:** [CP304: fit one common library per budget](../docs/sparse-library.md) executes [the CP303 continuation](303-next-research-step.md).
 

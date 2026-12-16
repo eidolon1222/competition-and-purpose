@@ -3371,3 +3371,25 @@ passed with warnings treated as errors. Existing archive pins, CI
 shards and limits are unchanged.
 [Results](sparse-library.md) and
 [archive](../studies/archives/competition-purpose-cp304-sparse-library.zip).
+
+## CP305: omission-structure transfer (16 December 2026)
+
+[Registration](../configs/structure-transfer.json) freezes both
+held-structure folds and the tag/prefix audit, all 1,584
+training candidate scores and both same-budget comparators.
+Exact focused CP304 Python and Lean preflight passed. The sole
+CP305 replay took 193.281 seconds, reproduced CP304's exact
+report, and matched independent literal checks of the training
+scores, audit roster, all 152,064 audit subsets and their views.
+Eight focused Python tests and independent controls, eight Lean
+declarations and three examples passed. The audit is nonempty
+but covers one tag throughout and did not hit a learned failure.
+
+The exact CP304 hosted placement step took 707 seconds with an
+810-second cap. Even the measured local increment of 193.281
+seconds exceeds that margin. Keep the existing named job for
+CP302–304, add one required CP305-and-newer job, and preserve
+the backward-compatible latest-placement aggregate. Tests check
+coverage remains a partition and missing boundaries fail closed.
+[Results](structure-transfer.md) and
+[archive](../studies/archives/competition-purpose-cp305-structure-transfer.zip).

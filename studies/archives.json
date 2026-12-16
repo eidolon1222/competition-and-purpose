@@ -3019,5 +3019,16 @@
     "sha256": "a9d17ee84b42d5af863672204f6625f281e12c196d333769bfba30161ef24c1d",
     "theorems": 8,
     "title": "sparse-library"
+  },
+  {
+    "archive": "competition-purpose-cp305-structure-transfer.zip",
+    "bytes": 22782,
+    "lean_audit": "TransferAudit",
+    "lean_source": "Transfer",
+    "prompt_member": "prompts/305-next-research-step.md",
+    "run": "305",
+    "sha256": "70ca9b40d8fa3eb98201ebdca8877f3d529105f1c39876753e47b0c4c7ad68a7",
+    "theorems": 8,
+    "title": "structure-transfer"
   }
 ]

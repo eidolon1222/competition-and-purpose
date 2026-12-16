@@ -1,0 +1,76 @@
+{
+  "audit_count": 192,
+  "audit_subsets": 152064,
+  "candidate_count": 1584,
+  "case_max": 5000,
+  "depths": [
+    0,
+    2,
+    4
+  ],
+  "folds": [
+    "paired",
+    "separate"
+  ],
+  "frozen": {
+    "4": [
+      12,
+      15,
+      18,
+      21
+    ],
+    "5": [
+      1,
+      6,
+      12,
+      15,
+      21
+    ]
+  },
+  "history_max": 40000,
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "parent": "deab5b6ba19ecdd181573cb8840f5e1329b9d40e",
+  "parent_archive": "competition-purpose-cp304-sparse-library.zip",
+  "parent_digest": "a9d17ee84b42d5af863672204f6625f281e12c196d333769bfba30161ef24c1d",
+  "run": 305,
+  "salt": "CP305/audit/v1\u0000",
+  "sample_keys": 8,
+  "seconds": 300,
+  "selector_max": 80000,
+  "selectors": [
+    "held",
+    "updated"
+  ],
+  "text_digest": "2d50a67868abc679dfadc81d553e100962b30df32670d6fb0fac2695ff125bb2",
+  "tiers": [
+    "screen",
+    "support"
+  ],
+  "uniform": {
+    "4": [
+      0,
+      9,
+      15,
+      24
+    ],
+    "5": [
+      0,
+      6,
+      12,
+      18,
+      24
+    ]
+  }
+}
