@@ -2989,12 +2989,12 @@
   },
   {
     "archive": "competition-purpose-cp302-placement-family.zip",
-    "bytes": 19959,
+    "bytes": 22222,
     "lean_audit": "PlacementAudit",
     "lean_source": "Placement",
     "prompt_member": "prompts/302-next-research-step.md",
     "run": "302",
-    "sha256": "811d0124febfced5d24c3e83f20e3a33c30d126c590ca2871ff095963db10410",
+    "sha256": "ab648424f7ec0385df88952d87625ce63b05e3b175086b2b19d7357bb9aaba51",
     "theorems": 8,
     "title": "placement-family"
   }

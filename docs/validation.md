@@ -3323,3 +3323,18 @@ correctly failed closed. Split the historical lane into CP299–300
 and CP301, both required and both with the original 810-second
 limit. Preserve `latest-prefix-head` and `latest-prefix` as aggregate
 commands. Study, archive and proof pins are unchanged.
+
+### CP302 runtime-only follow-up
+
+After the historical lane split, the exact repair run 49706670257
+passed both new historical partitions but CP302 itself twice
+reached the 300-second subprocess limit. Profiling on the authorized
+cloud showed repeated exact dependency loads in the nested replay.
+Reuse those results only within fresh source-byte-pinned CP277–280
+module instances for the same root. Their first load and every
+report-byte check remain in place. The CP302 registration, proof
+payload and report bytes are unchanged. No workflow, time limit
+or coverage change. The local optimized replay produced the
+identical CP302 report in about 159 seconds (the original local
+replay took about 236). Added tests for scope, eviction, SHA
+mismatch, exceptions and corrupted parent input.
