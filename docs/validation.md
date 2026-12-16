@@ -3525,3 +3525,27 @@ The 300-second solver and 810-second lane ceilings, standalone and
 aggregate interfaces, archive bytes, Lean checks, and required job
 topology do not change. This repairs replay scheduling, not the
 historic synthetic results.
+
+## CP312: guard each subgroup within a pooled cap (16 December 2026)
+
+[Registration](../configs/subgroup-loss-guard.json) freezes the
+six training strata, allowance floor and ceiling, ties and fixed
+controls. Exact CP311 focused preflight passed. CP312 reproduced
+the CP311 report in 244.389 seconds. Independent checks covered
+all 126 candidate vectors, 2,230 integer allowances against both
+rules, 8,064 held pair views and 8,064 opposite-base training mask
+bits. Eight focus tests and independent controls passed along with
+eight Lean declarations and three examples.
+[Results](subgroup-loss-guard.md) and
+[archive](../studies/archives/competition-purpose-cp312-subgroup-loss-guard.zip).
+
+The earlier protected lane took 456 and 521 seconds in two exact
+hosted runs. Adding the measured CP312 runtime to the slower job
+leaves under 45 seconds beneath the 810-second cap. Keep the same
+required lane and apply the existing exact nested-replay method:
+check each archive's bytes, docs, registration, separate tests and
+both ancestor links, then run unchanged CP312, which fully
+re-executes and byte-checks CP311 and CP310. No successful receipt
+is printed until the whole nested computation passes. Any future
+entries beyond these three still run separately. No required job,
+selector, archive, or timeout ceiling is removed or relaxed.

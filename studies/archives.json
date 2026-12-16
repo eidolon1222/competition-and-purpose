@@ -3096,5 +3096,16 @@
     "sha256": "3234c7d4f6d3b7fe84a87dfdce17e8e87f493402dfcf7bddb5e945f304234906",
     "theorems": 8,
     "title": "offset-loss-allowance"
+  },
+  {
+    "archive": "competition-purpose-cp312-subgroup-loss-guard.zip",
+    "bytes": 24388,
+    "lean_audit": "LocalAudit",
+    "lean_source": "Local",
+    "prompt_member": "prompts/312-next-research-step.md",
+    "run": "312",
+    "sha256": "508928e14a9e43eaf9fd0cb39c52f09574221fa420fc20aa77b37698a3512ada",
+    "theorems": 8,
+    "title": "subgroup-loss-guard"
   }
 ]

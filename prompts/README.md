@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test a local guard under the same loss allowance](311-next-research-step.md).
+**Latest:** [Compare an expected-loss two-pair lottery](312-next-research-step.md).
+
+**Completed subgroup guard:** [CP312: cap concentrated training losses](../docs/subgroup-loss-guard.md) executes [the CP311 continuation](311-next-research-step.md).
 
 **Completed loss sweep:** [CP311: vary the pooled incumbent loss allowance](../docs/offset-loss-allowance.md) executes [the CP310 continuation](310-next-research-step.md).
 

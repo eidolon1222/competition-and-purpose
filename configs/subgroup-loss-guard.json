@@ -1,0 +1,84 @@
+{
+  "audit_max": 384,
+  "audit_pair_max": 8064,
+  "bases": {
+    "paired": [
+      0,
+      15,
+      18,
+      24
+    ],
+    "separate": [
+      12,
+      15,
+      18,
+      21
+    ]
+  },
+  "cap": 3,
+  "case_max": 128,
+  "cells": [
+    [
+      "screen",
+      0
+    ],
+    [
+      "screen",
+      2
+    ],
+    [
+      "support",
+      2
+    ],
+    [
+      "support",
+      4
+    ]
+  ],
+  "compressed_max": 100000,
+  "keys_per_stratum": 4,
+  "modes": [
+    "paired",
+    "separate"
+  ],
+  "no_held_fit": true,
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "parent": "bf919fac18f41ba0c242cc5ea8d89b3f5b6370d1",
+  "parent_digest": "3234c7d4f6d3b7fe84a87dfdce17e8e87f493402dfcf7bddb5e945f304234906",
+  "parent_report": "9b92b6d0a3cb03b6bab7dd89db13d37f309a6f38bb8f0ce00794e63f735b290b",
+  "prices": {
+    "surcharge6": 6,
+    "surcharge9": 9,
+    "uniform": null
+  },
+  "run": 312,
+  "selector_max": 46084,
+  "selectors": [
+    "held",
+    "updated"
+  ],
+  "strata": [
+    "raw/odd_even",
+    "raw/lower_upper",
+    "raw/block_complement",
+    "conditioned/odd_even",
+    "conditioned/lower_upper",
+    "conditioned/block_complement"
+  ],
+  "text_digest": "6ccab524b8283665ea7ec2d2c8031d24fb53f0390643c3c9581c42f73fc5e418",
+  "timeout": 300,
+  "training_checks_max": 126,
+  "unpacked_max": 1200000
+}

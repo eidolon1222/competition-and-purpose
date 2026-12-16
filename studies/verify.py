@@ -17,6 +17,7 @@ LEAN_TOOLCHAIN = ROOT / "formal" / "lean-toolchain"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PY = sys.executable
 PYTHON_CHECKS = {
+    "312": [],  # replay exact subgroup loss guards
     "311": [],  # replay exact incumbent training loss allowances
     "310": [],  # replay incumbent-protected fixed-base extensions
     "309": [],  # replay priced fixed-base two-offset extensions
@@ -362,9 +363,9 @@ def unpack(item, dst):
         if item["run"] in {"106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147"}:
             require(len(infos) <= 38 and sum(i.file_size for i in infos) <= 1_600_000,
                     f"CP{item['run']} registered archive budget exceeded")
-        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302", "303", "304", "305", "306", "307", "308", "309", "310", "311"}:
+        if item["run"] in {"148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302", "303", "304", "305", "306", "307", "308", "309", "310", "311", "312"}:
             require(sum(i.file_size for i in infos) <= 1_200_000, f"CP{item['run']} archive size budget exceeded")
-        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302", "303", "304", "305", "306", "307", "308", "309", "310", "311"}:
+        if item["run"] in {"146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302", "303", "304", "305", "306", "307", "308", "309", "310", "311", "312"}:
             require(path.stat().st_size <= 100_000, f"CP{item['run']} compressed archive budget exceeded")
         if item["run"] == "104":
             require(sum(i.file_size for i in infos) <= 1_600_000,
@@ -378,6 +379,24 @@ def unpack(item, dst):
                     and p not in seen, f"Unsafe or repeated archive entry: {i.filename}")
             seen.add(p)
         z.extractall(dst)
+    if item["run"] == "312":
+        require({p.as_posix() for p in seen} == {
+            "EXECUTION-312.md",
+            "LEAN-AUDIT.txt",
+            "Local.lean",
+            "LocalAudit.lean",
+            "REGISTRATION-312.json",
+            "REGISTRATION-312.md",
+            "REPORT-312.json",
+            "SHA256SUMS",
+            "docs/subgroup-loss-guard.md",
+            "oracle312.py",
+            "prompts/312-next-research-step.md",
+            "solve312.py",
+            "test_local.lean",
+            "test_local312.py",
+            "test_oracle312.py",
+        }, "Unexpected CP312 archive contents")
     if item["run"] == "311":
         require({p.as_posix() for p in seen} == {
             "Allow.lean",
@@ -2509,15 +2528,38 @@ def extension_replay(n, dst, env):
     require(replay == (dst/f"REPORT-{n}.json").read_bytes(), f"CP{n} extension observations drift")
 
 
-def extension_chain(work, selected):
-    """CP309 completely replays and byte-compares CP308, which does so for CP307.
+PROTECTED_CHAIN = ("310", "311", "312")
+PROTECTED_FILES = {
+    "310": ("protected-offset-repair", "test_protect310.py"),
+    "311": ("offset-loss-allowance", "test_allow311.py"),
+    "312": ("subgroup-loss-guard", "test_local312.py"),
+}
 
-    Keep each archive's pin, extraction, independent and focused tests.
+
+def protected_member_tests(n, dst, env):
+    slug, focus = PROTECTED_FILES[n]
+    doc = f"docs/{slug}.md"
+    require((dst/doc).read_bytes() == (ROOT/doc).read_bytes(), f"CP{n} result document drift")
+    require((dst/f"REGISTRATION-{n}.json").read_bytes() ==
+            (ROOT/f"configs/{slug}.json").read_bytes(), f"CP{n} registration drift")
+    run([PY, f"test_oracle{n}.py"], dst, env)
+    tests = run([PY, focus], dst, env)
+    count = re.search(rb"Ran [0-9]+ tests?", tests)
+    require(count is not None, f"CP{n} missing test census")
+    return count[0].decode()
+
+
+def extension_chain(work, selected, runs=EXTENSION_TAIL, member_tests=None):
+    """The last solver fully replays and byte-compares every linked ancestor.
+
+    Check each archive pin, extraction, independent and focused tests.
     A single timeout bounds the entire nested computation; no success is
-    printed before the root solver (including both ancestor checks) passes.
+    printed before the root solver (including ancestor checks) passes.
     """
-    require(tuple(item["run"] for item in selected) == EXTENSION_TAIL,
+    require(tuple(item["run"] for item in selected) == runs,
             "Unexpected nested extension archive roster")
+    if member_tests is None:
+        member_tests = extension_member_tests
     env = os.environ | {"PYTHONPATH": str(ROOT)}
     roots = {}
     counts = {}
@@ -2527,41 +2569,25 @@ def extension_chain(work, selected):
         dst.mkdir()
         unpack(item, dst)
         roots[n] = dst
-        counts[n] = extension_member_tests(n, dst, env)
-    for lower, upper in (("307", "308"), ("308", "309")):
-        old = selected[EXTENSION_TAIL.index(lower)]
+        counts[n] = member_tests(n, dst, env)
+    for lower, upper in zip(runs, runs[1:]):
+        old = selected[runs.index(lower)]
         receipt = json.loads((roots[upper]/f"REGISTRATION-{upper}.json").read_bytes())
         require(receipt["parent_digest"] == old["sha256"] and
                 receipt["parent_report"] == sha((roots[lower]/f"REPORT-{lower}.json").read_bytes()),
                 f"CP{upper} nested extension no longer binds CP{lower}")
-    extension_replay("309", roots["309"], env)
-    for n in EXTENSION_TAIL:
+    latest = runs[-1]
+    extension_replay(latest, roots[latest], env)
+    for n in runs:
         print(f"CP{n}: {counts[n]}, independent replay passed", flush=True)
 
 
 def python_checks(n, dst):
     env = os.environ | {"PYTHONPATH": str(ROOT)}
-    if n == "311":
-        name = "docs/offset-loss-allowance.md"
-        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP311 result document drift")
-        require((dst/"REGISTRATION-311.json").read_bytes() ==
-                (ROOT/"configs/offset-loss-allowance.json").read_bytes(), "CP311 registration drift")
-        run([PY, "test_oracle311.py"], dst, env)
-        test_run = run([PY, "test_allow311.py"], dst, env)
-        replay = run([PY, "solve311.py", str(ROOT)], dst, env, timeout=300)
-        require(replay == (dst/"REPORT-311.json").read_bytes(), "CP311 offset-loss-allowance observations drift")
-        print(f"CP311: {re.search(rb'Ran [0-9]+ tests?', test_run)[0].decode()}, independent replay passed", flush=True)
-        return
-    elif n == "310":
-        name = "docs/protected-offset-repair.md"
-        require((dst/name).read_bytes() == (ROOT/name).read_bytes(), "CP310 result document drift")
-        require((dst/"REGISTRATION-310.json").read_bytes() ==
-                (ROOT/"configs/protected-offset-repair.json").read_bytes(), "CP310 registration drift")
-        run([PY, "test_oracle310.py"], dst, env)
-        test_run = run([PY, "test_protect310.py"], dst, env)
-        replay = run([PY, "solve310.py", str(ROOT)], dst, env, timeout=300)
-        require(replay == (dst/"REPORT-310.json").read_bytes(), "CP310 protected-offset-repair observations drift")
-        print(f"CP310: {re.search(rb'Ran [0-9]+ tests?', test_run)[0].decode()}, independent replay passed", flush=True)
+    if n in PROTECTED_FILES:
+        count = protected_member_tests(n, dst, env)
+        extension_replay(n, dst, env)
+        print(f"CP{n}: {count}, independent replay passed", flush=True)
         return
     elif n in EXTENSION_FILES:
         count = extension_member_tests(n, dst, env)
@@ -4800,6 +4826,9 @@ def lean_checks(item, dst, env):
              f"{source}.lean"], dst, env)
         text = run(["lean", "-DwarningAsError=true", f"{audit}.lean"], dst,
                    env | {"LEAN_PATH": output})
+        if item["run"] == "312":
+            run(["lean", "-DwarningAsError=true", "test_local.lean"], dst,
+                env | {"LEAN_PATH": output})
         if item["run"] == "311":
             run(["lean", "-DwarningAsError=true", "test_allow.lean"], dst,
                 env | {"LEAN_PATH": output})
@@ -4889,7 +4918,7 @@ def main():
     if args.archive_shard and mode != "python":
         parser.error("--archive-shard requires python mode")
     registry = json.loads((HERE / "archives.json").read_bytes())
-    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302", "303", "304", "305", "306", "307", "308", "309", "310", "311"],
+    require([x["run"] for x in registry] == [f"{i:03d}" for i in range(9, 87)] + ["088", "090", "092", "094", "095", "097", "098", "100", "102", "104", "106", "107", "109", "110", "112", "113", "115", "116", "118", "119", "120", "122", "124", "127", "128", "129", "130", "131", "132", "134", "136", "138", "140", "141", "142", "143", "144", "145", "146", "147", "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "158", "159", "160", "161", "162", "163", "164", "165", "166", "167", "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "280", "281", "282", "283", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302", "303", "304", "305", "306", "307", "308", "309", "310", "311", "312"],
             "Unexpected ordered study archive roster; design-only runs are omitted")
     require({x["archive"] for x in registry} == {x.name for x in (HERE/"archives").glob("*.zip")},
             "Archive registry differs from tracked ZIPs")
@@ -4906,11 +4935,15 @@ def main():
     if mode == "lean":
         lean_env = os.environ | {"ELAN_TOOLCHAIN": LEAN_TOOLCHAIN.read_text().strip()}
         require(b"version 4.19.0," in run(["lean", "--version"], ROOT, lean_env), "Lean 4.19.0 required")
+    selected_count = len(selected)
     with tempfile.TemporaryDirectory() as work:
         if mode == "python" and args.archive_shard == "latest-extension-head":
             extension_chain(Path(work), selected)
-            print(f"All {len(selected)} exact archive pins and registered {mode} checks passed.")
-            return
+            selected = []
+        elif mode == "python" and args.archive_shard == "latest-protected":
+            cut = len(PROTECTED_CHAIN)
+            extension_chain(Path(work), selected[:cut], PROTECTED_CHAIN, protected_member_tests)
+            selected = selected[cut:]
         for item in selected:
             n = item["run"]
             dst = Path(work) / n
@@ -4923,7 +4956,7 @@ def main():
                 python_checks(n, dst)
             elif mode == "lean":
                 lean_checks(item, dst, lean_env)
-    print(f"All {len(selected)} exact archive pins and registered {mode} checks passed.")
+    print(f"All {selected_count} exact archive pins and registered {mode} checks passed.")
 
 
 if __name__ == "__main__":
