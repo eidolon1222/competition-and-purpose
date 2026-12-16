@@ -1,0 +1,77 @@
+{
+  "audit_max": 576,
+  "bases": {
+    "paired": [
+      0,
+      15,
+      18,
+      24
+    ],
+    "separate": [
+      12,
+      15,
+      18,
+      21
+    ]
+  },
+  "case_max": 128,
+  "cell_salt": "CP308/cell/v1\u0000",
+  "cells": [
+    [
+      "screen",
+      0
+    ],
+    [
+      "screen",
+      2
+    ],
+    [
+      "support",
+      2
+    ],
+    [
+      "support",
+      4
+    ]
+  ],
+  "compressed_max": 100000,
+  "diagnostic_max": 16,
+  "diagnostic_per_mode_status": 2,
+  "fifths": {
+    "paired": 6,
+    "separate": 6
+  },
+  "key_salt": "CP308/key/v1\u0000",
+  "keys_per_stratum": 6,
+  "midpoint": 12,
+  "modes": [
+    "paired",
+    "separate"
+  ],
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "pair_checks_max": 12432,
+  "parent": "9e5173f3af86dac6afda2ebcbb07d4ab8d2c44bf",
+  "parent_digest": "d7f72915e2b64ab579a3ad8633bfd6ee9c3ac5af299559694a4318dbef960ab5",
+  "parent_report": "f4aed439fa6de9b7537f6e99508c4f2d422d006ca809dae7459e5fe4c18bf071",
+  "run": 308,
+  "selector_max": 46084,
+  "selectors": [
+    "held",
+    "updated"
+  ],
+  "text_digest": "2d2b99a98cc164437d12d5af0cbafb7336d177b2871782f19ed725cab6a5a23d",
+  "timeout": 300,
+  "unpacked_max": 1200000
+}

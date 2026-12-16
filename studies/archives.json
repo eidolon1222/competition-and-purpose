@@ -3052,5 +3052,16 @@
     "sha256": "d7f72915e2b64ab579a3ad8633bfd6ee9c3ac5af299559694a4318dbef960ab5",
     "theorems": 8,
     "title": "one-offset-repair"
+  },
+  {
+    "archive": "competition-purpose-cp308-two-offset-repair.zip",
+    "bytes": 27219,
+    "lean_audit": "PairAudit",
+    "lean_source": "Pair",
+    "prompt_member": "prompts/308-next-research-step.md",
+    "run": "308",
+    "sha256": "df2a1f38625080e59c283b0cae20a563764b0c9d5db901ef85fdedfb1cbaf234",
+    "theorems": 8,
+    "title": "two-offset-repair"
   }
 ]

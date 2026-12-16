@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare two-slot repairs](307-next-research-step.md).
+**Latest:** [Price the two added measurements](308-next-research-step.md).
+
+**Completed two-offset repair:** [CP308: joint versus sequential extension](../docs/two-offset-repair.md) executes [the CP307 continuation](307-next-research-step.md).
 
 **Completed one-offset repair:** [CP307: keep the original four positions](../docs/one-offset-repair.md) executes [the CP306 continuation](306-next-research-step.md).
 

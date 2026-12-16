@@ -3430,3 +3430,19 @@ on that narrow margin. No limits are raised and the previous aggregate
 selectors still reproduce all their original archives plus the new one.
 [Results](one-offset-repair.md) and
 [archive](../studies/archives/competition-purpose-cp307-one-offset-repair.zip).
+
+## CP308: compare fixed two-offset extensions (16 December 2026)
+
+[Registration](../configs/two-offset-repair.json) freezes the two
+held-structure folds, complete pair roster, sequential fixed-fifth rule,
+midpoint control and separate audits before main results. Exact CP307
+focused Python and Lean preflight passed. CP308 ran in 219.997 seconds,
+reproduced the exact CP307 report, and matched independent literal checks
+of all 12,390 audited pairs and the 42 training scores. Nine focused
+Python checks, independent controls, eight Lean declarations and three
+examples passed. The exact CP307 hosted extension lane took 179 seconds;
+the measured CP308 addition fits the existing 810-second lane cap with
+room under the observed runner variation. All previous jobs and selectors
+are retained unchanged.
+[Results](two-offset-repair.md) and
+[archive](../studies/archives/competition-purpose-cp308-two-offset-repair.zip).
