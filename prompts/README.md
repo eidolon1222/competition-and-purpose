@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Distinguish budget infeasibility from library misses](305-next-research-step.md).
+**Latest:** [Test nested one-offset repairs](306-next-research-step.md).
+
+**Completed budget decomposition:** [CP306: separate impossible budgets from library misses](../docs/budget-misses.md) executes [the CP305 continuation](305-next-research-step.md).
 
 **Completed structural transfer:** [CP305: hold out entire omission structures](../docs/structure-transfer.md) executes [the CP304 continuation](304-next-research-step.md).
 

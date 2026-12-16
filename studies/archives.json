@@ -3030,5 +3030,16 @@
     "sha256": "70ca9b40d8fa3eb98201ebdca8877f3d529105f1c39876753e47b0c4c7ad68a7",
     "theorems": 8,
     "title": "structure-transfer"
+  },
+  {
+    "archive": "competition-purpose-cp306-budget-misses.zip",
+    "bytes": 28188,
+    "lean_audit": "BudgetAudit",
+    "lean_source": "Budget",
+    "prompt_member": "prompts/306-next-research-step.md",
+    "run": "306",
+    "sha256": "b49f159cda006365e6e9f04db20b1b5e293924fe613a9757893091da249bd7c4",
+    "theorems": 8,
+    "title": "budget-misses"
   }
 ]

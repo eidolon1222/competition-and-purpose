@@ -1,0 +1,68 @@
+{
+  "audit_max": 192,
+  "basis": [
+    "raw",
+    "conditioned"
+  ],
+  "budgets": [
+    4,
+    5
+  ],
+  "case_max": 5000,
+  "cell_salt": "CP306/cell/v1\u0000",
+  "cells": [
+    [
+      "screen",
+      0
+    ],
+    [
+      "screen",
+      2
+    ],
+    [
+      "support",
+      2
+    ],
+    [
+      "support",
+      4
+    ]
+  ],
+  "history_max": 40000,
+  "key_salt": "CP306/key/v1\u0000",
+  "keys_per_stratum": 2,
+  "modes": [
+    "paired",
+    "separate"
+  ],
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "orders": [
+    "odd_even",
+    "lower_upper",
+    "block_complement"
+  ],
+  "parent": "4dd89f86c200903b71e75118dfe1dad4f0bc5781",
+  "parent_archive": "competition-purpose-cp305-structure-transfer.zip",
+  "parent_digest": "70ca9b40d8fa3eb98201ebdca8877f3d529105f1c39876753e47b0c4c7ad68a7",
+  "run": 306,
+  "seconds": 300,
+  "selector_max": 80000,
+  "selectors": [
+    "held",
+    "updated"
+  ],
+  "subset_max": 152064,
+  "text_digest": "91f4f1c839a924417c62ab545df8c636736bf577c23c34e229f1734167510e6a"
+}

@@ -3393,3 +3393,19 @@ the backward-compatible latest-placement aggregate. Tests check
 coverage remains a partition and missing boundaries fail closed.
 [Results](structure-transfer.md) and
 [archive](../studies/archives/competition-purpose-cp305-structure-transfer.zip).
+
+## CP306: budget infeasibility versus avoidable joint misses (16 December 2026)
+
+[Registration](../configs/budget-misses.json) freezes the CP305
+census and comparator libraries, the budget partition and all 12
+audit strata before the main replay. Exact focused CP305 Python
+and Lean preflight passed. The sole CP306 replay ran in 226.532
+seconds, reproduced CP305's exact report and agreed with independent
+roster and literal checks over 152,064 budgeted subsets. Eight
+focused Python tests and independent controls, eight Lean
+declarations and three examples passed. The prior CP305 transfer
+job took 145 seconds on GitHub Actions, leaving room under the existing
+cap for this measured increment. Prior workflow jobs, limits and
+aggregate coverage are unchanged.
+[Results](budget-misses.md) and
+[archive](../studies/archives/competition-purpose-cp306-budget-misses.zip).
