@@ -3041,5 +3041,16 @@
     "sha256": "b49f159cda006365e6e9f04db20b1b5e293924fe613a9757893091da249bd7c4",
     "theorems": 8,
     "title": "budget-misses"
+  },
+  {
+    "archive": "competition-purpose-cp307-one-offset-repair.zip",
+    "bytes": 23996,
+    "lean_audit": "KitAudit",
+    "lean_source": "Kit",
+    "prompt_member": "prompts/307-next-research-step.md",
+    "run": "307",
+    "sha256": "d7f72915e2b64ab579a3ad8633bfd6ee9c3ac5af299559694a4318dbef960ab5",
+    "theorems": 8,
+    "title": "one-offset-repair"
   }
 ]

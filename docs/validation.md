@@ -3409,3 +3409,24 @@ cap for this measured increment. Prior workflow jobs, limits and
 aggregate coverage are unchanged.
 [Results](budget-misses.md) and
 [archive](../studies/archives/competition-purpose-cp306-budget-misses.zip).
+
+## CP307: one-offset extension of a fixed library (16 December 2026)
+
+[Registration](../configs/one-offset-repair.json) freezes the two
+held-structure folds, trained and midpoint rules, exact CP305 fitted
+comparators, and 12 audit strata. Exact CP306 focused Python and
+Lean preflight passed. The sole CP307 replay ran in 212.014 seconds
+and reproduced the exact CP306 report. All 2,688 independent literal
+audit additions and both comparator libraries matched in all four views; see the result for
+audit representation limits. Eight focused Python checks, independent
+literal controls, eight Lean declarations and three examples passed.
+
+The CP305–306 replay lane took 399.204 seconds locally and 516 seconds
+in exact CP306 Actions. Applying that measured host-to-local ratio to
+the new 212.014-second replay projects about 790 seconds in the same
+lane, under 21 seconds below its 810-second cap. Keep the existing named
+job for CP305–306 and separate the new extension lane to avoid relying
+on that narrow margin. No limits are raised and the previous aggregate
+selectors still reproduce all their original archives plus the new one.
+[Results](one-offset-repair.md) and
+[archive](../studies/archives/competition-purpose-cp307-one-offset-repair.zip).

@@ -1,0 +1,65 @@
+{
+  "addition_max": 2688,
+  "audit_max": 384,
+  "bases": {
+    "paired": [
+      0,
+      15,
+      18,
+      24
+    ],
+    "separate": [
+      12,
+      15,
+      18,
+      21
+    ]
+  },
+  "case_max": 128,
+  "cell_salt": "CP307/cell/v1\u0000",
+  "compressed_max": 100000,
+  "key_salt": "CP307/key/v1\u0000",
+  "keys_per_stratum": 4,
+  "midpoint": 12,
+  "modes": [
+    "paired",
+    "separate"
+  ],
+  "nonnested": {
+    "paired": [
+      1,
+      6,
+      15,
+      21,
+      24
+    ],
+    "separate": [
+      6,
+      12,
+      15,
+      18,
+      21
+    ]
+  },
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "parent": "0f04323e7d5912ee66456f56680f023064f7aba5",
+  "parent_digest": "b49f159cda006365e6e9f04db20b1b5e293924fe613a9757893091da249bd7c4",
+  "parent_report": "d18be2e2d324ecab3827b9b0b8e199e6c6d26ea450b9c9a9304e2498fac38ca6",
+  "run": 307,
+  "selector_max": 46084,
+  "text_digest": "ceebdea66f6f61263a8da7f4d32e1678c0f6f3549999c9d35e211ec4aab3f83b",
+  "timeout": 300,
+  "unpacked_max": 1200000
+}

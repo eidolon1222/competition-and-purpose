@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test nested one-offset repairs](306-next-research-step.md).
+**Latest:** [Compare two-slot repairs](307-next-research-step.md).
+
+**Completed one-offset repair:** [CP307: keep the original four positions](../docs/one-offset-repair.md) executes [the CP306 continuation](306-next-research-step.md).
 
 **Completed budget decomposition:** [CP306: separate impossible budgets from library misses](../docs/budget-misses.md) executes [the CP305 continuation](305-next-research-step.md).
 
