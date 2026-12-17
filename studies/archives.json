@@ -3184,5 +3184,16 @@
     "sha256": "4bd610f917e8a265d7620e1d51f54a912b161e88ce3d4b3280a4ce756b241b00",
     "theorems": 4,
     "title": "equal-expected-spend"
+  },
+  {
+    "archive": "competition-purpose-cp320-exact-equal-spend.zip",
+    "bytes": 16346,
+    "lean_audit": "DualAudit",
+    "lean_source": "Dual",
+    "prompt_member": "prompts/320-next-research-step.md",
+    "run": "320",
+    "sha256": "ed09f520f6cd1f6991c9dba295a36fc352e0bf5a0b31e13f2d87fbd4af8318f7",
+    "theorems": 4,
+    "title": "exact-equal-spend"
   }
 ]

@@ -1,0 +1,107 @@
+{
+  "candidates": 21,
+  "compressed": 100000,
+  "controls": 242,
+  "delta": [
+    1,
+    5
+  ],
+  "dimension": 10,
+  "lane": 810,
+  "max_pivots": 512,
+  "max_seconds": 8,
+  "parent": "55b1d71438fb5e9f4a27f84577d3798eaaf2a527",
+  "parent_digest": "4bd610f917e8a265d7620e1d51f54a912b161e88ce3d4b3280a4ce756b241b00",
+  "parent_report": "12d486bea27c1cfac93d661385f9d70aa82e8c5ae4453211c4175e404bf68bc1",
+  "rows": 256,
+  "run": 320,
+  "targets": [
+    [
+      "separate/surcharge6",
+      40,
+      "1/2",
+      1
+    ],
+    [
+      "separate/surcharge6",
+      40,
+      "1/2",
+      5
+    ],
+    [
+      "separate/surcharge6",
+      40,
+      "1",
+      1
+    ],
+    [
+      "separate/surcharge6",
+      40,
+      "1",
+      5
+    ],
+    [
+      "separate/surcharge6",
+      146,
+      "1",
+      1
+    ],
+    [
+      "separate/surcharge6",
+      146,
+      "1",
+      5
+    ],
+    [
+      "separate/surcharge9",
+      42,
+      "1/4",
+      1
+    ],
+    [
+      "separate/surcharge9",
+      42,
+      "1/4",
+      5
+    ],
+    [
+      "separate/surcharge9",
+      42,
+      "1/2",
+      1
+    ],
+    [
+      "separate/surcharge9",
+      42,
+      "1/2",
+      5
+    ],
+    [
+      "separate/surcharge9",
+      42,
+      "1",
+      1
+    ],
+    [
+      "separate/surcharge9",
+      42,
+      "1",
+      5
+    ],
+    [
+      "separate/surcharge9",
+      218,
+      "1",
+      1
+    ],
+    [
+      "separate/surcharge9",
+      218,
+      "1",
+      5
+    ]
+  ],
+  "text_digest": "aa04a5064703e4a2abf0939ba007dcb95b9cb9542ac48294f9464b0c2bcbad47",
+  "timeout": 300,
+  "unpacked": 1200000
+}

@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Resolve the 14 open cost-matched comparisons](319-next-research-step.md).
+**Latest:** [Trace the cost–departure trade-off on the fourteen matched cases](320-next-research-step.md).
+
+**Completed exact spending comparison:** [CP320: certify the remaining equal-spend optima](../docs/exact-equal-spend.md) executes [the CP319 continuation](319-next-research-step.md).
 
 **Completed spending comparison:** [CP319: test the original expected-spend cap](../docs/equal-expected-spend.md) executes [the CP318 continuation](318-next-research-step.md).
 

@@ -3683,3 +3683,23 @@ the suffix in the same lane. All selectors, required jobs, original
 member checks and 300/810 second ceilings remain unchanged.
 [Results](equal-expected-spend.md) and
 [archive](../studies/archives/competition-purpose-cp319-equal-expected-spend.zip).
+
+## CP320: certify every remaining equal-spend optimum (17 December 2026)
+
+[Registration](../configs/exact-equal-spend.json) fixes the 14 open
+CP319 comparisons and preserves the 242 exact controls. Exact CP319
+Python and Lean preflight passed. Standalone replay in 278.713 seconds
+recomputed the exact CP319 report and certified all 14 original
+programs with 294 fresh point checks. Eight focused and four
+independent Python tests, four Lean declarations and three examples
+passed. No held selection or empirical calibration.
+
+The CP319 hosted protected job took 590 seconds. A separate CP320
+replay at measured cost would exceed the 810-second job ceiling.
+Extend the same nested chain through CP320 instead; verify all
+eleven members' exact pins, tests, docs and ancestor links before
+the sole root replay. Prior chain contract tests remain; CP319
+report drift now blocks CP320 success. Historical selectors, job
+coverage and the 300/810 second ceilings are unchanged.
+[Results](exact-equal-spend.md) and
+[archive](../studies/archives/competition-purpose-cp320-exact-equal-spend.zip).
