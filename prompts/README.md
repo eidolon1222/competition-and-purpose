@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Cap the chance of a loss-limit breach on a draw](313-next-research-step.md).
+**Latest:** [Test exact bounds for arbitrary lottery support](314-next-research-step.md).
+
+**Completed chance cap:** [CP314: cap the chance of crossing a loss limit](../docs/chance-capped-lottery.md) executes [the CP313 continuation](313-next-research-step.md).
 
 **Completed lottery:** [CP313: compare expected and drawn losses](../docs/two-pair-loss-lottery.md) executes [the CP312 continuation](312-next-research-step.md).
 

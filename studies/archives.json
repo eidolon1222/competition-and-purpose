@@ -3118,5 +3118,16 @@
     "sha256": "92398f8ad77d5f2a85e177899ed4ddece96e7d407ba1030561f101a117443ef1",
     "theorems": 8,
     "title": "two-pair-loss-lottery"
+  },
+  {
+    "archive": "competition-purpose-cp314-chance-capped-lottery.zip",
+    "bytes": 21033,
+    "lean_audit": "ChanceAudit",
+    "lean_source": "Chance",
+    "prompt_member": "prompts/314-next-research-step.md",
+    "run": "314",
+    "sha256": "b657e349ec0b2385bd2b38b3ee802f15a8ed2ee6b4cceec60495a92aaa7edc1c",
+    "theorems": 5,
+    "title": "chance-capped-lottery"
   }
 ]

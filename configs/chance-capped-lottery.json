@@ -1,0 +1,21 @@
+{
+  "cells": 24,
+  "chance_grid": [
+    "0",
+    "1/10",
+    "1/4",
+    "1/2",
+    "1"
+  ],
+  "compressed": 100000,
+  "held_audit": 8064,
+  "lane": 810,
+  "parent": "6ec321097a0e6c491e8056ecf9bbbbfe4c1352fc",
+  "parent_digest": "92398f8ad77d5f2a85e177899ed4ddece96e7d407ba1030561f101a117443ef1",
+  "parent_report": "acfc225780d42c76d5ad0005fcba5d81dcb39b75ad5575f0a294f93387c60b9d",
+  "run": 314,
+  "supports": 231,
+  "text_digest": "ade0f72d7c6493924d85b2f8c41e0c1ea2acfb36d73994b607abb32b8ed2b845",
+  "timeout": 300,
+  "unpacked": 1200000
+}

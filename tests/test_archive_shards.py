@@ -140,12 +140,41 @@ class ArchiveShardTests(unittest.TestCase):
             VERIFY, "extension_replay"
         ) as replay, redirect_stdout(io.StringIO()) as out:
             member = mock.Mock(return_value="Ran 1 test")
-            VERIFY.extension_chain(Path(work), lane, VERIFY.PROTECTED_CHAIN, member)
+            VERIFY.extension_chain(Path(work), lane, ("310", "311", "312"), member)
         self.assertEqual([call.args[0] for call in member.call_args_list], ["310", "311", "312"])
         self.assertEqual(replay.call_count, 1)
         self.assertEqual(replay.call_args.args[0], "312")
         self.assertEqual(out.getvalue().splitlines(), [
             f"CP{n}: Ran 1 test, independent replay passed" for n in ("310", "311", "312")])
+
+    def test_protected_chain_replays_cp314_and_fails_closed_on_cp313_drift(self):
+        registry = json.loads((SCRIPT.parent / "archives.json").read_bytes())
+        lane = VERIFY.archive_shards(registry)["latest-protected"][:5]
+        runs = ("310", "311", "312", "313", "314")
+        self.assertEqual(VERIFY.PROTECTED_CHAIN, runs)
+        self.assertEqual(tuple(x["run"] for x in lane), runs)
+        with tempfile.TemporaryDirectory() as work, mock.patch.object(
+            VERIFY, "extension_replay"
+        ) as replay, redirect_stdout(io.StringIO()) as out:
+            member = mock.Mock(return_value="Ran 1 test")
+            VERIFY.extension_chain(Path(work), lane, runs, member)
+        self.assertEqual([x.args[0] for x in member.call_args_list], list(runs))
+        self.assertEqual(replay.call_count, 1)
+        self.assertEqual(replay.call_args.args[0], "314")
+        self.assertEqual(out.getvalue().splitlines(), [
+            f"CP{n}: Ran 1 test, independent replay passed" for n in runs])
+        unpack = VERIFY.unpack
+        def drift(item, dst):
+            unpack(item, dst)
+            if item["run"] == "313":
+                (dst / "REPORT-313.json").write_text("wrong ancestor bytes")
+        with tempfile.TemporaryDirectory() as work, mock.patch.object(
+            VERIFY, "unpack", side_effect=drift
+        ), mock.patch.object(VERIFY, "extension_replay") as replay, redirect_stdout(
+            io.StringIO()) as out, self.assertRaisesRegex(ValueError, "CP314.*CP313"):
+            VERIFY.extension_chain(Path(work), lane, runs, mock.Mock(return_value="Ran 1 test"))
+        replay.assert_not_called()
+        self.assertEqual(out.getvalue(), "")
 
     def test_bad_boundary_fails_closed(self):
         valid = ["009", "062", "063", "140", "141", "160", "161", "165", "166", "270", "271", "282", "283", "286", "287", "289", "290", "292", "293", "294", "295", "297", "298", "300", "301", "304", "305", "306", "307", "309", "310"]

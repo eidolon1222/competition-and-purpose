@@ -3566,3 +3566,29 @@ with the added exact replay under the unchanged 810-second job cap.
 Keep the same historical lanes and 300-second solver limit.
 [Results](two-pair-loss-lottery.md) and
 [archive](../studies/archives/competition-purpose-cp313-two-pair-loss-lottery.zip).
+
+## CP314: cap realized breach probability (17 December 2026)
+
+[Registration](../configs/chance-capped-lottery.json) freezes the
+24 matching cell-allowances and five chance budgets and derives
+the restoring thresholds from training only. Exact CP313 focused
+Python and Lean preflight passed. Standalone replay in 207.757
+seconds recomputed the entire CP313 archive's exact report,
+checked 36,960 support intervals against independent arithmetic,
+and retained the 384-history dual-base audit, 8,064 checks per
+basis. Eight focused and four independent Python tests, five Lean
+declarations and three examples passed.
+
+The CP313 protected hosted job took 566 seconds. Adding a separate
+CP314 replay of the measured 207.757 seconds leaves about half a
+minute under 810 seconds before variance. Extend the protected
+chain to CP310–314 instead, with exact ancestor archive/report
+links, member hashes, documentation and tests verified separately
+before the one root replay. Do not remove historical focused or
+independent tests, standalone selectors, required jobs, or the
+same 300/810 second limits. The new chain contract tests check
+that each member is visited and a modified CP313 report blocks
+the chain without printing success. The CP310–312 contract remains
+tested separately.
+[Results](chance-capped-lottery.md) and
+[archive](../studies/archives/competition-purpose-cp314-chance-capped-lottery.zip).
