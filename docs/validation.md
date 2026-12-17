@@ -3723,3 +3723,21 @@ All selectors, required jobs, original historical coverage and the
 300/810 second ceilings are unchanged.
 [Results](spend-departure-frontier.md) and
 [archive](../studies/archives/competition-purpose-cp321-spend-departure-frontier.zip).
+
+## CP322: substitute individual loss-cap relief for spend (17 December 2026)
+
+[Registration](../configs/single-loss-cap-relief.json) fixes 98 single-cap
+arms on the 14 prior cases, plus 242 unchanged controls. CP321 focused
+Python and Lean preflight passed. The 252.596-second standalone replay
+recomputed CP321 and checked 4,389 original point inequalities. Eight
+focused and three independent Python tests, five Lean declarations and
+three examples passed. The chance indicator and its cap stay fixed.
+
+Extend the protected exact chain through CP322 so that one root replay
+checks the entire unchanged ancestry within the same ceiling. All
+thirteen members' hashes, tests, docs and ancestor links are checked
+individually; earlier chain contracts remain, and CP321 report drift
+now prevents CP322 success. Required jobs, historical selectors and
+the 300/810 second ceilings are unchanged.
+[Results](single-loss-cap-relief.md) and
+[archive](../studies/archives/competition-purpose-cp322-single-loss-cap-relief.zip).

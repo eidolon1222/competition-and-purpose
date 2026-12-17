@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare spend relief and subgroup-loss relief at the same target](321-next-research-step.md).
+**Latest:** [Trace the exact loss-relief versus spend boundary](322-next-research-step.md).
+
+**Completed one-cap substitution:** [CP322: test loss-cap relief at fixed spend](../docs/single-loss-cap-relief.md) executes [the CP321 continuation](321-next-research-step.md).
 
 **Completed spend frontier:** [CP321: trace spend and departure on the fourteen matched cases](../docs/spend-departure-frontier.md) executes [the CP320 continuation](320-next-research-step.md).
 

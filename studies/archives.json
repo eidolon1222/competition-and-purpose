@@ -3206,5 +3206,16 @@
     "sha256": "6ddaa756ab33eabcb4267dd75bf94598ff4c1ece0c0b7e25bba034a59bee56e7",
     "theorems": 5,
     "title": "spend-departure-frontier"
+  },
+  {
+    "archive": "competition-purpose-cp322-single-loss-cap-relief.zip",
+    "bytes": 17473,
+    "lean_audit": "RelaxAudit",
+    "lean_source": "Relax",
+    "prompt_member": "prompts/322-next-research-step.md",
+    "run": "322",
+    "sha256": "2763a20f0a860da4ecd17ed9dd47fd7b7bce2dd4015826c5bbab3131d1621040",
+    "theorems": 5,
+    "title": "single-loss-cap-relief"
   }
 ]
