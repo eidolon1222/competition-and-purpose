@@ -3668,3 +3668,18 @@ verifies that CP317 report drift prevents success. No original
 coverage, selector, required job or 300/810 second limit changes.
 [Results](continuous-tolerance-curve.md) and
 [archive](../studies/archives/competition-purpose-cp318-continuous-tolerance-curve.zip).
+
+## CP319: hold expected spend fixed (17 December 2026)
+
+[Registration](../configs/equal-expected-spend.json) freezes 256
+comparisons with the zero-loss lottery's spend as the new budget.
+Exact CP318 focused replay and Lean preflight passed. CP319
+standalone replay in 255.289 seconds recomputed CP318 and checked
+5,376 point inequalities, all 256 feasible reported witnesses and
+322 exact ray clips. Eight focused and four independent Python tests,
+four Lean declarations and three examples passed. The protected
+CP310–318 prefix remains one exact root replay; CP319 runs as
+the suffix in the same lane. All selectors, required jobs, original
+member checks and 300/810 second ceilings remain unchanged.
+[Results](equal-expected-spend.md) and
+[archive](../studies/archives/competition-purpose-cp319-equal-expected-spend.zip).

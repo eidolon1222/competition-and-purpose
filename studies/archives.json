@@ -3173,5 +3173,16 @@
     "sha256": "298bb5f501c56b82243dcac8b50578e93c2b6194bcdb12a5c17b66fcc634b240",
     "theorems": 7,
     "title": "continuous-tolerance-curve"
+  },
+  {
+    "archive": "competition-purpose-cp319-equal-expected-spend.zip",
+    "bytes": 19759,
+    "lean_audit": "SpendAudit",
+    "lean_source": "Spend",
+    "prompt_member": "prompts/319-next-research-step.md",
+    "run": "319",
+    "sha256": "4bd610f917e8a265d7620e1d51f54a912b161e88ce3d4b3280a4ce756b241b00",
+    "theorems": 4,
+    "title": "equal-expected-spend"
   }
 ]

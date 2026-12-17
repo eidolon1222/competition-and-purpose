@@ -1,0 +1,18 @@
+{
+  "candidates": 21,
+  "compressed": 100000,
+  "delta": [
+    1,
+    5
+  ],
+  "dimension": 10,
+  "lane": 810,
+  "parent": "3ca237c0acfa2aed86bbeaf16b087212aaa69944",
+  "parent_digest": "298bb5f501c56b82243dcac8b50578e93c2b6194bcdb12a5c17b66fcc634b240",
+  "parent_report": "2f9850251da3306bdc2091958d85d49399fcba75bf6a6d1fd63b3723f54cd070",
+  "rows": 256,
+  "run": 319,
+  "text_digest": "587874b13592388739e35b28e3c8d9a06fd15999143497c46c17f06147d32585",
+  "timeout": 300,
+  "unpacked": 1200000
+}
