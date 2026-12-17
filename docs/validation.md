@@ -3703,3 +3703,23 @@ report drift now blocks CP320 success. Historical selectors, job
 coverage and the 300/810 second ceilings are unchanged.
 [Results](exact-equal-spend.md) and
 [archive](../studies/archives/competition-purpose-cp320-exact-equal-spend.zip).
+
+## CP321: trace the continuous spend–departure trade-off (17 December 2026)
+
+[Registration](../configs/spend-departure-frontier.json) freezes the
+14 CP320 cost-sensitive cases and keeps the 242 controls. Exact CP320
+focused Python and Lean preflight passed. The 283.266-second standalone
+replay recomputed the full exact CP320 report and certified 57 nodes,
+43 intervals and 1,785 original point inequalities. Eight focused
+and two independent Python tests, five Lean declarations and three
+examples passed. No unresolved interval, held selection, or empirical
+calibration is implied.
+
+Extend the protected exact chain through CP321 to avoid duplicating
+ancestral computation: verify all twelve members' exact pins, tests,
+docs and ancestor links before the sole root replay. Prior chain
+contract tests remain; CP320 report drift now blocks CP321 success.
+All selectors, required jobs, original historical coverage and the
+300/810 second ceilings are unchanged.
+[Results](spend-departure-frontier.md) and
+[archive](../studies/archives/competition-purpose-cp321-spend-departure-frontier.zip).

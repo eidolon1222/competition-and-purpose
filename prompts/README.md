@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Trace the cost–departure trade-off on the fourteen matched cases](320-next-research-step.md).
+**Latest:** [Compare spend relief and subgroup-loss relief at the same target](321-next-research-step.md).
+
+**Completed spend frontier:** [CP321: trace spend and departure on the fourteen matched cases](../docs/spend-departure-frontier.md) executes [the CP320 continuation](320-next-research-step.md).
 
 **Completed exact spending comparison:** [CP320: certify the remaining equal-spend optima](../docs/exact-equal-spend.md) executes [the CP319 continuation](319-next-research-step.md).
 

@@ -235,7 +235,6 @@ class ArchiveShardTests(unittest.TestCase):
         registry = json.loads((SCRIPT.parent / "archives.json").read_bytes())
         lane = VERIFY.archive_shards(registry)["latest-protected"][:11]
         runs = ("310", "311", "312", "313", "314", "315", "316", "317", "318", "319", "320")
-        self.assertEqual(VERIFY.PROTECTED_CHAIN, runs)
         self.assertEqual(tuple(x["run"] for x in lane), runs)
         with tempfile.TemporaryDirectory() as work, mock.patch.object(
             VERIFY, "extension_replay"
@@ -256,6 +255,35 @@ class ArchiveShardTests(unittest.TestCase):
             VERIFY, "unpack", side_effect=drift
         ), mock.patch.object(VERIFY, "extension_replay") as replay, redirect_stdout(
             io.StringIO()) as out, self.assertRaisesRegex(ValueError, "CP320.*CP319"):
+            VERIFY.extension_chain(Path(work), lane, runs, mock.Mock(return_value="Ran 1 test"))
+        replay.assert_not_called()
+        self.assertEqual(out.getvalue(), "")
+
+    def test_protected_chain_replays_cp321_and_fails_closed_on_cp320_drift(self):
+        registry = json.loads((SCRIPT.parent / "archives.json").read_bytes())
+        lane = VERIFY.archive_shards(registry)["latest-protected"][:12]
+        runs = ("310", "311", "312", "313", "314", "315", "316", "317", "318", "319", "320", "321")
+        self.assertEqual(VERIFY.PROTECTED_CHAIN, runs)
+        self.assertEqual(tuple(x["run"] for x in lane), runs)
+        with tempfile.TemporaryDirectory() as work, mock.patch.object(
+            VERIFY, "extension_replay"
+        ) as replay, redirect_stdout(io.StringIO()) as out:
+            member = mock.Mock(return_value="Ran 1 test")
+            VERIFY.extension_chain(Path(work), lane, runs, member)
+        self.assertEqual([x.args[0] for x in member.call_args_list], list(runs))
+        self.assertEqual(replay.call_count, 1)
+        self.assertEqual(replay.call_args.args[0], "321")
+        self.assertEqual(out.getvalue().splitlines(), [
+            f"CP{n}: Ran 1 test, independent replay passed" for n in runs])
+        unpack = VERIFY.unpack
+        def drift(item, dst):
+            unpack(item, dst)
+            if item["run"] == "320":
+                (dst / "REPORT-320.json").write_text("wrong ancestor bytes")
+        with tempfile.TemporaryDirectory() as work, mock.patch.object(
+            VERIFY, "unpack", side_effect=drift
+        ), mock.patch.object(VERIFY, "extension_replay") as replay, redirect_stdout(
+            io.StringIO()) as out, self.assertRaisesRegex(ValueError, "CP321.*CP320"):
             VERIFY.extension_chain(Path(work), lane, runs, mock.Mock(return_value="Ran 1 test"))
         replay.assert_not_called()
         self.assertEqual(out.getvalue(), "")

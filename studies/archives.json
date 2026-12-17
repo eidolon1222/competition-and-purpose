@@ -3195,5 +3195,16 @@
     "sha256": "ed09f520f6cd1f6991c9dba295a36fc352e0bf5a0b31e13f2d87fbd4af8318f7",
     "theorems": 4,
     "title": "exact-equal-spend"
+  },
+  {
+    "archive": "competition-purpose-cp321-spend-departure-frontier.zip",
+    "bytes": 18240,
+    "lean_audit": "LineAudit",
+    "lean_source": "Line",
+    "prompt_member": "prompts/321-next-research-step.md",
+    "run": "321",
+    "sha256": "6ddaa756ab33eabcb4267dd75bf94598ff4c1ece0c0b7e25bba034a59bee56e7",
+    "theorems": 5,
+    "title": "spend-departure-frontier"
   }
 ]
