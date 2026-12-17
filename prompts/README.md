@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Certify the complete continuous tolerance curve](317-next-research-step.md).
+**Latest:** [Test departures at equal expected spend](318-next-research-step.md).
+
+**Completed tolerance curve:** [CP318: certify the continuous score-loss curve](../docs/continuous-tolerance-curve.md) executes [the CP317 continuation](317-next-research-step.md).
 
 **Completed departure bounds:** [CP317: resolve the sharp outside-mass bounds](../docs/sharp-outside-mass.md) executes [the CP316 continuation](316-next-research-step.md).
 

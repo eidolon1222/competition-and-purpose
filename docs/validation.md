@@ -3646,3 +3646,25 @@ the suffix in the same lane. Selectors, required jobs, original
 member checks and 300/810 second ceilings remain unchanged.
 [Results](sharp-outside-mass.md) and
 [archive](../studies/archives/competition-purpose-cp317-sharp-outside-mass.zip).
+
+## CP318: certify continuous score-loss tolerance (17 December 2026)
+
+[Registration](../configs/continuous-tolerance-curve.json) freezes
+128 rows, the line search and interpolation on [0,5].
+Exact CP317 focused replay and Lean preflight passed. CP318
+standalone replay in 231.487 seconds recomputed CP317,
+checked 26,901 candidate-line inequalities, and verified 391
+nodes and 263 exact intervals against independent arithmetic.
+Eight focused and three independent Python tests, seven Lean
+declarations and three examples passed.
+
+The CP317 protected hosted job took 558 seconds. Adding a third
+standalone replay of 231.487 seconds would leave about 20.5 seconds
+below 810 seconds before variance. Extend the existing nested
+chain through CP318 with exact manifest, archive and report links,
+documents and independent member tests, rather than a third
+replay. Prior chain contracts remain: the new contract also
+verifies that CP317 report drift prevents success. No original
+coverage, selector, required job or 300/810 second limit changes.
+[Results](continuous-tolerance-curve.md) and
+[archive](../studies/archives/competition-purpose-cp318-continuous-tolerance-curve.zip).

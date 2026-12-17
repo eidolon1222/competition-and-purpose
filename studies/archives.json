@@ -3162,5 +3162,16 @@
     "sha256": "b0ff4cbbbecaff23c30d372a4c3d92680583eb28aa1157cae8ca5d5b50f758d0",
     "theorems": 4,
     "title": "sharp-outside-mass"
+  },
+  {
+    "archive": "competition-purpose-cp318-continuous-tolerance-curve.zip",
+    "bytes": 21835,
+    "lean_audit": "BlendAudit",
+    "lean_source": "Blend",
+    "prompt_member": "prompts/318-next-research-step.md",
+    "run": "318",
+    "sha256": "298bb5f501c56b82243dcac8b50578e93c2b6194bcdb12a5c17b66fcc634b240",
+    "theorems": 7,
+    "title": "continuous-tolerance-curve"
   }
 ]
