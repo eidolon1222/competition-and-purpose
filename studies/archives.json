@@ -3107,5 +3107,16 @@
     "sha256": "508928e14a9e43eaf9fd0cb39c52f09574221fa420fc20aa77b37698a3512ada",
     "theorems": 8,
     "title": "subgroup-loss-guard"
+  },
+  {
+    "archive": "competition-purpose-cp313-two-pair-loss-lottery.zip",
+    "bytes": 20670,
+    "lean_audit": "MixAudit",
+    "lean_source": "Mix",
+    "prompt_member": "prompts/313-next-research-step.md",
+    "run": "313",
+    "sha256": "92398f8ad77d5f2a85e177899ed4ddece96e7d407ba1030561f101a117443ef1",
+    "theorems": 8,
+    "title": "two-pair-loss-lottery"
   }
 ]

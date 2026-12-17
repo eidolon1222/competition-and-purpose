@@ -1,0 +1,68 @@
+{
+  "arms": [
+    "locked",
+    "pooled",
+    "local",
+    "simple",
+    "best"
+  ],
+  "audit_max": 384,
+  "audit_pair_max": 8064,
+  "bases": {
+    "paired": [
+      0,
+      15,
+      18,
+      24
+    ],
+    "separate": [
+      12,
+      15,
+      18,
+      21
+    ]
+  },
+  "cap": 3,
+  "case_max": 128,
+  "compression_max": 100000,
+  "lane_seconds": 810,
+  "max_arms": 24,
+  "modes": [
+    "paired",
+    "separate"
+  ],
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "parent_digest": "508928e14a9e43eaf9fd0cb39c52f09574221fa420fc20aa77b37698a3512ada",
+  "parent_report": "8320e8d8ea8cbf1fb5ac57fe9b6c71075e688156fcad923bd46a696c3c01276a",
+  "prices": {
+    "surcharge6": 6,
+    "surcharge9": 9,
+    "uniform": null
+  },
+  "run": 313,
+  "selector_max": 46084,
+  "standalone_seconds": 300,
+  "strata": [
+    "raw/odd_even",
+    "raw/lower_upper",
+    "raw/block_complement",
+    "conditioned/odd_even",
+    "conditioned/lower_upper",
+    "conditioned/block_complement"
+  ],
+  "supports_per_arm": 231,
+  "text_digest": "b2a45fb33f0966779d0133a33fabbc3b78aeb8701b34f19345b428243bead7f2",
+  "unpacked_max": 1200000
+}

@@ -3549,3 +3549,20 @@ re-executes and byte-checks CP311 and CP310. No successful receipt
 is printed until the whole nested computation passes. Any future
 entries beyond these three still run separately. No required job,
 selector, archive, or timeout ceiling is removed or relaxed.
+
+## CP313: separate expected from per-draw loss limits (16 December 2026)
+
+[Registration](../configs/two-pair-loss-lottery.json) freezes the
+24 matching cell-allowances, common lottery, exact rational objective
+and canonical ties. Exact CP312 focused Python and Lean preflight
+passed. CP313's standalone replay took 205.944 seconds, reproduced
+the CP312 archive and report, and independently checked 5,544
+support intervals and endpoint/tie selections. It preserved the
+384-history literal audit (8,064 held pair and 8,064 opposite fit
+checks each). Eight focused and three independent Python tests,
+eight Lean declarations and three examples passed. The previous
+CP310–312 hosted lane took 293 seconds, leaving substantial slack
+with the added exact replay under the unchanged 810-second job cap.
+Keep the same historical lanes and 300-second solver limit.
+[Results](two-pair-loss-lottery.md) and
+[archive](../studies/archives/competition-purpose-cp313-two-pair-loss-lottery.zip).

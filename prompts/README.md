@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Compare an expected-loss two-pair lottery](312-next-research-step.md).
+**Latest:** [Cap the chance of a loss-limit breach on a draw](313-next-research-step.md).
+
+**Completed lottery:** [CP313: compare expected and drawn losses](../docs/two-pair-loss-lottery.md) executes [the CP312 continuation](312-next-research-step.md).
 
 **Completed subgroup guard:** [CP312: cap concentrated training losses](../docs/subgroup-loss-guard.md) executes [the CP311 continuation](311-next-research-step.md).
 
