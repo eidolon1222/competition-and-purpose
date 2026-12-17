@@ -3608,3 +3608,26 @@ standalone replay in the same lane. All selectors, required jobs,
 historical coverage and the 300/810 second limits are unchanged.
 [Results](sparse-price-certificates.md) and
 [archive](../studies/archives/competition-purpose-cp315-sparse-price-certificates.zip).
+
+## CP316: characterize optimal and near-optimal lottery mass (17 December 2026)
+
+[Registration](../configs/optimal-lottery-stability.json) freezes
+all 128 rows, tolerances 0, 1, 5 and the witness rays. Exact CP315
+focused Python and Lean preflight passed. The full standalone
+replay took 232.390 seconds, reproduced CP315, matched 2,688
+candidate slacks and independently checked all 8,064 ray endpoints
+and exact zero-gap intervals. Eight focused and four independent
+Python tests, six Lean declarations and three examples passed.
+
+The CP315 protected hosted job took 448 seconds, and a comparable
+two-replay lane has taken 566 seconds. Adding 232 seconds as a
+third standalone replay would leave little buffer at the slower
+timing under the 810-second limit. Extend the existing nested
+chain through CP316: verify all seven members, every archive and
+report link, documents and individual tests before one root
+replay. Prior chain contract tests remain; the new contract also
+checks that altering CP315's report blocks the chain without
+printing success. No changes to historical coverage, standalone
+selectors, required jobs or original 300/810 second limits.
+[Results](optimal-lottery-stability.md) and
+[archive](../studies/archives/competition-purpose-cp316-optimal-lottery-stability.zip).

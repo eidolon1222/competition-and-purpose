@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Verify uniqueness and stability of optimal lottery weights](315-next-research-step.md).
+**Latest:** [Sharpen certified bounds on near-optimal departures](316-next-research-step.md).
+
+**Completed lottery stability:** [CP316: verify unique optima and bound departures](../docs/optimal-lottery-stability.md) executes [the CP315 continuation](315-next-research-step.md).
 
 **Completed price bounds:** [CP315: certify the training optimum for arbitrary support](../docs/sparse-price-certificates.md) executes [the CP314 continuation](314-next-research-step.md).
 

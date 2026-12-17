@@ -3140,5 +3140,16 @@
     "sha256": "80c1c8781179ccca20f21f120039bd9b19107ad96ae6aff5be915e3aecf01e9f",
     "theorems": 3,
     "title": "sparse-price-certificates"
+  },
+  {
+    "archive": "competition-purpose-cp316-optimal-lottery-stability.zip",
+    "bytes": 22784,
+    "lean_audit": "GapAudit",
+    "lean_source": "Gap",
+    "prompt_member": "prompts/316-next-research-step.md",
+    "run": "316",
+    "sha256": "41b4b62334b6b3689cd8ad6203a2e431ad15641699d357779aa94f778a5ec8fc",
+    "theorems": 6,
+    "title": "optimal-lottery-stability"
   }
 ]
