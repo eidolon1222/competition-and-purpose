@@ -3592,3 +3592,19 @@ the chain without printing success. The CP310–312 contract remains
 tested separately.
 [Results](chance-capped-lottery.md) and
 [archive](../studies/archives/competition-purpose-cp314-chance-capped-lottery.zip).
+
+## CP315: certify the training score without a support limit (17 December 2026)
+
+[Registration](../configs/sparse-price-certificates.json) freezes
+all 128 CP314 case-cap rows and the exact sparse price layer.
+CP314 preflight Python and Lean passed. CP315 standalone replay in
+210.516 seconds reproduced CP314, checked 4,736 exact sparse
+projection comparisons, checked every one of 2,688 candidate
+inequalities, and reverified each original primal's score, feature
+means and spend. Eight focused and four independent Python tests,
+three Lean declarations and three examples passed. The protected
+CP310–314 chain remains unchanged; CP315 is appended as an exact
+standalone replay in the same lane. All selectors, required jobs,
+historical coverage and the 300/810 second limits are unchanged.
+[Results](sparse-price-certificates.md) and
+[archive](../studies/archives/competition-purpose-cp315-sparse-price-certificates.zip).

@@ -3129,5 +3129,16 @@
     "sha256": "b657e349ec0b2385bd2b38b3ee802f15a8ed2ee6b4cceec60495a92aaa7edc1c",
     "theorems": 5,
     "title": "chance-capped-lottery"
+  },
+  {
+    "archive": "competition-purpose-cp315-sparse-price-certificates.zip",
+    "bytes": 17792,
+    "lean_audit": "PricesAudit",
+    "lean_source": "Prices",
+    "prompt_member": "prompts/315-next-research-step.md",
+    "run": "315",
+    "sha256": "80c1c8781179ccca20f21f120039bd9b19107ad96ae6aff5be915e3aecf01e9f",
+    "theorems": 3,
+    "title": "sparse-price-certificates"
   }
 ]

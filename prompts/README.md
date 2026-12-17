@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Test exact bounds for arbitrary lottery support](314-next-research-step.md).
+**Latest:** [Verify uniqueness and stability of optimal lottery weights](315-next-research-step.md).
+
+**Completed price bounds:** [CP315: certify the training optimum for arbitrary support](../docs/sparse-price-certificates.md) executes [the CP314 continuation](314-next-research-step.md).
 
 **Completed chance cap:** [CP314: cap the chance of crossing a loss limit](../docs/chance-capped-lottery.md) executes [the CP313 continuation](313-next-research-step.md).
 
