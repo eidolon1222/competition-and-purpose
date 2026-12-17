@@ -2,7 +2,9 @@
 
 After every substantial model, theorem package, experiment, or material interpretation change, the project records a detailed executable next task.
 
-**Latest:** [Sharpen certified bounds on near-optimal departures](316-next-research-step.md).
+**Latest:** [Certify the complete continuous tolerance curve](317-next-research-step.md).
+
+**Completed departure bounds:** [CP317: resolve the sharp outside-mass bounds](../docs/sharp-outside-mass.md) executes [the CP316 continuation](316-next-research-step.md).
 
 **Completed lottery stability:** [CP316: verify unique optima and bound departures](../docs/optimal-lottery-stability.md) executes [the CP315 continuation](315-next-research-step.md).
 

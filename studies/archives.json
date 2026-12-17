@@ -3151,5 +3151,16 @@
     "sha256": "41b4b62334b6b3689cd8ad6203a2e431ad15641699d357779aa94f778a5ec8fc",
     "theorems": 6,
     "title": "optimal-lottery-stability"
+  },
+  {
+    "archive": "competition-purpose-cp317-sharp-outside-mass.zip",
+    "bytes": 20476,
+    "lean_audit": "SignedAudit",
+    "lean_source": "Signed",
+    "prompt_member": "prompts/317-next-research-step.md",
+    "run": "317",
+    "sha256": "b0ff4cbbbecaff23c30d372a4c3d92680583eb28aa1157cae8ca5d5b50f758d0",
+    "theorems": 4,
+    "title": "sharp-outside-mass"
   }
 ]

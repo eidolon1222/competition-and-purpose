@@ -3631,3 +3631,18 @@ printing success. No changes to historical coverage, standalone
 selectors, required jobs or original 300/810 second limits.
 [Results](optimal-lottery-stability.md) and
 [archive](../studies/archives/competition-purpose-cp316-optimal-lottery-stability.zip).
+
+## CP317: sharpen outside-mass bounds under signed score floors (17 December 2026)
+
+[Registration](../configs/sharp-outside-mass.json) freezes the
+256 objectives and preserves the 104 exact controls. Exact CP316
+focused replay and Lean preflight passed. CP317 standalone replay
+in 216.762 seconds recomputed CP316 and checked 5,376 full
+candidate inequalities and 256 independently feasible matching
+witnesses. Eight focused and four independent Python tests,
+four Lean declarations and three examples passed. The protected
+CP310–316 prefix remains one exact root replay; CP317 runs as
+the suffix in the same lane. Selectors, required jobs, original
+member checks and 300/810 second ceilings remain unchanged.
+[Results](sharp-outside-mass.md) and
+[archive](../studies/archives/competition-purpose-cp317-sharp-outside-mass.zip).
