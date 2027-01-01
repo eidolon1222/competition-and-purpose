@@ -10,7 +10,7 @@ After every substantial model, theorem package, experiment, or material interpre
 
 **GitHub publication complete.** The [v0.2.0 handoff](publication-continuation.md) is a publication snapshot.
 
-**Open equipment-credit research question.** [Can optimizing rivals force a long enough run of missed payments?](post-pre-award-equipment.md) The [completed equipment-credit study](../docs/pre-award-equipment-credit.md) executes the [pre-award kit registration](../docs/pre-award-equipment-credit-registration.md). It supersedes the [earlier task](post-funded-input-credit.md).
+**Equipment-credit strategic continuation.** [Can stationary entry sustain date-2 floor competition without prescribing later rivals?](post-strategic-equipment-rival.md) The [two-date strategic entrant study](../docs/strategic-equipment-rival.md) executes the [post-equipment strategic test](post-pre-award-equipment.md) on top of the [completed equipment-credit study](../docs/pre-award-equipment-credit.md) and [pre-award kit registration](../docs/pre-award-equipment-credit-registration.md), deriving a uniform `1/2` interruption bound across loan maturity when subsequent willing dates retain floor competition.
 
 **Historical no-credit handoff after the CP161 intake.** [Test the fresh H3 seller's higher quote](post-h3-strategy-intake.md). Dot subsequently investigated that question. The handoff starts from the [CP158–161 bid and paid-extra intake](../docs/h3-strategy-intake.md), which executes the [earlier bid/wait task](post-waiting-receipt-intake.md).
 

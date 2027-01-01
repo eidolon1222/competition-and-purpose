@@ -1,6 +1,6 @@
 # Research agenda: from a baseline to a defensible contribution
 
-The [claim map](current-results.md#claim-and-evidence-map) now distinguishes input-only finance from pre-award equipment finance. The kit loan permits positive late capacity after two receipt-free waits. The next test asks which optimizing rivals would interrupt the original seller’s payments often enough for eventual exit. [Equipment result](pre-award-equipment-credit.md) · [Next test](../prompts/post-pre-award-equipment.md) · [Advisor agreement](advisory-protocol.md)
+The [claim map](current-results.md#claim-and-evidence-map) now distinguishes input-only finance from pre-award equipment finance. The kit loan permits positive late capacity after two receipt-free waits, while the [two-date strategic entrant study](strategic-equipment-rival.md) proves a uniform `1/2` conditional tag-interruption bound across loan maturity whenever subsequent willing dates retain floor competition. The next test asks whether overlapping two-cohort equilibrium sustains that date-2 floor competition without prescribing later entrants. [Equipment result](pre-award-equipment-credit.md) · [Strategic entrant result](strategic-equipment-rival.md) · [Next test](../prompts/post-strategic-equipment-rival.md) · [Advisor agreement](advisory-protocol.md)
 
 The aim is to discover conditions under which competitive pressures make alternative purposes costly, irrelevant, compatible with growth, or sustainable through interaction. It is an open investigation. Neither defending nor refuting Land is an acceptance criterion.
 
