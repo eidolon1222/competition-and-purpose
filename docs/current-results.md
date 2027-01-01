@@ -80,10 +80,11 @@ Both applicants start with the same access to a bank that can fund just one kit.
 | Question | Finding | Scope |
 | --- | --- | --- |
 | What changes if future competitor behavior is fixed? | Equipment raises optimized primary value in all 32 matched pairs. Early receipt remains 3/4 for H1 and H2 and 1/2 for H3 and L. | Exact three-date best responses at weights 0 and 3, with owner payouts breaking ties. |
-| Can the same original still exit almost surely? | Yes, if each funded tender continues to have a rival delivering at the floor. Five dates at cap 4 or nine at cap 8 can exhaust the seller even with free kit funding. | Conditional handwritten proof. The corresponding premise with optimizing rivals remains open. |
+| Can the same original still exit almost surely? | Yes, if each funded tender continues to have a rival delivering at the floor. Five dates at cap 4 or nine at cap 8 can exhaust the seller even with free kit funding. | Conditional handwritten proof. See the two-date strategic entrant test below. |
+| Does an optimizing arrival entrant still interrupt the tag? | Across all 10 two-date maturity arms within the 500,000 transition budget (caps 4 and 8 for material and unit-cost purpose, plus free-add-on purpose at cap 4, under compulsory or open date-2 exit), optimal arrival entrants maintain tag non-payment probability at least 1/2 on H1, H2 and H3 whenever date-2 H retains floor competition. | Exact two-date subgame enumeration, 576-scaled integer oracle and seven local Lean lemmas. Myopic 1-date and uncontested date-2 controls admit 0 interruption; endogenous multi-cohort closure remains open. |
 | Can a model drop borrower identities once total debt is known? | Two reachable histories have the same cash, kits and aggregate debt. The same next sale leaves the tag with 2 or 3 cash depending on who owes principal. | Exact posted settlements, with and without a subsequent self-funded ordinary bid. |
 
-[Full 64-cell result](../studies/pre-award-equipment-results.json) · [Assumptions, proofs and exact comparison](pre-award-equipment-credit.md) · [PR 9 audit](reviews/credit-state-projection.md)
+[Full 64-cell result](../studies/pre-award-equipment-results.json) · [Strategic entrant study](strategic-equipment-rival.md) · [Strategic frozen results](../studies/strategic-equipment-rival-results.json) · [Assumptions, proofs and exact comparison](pre-award-equipment-credit.md) · [PR 9 audit](reviews/credit-state-projection.md)
 
 ### Separate numbered work through CP151
 

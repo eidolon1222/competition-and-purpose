@@ -1,0 +1,453 @@
+{
+  "arms": [
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H2": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H3": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 4,
+      "compulsory_withdraw": true,
+      "contingent_pairs": 9834,
+      "cost": 1,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "1/2",
+      "r2_present": true,
+      "weight_r": 0,
+      "zero_interruption_pairs": 0
+    },
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H2": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H3": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 4,
+      "compulsory_withdraw": false,
+      "contingent_pairs": 9834,
+      "cost": 1,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "1/2",
+      "r2_present": true,
+      "weight_r": 0,
+      "zero_interruption_pairs": 0
+    },
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H2": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H3": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 4,
+      "compulsory_withdraw": true,
+      "contingent_pairs": 9834,
+      "cost": 1,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "1/2",
+      "r2_present": true,
+      "weight_r": 3,
+      "zero_interruption_pairs": 0
+    },
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H2": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H3": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 4,
+      "compulsory_withdraw": false,
+      "contingent_pairs": 9834,
+      "cost": 1,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "1/2",
+      "r2_present": true,
+      "weight_r": 3,
+      "zero_interruption_pairs": 0
+    },
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 3654,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H2": {
+          "contingent_pairs": 3654,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H3": {
+          "contingent_pairs": 3654,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 4,
+      "compulsory_withdraw": true,
+      "contingent_pairs": 10962,
+      "cost": 0,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "1/2",
+      "r2_present": true,
+      "weight_r": 3,
+      "zero_interruption_pairs": 0
+    },
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 3654,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H2": {
+          "contingent_pairs": 3654,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H3": {
+          "contingent_pairs": 3654,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 4,
+      "compulsory_withdraw": false,
+      "contingent_pairs": 10962,
+      "cost": 0,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "1/2",
+      "r2_present": true,
+      "weight_r": 3,
+      "zero_interruption_pairs": 0
+    },
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H2": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H3": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 8,
+      "compulsory_withdraw": true,
+      "contingent_pairs": 23370,
+      "cost": 1,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "1/2",
+      "r2_present": true,
+      "weight_r": 0,
+      "zero_interruption_pairs": 0
+    },
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H2": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H3": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 8,
+      "compulsory_withdraw": false,
+      "contingent_pairs": 23370,
+      "cost": 1,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "1/2",
+      "r2_present": true,
+      "weight_r": 0,
+      "zero_interruption_pairs": 0
+    },
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H2": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H3": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 8,
+      "compulsory_withdraw": true,
+      "contingent_pairs": 23370,
+      "cost": 1,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "1/2",
+      "r2_present": true,
+      "weight_r": 3,
+      "zero_interruption_pairs": 0
+    },
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H2": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        },
+        "H3": {
+          "contingent_pairs": 7790,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 8,
+      "compulsory_withdraw": false,
+      "contingent_pairs": 23370,
+      "cost": 1,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "1/2",
+      "r2_present": true,
+      "weight_r": 3,
+      "zero_interruption_pairs": 0
+    }
+  ],
+  "controls": [
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "0",
+          "zero_interruption_pairs": 72
+        },
+        "H2": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "0",
+          "zero_interruption_pairs": 72
+        },
+        "H3": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "0",
+          "zero_interruption_pairs": 72
+        }
+      },
+      "cap": 4,
+      "compulsory_withdraw": false,
+      "contingent_pairs": 9834,
+      "control": "myopic_one_date",
+      "cost": 1,
+      "horizon": 1,
+      "max_interruption": "1",
+      "min_interruption": "0",
+      "r2_present": false,
+      "weight_r": 0,
+      "zero_interruption_pairs": 216
+    },
+    {
+      "by_phase": {
+        "H1": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "0",
+          "zero_interruption_pairs": 2
+        },
+        "H2": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "0",
+          "zero_interruption_pairs": 2
+        },
+        "H3": {
+          "contingent_pairs": 3278,
+          "max_interruption": "1",
+          "min_interruption": "1/2",
+          "zero_interruption_pairs": 0
+        }
+      },
+      "cap": 4,
+      "compulsory_withdraw": false,
+      "contingent_pairs": 9834,
+      "control": "uncontested_date2",
+      "cost": 1,
+      "horizon": 2,
+      "max_interruption": "1",
+      "min_interruption": "0",
+      "r2_present": false,
+      "weight_r": 0,
+      "zero_interruption_pairs": 4
+    }
+  ],
+  "total": 259288,
+  "transitions": {
+    "formula": 129644,
+    "ledger": 129644
+  },
+  "witnesses": {
+    "contested_h_maturity": {
+      "from_cash_2_win_floor": {
+        "capacity": 0,
+        "cash": 2
+      },
+      "from_cash_4_win_floor": {
+        "capacity": 1,
+        "cash": 4
+      }
+    },
+    "date1_grant_tie": {
+      "abstain": {
+        "capacity": 2,
+        "cash": 2,
+        "owner": 0
+      },
+      "win_floor": {
+        "capacity": 2,
+        "cash": 4,
+        "owner": 0
+      }
+    },
+    "dry_maturity": {
+      "from_cash_2": {
+        "capacity": 0,
+        "cash": 0
+      },
+      "from_cash_4": {
+        "capacity": 0,
+        "cash": 2
+      }
+    },
+    "named_debtor": {
+      "P": {
+        "bank_cash": 1,
+        "tag_capacity": 1,
+        "tag_cash": 3
+      },
+      "T": {
+        "bank_cash": 1,
+        "tag_capacity": 0,
+        "tag_cash": 2
+      }
+    },
+    "uncontested_monopoly_control": {
+      "from_cash_2_win_premium": {
+        "capacity": 1,
+        "cash": 3
+      }
+    },
+    "window_exit_lower_bounds": {
+      "cap_4_five_dates": "1/16",
+      "cap_8_nine_dates": "1/128"
+    }
+  }
+}

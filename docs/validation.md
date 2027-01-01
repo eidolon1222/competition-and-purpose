@@ -5,6 +5,16 @@ earlier model verification. [Project status](project-status.md) fixes the
 source revisions. It is not a claim that the assembled models are
 empirically valid.
 
+## Two-date strategic entrant interruption under pre-award equipment credit
+
+The [prospective registration](strategic-equipment-rival-registration.md) precedes the solver implementation, [frozen output](../studies/strategic-equipment-rival-results.json), and [readable report](strategic-equipment-rival.md).
+
+| Check | Command or source | Verified scope |
+| --- | --- | --- |
+| Exact two-date entrant subgames and controls | `python -m studies.verify_strategic_equipment_rival --check studies/strategic-equipment-rival-results.json` | Evaluates 10 registered strategic arms across caps 4 and 8, material and purpose objectives (including free add-ons at cap 4), and compulsory vs. open date-2 rival exit, plus myopic 1-date and uncontested date-2 controls, within the 500,000 transition limit. Compares every distinct one-date settlement against both `settle` and `direct`, and compares every two-date rational optimum and `[min, max]` interruption interval against an independent 576-scaled integer bottom-up calculation. |
+| Focused regressions | `python -m unittest discover -s tests -p test_strategic_equipment_rival.py -v` | Checks the date-1 grant-recipient tie `(2, 0)`, dry-date and contested-floor maturity breaks, uncontested date-2 monopoly tie, named-debtor `2` vs `3` tag cash sensitivity, and frozen output agreement. |
+| Local Lean 4.19.0 lemmas | `(cd formal && lake env lean continuing_review/StrategicEquipmentRival.lean)` | Seven standalone integer declarations (`one_date_grant_cap_tie`, `uncontested_monopoly_tie`, `maturity_floor_breaks_tie`, `dry_date_maturity_break`, `self_funded_floor_gain`, `receipt_free_drain_induction`, `cap_window_exhaustion`) audited against standard foundations. Multi-stage lottery expectations and overlapping-cohort equilibrium remain outside the compiled Lean scope. |
+
 ## Curated intake of CP181–183
 
 This intake preserves and replays the original numbered sources. It does not merge the numbered branch or alter the v0.2.0 release. Each source was already published and independently checked before this intake. The narrower proof, exact-computation and no-empirical-evidence distinctions remain.
